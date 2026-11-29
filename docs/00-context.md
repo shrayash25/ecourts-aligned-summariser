@@ -1,0 +1,36 @@
+# Context
+
+This file records the project brief and every decision made since. Read it before the outline and the PRD.
+
+## Brief
+
+The original brief is kept verbatim in [project-description.md](project-description.md).
+
+In short: build a prototype LLM tool that summarises multilingual Indian court judgments for the e-Courts system. It must have explicit safeguards against hallucinated legal citations and misstated rulings. The brief requires:
+
+- summaries validated against the source by people with legal training;
+- a measured hallucination / error rate, compared with an unconstrained baseline LLM;
+- positive usability feedback from law students or legal-aid volunteers;
+- publicly available, non-sensitive judgments only;
+- a clear label that output is AI-generated and is not legal advice;
+- retrieval grounded in the source documents, in preference to free generation.
+
+Early ideas from the first discussion are in [project-ideas.md](project-ideas.md). They are background only. Where they disagree with this file, this file wins.
+
+## Decisions
+
+1. **Three workstreams.** The project is split into three parts:
+   - **Documents workstream:** sources and processes the judgments.
+   - **RAG workstream:** builds the ETL pipeline, the index, retrieval, guardrails and the chat backend.
+   - **UI workstream:** builds the chatbot interface and the statistical insights view.
+2. **This repo and these docs cover the RAG workstream.** The documents and UI workstreams are built separately. The PRD defines the contracts between the RAG workstream and the other two.
+3. **Corpus.** 200 public e-Courts judgments:
+   - 140 in English;
+   - 60 in regional languages, translated into English by the documents workstream before indexing.
+
+   The cases cover varied case types.
+4. **Categorisation.** The documents workstream categorises every case. The categories feed a statistical insights section.
+5. **Summaries.** The documents workstream generates one summary per case and stores it in the case metadata.
+6. **Order of work.** Documents first. Then a free ETL pipeline. Then indexing of all document contents with citations, so that every answer is traceable to its source. Then guardrails. Then the chatbot UI is connected.
+7. **Free.** The ETL pipeline must use free tools only.
+8. **Docs.** All project docs live in `docs/` in this repo and are committed.
