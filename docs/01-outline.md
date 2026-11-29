@@ -22,7 +22,7 @@ flowchart LR
 ## In scope
 
 1. **Ingest.** Validate and load the case packages that the documents workstream delivers.
-2. **ETL.** Clean, split and number the text, align translations with originals, extract legal citations, chunk, embed and load. Free tools only.
+2. **ETL.** Split and number the English text, extract legal citations, check them against the citation list in metadata, chunk, embed and load. Free tools only.
 3. **Index.** Hybrid search (keyword + vector) over chunks. Every chunk keeps its case ID and paragraph numbers.
 4. **Retrieval and generation.** Answer a question only from retrieved chunks, with paragraph-level citations.
 5. **Guardrails.** Grounding, citation validation, claim checking, abstention, refusal of legal advice, AI-generated labelling, and prompt-injection defence.
@@ -51,16 +51,15 @@ flowchart LR
 - **Language:** Python 3.12.
 - **ETL:** Plain Python pipeline steps run by one CLI command. Each step is idempotent and can be re-run.
 - **Store:** PostgreSQL with `pgvector` for vectors and built-in full-text search for keywords. One store holds metadata, chunks, citations and logs.
-- **Embeddings:** `BAAI/bge-m3`, run locally. It is multilingual, so it can match questions in Indian languages to English text.
-- **Reranker:** `BAAI/bge-reranker-v2-m3`, run locally.
+- **Embeddings:** `BAAI/bge-base-en-v1.5`, run locally. English only.
+- **Reranker (optional):** `BAAI/bge-reranker-base`, run locally.
 - **LLM:** a free API tier, behind one interface so the provider can be switched. Calls are cached and rate-limit aware. Answer scoring uses independent AI judges, from other model families than the generator.
 - **API:** FastAPI.
 
 ## Main risks
 
-- **Bad paragraph alignment** between the original and the English translation breaks traceability for the 60 regional cases.
 - **Cross-case mixing:** the chatbot searches all 200 cases, so it can attribute a holding from one case to another.
 - **Free API tiers** have rate limits and can change terms. Evaluation runs need caching and batching.
-- **Machine translation** can alter or drop citations in the 60 regional cases.
+- **Machine translation** can alter or drop citations in the 60 translated cases. The citation list in metadata, taken from the original, is the check.
 - **AI-only scoring** may under-report errors that the judges share with the generator. It also does not meet the brief's call for legal-trained validation unless a human sample is added.
 - **Sensitive content:** some public judgments still name victims or juveniles. These must be excluded.

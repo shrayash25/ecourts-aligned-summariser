@@ -1,0 +1,267 @@
+"""Hybrid retrieval (R11, R12).
+
+1. Keyword: Postgres full-text search ('english' config: stemming and stop words). Query
+   words are OR-ed, so a long question still matches.
+2. Vector: cosine distance to the chunk embedding.
+3. Fusion: reciprocal rank fusion, score = sum(1 / (RRF_K + rank)).
+4. Optional reranker over the fused list.
+
+Filters restrict the search to matching cases. A case_id filter is single-case mode.
+Vector search is an exact scan; for a corpus of a few hundred judgments this is fast and
+more accurate than an approximate index.
+"""
+
+from dataclasses import dataclass
+from datetime import date
+from typing import Protocol
+
+from sqlalchemy import ColumnElement, Engine, and_, func, select
+from sqlalchemy.orm import Session
+
+from ecourts_rag.etl.embedder import Embedder
+from ecourts_rag.store.models import Case, Chunk
+from ecourts_rag.text import word_tokens
+
+RRF_K = 60
+
+_STOPWORDS = frozenset(
+    [
+        "a",
+        "an",
+        "the",
+        "of",
+        "in",
+        "on",
+        "at",
+        "to",
+        "for",
+        "from",
+        "by",
+        "with",
+        "and",
+        "or",
+        "not",
+        "no",
+        "is",
+        "are",
+        "was",
+        "were",
+        "be",
+        "been",
+        "being",
+        "what",
+        "which",
+        "who",
+        "whom",
+        "whose",
+        "why",
+        "how",
+        "when",
+        "where",
+        "did",
+        "does",
+        "do",
+        "has",
+        "have",
+        "had",
+        "this",
+        "that",
+        "these",
+        "those",
+        "it",
+        "its",
+        "as",
+        "into",
+        "than",
+        "then",
+        "there",
+        "their",
+        "they",
+        "he",
+        "she",
+        "his",
+        "her",
+        "him",
+        "i",
+        "we",
+        "you",
+        "your",
+        "our",
+        "can",
+        "could",
+        "should",
+        "would",
+        "will",
+        "shall",
+        "may",
+        "might",
+        "must",
+        "about",
+        "any",
+        "all",
+        "case",
+        "court",
+        "का",
+        "की",
+        "के",
+        "है",
+        "में",
+        "और",
+        "से",
+        "को",
+        "ने",
+        "पर",
+        "यह",
+        "क्या",
+        "कि",
+    ]
+)
+
+
+@dataclass(frozen=True)
+class Filters:
+    case_id: str | None = None
+    court: str | None = None
+    case_type: str | None = None
+    category: str | None = None
+    outcome: str | None = None
+    language: str | None = None
+    year_from: int | None = None
+    year_to: int | None = None
+
+
+@dataclass(frozen=True)
+class RetrievedChunk:
+    chunk_id: str
+    case_id: str
+    case_title: str
+    para_from: int
+    para_to: int
+    text: str
+    is_translation: bool  # from case metadata: the text is a translation of the original
+    score: float
+    keyword_rank: int | None
+    vector_rank: int | None
+
+
+class Reranker(Protocol):
+    def rerank(self, question: str, chunks: list[RetrievedChunk]) -> list[RetrievedChunk]: ...
+
+
+def keyword_query(question: str) -> str | None:
+    """OR-query of the content words, or None if the question has none."""
+    words: list[str] = []
+    for tok in word_tokens(question.lower()):
+        if len(tok) > 1 and tok not in _STOPWORDS and tok not in words:
+            words.append(tok)
+    return " | ".join(words) if words else None
+
+
+def _filter_clauses(f: Filters) -> list[ColumnElement[bool]]:
+    clauses: list[ColumnElement[bool]] = []
+    if f.case_id:
+        clauses.append(Chunk.case_id == f.case_id)
+    if f.court:
+        clauses.append(Case.court.ilike(f"%{f.court}%"))
+    if f.case_type:
+        clauses.append(Case.case_type == f.case_type)
+    if f.category:
+        clauses.append(Case.category == f.category)
+    if f.outcome:
+        clauses.append(Case.outcome == f.outcome)
+    if f.language:
+        clauses.append(Case.language_original == f.language)
+    if f.year_from:
+        clauses.append(Case.decision_date >= date(f.year_from, 1, 1))
+    if f.year_to:
+        clauses.append(Case.decision_date <= date(f.year_to, 12, 31))
+    return clauses
+
+
+class Retriever:
+    def __init__(
+        self,
+        engine: Engine,
+        embedder: Embedder,
+        *,
+        candidates: int = 50,
+        reranker: Reranker | None = None,
+    ) -> None:
+        self.engine = engine
+        self.embedder = embedder
+        self.candidates = candidates
+        self.reranker = reranker
+
+    def _keyword_ids(
+        self, s: Session, question: str, where: list[ColumnElement[bool]]
+    ) -> list[str]:
+        q = keyword_query(question)
+        if q is None:
+            return []
+        tsq = func.to_tsquery("english", q)
+        rank = func.ts_rank_cd(Chunk.tsv, tsq)
+        stmt = (
+            select(Chunk.chunk_id)
+            .join(Case, Case.case_id == Chunk.case_id)
+            .where(and_(Chunk.tsv.op("@@")(tsq), *where))
+            .order_by(rank.desc(), Chunk.chunk_id)
+            .limit(self.candidates)
+        )
+        return list(s.scalars(stmt))
+
+    def _vector_ids(self, s: Session, question: str, where: list[ColumnElement[bool]]) -> list[str]:
+        vec = self.embedder.embed_query(question).tolist()
+        dist = Chunk.embedding.cosine_distance(vec)
+        stmt = (
+            select(Chunk.chunk_id)
+            .join(Case, Case.case_id == Chunk.case_id)
+            .where(and_(Chunk.embedder == self.embedder.name, *where))
+            .order_by(dist, Chunk.chunk_id)
+            .limit(self.candidates)
+        )
+        return list(s.scalars(stmt))
+
+    def search(
+        self, question: str, *, filters: Filters | None = None, top_k: int = 8
+    ) -> list[RetrievedChunk]:
+        where = _filter_clauses(filters or Filters())
+        with Session(self.engine) as s:
+            kw = self._keyword_ids(s, question, where)
+            vec = self._vector_ids(s, question, where)
+
+            scores: dict[str, float] = {}
+            for ids in (kw, vec):
+                for rank, cid in enumerate(ids, start=1):
+                    scores[cid] = scores.get(cid, 0.0) + 1.0 / (RRF_K + rank)
+            ordered = sorted(scores, key=lambda c: (-scores[c], c))
+            keep = ordered[: max(top_k, self.candidates if self.reranker else top_k)]
+            if not keep:
+                return []
+
+            rows = s.execute(
+                select(Chunk, Case.title, Case.language_original)
+                .join(Case, Case.case_id == Chunk.case_id)
+                .where(Chunk.chunk_id.in_(keep))
+            ).all()
+
+        kw_rank = {c: i for i, c in enumerate(kw, start=1)}
+        vec_rank = {c: i for i, c in enumerate(vec, start=1)}
+        by_id = {
+            chunk.chunk_id: RetrievedChunk(
+                chunk_id=chunk.chunk_id,
+                case_id=chunk.case_id,
+                case_title=title,
+                para_from=chunk.para_from,
+                para_to=chunk.para_to,
+                text=chunk.text,
+                is_translation=lang != "en",
+                score=scores[chunk.chunk_id],
+                keyword_rank=kw_rank.get(chunk.chunk_id),
+                vector_rank=vec_rank.get(chunk.chunk_id),
+            )
+            for chunk, title, lang in rows
+        }
+        results = [by_id[c] for c in keep if c in by_id]
+        if self.reranker:
+            results = self.reranker.rerank(question, results)
+        return results[:top_k]
