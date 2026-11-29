@@ -1,0 +1,24 @@
+{
+  "bench": [
+    "Justice A. Example"
+  ],
+  "neutral_citation": null,
+  "statutes": [
+    "Section 439 CrPC",
+    "Sections 420, 406 IPC"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "summary_method": "synthetic fixture",
+  "sensitive_screen": false,
+  "case_id": "BR-no-pdf",
+  "title": "Arjun Mehta v. State of Fictionland",
+  "court": "High Court of Fictionland (synthetic)",
+  "decision_date": "2024-11-20",
+  "case_number": "Criminal Appeal No. 12 of 2024",
+  "case_type": "criminal",
+  "category": "bail",
+  "outcome": "allowed",
+  "source_url": "https://example.org/judgments/FX-001",
+  "summary": "The court granted bail to an accused held for nine months in a cheating case, because the investigation was complete and trial was far off."
+}

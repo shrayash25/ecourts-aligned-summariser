@@ -1,0 +1,23 @@
+{
+  "bench": [
+    "Justice A. Example"
+  ],
+  "neutral_citation": null,
+  "statutes": [
+    "Section 54 Transfer of Property Act"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "summary_method": "synthetic fixture",
+  "sensitive_screen": false,
+  "case_id": "FX-002",
+  "title": "Leela Varma v. Kiran Desai",
+  "court": "District Court of Testnagar (synthetic)",
+  "decision_date": "2023-06-14",
+  "case_number": "Civil Suit No. 88 of 2021",
+  "case_type": "civil",
+  "category": "property",
+  "outcome": "dismissed",
+  "source_url": "https://example.org/judgments/FX-002",
+  "summary": "The suit for declaration of ownership was dismissed because the plaintiff relied only on an unregistered agreement to sell."
+}

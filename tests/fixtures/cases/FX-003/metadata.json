@@ -1,0 +1,23 @@
+{
+  "bench": [
+    "Justice A. Example"
+  ],
+  "neutral_citation": null,
+  "statutes": [
+    "Section 35 Consumer Protection Act, 2019"
+  ],
+  "language_original": "hi",
+  "translation_method": "machine",
+  "summary_method": "synthetic fixture",
+  "sensitive_screen": false,
+  "case_id": "FX-003",
+  "title": "Sunita Rao v. Bright Appliances Ltd.",
+  "court": "District Consumer Commission, Testnagar (synthetic)",
+  "decision_date": "2024-02-09",
+  "case_number": "Consumer Complaint No. 45 of 2023",
+  "case_type": "consumer",
+  "category": "defective goods",
+  "outcome": "allowed",
+  "source_url": "https://example.org/judgments/FX-003",
+  "summary": "The commission ordered a refund and compensation for a washing machine that failed within the warranty period."
+}
