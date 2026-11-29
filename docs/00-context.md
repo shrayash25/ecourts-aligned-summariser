@@ -39,3 +39,7 @@ Early ideas from the first discussion are in [project-ideas.md](project-ideas.md
 11. **Translation.** The 60 regional cases are machine-translated. The translation must preserve legal citations specifically.
 12. **Case package format.** The documents workstream accepts the format in PRD section 4.1, including the `[n]` paragraph markers.
 13. **Scoring.** Independent AI agents check answers and summaries, not human reviewers. The brief asks for validation by someone with legal training, so this is a gap against the brief. It is recorded as a limitation in PRD section 9.
+14. **English only in the RAG workstream.** The RAG workstream indexes, searches and answers in English only. For regional-language cases it uses only the English translation; the original-language text is not delivered to it. Questions are asked in English only.
+15. **Embedding model.** `BAAI/bge-base-en-v1.5` (English, about 0.4 GB) replaces the multilingual `bge-m3`.
+16. **Citation list in metadata.** The documents workstream lists every citation in `metadata.json` (text, kind, paragraph). For translated cases the list is taken from the original document. The RAG workstream checks each listed citation against the English text. A missing citation is a warning, and the case still loads.
+17. **Documents guide.** What the documents workstream must deliver is written in [documents-guide.md](documents-guide.md).

@@ -8,10 +8,6 @@ def test_pocso_and_376_flagged():
     ]
 
 
-def test_hindi_marker():
-    assert sensitive_markers(["पीड़िता का बयान"]) == ["पीड़िता"]
-
-
 def test_word_boundaries():
     assert sensitive_markers(["the grape harvest and the drapery shop"]) == []
 

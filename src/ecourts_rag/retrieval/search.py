@@ -1,8 +1,8 @@
 """Hybrid retrieval (R11, R12).
 
-1. Keyword: Postgres full-text search ('simple' config, works for any script) over the
-   English and original text. Query words are OR-ed, so a long question still matches.
-2. Vector: cosine distance to the English and original embeddings; the closer one counts.
+1. Keyword: Postgres full-text search ('english' config: stemming and stop words). Query
+   words are OR-ed, so a long question still matches.
+2. Vector: cosine distance to the chunk embedding.
 3. Fusion: reciprocal rank fusion, score = sum(1 / (RRF_K + rank)).
 4. Optional reranker over the fused list.
 
@@ -15,7 +15,7 @@ from dataclasses import dataclass
 from datetime import date
 from typing import Protocol
 
-from sqlalchemy import ColumnElement, Engine, and_, func, or_, select
+from sqlalchemy import ColumnElement, Engine, and_, func, select
 from sqlalchemy.orm import Session
 
 from ecourts_rag.etl.embedder import Embedder
@@ -137,8 +137,8 @@ class RetrievedChunk:
     case_title: str
     para_from: int
     para_to: int
-    text_en: str
-    text_orig: str | None
+    text: str
+    is_translation: bool  # from case metadata: the text is a translation of the original
     score: float
     keyword_rank: int | None
     vector_rank: int | None
@@ -198,25 +198,20 @@ class Retriever:
         q = keyword_query(question)
         if q is None:
             return []
-        tsq = func.to_tsquery("simple", q)
-        rank = func.greatest(
-            func.ts_rank_cd(Chunk.tsv_en, tsq), func.ts_rank_cd(Chunk.tsv_orig, tsq)
-        )
+        tsq = func.to_tsquery("english", q)
+        rank = func.ts_rank_cd(Chunk.tsv, tsq)
         stmt = (
             select(Chunk.chunk_id)
             .join(Case, Case.case_id == Chunk.case_id)
-            .where(and_(or_(Chunk.tsv_en.op("@@")(tsq), Chunk.tsv_orig.op("@@")(tsq)), *where))
+            .where(and_(Chunk.tsv.op("@@")(tsq), *where))
             .order_by(rank.desc(), Chunk.chunk_id)
             .limit(self.candidates)
         )
         return list(s.scalars(stmt))
 
     def _vector_ids(self, s: Session, question: str, where: list[ColumnElement[bool]]) -> list[str]:
-        vec = self.embedder.embed([question])[0].tolist()
-        dist = func.least(
-            Chunk.embedding_en.cosine_distance(vec),
-            func.coalesce(Chunk.embedding_orig.cosine_distance(vec), 2.0),
-        )
+        vec = self.embedder.embed_query(question).tolist()
+        dist = Chunk.embedding.cosine_distance(vec)
         stmt = (
             select(Chunk.chunk_id)
             .join(Case, Case.case_id == Chunk.case_id)
@@ -244,7 +239,7 @@ class Retriever:
                 return []
 
             rows = s.execute(
-                select(Chunk, Case.title)
+                select(Chunk, Case.title, Case.language_original)
                 .join(Case, Case.case_id == Chunk.case_id)
                 .where(Chunk.chunk_id.in_(keep))
             ).all()
@@ -258,13 +253,13 @@ class Retriever:
                 case_title=title,
                 para_from=chunk.para_from,
                 para_to=chunk.para_to,
-                text_en=chunk.text_en,
-                text_orig=chunk.text_orig,
+                text=chunk.text,
+                is_translation=lang != "en",
                 score=scores[chunk.chunk_id],
                 keyword_rank=kw_rank.get(chunk.chunk_id),
                 vector_rank=vec_rank.get(chunk.chunk_id),
             )
-            for chunk, title in rows
+            for chunk, title, lang in rows
         }
         results = [by_id[c] for c in keep if c in by_id]
         if self.reranker:

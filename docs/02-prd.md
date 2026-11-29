@@ -21,7 +21,7 @@ We need a question-answering backend that:
 
 | User | Job | What they need from the RAG backend |
 |---|---|---|
-| Litigant / member of the public | Understand what happened in a case like theirs | Plain answers, in their language, with a clear "not legal advice" notice |
+| Litigant / member of the public | Understand what happened in a case like theirs | Plain English answers, with a clear "not legal advice" notice |
 | Court clerk | Find parties, dates, orders and outcome quickly | Exact facts with paragraph citations; no guessing |
 | Law student / legal-aid volunteer | Research how courts handled an issue | Answers across cases, each claim traced to its source paragraph |
 | Evaluator (AI judge panel) | Check whether answers are correct | Every claim linked to source text; an export of answers for scoring |
@@ -34,31 +34,31 @@ We need a question-answering backend that:
 
 - **R1 (Must) Case package intake.** The pipeline reads case packages in the format in section 4.1. It validates every package against a schema and writes a validation report: case ID, error, field. A package that fails validation is not loaded, and the other packages still load.
 - **R2 (Must) Paragraph numbering.** Every judgment is split into numbered paragraphs. If the source already numbers its paragraphs, the pipeline keeps that numbering. If it does not, the pipeline assigns stable numbers. A paragraph ID (`<case_id>#p<n>`) never changes when the pipeline re-runs on the same input.
-- **R3 (Must) Translation alignment.** For each regional-language case, paragraph *n* of the English text maps to paragraph *n* of the original. The pipeline rejects a case whose paragraph counts do not match, and reports it.
+- **R3 (Withdrawn) Translation alignment.** The RAG workstream receives English text only, so it cannot compare a translation with its original. Citation checks for translated cases are covered by R38.
 - **R4 (Must) Legal citation extraction.** The pipeline extracts the legal references in every paragraph and stores each one with its paragraph ID. This covers:
   - case citations (AIR, SCC, SCR, neutral citations, "X v. Y");
   - statutes and sections (for example "Section 302 IPC", "Section 103 BNS", "Article 21");
   - acts.
 - **R5 (Must) Chunking.** Chunks follow paragraph boundaries. A chunk is one paragraph, or a few adjacent short paragraphs, up to a token limit. A chunk never spans two cases. Each chunk stores case ID, paragraph range, language and section label (facts, arguments, reasoning, order) when available.
-- **R6 (Must) Embedding and keyword index.** Every chunk gets a multilingual dense embedding and a keyword (full-text) entry. The English text and the original text are both indexed.
+- **R6 (Must) Embedding and keyword index.** Every chunk gets an English dense embedding (`bge-base-en-v1.5`) and an English full-text entry (stemming and stop words). Only English text is indexed.
 - **R7 (Must) One-command, idempotent run.** One command runs the full ETL. Re-running it on unchanged input changes nothing. Re-running it after one package changes updates only that case.
 - **R8 (Must) Free tools only.** The ETL and index use only free, open-source tools that run locally. No paid service is needed to build the index.
 - **R9 (Must) Sensitive-content screen.** The pipeline flags and refuses to load cases that name people whose identity the law protects. These include victims of sexual offences and children in conflict with the law. The documents workstream fixes or replaces flagged cases.
 - **R10 (Should) Metadata and statistics.** The pipeline loads the case metadata (court, date, case type, category, outcome, language, statutes) so that the API can filter by it and serve aggregate counts for the statistical insights view.
-- **R38 (Must) Citation preservation in translation.** The 60 regional cases are machine-translated. For each one, every legal reference extracted (R4) from original paragraph *n* must also appear, in normalised form, in English paragraph *n*. The pipeline reports each missing or changed reference with its case and paragraph ID. A case with any missing reference is not loaded until the documents workstream fixes it.
+- **R38 (Must) Citation list check.** `metadata.json` lists every citation in the judgment, with its kind and English paragraph number. For translated cases the documents workstream takes the list from the original document. The pipeline checks that each listed citation appears in its paragraph of the English text, matching by normalised form. A missing citation, or one that points to a paragraph that does not exist, is a **warning**: the case still loads, the citation is stored as `found_in_text: false`, and the report names the case and paragraph. Citations that the extractor (R4) finds in the text but that are not listed are also warnings.
 
 ### 3.2 Retrieval and answering
 
 - **R11 (Must) Hybrid retrieval.** A question retrieves chunks by keyword and vector search, merges the results, and reranks them. Retrieval can be filtered by case ID, court, case type, category, year and language.
 - **R12 (Must) Corpus-wide and single-case modes.** With no case ID, the system answers across all cases. With a case ID, it answers only from that case.
 - **R13 (Must) Grounded answers.** The LLM receives only the retrieved chunks and must answer only from them. Each answer sentence carries one or more chunk citations.
-- **R14 (Must) Multilingual questions and answers.** A user can ask in English or in any language in the corpus. The answer comes back in the language of the question, unless the request names another language. Citations, case names and statute references are not translated.
+- **R14 (Must) English questions and answers.** Questions are asked in English and answers are in English. Citations, case names and statute references are quoted exactly as they appear in the indexed text.
 - **R15 (Must) Traceable citations.** Every citation in an answer resolves to:
   - case ID and title, court and date;
   - paragraph range;
-  - the quoted paragraph text, in English and, where it exists, the original;
+  - the quoted English paragraph text;
   - the public source URL of the judgment;
-  - a flag that says if the quoted text is a translation.
+  - a flag that says if the quoted text is a translation (from `language_original` in metadata).
 - **R16 (Should) Case summary access.** The API returns the stored per-case summary, clearly labelled as AI-generated.
 - **R17 (Should) Conversation context.** Follow-up questions in one session can refer to earlier turns ("what about the second appeal?"). Every answer is still grounded only in retrieved chunks.
 
@@ -102,7 +102,7 @@ We need a question-answering backend that:
   - outcomes;
   - cited statutes;
   - cross-case questions;
-  - regional-language questions;
+  - questions about translated cases;
   - at least 20 unanswerable questions.
 - **R33 (Must) Baseline.** The same questions go to two baselines: (a) the same LLM with no retrieval, and (b) RAG without guardrails. The answers are stored in the same format as the guarded system's.
 - **R34 (Must) Independent AI judge scoring.** At least two AI judges score each answer, blind to which system produced it. Each judge:
@@ -137,14 +137,13 @@ We need a question-answering backend that:
 
 ### 4.1 Case package (from the documents workstream)
 
-One folder per case: `cases/<case_id>/`.
+One folder per case: `cases/<case_id>/`. The full delivery rules for the documents workstream are in [documents-guide.md](documents-guide.md); this section is the summary.
 
 | File | Required | Content |
 |---|---|---|
 | `metadata.json` | yes | Fields below |
-| `text.en.md` | yes | English text. One paragraph per block, prefixed `[n]` with the paragraph number |
-| `text.orig.md` | for regional cases | Original-language text with the same `[n]` numbering as `text.en.md` |
-| `source.pdf` | yes | The judgment as downloaded |
+| `text.en.md` | yes | English text; for regional cases, the English translation. One paragraph per block, prefixed `[n]` with the paragraph number |
+| `source.pdf` | yes | The judgment as downloaded, in the original language |
 
 `metadata.json` fields:
 
@@ -167,6 +166,7 @@ One folder per case: `cases/<case_id>/`.
 | `summary` | string | Per-case summary |
 | `summary_method` | string | Model and prompt used to make the summary |
 | `sensitive_screen` | boolean | True when the documents workstream checked for protected identities |
+| `citations` | list of `{text, kind, paragraph}` | Every citation in the judgment. `kind`: case_citation, statute, constitution, other. `paragraph`: the `[n]` in `text.en.md`. For translated cases, taken from the original document (R38) |
 
 ### 4.2 Chat API (for the UI workstream)
 
@@ -175,7 +175,7 @@ One folder per case: `cases/<case_id>/`.
 | `POST /chat` | Ask a question; returns a grounded answer |
 | `GET /cases` | List cases; filter by court, case type, category, year, language, outcome |
 | `GET /cases/{case_id}` | Case metadata and its AI-generated summary |
-| `GET /cases/{case_id}/paragraphs/{n}` | One paragraph, English and original |
+| `GET /cases/{case_id}/paragraphs/{n}` | One paragraph of English text |
 | `GET /stats` | Aggregate counts by case type, category, court, year, language and outcome |
 | `GET /health` | Service and index status |
 
@@ -186,8 +186,7 @@ One folder per case: `cases/<case_id>/`.
   "question": "string, 1–2000 characters",
   "session_id": "string or null",
   "case_id": "string or null (single-case mode)",
-  "filters": { "court": null, "case_type": null, "year_from": null, "year_to": null, "language": null },
-  "answer_language": "ISO 639-1 code or null (null = language of the question)"
+  "filters": { "court": null, "case_type": null, "year_from": null, "year_to": null, "language": null }
 }
 ```
 
@@ -195,7 +194,6 @@ One folder per case: `cases/<case_id>/`.
 
 ```json
 {
-  "answer_language": "hi",
   "status": "answered | abstained | refused",
   "refusal_reason": "legal_advice | out_of_scope | null",
   "sentences": [
@@ -209,9 +207,8 @@ One folder per case: `cases/<case_id>/`.
       "court": "…",
       "decision_date": "YYYY-MM-DD",
       "paragraphs": [17],
-      "quote_en": "…",
-      "quote_orig": "… or null",
-      "is_translation": true,
+      "quote": "…",
+      "is_translation": false,
       "source_url": "https://…"
     }
   ],
@@ -242,8 +239,8 @@ One folder per case: `cases/<case_id>/`.
 5. The LLM is a free API tier. No paid service is required to run or evaluate the system (R39).
 6. Automated tests run offline. They use small fixtures and a stub LLM, and make no network calls.
 7. Error rates are measured claim by claim by independent AI judges against the source text. Fluency impressions alone are not enough (R34). This does not meet the brief's call for validation by someone with legal training; see section 9.
-8. The corpus is 200 cases: 140 English and 60 regional-language, each regional case with a machine translation into English that preserves legal citations (R38).
-9. Case citations, party names and statute references are never translated or rewritten in answers.
+8. The corpus is 200 cases: 140 English and 60 regional-language. For each regional case the RAG workstream receives only the English machine translation, and the citation list taken from the original (R38).
+9. The RAG workstream works in English only: indexing, questions and answers (R6, R14). Case citations, party names and statute references are never rewritten in answers.
 10. The RAG workstream does not change case packages. Problems go back to the documents workstream through the validation report.
 
 ## 7. Acceptance criteria
@@ -252,10 +249,10 @@ One folder per case: `cases/<case_id>/`.
 |---|---|
 | R1 | A test set of good and broken packages loads: good ones are indexed, each broken one appears in the report with the right field, and the run does not stop |
 | R2 | Two runs on the same input give identical paragraph IDs (checksum compare) |
-| R3 | A regional case with mismatched paragraph counts is rejected and reported; all 60 regional cases load with equal counts |
+| R3 | Withdrawn |
 | R4 | On 20 hand-labelled paragraphs, extraction recall is at least 0.95 and precision at least 0.95 |
 | R5 | No chunk spans two cases; every chunk has a case ID and paragraph range (database check) |
-| R6 | A keyword query and a vector query each return the known paragraph for 10 fixed probes, in English and in each regional language |
+| R6 | A keyword query and a vector query each return the known paragraph for 10 fixed English probes |
 | R7 | The second run on unchanged input reports 0 inserts and 0 updates; changing one package updates only that case's rows |
 | R8 | The dependency list has no paid service; ETL runs with network off after models are downloaded |
 | R9 | Fixture cases containing protected-identity markers are flagged and not loaded |
@@ -263,7 +260,7 @@ One folder per case: `cases/<case_id>/`.
 | R11 | Retrieval recall@5 on the test set is at least 0.85 |
 | R12 | In single-case mode, 100% of citations on the test set come from the given case |
 | R13 | Every sentence in every answer on the test set has at least one citation, or the answer is `abstained` / `refused` |
-| R14 | For questions in each corpus language, the answer language matches the question in at least 95% of cases; no citation or statute string is altered |
+| R14 | Every answer on the test set is in English; no citation or statute string differs from the indexed text |
 | R15 | Every citation in test-set answers resolves through `GET /cases/{id}/paragraphs/{n}` to text that contains the quote |
 | R16 | `GET /cases/{id}` returns the summary with `ai_generated: true` |
 | R17 | A scripted three-turn conversation resolves follow-up references correctly, and every turn still passes R13 |
@@ -287,22 +284,21 @@ One folder per case: `cases/<case_id>/`.
 | R35 | The report shows every listed metric for all three systems. Target: the guarded system's claim-level hallucination rate is at least 50% lower than the no-retrieval baseline, and its fabricated-citation rate is 0 |
 | R36 | Every stored summary has per-sentence labels and an overall error rate in the report |
 | R37 | One command reproduces the automatic metrics within ±1 percentage point on the same models |
-| R38 | A fixture translation with one dropped and one altered citation is rejected, and both appear in the report with case and paragraph IDs; all 60 regional cases pass before indexing |
+| R38 | A fixture whose English text lost a listed citation loads, with a warning naming the case and paragraph, and the citation stored as not found; a citation pointing to a missing paragraph and an unlisted citation in the text each give a warning |
 | R39 | With a stub provider that returns rate-limit errors, the client retries with backoff and then returns `service_busy`; a second evaluation run on unchanged inputs makes 0 provider calls |
 
 ## 8. Open questions
 
 1. **Free-tier providers.** Which free-tier provider generates answers, and which two other model families act as judges (R34, R39)? Their rate limits set how fast evaluation can run.
-2. **Regional languages.** These follow from the documents when they are delivered. They set the test probes for R6, R14 and R38.
-3. **Courts and case types.** What mix of courts and case types will the documents workstream deliver? This affects R4 patterns and the test-set design.
-4. **Summary check owner.** Is R36 (checking the stored summaries) part of the RAG workstream, or does the documents workstream own summary evaluation?
-5. **API hosting for the UI.** Will the UI call a local backend during the demo, or must the backend run on a free hosted service?
-6. **Usability study.** The brief asks for usability feedback from law students or legal-aid volunteers. That study sits with the UI workstream. Which RAG data (logs, per-answer labels) does it need?
-7. **Targets.** Are the numeric targets in section 7 acceptable, or should they be set after a pilot run on 20 questions?
+2. **Courts and case types.** What mix of courts and case types will the documents workstream deliver? This affects R4 patterns and the test-set design.
+3. **Summary check owner.** Is R36 (checking the stored summaries) part of the RAG workstream, or does the documents workstream own summary evaluation?
+4. **API hosting for the UI.** Will the UI call a local backend during the demo, or must the backend run on a free hosted service?
+5. **Usability study.** The brief asks for usability feedback from law students or legal-aid volunteers. That study sits with the UI workstream. Which RAG data (logs, per-answer labels) does it need?
+6. **Targets.** Are the numeric targets in section 7 acceptable, or should they be set after a pilot run on 20 questions?
 
 ## 9. Limitations
 
 1. **No validation by people with legal training.** The brief requires that summaries be validated against the source by someone with legal training. In this project, independent AI judges do all scoring (R34), and no person with legal training checks the results. The reported error rates are therefore AI-judged, not human-validated.
 2. **Possible under-reporting of errors.** AI judges can share blind spots with the model that wrote the answers, even across model families. Errors that all models miss in the same way will not appear in the reported rates. The judge agreement (kappa) shows consistency between judges, not correctness.
-3. **Machine translation.** The 60 regional cases are machine-translated. R38 checks that legal citations survive. It does not check that the meaning of the rest of the text survives, so answers drawn from translated paragraphs can carry translation errors.
+3. **Machine translation.** The 60 regional cases are machine-translated, and the RAG workstream sees only the translation. R38 checks that the listed citations survive. It does not check that the meaning of the rest of the text survives, so answers drawn from translated paragraphs can carry translation errors. The `is_translation` flag on each citation tells the user when this applies.
 4. **Free API tier.** Rate limits and provider terms can change. This can slow evaluation runs, and it can change model behaviour between runs.

@@ -75,4 +75,4 @@ def search(
     )
     for r in retriever.search(question, filters=Filters(case_id=case_id), top_k=top_k):
         typer.echo(f"{r.score:.4f}  {r.chunk_id}  kw={r.keyword_rank} vec={r.vector_rank}")
-        typer.echo(f"        {r.text_en[:160].replace(chr(10), ' ')}")
+        typer.echo(f"        {r.text[:160].replace(chr(10), ' ')}")

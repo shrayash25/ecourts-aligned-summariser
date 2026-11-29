@@ -20,5 +20,32 @@
   "category": "bail",
   "outcome": "allowed",
   "source_url": "https://example.org/judgments/FX-001",
-  "summary": "The court granted bail to an accused held for nine months in a cheating case, because the investigation was complete and trial was far off."
+  "summary": "The court granted bail to an accused held for nine months in a cheating case, because the investigation was complete and trial was far off.",
+  "citations": [
+    {
+      "text": "Section 420 IPC",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 406 IPC",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "Article 21",
+      "kind": "constitution",
+      "paragraph": 3
+    },
+    {
+      "text": "AIR 1978 SC 597",
+      "kind": "case_citation",
+      "paragraph": 3
+    },
+    {
+      "text": "Section 439 CrPC",
+      "kind": "statute",
+      "paragraph": 5
+    }
+  ]
 }

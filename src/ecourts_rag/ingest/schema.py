@@ -38,6 +38,24 @@ class TranslationMethod(StrEnum):
     machine_post_edited = "machine_post_edited"
 
 
+class CitationKind(StrEnum):
+    case_citation = "case_citation"
+    statute = "statute"
+    constitution = "constitution"
+    other = "other"
+
+
+class Citation(BaseModel):
+    """One citation listed by the documents workstream. For translated cases, taken from the
+    original document; `text` is how it is written in the English text."""
+
+    model_config = ConfigDict(extra="forbid", str_strip_whitespace=True)
+
+    text: str = Field(min_length=1, max_length=500)
+    kind: CitationKind
+    paragraph: int = Field(ge=0)
+
+
 class CaseMetadata(BaseModel):
     model_config = ConfigDict(extra="forbid", str_strip_whitespace=True)
 
@@ -58,6 +76,7 @@ class CaseMetadata(BaseModel):
     summary: str = Field(min_length=1)
     summary_method: str = Field(min_length=1)
     sensitive_screen: bool
+    citations: list[Citation]
 
     @field_validator("case_id")
     @classmethod
@@ -72,9 +91,9 @@ class CaseMetadata(BaseModel):
         if is_english and self.translation_method is not None:
             raise ValueError("translation_method must be null for English cases")
         if not is_english and self.translation_method is None:
-            raise ValueError("translation_method is required for regional-language cases")
+            raise ValueError("translation_method is required for translated cases")
         return self
 
     @property
-    def is_regional(self) -> bool:
+    def is_translation(self) -> bool:
         return self.language_original != "en"

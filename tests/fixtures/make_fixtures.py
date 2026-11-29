@@ -37,6 +37,13 @@ GOOD: dict[str, dict[str, object]] = {
             "source_url": "https://example.org/judgments/FX-001",
             "summary": "The court granted bail to an accused held for nine months in a "
             "cheating case, because the investigation was complete and trial was far off.",
+            "citations": [
+                {"text": "Section 420 IPC", "kind": "statute", "paragraph": 2},
+                {"text": "Section 406 IPC", "kind": "statute", "paragraph": 2},
+                {"text": "Article 21", "kind": "constitution", "paragraph": 3},
+                {"text": "AIR 1978 SC 597", "kind": "case_citation", "paragraph": 3},
+                {"text": "Section 439 CrPC", "kind": "statute", "paragraph": 5},
+            ],
         },
         "en": """IN THE HIGH COURT OF FICTIONLAND (SYNTHETIC)
 Criminal Appeal No. 12 of 2024
@@ -68,6 +75,14 @@ Arjun Mehta v. State of Fictionland
             "source_url": "https://example.org/judgments/FX-002",
             "summary": "The suit for declaration of ownership was dismissed because the "
             "plaintiff relied only on an unregistered agreement to sell.",
+            "citations": [
+                {
+                    "text": "Section 54 of the Transfer of Property Act",
+                    "kind": "statute",
+                    "paragraph": 4,
+                },
+                {"text": "(2012) 1 SCC 656", "kind": "case_citation", "paragraph": 4},
+            ],
         },
         "en": """DISTRICT COURT OF TESTNAGAR (SYNTHETIC)
 Civil Suit No. 88 of 2021
@@ -100,20 +115,15 @@ Civil Suit No. 88 of 2021
             "source_url": "https://example.org/judgments/FX-003",
             "summary": "The commission ordered a refund and compensation for a washing "
             "machine that failed within the warranty period.",
+            # Listed from the Hindi original (धारा ३५); the English text must still carry it.
+            "citations": [
+                {
+                    "text": "Section 35 of the Consumer Protection Act, 2019",
+                    "kind": "statute",
+                    "paragraph": 1,
+                },
+            ],
         },
-        "orig": """जिला उपभोक्ता आयोग, टेस्टनगर (कृत्रिम)
-उपभोक्ता परिवाद संख्या 45/2023
-
-[1] परिवादी ने उपभोक्ता संरक्षण अधिनियम, 2019 की धारा ३५ के अंतर्गत यह परिवाद प्रस्तुत किया है।
-
-[2] परिवादी ने जनवरी 2023 में विपक्षी से एक वॉशिंग मशीन 25,000 रुपये में खरीदी। तीन महीने के भीतर मशीन बार-बार बंद होने लगी। वारंटी अवधि में शिकायत करने पर भी विपक्षी ने मशीन की मरम्मत नहीं की।
-
-[3] विपक्षी का कहना है कि मशीन का दुरुपयोग किया गया, परंतु इसके समर्थन में कोई तकनीकी रिपोर्ट प्रस्तुत नहीं की गई।
-
-[4] आयोग का निष्कर्ष है कि मशीन में निर्माण दोष है और विपक्षी ने सेवा में कमी की है।
-
-[5] परिवाद स्वीकार किया जाता है। विपक्षी 30 दिन के भीतर परिवादी को 25,000 रुपये लौटाए और 5,000 रुपये क्षतिपूर्ति दे।
-""",
         "en": """DISTRICT CONSUMER COMMISSION, TESTNAGAR (SYNTHETIC)
 Consumer Complaint No. 45/2023
 
@@ -132,6 +142,7 @@ Consumer Complaint No. 45/2023
 
 
 def write_case(root: Path, case_id: str, spec: dict[str, object], *, pdf: bool = True) -> Path:
+    """Write one package. The RAG workstream receives English text only."""
     folder = root / case_id
     folder.mkdir(parents=True)
     meta = {**BASE_META, "case_id": case_id, **spec["meta"]}  # type: ignore[dict-item]
@@ -139,8 +150,6 @@ def write_case(root: Path, case_id: str, spec: dict[str, object], *, pdf: bool =
         json.dumps(meta, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
     )
     (folder / "text.en.md").write_text(str(spec["en"]), encoding="utf-8")
-    if "orig" in spec:
-        (folder / "text.orig.md").write_text(str(spec["orig"]), encoding="utf-8")
     if pdf:
         (folder / "source.pdf").write_bytes(PDF)
     return folder
@@ -164,23 +173,12 @@ def main() -> None:
     for case_id, spec in GOOD.items():
         write_case(cases, case_id, spec)
 
-    hi_orig = str(GOOD["FX-003"]["orig"])
-    hi_en = str(GOOD["FX-003"]["en"])
-
     write_case(broken, "BR-bad-enum", variant("FX-001", meta={"outcome": "won"}))
     write_case(broken, "BR-no-pdf", variant("FX-001"), pdf=False)
     write_case(
         broken,
-        "BR-misaligned",
-        variant("FX-003", orig=hi_orig.split("[5]")[0]),  # original lacks paragraph 5
-    )
-    write_case(
-        broken,
-        "BR-dropped-cite",
-        variant(
-            "FX-003",
-            en=hi_en.replace("under Section 35 of the Consumer Protection Act, 2019", "here"),
-        ),
+        "BR-bad-citation",
+        variant("FX-002", meta={"citations": [{"text": "(2012) 1 SCC 656", "kind": "case"}]}),
     )
     write_case(
         broken,

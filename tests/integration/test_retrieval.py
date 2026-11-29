@@ -32,7 +32,7 @@ def _covers(chunk_ids: list[str], case_id: str, n: int) -> bool:
         ("Does an unregistered agreement to sell transfer ownership of a house?", "FX-002", 4),
         ("What refund was ordered for the defective washing machine?", "FX-003", 5),
         ("Which precedent on personal liberty did the appellant rely on?", "FX-001", 3),
-        ("वॉशिंग मशीन के लिए कितनी क्षतिपूर्ति दी गई?", "FX-003", 5),  # Hindi question
+        ("How much compensation did the commission award?", "FX-003", 5),
     ],
 )
 def test_probe_finds_paragraph_in_top_5(
@@ -68,8 +68,23 @@ def test_result_fields_are_traceable(retriever: Retriever):
     assert top.case_id == "FX-003"
     assert top.case_title == "Sunita Rao v. Bright Appliances Ltd."
     assert top.chunk_id.startswith("FX-003#p")
-    assert top.text_orig is not None  # translated case keeps the original text
-    assert f"[{top.para_from}]" in top.text_en
+    assert top.is_translation  # FX-003 metadata: machine translation from Hindi
+    assert f"[{top.para_from}]" in top.text
+
+
+def test_english_case_is_not_marked_as_translation(retriever: Retriever):
+    (top,) = retriever.search("registered sale deed agreement to sell", top_k=1)
+    assert top.case_id == "FX-002" and not top.is_translation
+
+
+def test_keyword_search_uses_english_stemming(retriever: Retriever):
+    # "refunded" only matches "refund" after stemming.
+    kw = retriever._keyword_ids  # pyright: ignore[reportPrivateUsage]
+    from sqlalchemy.orm import Session
+
+    with Session(retriever.engine) as s:
+        ids = kw(s, "refunded", [])
+    assert any(i.startswith("FX-003#") for i in ids)
 
 
 def test_question_with_no_content_words_still_uses_vectors(retriever: Retriever):

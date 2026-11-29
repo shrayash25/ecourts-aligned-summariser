@@ -1,14 +1,10 @@
 import pytest
 
-from ecourts_rag.ingest.citations import (
-    ascii_digits,
-    extract_references,
-    missing_in_translation,
-)
+from ecourts_rag.ingest.citations import citation_found_in, extract_references
 
 
-def norms(text: str, regional: bool = False) -> set[str]:
-    return {r.normalised for r in extract_references(text, regional=regional)}
+def norms(text: str) -> set[str]:
+    return {r.normalised for r in extract_references(text)}
 
 
 @pytest.mark.parametrize(
@@ -58,30 +54,34 @@ def test_duplicates_collapse():
     assert len([r for r in refs if r.normalised == "article 21"]) == 1
 
 
-def test_devanagari_digits():
-    assert ascii_digits("धारा ३५") == "धारा 35"
-    assert "section 35" in norms("धारा ३५ के अंतर्गत", regional=True)
-
-
-def test_regional_words_only_in_regional_mode():
-    assert "section 420" not in norms("धारा 420")
-    assert "section 420" in norms("धारा 420", regional=True)
-
-
 def test_key_drops_act_name():
     (ref,) = [r for r in extract_references("Section 420 IPC") if r.kind == "section"]
     assert ref.key == "section 420"
 
 
-def test_missing_in_translation_finds_dropped_reference():
-    missing = missing_in_translation("धारा 420 और धारा 406 के अंतर्गत", "under Section 406 IPC")
-    assert [r.key for r in missing] == ["section 420"]
+@pytest.mark.parametrize(
+    ("listed", "paragraph"),
+    [
+        ("Section 439 CrPC", "bail under Section 439 of the Code of Criminal Procedure"),
+        ("s. 439 Cr.P.C.", "bail under Section 439 CrPC"),
+        ("AIR 1978 SC 597", "relied on Maneka Gandhi, A.I.R. 1978 SC 597, which"),
+        ("Article 21", "the right under Article 21 of the Constitution"),
+        ("Sections 302 and 34 IPC", "convicted under Section 302 IPC read with Section 34 IPC"),
+        ("Order XXXIX Rule 1 CPC", "an application under order xxxix rule 1 cpc was filed"),
+    ],
+)
+def test_listed_citation_found(listed: str, paragraph: str):
+    assert citation_found_in(listed, paragraph)
 
 
-def test_missing_in_translation_ignores_case_names():
-    assert missing_in_translation("Ram v. Shyam मामले में", "in the matter of Ram and Shyam") == []
-
-
-def test_latin_citations_in_regional_text_are_checked():
-    missing = missing_in_translation("AIR 1978 SC 597 के अनुसार", "according to the precedent")
-    assert [r.key for r in missing] == ["air 1978 sc 597"]
+@pytest.mark.parametrize(
+    ("listed", "paragraph"),
+    [
+        ("Section 420 IPC", "charged under Section 42 IPC"),  # digit lost in translation
+        ("AIR 1978 SC 597", "AIR 1978 SC 59"),
+        ("Sections 302 and 34 IPC", "convicted under Section 302 IPC"),  # one of two missing
+        ("Order XXXIX Rule 1 CPC", "an application for injunction"),
+    ],
+)
+def test_listed_citation_missing(listed: str, paragraph: str):
+    assert not citation_found_in(listed, paragraph)

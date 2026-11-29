@@ -19,6 +19,7 @@ VALID = {
     "summary": "s",
     "summary_method": "m",
     "sensitive_screen": False,
+    "citations": [{"text": "Article 21", "kind": "constitution", "paragraph": 3}],
 }
 
 
@@ -37,6 +38,10 @@ def test_valid():
         {"language_original": "hi"},  # regional case must have one
         {"unknown_field": 1},
         {"title": ""},
+        {"citations": [{"text": "Article 21", "kind": "article", "paragraph": 3}]},
+        {"citations": [{"text": "Article 21", "kind": "constitution", "paragraph": -1}]},
+        {"citations": [{"text": "", "kind": "constitution", "paragraph": 1}]},
+        {"citations": [{"text": "A", "kind": "other", "paragraph": 1, "extra": 1}]},
     ],
 )
 def test_invalid(changes: dict[str, object]):
@@ -44,8 +49,14 @@ def test_invalid(changes: dict[str, object]):
         CaseMetadata.model_validate({**VALID, **changes})
 
 
-def test_regional_with_translation_method():
+def test_translated_case():
     m = CaseMetadata.model_validate(
         {**VALID, "language_original": "hi", "translation_method": "machine"}
     )
-    assert m.is_regional
+    assert m.is_translation
+
+
+def test_citations_are_required():
+    data = {k: v for k, v in VALID.items() if k != "citations"}
+    with pytest.raises(ValidationError):
+        CaseMetadata.model_validate(data)

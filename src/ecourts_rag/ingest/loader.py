@@ -1,10 +1,11 @@
-"""Read and validate one case package folder (R1, R2, R3, R9, R38).
+"""Read and validate one case package folder (R1, R2, R9, R38).
 
 Folder: cases/<case_id>/
-  metadata.json   required
-  text.en.md      required
-  text.orig.md    required for regional-language cases
-  source.pdf      required
+  metadata.json   required (includes the citation list)
+  text.en.md      required: English text; for translated cases, the English translation
+  source.pdf      required: the judgment as downloaded
+
+The RAG workstream uses English text only. Any other text file in the folder is ignored.
 """
 
 import hashlib
@@ -15,9 +16,10 @@ from pathlib import Path
 from pydantic import ValidationError
 
 from ecourts_rag.ingest.citations import (
+    CHECKED_KINDS,
     LegalReference,
+    citation_found_in,
     extract_references,
-    missing_in_translation,
 )
 from ecourts_rag.ingest.paragraphs import parse_paragraphs
 from ecourts_rag.ingest.report import Report
@@ -28,16 +30,25 @@ from ecourts_rag.ingest.sensitive import sensitive_markers
 @dataclass(frozen=True)
 class ParagraphData:
     n: int
-    text_en: str
-    text_orig: str | None
-    refs_en: list[LegalReference]
-    refs_orig: list[LegalReference]
+    text: str
+    refs: list[LegalReference]
+
+
+@dataclass(frozen=True)
+class ListedCitation:
+    """A citation from metadata, with the result of the R38 check."""
+
+    text: str
+    kind: str
+    paragraph: int
+    found: bool
 
 
 @dataclass(frozen=True)
 class CasePackage:
     metadata: CaseMetadata
     paragraphs: list[ParagraphData]
+    citations: list[ListedCitation]
     content_hash: str
 
 
@@ -66,6 +77,46 @@ def _hash_files(paths: list[Path]) -> str:
         h.update(p.name.encode())
         h.update(p.read_bytes())
     return h.hexdigest()
+
+
+def _check_citations(
+    meta: CaseMetadata, paragraphs: dict[int, str], report: Report
+) -> list[ListedCitation]:
+    """R38: every listed citation should appear in its paragraph. Missing ones are warnings:
+    the case still loads, and the report tells the documents workstream what to fix."""
+    cid = meta.case_id
+    checked: list[ListedCitation] = []
+    for c in meta.citations:
+        where = f"citations.{paragraph_id(cid, c.paragraph)}"
+        if c.paragraph not in paragraphs:
+            report.add(cid, "warning", where, f"'{c.text}': paragraph [{c.paragraph}] not found")
+            found = False
+        else:
+            found = citation_found_in(c.text, paragraphs[c.paragraph])
+            if not found:
+                report.add(
+                    cid,
+                    "warning",
+                    where,
+                    f"'{c.text}' is not in paragraph [{c.paragraph}]; check the translation",
+                )
+        checked.append(ListedCitation(c.text, c.kind.value, c.paragraph, found))
+
+    # Cross-check the other way: references in the text that the list does not have.
+    listed_keys: dict[int, set[str]] = {}
+    for c in meta.citations:
+        keys = {r.key for r in extract_references(c.text)}
+        listed_keys.setdefault(c.paragraph, set()).update(keys)
+    for n, text in sorted(paragraphs.items()):
+        for ref in extract_references(text):
+            if ref.kind in CHECKED_KINDS and ref.key not in listed_keys.get(n, set()):
+                report.add(
+                    cid,
+                    "warning",
+                    f"citations.{paragraph_id(cid, n)}",
+                    f"'{ref.raw}' is in the text but not in the citation list",
+                )
+    return checked
 
 
 def load_package(folder: Path) -> tuple[CasePackage | None, Report]:
@@ -98,54 +149,19 @@ def load_package(folder: Path) -> tuple[CasePackage | None, Report]:
     elif pdf.read_bytes()[:5] != b"%PDF-":
         report.add(case_id, "error", "source.pdf", "file is not a PDF")
 
-    en_text = _read_text(folder / "text.en.md", case_id, report)
-    orig_path = folder / "text.orig.md"
-    orig_text: str | None = None
-    if meta.is_regional:
-        orig_text = _read_text(orig_path, case_id, report)
-    elif orig_path.exists():
-        report.add(case_id, "warning", "text.orig.md", "ignored: case language is 'en'")
-
-    if en_text is None or (meta.is_regional and orig_text is None):
+    text_path = folder / "text.en.md"
+    text = _read_text(text_path, case_id, report)
+    if text is None:
         return None, report
 
-    en = parse_paragraphs(en_text)
-    for msg in en.errors:
+    parsed = parse_paragraphs(text)
+    for msg in parsed.errors:
         report.add(case_id, "error", "text.en.md", msg)
-    for msg in en.warnings:
+    for msg in parsed.warnings:
         report.add(case_id, "warning", "text.en.md", msg)
 
-    orig_paras: dict[int, str] = {}
-    if orig_text is not None:
-        orig = parse_paragraphs(orig_text)
-        orig_paras = orig.paragraphs
-        for msg in orig.errors:
-            report.add(case_id, "error", "text.orig.md", msg)
-        for msg in orig.warnings:
-            report.add(case_id, "warning", "text.orig.md", msg)
-
-        # R3: paragraph n of the translation maps to paragraph n of the original.
-        only_en = sorted(set(en.paragraphs) - set(orig_paras))
-        only_orig = sorted(set(orig_paras) - set(en.paragraphs))
-        if only_en:
-            report.add(case_id, "error", "alignment", f"paragraphs only in English: {only_en}")
-        if only_orig:
-            report.add(case_id, "error", "alignment", f"paragraphs only in original: {only_orig}")
-
-        # R38: legal references in the original must survive translation.
-        for n, otext in sorted(orig_paras.items()):
-            if n not in en.paragraphs:
-                continue
-            for ref in missing_in_translation(otext, en.paragraphs[n]):
-                report.add(
-                    case_id,
-                    "error",
-                    f"translation.{paragraph_id(case_id, n)}",
-                    f"reference '{ref.raw}' ({ref.key}) is missing from the English text",
-                )
-
     # R9: sensitive-content screen.
-    markers = sensitive_markers([*en.paragraphs.values(), *orig_paras.values()])
+    markers = sensitive_markers(list(parsed.paragraphs.values()))
     if markers:
         if meta.sensitive_screen:
             report.add(
@@ -166,18 +182,14 @@ def load_package(folder: Path) -> tuple[CasePackage | None, Report]:
     if report.has_errors(case_id):
         return None, report
 
+    citations = _check_citations(meta, parsed.paragraphs, report)
     paragraphs = [
-        ParagraphData(
-            n=n,
-            text_en=text,
-            text_orig=orig_paras.get(n),
-            refs_en=extract_references(text),
-            refs_orig=(extract_references(orig_paras[n], regional=True) if n in orig_paras else []),
-        )
-        for n, text in sorted(en.paragraphs.items())
+        ParagraphData(n=n, text=t, refs=extract_references(t))
+        for n, t in sorted(parsed.paragraphs.items())
     ]
-    files = [meta_path, folder / "text.en.md", pdf] + ([orig_path] if meta.is_regional else [])
-    return CasePackage(meta, paragraphs, _hash_files(files)), report
+    return CasePackage(
+        meta, paragraphs, citations, _hash_files([meta_path, text_path, pdf])
+    ), report
 
 
 def discover_packages(root: Path) -> list[Path]:

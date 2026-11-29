@@ -19,5 +19,12 @@
   "category": "defective goods",
   "outcome": "allowed",
   "source_url": "https://example.org/judgments/FX-003",
-  "summary": "The commission ordered a refund and compensation for a washing machine that failed within the warranty period."
+  "summary": "The commission ordered a refund and compensation for a washing machine that failed within the warranty period.",
+  "citations": [
+    {
+      "text": "Section 35 of the Consumer Protection Act, 2019",
+      "kind": "statute",
+      "paragraph": 1
+    }
+  ]
 }

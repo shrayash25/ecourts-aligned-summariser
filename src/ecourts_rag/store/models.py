@@ -63,11 +63,12 @@ class Paragraph(Base):
     paragraph_id: Mapped[str] = mapped_column(String(80), primary_key=True)
     case_id: Mapped[str] = mapped_column(ForeignKey("cases.case_id", ondelete="CASCADE"))
     n: Mapped[int] = mapped_column(Integer)
-    text_en: Mapped[str] = mapped_column(Text)
-    text_orig: Mapped[str | None] = mapped_column(Text)
+    text: Mapped[str] = mapped_column(Text)
 
 
 class LegalRef(Base):
+    """A reference found in the text by the extractor (R4)."""
+
     __tablename__ = "legal_refs"
     __table_args__ = (Index("ix_legal_refs_normalised", "normalised"),)
 
@@ -76,10 +77,24 @@ class LegalRef(Base):
         ForeignKey("paragraphs.paragraph_id", ondelete="CASCADE"), index=True
     )
     case_id: Mapped[str] = mapped_column(ForeignKey("cases.case_id", ondelete="CASCADE"))
-    lang: Mapped[str] = mapped_column(String(8))  # "en" or "orig"
     kind: Mapped[str] = mapped_column(String(32))
     raw: Mapped[str] = mapped_column(Text)
     normalised: Mapped[str] = mapped_column(Text)
+
+
+class ListedCitation(Base):
+    """A citation listed in metadata by the documents workstream, with the R38 check result."""
+
+    __tablename__ = "listed_citations"
+
+    id: Mapped[int] = mapped_column(Integer, primary_key=True, autoincrement=True)
+    case_id: Mapped[str] = mapped_column(
+        ForeignKey("cases.case_id", ondelete="CASCADE"), index=True
+    )
+    paragraph: Mapped[int] = mapped_column(Integer)
+    kind: Mapped[str] = mapped_column(String(32))
+    text: Mapped[str] = mapped_column(Text)
+    found_in_text: Mapped[bool] = mapped_column(Boolean)
 
 
 class Chunk(Base):
@@ -91,14 +106,9 @@ class Chunk(Base):
     )
     para_from: Mapped[int] = mapped_column(Integer)
     para_to: Mapped[int] = mapped_column(Integer)
-    text_en: Mapped[str] = mapped_column(Text)
-    text_orig: Mapped[str | None] = mapped_column(Text)
-    embedding_en: Mapped[list[float]] = mapped_column(Vector(EMBEDDING_DIM))
-    embedding_orig: Mapped[list[float] | None] = mapped_column(Vector(EMBEDDING_DIM))
-    tsv_en: Mapped[str] = mapped_column(
-        TSVECTOR, Computed("to_tsvector('simple', text_en)", persisted=True)
-    )
-    tsv_orig: Mapped[str | None] = mapped_column(
-        TSVECTOR, Computed("to_tsvector('simple', coalesce(text_orig, ''))", persisted=True)
+    text: Mapped[str] = mapped_column(Text)
+    embedding: Mapped[list[float]] = mapped_column(Vector(EMBEDDING_DIM))
+    tsv: Mapped[str] = mapped_column(
+        TSVECTOR, Computed("to_tsvector('english', text)", persisted=True)
     )
     embedder: Mapped[str] = mapped_column(String(64))

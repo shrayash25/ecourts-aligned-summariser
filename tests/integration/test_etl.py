@@ -8,7 +8,7 @@ from sqlalchemy.orm import Session
 
 from ecourts_rag.etl.embedder import HashingEmbedder
 from ecourts_rag.etl.pipeline import run_etl
-from ecourts_rag.store.models import Case, Chunk, LegalRef, Paragraph
+from ecourts_rag.store.models import Case, Chunk, LegalRef, ListedCitation, Paragraph
 
 pytestmark = pytest.mark.integration
 KW: dict[str, Any] = {"min_words": 40, "max_words": 350}
@@ -28,11 +28,12 @@ def test_loads_good_cases(engine: Engine, good_cases: Path, embedder: HashingEmb
     with Session(engine) as s:
         assert s.scalar(select(func.count()).select_from(Case)) == 3
         assert s.scalar(select(func.count()).select_from(Paragraph)) == 7 + 7 + 6
-        # FX-003 is Hindi: every chunk keeps the original text and its embedding.
-        orig = s.execute(
-            select(Chunk.text_orig, Chunk.embedding_orig).where(Chunk.case_id == "FX-003")
+        listed = s.execute(
+            select(ListedCitation.text, ListedCitation.found_in_text).where(
+                ListedCitation.case_id == "FX-001"
+            )
         ).all()
-        assert orig and all(t and v is not None for t, v in orig)
+        assert len(listed) == 5 and all(found for _, found in listed)
         refs = set(s.scalars(select(LegalRef.normalised).where(LegalRef.case_id == "FX-001")))
         assert {"air 1978 sc 597", "article 21", "section 439 crpc"} <= refs
 
@@ -80,7 +81,7 @@ def test_changing_one_package_updates_only_that_case(
     assert sorted(r.unchanged) == ["FX-001", "FX-003"]
     with Session(engine) as s:
         after = dict(s.execute(select(Case.case_id, Case.loaded_at)).all())
-        new_text = s.scalar(select(Paragraph.text_en).where(Paragraph.paragraph_id == "FX-002#p6"))
+        new_text = s.scalar(select(Paragraph.text).where(Paragraph.paragraph_id == "FX-002#p6"))
     assert after["FX-001"] == loaded_at["FX-001"] and after["FX-003"] == loaded_at["FX-003"]
     assert new_text and "it is ordered" in new_text
 
@@ -106,7 +107,7 @@ def test_broken_packages_are_rejected_and_others_load(
         shutil.copytree(d, mixed / d.name)
     r = run_etl(engine, mixed, embedder, **KW)
     assert sorted(r.inserted) == ["FX-001", "FX-002", "FX-003"]
-    assert len(r.rejected) == 7
+    assert len(r.rejected) == 6
     with Session(engine) as s:
         assert s.scalar(select(func.count()).select_from(Case)) == 3
     for case in r.rejected:

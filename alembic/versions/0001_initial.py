@@ -1,4 +1,4 @@
-"""Initial schema: cases, paragraphs, legal_refs, chunks.
+"""Initial schema: cases, paragraphs, legal_refs, listed_citations, chunks.
 
 Revision ID: 0001_initial
 Revises:
@@ -15,7 +15,7 @@ down_revision = None
 branch_labels = None
 depends_on = None
 
-DIM = 1024
+DIM = 768  # bge-base-en-v1.5
 
 
 def upgrade() -> None:
@@ -56,8 +56,7 @@ def upgrade() -> None:
             nullable=False,
         ),
         sa.Column("n", sa.Integer, nullable=False),
-        sa.Column("text_en", sa.Text, nullable=False),
-        sa.Column("text_orig", sa.Text),
+        sa.Column("text", sa.Text, nullable=False),
         sa.UniqueConstraint("case_id", "n"),
     )
 
@@ -76,13 +75,28 @@ def upgrade() -> None:
             sa.ForeignKey("cases.case_id", ondelete="CASCADE"),
             nullable=False,
         ),
-        sa.Column("lang", sa.String(8), nullable=False),
         sa.Column("kind", sa.String(32), nullable=False),
         sa.Column("raw", sa.Text, nullable=False),
         sa.Column("normalised", sa.Text, nullable=False),
     )
     op.create_index("ix_legal_refs_paragraph_id", "legal_refs", ["paragraph_id"])
     op.create_index("ix_legal_refs_normalised", "legal_refs", ["normalised"])
+
+    op.create_table(
+        "listed_citations",
+        sa.Column("id", sa.Integer, primary_key=True, autoincrement=True),
+        sa.Column(
+            "case_id",
+            sa.String(64),
+            sa.ForeignKey("cases.case_id", ondelete="CASCADE"),
+            nullable=False,
+        ),
+        sa.Column("paragraph", sa.Integer, nullable=False),
+        sa.Column("kind", sa.String(32), nullable=False),
+        sa.Column("text", sa.Text, nullable=False),
+        sa.Column("found_in_text", sa.Boolean, nullable=False),
+    )
+    op.create_index("ix_listed_citations_case_id", "listed_citations", ["case_id"])
 
     op.create_table(
         "chunks",
@@ -95,29 +109,22 @@ def upgrade() -> None:
         ),
         sa.Column("para_from", sa.Integer, nullable=False),
         sa.Column("para_to", sa.Integer, nullable=False),
-        sa.Column("text_en", sa.Text, nullable=False),
-        sa.Column("text_orig", sa.Text),
-        sa.Column("embedding_en", Vector(DIM), nullable=False),
-        sa.Column("embedding_orig", Vector(DIM)),
+        sa.Column("text", sa.Text, nullable=False),
+        sa.Column("embedding", Vector(DIM), nullable=False),
         sa.Column(
-            "tsv_en",
+            "tsv",
             postgresql.TSVECTOR,
-            sa.Computed("to_tsvector('simple', text_en)", persisted=True),
-        ),
-        sa.Column(
-            "tsv_orig",
-            postgresql.TSVECTOR,
-            sa.Computed("to_tsvector('simple', coalesce(text_orig, ''))", persisted=True),
+            sa.Computed("to_tsvector('english', text)", persisted=True),
         ),
         sa.Column("embedder", sa.String(64), nullable=False),
     )
     op.create_index("ix_chunks_case_id", "chunks", ["case_id"])
-    op.create_index("ix_chunks_tsv_en", "chunks", ["tsv_en"], postgresql_using="gin")
-    op.create_index("ix_chunks_tsv_orig", "chunks", ["tsv_orig"], postgresql_using="gin")
+    op.create_index("ix_chunks_tsv", "chunks", ["tsv"], postgresql_using="gin")
 
 
 def downgrade() -> None:
     op.drop_table("chunks")
+    op.drop_table("listed_citations")
     op.drop_table("legal_refs")
     op.drop_table("paragraphs")
     op.drop_table("cases")

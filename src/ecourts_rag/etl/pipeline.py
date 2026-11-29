@@ -22,6 +22,7 @@ from ecourts_rag.ingest.loader import CasePackage, discover_packages, load_packa
 from ecourts_rag.ingest.report import Report
 from ecourts_rag.store.db import session_scope
 from ecourts_rag.store.models import Case, Chunk, LegalRef, Paragraph
+from ecourts_rag.store.models import ListedCitation as ListedCitationRow
 
 
 @dataclass
@@ -48,16 +49,7 @@ def _write_case(
     pkg: CasePackage, chunks: list[ChunkData], embedder: Embedder, fp: str, engine: Engine
 ) -> None:
     m = pkg.metadata
-    en_vecs = embedder.embed([_embedding_input(m.title, c.text_en) for c in chunks])
-    orig_idx = [i for i, c in enumerate(chunks) if c.text_orig]
-    orig_vecs = (
-        embedder.embed([_embedding_input(m.title, chunks[i].text_orig or "") for i in orig_idx])
-        if orig_idx
-        else None
-    )
-    orig_by_chunk = (
-        {i: orig_vecs[k] for k, i in enumerate(orig_idx)} if orig_vecs is not None else {}
-    )
+    vecs = embedder.embed_documents([_embedding_input(m.title, c.text) for c in chunks])
 
     with session_scope(engine) as s:
         s.execute(delete(Case).where(Case.case_id == m.case_id))
@@ -86,46 +78,46 @@ def _write_case(
         )
         s.flush()
         for p in pkg.paragraphs:
-            pid = paragraph_id(m.case_id, p.n)
             s.add(
                 Paragraph(
-                    paragraph_id=pid,
-                    case_id=m.case_id,
-                    n=p.n,
-                    text_en=p.text_en,
-                    text_orig=p.text_orig,
+                    paragraph_id=paragraph_id(m.case_id, p.n), case_id=m.case_id, n=p.n, text=p.text
                 )
             )
         s.flush()
         for p in pkg.paragraphs:
             pid = paragraph_id(m.case_id, p.n)
-            for lang, refs in (("en", p.refs_en), ("orig", p.refs_orig)):
-                s.add_all(
-                    LegalRef(
-                        paragraph_id=pid,
-                        case_id=m.case_id,
-                        lang=lang,
-                        kind=r.kind,
-                        raw=r.raw,
-                        normalised=r.normalised,
-                    )
-                    for r in refs
+            s.add_all(
+                LegalRef(
+                    paragraph_id=pid,
+                    case_id=m.case_id,
+                    kind=r.kind,
+                    raw=r.raw,
+                    normalised=r.normalised,
                 )
-        for i, c in enumerate(chunks):
-            orig_vec = orig_by_chunk.get(i)
-            s.add(
-                Chunk(
-                    chunk_id=c.chunk_id,
-                    case_id=c.case_id,
-                    para_from=c.para_from,
-                    para_to=c.para_to,
-                    text_en=c.text_en,
-                    text_orig=c.text_orig,
-                    embedding_en=en_vecs[i].tolist(),
-                    embedding_orig=orig_vec.tolist() if orig_vec is not None else None,
-                    embedder=embedder.name,
-                )
+                for r in p.refs
             )
+        s.add_all(
+            ListedCitationRow(
+                case_id=m.case_id,
+                paragraph=c.paragraph,
+                kind=c.kind,
+                text=c.text,
+                found_in_text=c.found,
+            )
+            for c in pkg.citations
+        )
+        s.add_all(
+            Chunk(
+                chunk_id=c.chunk_id,
+                case_id=c.case_id,
+                para_from=c.para_from,
+                para_to=c.para_to,
+                text=c.text,
+                embedding=vecs[i].tolist(),
+                embedder=embedder.name,
+            )
+            for i, c in enumerate(chunks)
+        )
 
 
 def run_etl(

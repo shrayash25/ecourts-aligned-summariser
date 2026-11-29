@@ -16,8 +16,7 @@ from ecourts_rag.ingest.citations import extract_references
 _TEXT_MARKERS = re.compile(
     r"\b(?:POCSO|Protection of Children from Sexual Offences|Juvenile Justice|"
     r"child(?:ren)? in conflict with (?:the )?law|juvenile in conflict|prosecutrix|"
-    r"victim girl|minor victim|rape[ds]?)\b|"
-    r"पॉक्सो|लैंगिक अपराधों से बालकों|पीड़िता|किशोर न्याय|बलात्कार",
+    r"victim girl|minor victim|rape[ds]?)\b",
     re.IGNORECASE,
 )
 
@@ -30,7 +29,7 @@ def sensitive_markers(texts: list[str]) -> list[str]:
     found: list[str] = []
     for text in texts:
         found.extend(m.group(0) for m in _TEXT_MARKERS.finditer(text))
-        for ref in extract_references(text, regional=True):
+        for ref in extract_references(text):
             if ref.kind != "section":
                 continue
             n = ref.normalised

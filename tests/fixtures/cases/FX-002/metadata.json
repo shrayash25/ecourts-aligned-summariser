@@ -19,5 +19,17 @@
   "category": "property",
   "outcome": "dismissed",
   "source_url": "https://example.org/judgments/FX-002",
-  "summary": "The suit for declaration of ownership was dismissed because the plaintiff relied only on an unregistered agreement to sell."
+  "summary": "The suit for declaration of ownership was dismissed because the plaintiff relied only on an unregistered agreement to sell.",
+  "citations": [
+    {
+      "text": "Section 54 of the Transfer of Property Act",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "(2012) 1 SCC 656",
+      "kind": "case_citation",
+      "paragraph": 4
+    }
+  ]
 }

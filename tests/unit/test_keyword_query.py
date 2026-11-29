@@ -14,16 +14,16 @@ def test_only_word_characters_reach_tsquery():
     assert q == "bail | drop | table"
 
 
-def test_unicode_words_kept():
-    assert keyword_query("वॉशिंग मशीन की क्षतिपूर्ति") is not None
-
-
-def test_hindi_words_stay_whole():
-    # Regression: Python's \w splits on vowel signs; Postgres does not.
-    assert keyword_query("वॉशिंग मशीन की क्षतिपूर्ति") == "वॉशिंग | मशीन | क्षतिपूर्ति"
-
-
-def test_word_tokens_match_postgres_simple_parser():
+def test_word_tokens_match_postgres_parser():
     from ecourts_rag.text import word_tokens
 
-    assert word_tokens("वॉशिंग मशीन, Rs. 25,000") == ["वॉशिंग", "मशीन", "Rs", "25", "000"]
+    assert word_tokens("Rs. 25,000 under Section 35(1)(a)") == [
+        "Rs",
+        "25",
+        "000",
+        "under",
+        "Section",
+        "35",
+        "1",
+        "a",
+    ]
