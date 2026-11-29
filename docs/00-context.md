@@ -34,3 +34,8 @@ Early ideas from the first discussion are in [project-ideas.md](project-ideas.md
 6. **Order of work.** Documents first. Then a free ETL pipeline. Then indexing of all document contents with citations, so that every answer is traceable to its source. Then guardrails. Then the chatbot UI is connected.
 7. **Free.** The ETL pipeline must use free tools only.
 8. **Docs.** All project docs live in `docs/` in this repo and are committed.
+9. **LLM.** The system uses a free API tier, not a local model and not a paid API.
+10. **Regional languages.** The set of languages follows from the documents. They are delivered together.
+11. **Translation.** The 60 regional cases are machine-translated. The translation must preserve legal citations specifically.
+12. **Case package format.** The documents workstream accepts the format in PRD section 4.1, including the `[n]` paragraph markers.
+13. **Scoring.** Independent AI agents check answers and summaries, not human reviewers. The brief asks for validation by someone with legal training, so this is a gap against the brief. It is recorded as a limitation in PRD section 9.

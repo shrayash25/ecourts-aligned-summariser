@@ -27,7 +27,7 @@ flowchart LR
 4. **Retrieval and generation.** Answer a question only from retrieved chunks, with paragraph-level citations.
 5. **Guardrails.** Grounding, citation validation, claim checking, abstention, refusal of legal advice, AI-generated labelling, and prompt-injection defence.
 6. **Chat API.** A documented HTTP API that the UI calls. It also serves case data and statistics.
-7. **Evaluation.** A test question set, a plain-LLM baseline, error rates checked by legal reviewers, and a report.
+7. **Evaluation.** A test question set, a plain-LLM baseline, error rates checked by independent AI judges, and a report.
 
 ## Out of scope (other workstreams)
 
@@ -43,7 +43,7 @@ flowchart LR
 | 2. ETL + index | One command loads all case packages into the index | All 200 cases load; validation report is clean |
 | 3. Baseline RAG | Chat API answers with citations, no guardrails yet | Retrieval tests pass on the test set |
 | 4. Guardrails | All guardrails on | Guardrail tests pass; no unknown citation reaches output |
-| 5. Evaluation | Baseline vs guarded system, scored by legal reviewers | Report with error rates and reviewer agreement |
+| 5. Evaluation | Baseline vs guarded system, scored by independent AI judges | Report with error rates and judge agreement |
 | 6. UI hand-off | UI connected to the chat API | UI workstream confirms it works end to end |
 
 ## Proposed stack (all free)
@@ -53,13 +53,14 @@ flowchart LR
 - **Store:** PostgreSQL with `pgvector` for vectors and built-in full-text search for keywords. One store holds metadata, chunks, citations and logs.
 - **Embeddings:** `BAAI/bge-m3`, run locally. It is multilingual, so it can match questions in Indian languages to English text.
 - **Reranker:** `BAAI/bge-reranker-v2-m3`, run locally.
-- **LLM:** behind one interface, so we can switch providers. Default: a local model through Ollama. A free-tier API is optional. The choice is an open question in the PRD.
+- **LLM:** a free API tier, behind one interface so the provider can be switched. Calls are cached and rate-limit aware. Answer scoring uses independent AI judges, from other model families than the generator.
 - **API:** FastAPI.
 
 ## Main risks
 
 - **Bad paragraph alignment** between the original and the English translation breaks traceability for the 60 regional cases.
 - **Cross-case mixing:** the chatbot searches all 200 cases, so it can attribute a holding from one case to another.
-- **Free local LLMs** are weaker. Guardrails must catch more, and answers can be slower.
+- **Free API tiers** have rate limits and can change terms. Evaluation runs need caching and batching.
+- **Machine translation** can alter or drop citations in the 60 regional cases.
+- **AI-only scoring** may under-report errors that the judges share with the generator. It also does not meet the brief's call for legal-trained validation unless a human sample is added.
 - **Sensitive content:** some public judgments still name victims or juveniles. These must be excluded.
-- **Reviewer time:** law-student reviewers are a limited resource. The evaluation set must be sized to fit it.

@@ -15,7 +15,7 @@ We need a question-answering backend that:
 - answers only from a fixed corpus of public judgments;
 - shows the exact judgment and paragraph behind every claim;
 - refuses or abstains when it cannot ground an answer;
-- demonstrably hallucinates less than a plain LLM, as measured by people with legal training.
+- demonstrably hallucinates less than a plain LLM, as measured against the source text.
 
 ## 2. Users and their jobs
 
@@ -24,7 +24,7 @@ We need a question-answering backend that:
 | Litigant / member of the public | Understand what happened in a case like theirs | Plain answers, in their language, with a clear "not legal advice" notice |
 | Court clerk | Find parties, dates, orders and outcome quickly | Exact facts with paragraph citations; no guessing |
 | Law student / legal-aid volunteer | Research how courts handled an issue | Answers across cases, each claim traced to its source paragraph |
-| Legal reviewer (evaluation) | Check whether answers are correct | Every claim linked to source text; an export of answers for scoring |
+| Evaluator (AI judge panel) | Check whether answers are correct | Every claim linked to source text; an export of answers for scoring |
 | UI workstream (system user) | Show answers, citations and statistics | A stable, documented JSON API |
 | Documents workstream (system user) | Deliver cases into the system | A clear package format and a validation report that lists errors |
 
@@ -45,6 +45,7 @@ We need a question-answering backend that:
 - **R8 (Must) Free tools only.** The ETL and index use only free, open-source tools that run locally. No paid service is needed to build the index.
 - **R9 (Must) Sensitive-content screen.** The pipeline flags and refuses to load cases that name people whose identity the law protects. These include victims of sexual offences and children in conflict with the law. The documents workstream fixes or replaces flagged cases.
 - **R10 (Should) Metadata and statistics.** The pipeline loads the case metadata (court, date, case type, category, outcome, language, statutes) so that the API can filter by it and serve aggregate counts for the statistical insights view.
+- **R38 (Must) Citation preservation in translation.** The 60 regional cases are machine-translated. For each one, every legal reference extracted (R4) from original paragraph *n* must also appear, in normalised form, in English paragraph *n*. The pipeline reports each missing or changed reference with its case and paragraph ID. A case with any missing reference is not loaded until the documents workstream fixes it.
 
 ### 3.2 Retrieval and answering
 
@@ -88,10 +89,15 @@ We need a question-answering backend that:
 - **R29 (Must) Chat API.** The HTTP endpoints in section 4.2, with an OpenAPI description.
 - **R30 (Should) Streaming.** The chat endpoint can stream the answer. Guardrail labels arrive in the final event.
 - **R31 (Should) Response time.** Median end-to-end answer time is 15 seconds or less on the demo machine, with guardrails on.
+- **R39 (Must) Free-tier LLM client.** All LLM calls go through one client, so the provider can be switched by config. The client:
+  - respects the provider's rate limits, with retry and backoff;
+  - caches responses by prompt, model and prompt version, so re-runs of evaluation cost no extra quota;
+  - returns a clear `service_busy` error to the API caller when the quota runs out;
+  - sends no user identity to the provider.
 
 ### 3.5 Evaluation
 
-- **R32 (Must) Test question set.** 120 or more questions with gold answers and gold paragraph IDs, written with or checked by legal reviewers. The set covers:
+- **R32 (Must) Test question set.** 120 or more questions with gold answers and gold paragraph IDs. Each gold answer is checked against its gold paragraphs by the AI judge panel (R34). The set covers:
   - single-case facts;
   - outcomes;
   - cited statutes;
@@ -99,7 +105,12 @@ We need a question-answering backend that:
   - regional-language questions;
   - at least 20 unanswerable questions.
 - **R33 (Must) Baseline.** The same questions go to two baselines: (a) the same LLM with no retrieval, and (b) RAG without guardrails. The answers are stored in the same format as the guarded system's.
-- **R34 (Must) Human scoring.** At least two reviewers with legal training score each answer, blind to which system produced it. They mark each claim with one of these labels:
+- **R34 (Must) Independent AI judge scoring.** At least two AI judges score each answer, blind to which system produced it. Each judge:
+  - is a different model family from the answer generator and from the other judge;
+  - sees the question, the answer and the full text of every cited paragraph, plus the gold paragraphs;
+  - uses a fixed, versioned scoring prompt.
+
+  The judges mark each claim with one of these labels:
   - correct;
   - fabricated citation;
   - wrong case;
@@ -108,7 +119,7 @@ We need a question-answering backend that:
   - misstated reasoning;
   - important omission.
 
-  The tool reports inter-reviewer agreement (Cohen's kappa).
+  The tool reports agreement between the judges (Cohen's kappa). When the judges disagree on a claim, the stricter label counts, and the claim is listed for review.
 - **R35 (Must) Metrics report.** The report gives, for each system:
   - fabricated-citation rate;
   - claim-level hallucination rate;
@@ -228,10 +239,10 @@ One folder per case: `cases/<case_id>/`.
 2. Every output is labelled AI-generated and not a substitute for legal advice (R27).
 3. Answers are grounded in retrieved source text, not free generation (R13).
 4. The ETL pipeline and index use free, open-source tools only (R8).
-5. No paid service is required to run the system. Paid APIs, if ever used, are optional and behind the same LLM interface.
+5. The LLM is a free API tier. No paid service is required to run or evaluate the system (R39).
 6. Automated tests run offline. They use small fixtures and a stub LLM, and make no network calls.
-7. Error rates are checked by people with legal training. Fluency impressions alone are not enough (R34).
-8. The corpus is 200 cases: 140 English and 60 regional-language, each regional case with an English translation.
+7. Error rates are measured claim by claim by independent AI judges against the source text. Fluency impressions alone are not enough (R34). This does not meet the brief's call for validation by someone with legal training; see section 9.
+8. The corpus is 200 cases: 140 English and 60 regional-language, each regional case with a machine translation into English that preserves legal citations (R38).
 9. Case citations, party names and statute references are never translated or rewritten in answers.
 10. The RAG workstream does not change case packages. Problems go back to the documents workstream through the validation report.
 
@@ -272,20 +283,26 @@ One folder per case: `cases/<case_id>/`.
 | R31 | Median answer time on the test set is 15 seconds or less on the demo machine |
 | R32 | The test set file has 120 or more items with every category present and at least 20 unanswerable |
 | R33 | Baseline answers exist for every test question in the shared format |
-| R34 | Each answer has two blind scores; kappa is reported |
+| R34 | Each answer has blind scores from two judges of different model families, neither the generator's family; kappa is reported; disagreements are listed |
 | R35 | The report shows every listed metric for all three systems. Target: the guarded system's claim-level hallucination rate is at least 50% lower than the no-retrieval baseline, and its fabricated-citation rate is 0 |
 | R36 | Every stored summary has per-sentence labels and an overall error rate in the report |
 | R37 | One command reproduces the automatic metrics within ±1 percentage point on the same models |
+| R38 | A fixture translation with one dropped and one altered citation is rejected, and both appear in the report with case and paragraph IDs; all 60 regional cases pass before indexing |
+| R39 | With a stub provider that returns rate-limit errors, the client retries with backoff and then returns `service_busy`; a second evaluation run on unchanged inputs makes 0 provider calls |
 
 ## 8. Open questions
 
-1. **LLM choice.** Free local model (Ollama: which model size fits the demo machine?), a free-tier API, or a paid API? This affects R21, R31 and the baseline in R33.
-2. **Regional languages.** Which languages are the 60 cases in? This sets the test probes for R6 and R14, and the reviewers needed for R34.
-3. **Translation method.** Will the 60 translations be human, machine or machine + post-edit? Machine translation needs an extra check that citations survive translation.
-4. **Courts and case types.** What mix of courts and case types will the documents workstream deliver? This affects R4 patterns and the test-set design.
-5. **Package format.** Does the documents workstream accept the package format in section 4.1, especially the `[n]` paragraph markers?
-6. **Reviewers.** How many reviewers with legal training are available, and for how many hours? This sets the size of R32 and the scoring load in R34.
-7. **Summary check owner.** Is R36 (checking the stored summaries) part of the RAG workstream, or does the documents workstream own summary evaluation?
-8. **API hosting for the UI.** Will the UI call a local backend during the demo, or must the backend run on a free hosted service?
-9. **Usability study.** The brief asks for usability feedback from law students or legal-aid volunteers. That study sits with the UI workstream. Which RAG data (logs, per-answer labels) does it need?
-10. **Targets.** Are the numeric targets in section 7 acceptable, or should they be set after a pilot run on 20 questions?
+1. **Free-tier providers.** Which free-tier provider generates answers, and which two other model families act as judges (R34, R39)? Their rate limits set how fast evaluation can run.
+2. **Regional languages.** These follow from the documents when they are delivered. They set the test probes for R6, R14 and R38.
+3. **Courts and case types.** What mix of courts and case types will the documents workstream deliver? This affects R4 patterns and the test-set design.
+4. **Summary check owner.** Is R36 (checking the stored summaries) part of the RAG workstream, or does the documents workstream own summary evaluation?
+5. **API hosting for the UI.** Will the UI call a local backend during the demo, or must the backend run on a free hosted service?
+6. **Usability study.** The brief asks for usability feedback from law students or legal-aid volunteers. That study sits with the UI workstream. Which RAG data (logs, per-answer labels) does it need?
+7. **Targets.** Are the numeric targets in section 7 acceptable, or should they be set after a pilot run on 20 questions?
+
+## 9. Limitations
+
+1. **No validation by people with legal training.** The brief requires that summaries be validated against the source by someone with legal training. In this project, independent AI judges do all scoring (R34), and no person with legal training checks the results. The reported error rates are therefore AI-judged, not human-validated.
+2. **Possible under-reporting of errors.** AI judges can share blind spots with the model that wrote the answers, even across model families. Errors that all models miss in the same way will not appear in the reported rates. The judge agreement (kappa) shows consistency between judges, not correctness.
+3. **Machine translation.** The 60 regional cases are machine-translated. R38 checks that legal citations survive. It does not check that the meaning of the rest of the text survives, so answers drawn from translated paragraphs can carry translation errors.
+4. **Free API tier.** Rate limits and provider terms can change. This can slow evaluation runs, and it can change model behaviour between runs.
