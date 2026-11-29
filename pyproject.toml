@@ -15,7 +15,7 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
-# Real multilingual models. Large download (PyTorch + ~4.5 GB of weights); not needed for tests.
+# Real English embedding model (PyTorch + ~0.4 GB of weights, downloaded on first use); not needed for tests.
 models = ["sentence-transformers>=3.0"]
 
 [project.scripts]

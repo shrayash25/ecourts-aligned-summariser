@@ -1,0 +1,150 @@
+# e-Courts Aligned Summariser — RAG backend
+
+A retrieval-augmented question-answering backend over public Indian court judgments. Every answer is meant to point to the exact paragraph of the exact judgment it comes from. Safeguards target the two failures that matter most in a legal setting: **made-up citations** and **misstated outcomes**.
+
+> **AI-generated output. Not legal advice.** This is a research prototype. It uses only publicly available, non-sensitive judgments.
+
+## How the project is split
+
+| Workstream | Does | Where |
+|---|---|---|
+| Documents | Sources about 200 public judgments (60 translated into English from regional languages), categorises them, writes summaries and citation lists | Delivers case packages, see [docs/documents-guide.md](docs/documents-guide.md) |
+| **RAG (this repo)** | Validates and indexes the cases, retrieves evidence, generates grounded answers, applies guardrails, serves an API | `src/ecourts_rag/` |
+| UI | Chat interface and statistics view | Calls this repo's API |
+
+The RAG backend works in **English only**. For regional-language judgments it uses the English translation, and it checks the translation against a citation list taken from the original.
+
+## What is built
+
+| Milestone | Status |
+|---|---|
+| M1 Skeleton: config, Postgres + pgvector, migrations, checks | Done |
+| M2 Ingest and validation: schema, paragraph IDs, citation extraction, citation-list check, sensitive-content screen | Done |
+| M3 ETL: paragraph-bounded chunks, embeddings, idempotent loading | Done |
+| M4 Hybrid retrieval: keyword + vector search, rank fusion, filters, single-case mode | Done |
+| M5 LLM client and grounded answers | Next |
+| M6 Guardrails: abstain, citation firewall, claim checks, refusals | Planned |
+| M7 HTTP API and audit log | Planned |
+| M8 Evaluation against a plain-LLM baseline | Planned |
+
+## How it works
+
+```mermaid
+flowchart LR
+  P["Case packages<br/>metadata.json, text.en.md, source.pdf"] --> V[Validate<br/>+ report]
+  V --> C[Paragraphs, citations,<br/>chunks]
+  C --> E[Embed]
+  E --> DB[(Postgres + pgvector)]
+  Q[Question] --> K[Keyword search]
+  Q --> S[Vector search]
+  DB --> K
+  DB --> S
+  K --> F[Rank fusion<br/>+ filters]
+  S --> F
+  F --> R[Top chunks with<br/>case and paragraph IDs]
+```
+
+- **Traceable IDs.** Every paragraph has a stable ID, `<case_id>#p<n>`, taken from the `[n]` markers in the judgment text. Every chunk covers whole paragraphs of one case, for example `SC-2019-0001#p4-5`.
+- **Validation report.** Each problem is reported with case, field and message. Errors (bad metadata, missing files, broken numbering, sensitive content) stop a case from loading. Warnings (for example, a listed citation not found in the text) let it load and flag it for review.
+- **Idempotent ETL.** A fingerprint covers the case files, the embedder and the chunking settings. Re-running the pipeline skips unchanged cases and rewrites a changed case in one transaction.
+- **Hybrid retrieval.** Postgres full-text search (English stemming) and cosine vector search, merged with reciprocal rank fusion. Results can be filtered by case, court, case type, category, outcome, original language and year.
+
+## Quick start
+
+Needs: Python 3.12, [uv](https://docs.astral.sh/uv/), Docker.
+
+```bash
+uv sync                       # install dependencies
+cp .env.example .env          # local settings (defaults work)
+docker compose up -d --wait   # Postgres + pgvector on port 5433
+
+uv run rag db-upgrade                                  # create the schema
+uv run rag etl --cases-dir tests/fixtures/cases       # load the synthetic sample cases
+uv run rag search "Why was bail granted?" --top-k 3   # see the retrieved chunks
+```
+
+`rag etl` writes a JSON report to `reports/etl-report.json`, and exits with code 1 if any case was rejected.
+
+### Real embeddings
+
+The default embedder (`hashing`) works offline and needs no download. It is meant for tests and quick runs. For real retrieval quality:
+
+```bash
+uv sync --extra models        # PyTorch + sentence-transformers
+# in .env:
+EMBEDDER=bge-base-en          # BAAI/bge-base-en-v1.5, about 0.4 GB, downloaded on first use
+```
+
+Changing the embedder re-indexes every case on the next `rag etl` run.
+
+## Commands
+
+| Command | Does |
+|---|---|
+| `rag db-upgrade` | Apply database migrations |
+| `rag etl --cases-dir DIR [--report PATH] [--prune]` | Validate, chunk, embed and load every case folder in `DIR`. `--prune` deletes stored cases that are no longer in `DIR` |
+| `rag search "QUESTION" [--case-id ID] [--top-k N]` | Show the top chunks for a question, with keyword and vector ranks |
+
+## Configuration
+
+All settings come from environment variables or `.env`. See [.env.example](.env.example).
+
+| Variable | Default | Meaning |
+|---|---|---|
+| `DATABASE_URL` | `postgresql+psycopg://rag:rag@localhost:5433/ecourts_rag` | Main database |
+| `TEST_DATABASE_URL` | `…/ecourts_rag_test` | Test database. **The test suite drops and re-creates it**; its name must end in `_test` |
+| `EMBEDDER` | `hashing` | `hashing` or `bge-base-en` |
+| `CHUNK_MIN_WORDS` / `CHUNK_MAX_WORDS` | `40` / `350` | Short paragraphs merge until a chunk has at least the minimum; a merge never passes the maximum; one paragraph is never split |
+| `RETRIEVAL_CANDIDATES` | `50` | Results taken from each search before fusion |
+
+## Case package format
+
+One folder per case: `cases/<case_id>/` with `metadata.json`, `text.en.md` and `source.pdf`. The full rules (paragraph numbering, every metadata field, the citation list, cases to leave out) are in **[docs/documents-guide.md](docs/documents-guide.md)**.
+
+## Development
+
+```bash
+uv run ruff check .           # lint
+uv run ruff format --check .  # formatting
+uv run pyright                # types
+uv run pytest -q              # unit + integration tests (needs docker compose up)
+uv run pytest -q tests/unit   # unit tests only, no database
+```
+
+- Tests run **offline**: no network, no model download, no API key. They use synthetic fixtures in `tests/fixtures/`; every party, court and URL in them is fictional.
+- To change the fixtures, edit `tests/fixtures/make_fixtures.py` and run `uv run python tests/fixtures/make_fixtures.py`.
+
+## Repository layout
+
+```
+src/ecourts_rag/
+  config.py        settings
+  text.py          word tokenizer
+  cli.py           the `rag` command
+  ingest/          metadata schema, loader, paragraph parser, citation extractor,
+                   sensitive-content screen, validation report
+  etl/             chunker, embedders, pipeline
+  retrieval/       hybrid search
+  store/           database models, sessions, migrations runner
+alembic/           database migrations
+tests/
+  unit/            no database
+  integration/     against the test database
+  fixtures/        synthetic case packages, good and broken
+docs/              project context, outline, PRD, build plan, documents guide
+```
+
+## Documents
+
+- [docs/00-context.md](docs/00-context.md): the brief and every decision made
+- [docs/01-outline.md](docs/01-outline.md): scope, phases, stack and risks
+- [docs/02-prd.md](docs/02-prd.md): requirements (R1–R39), API contract, acceptance criteria, limitations
+- [docs/03-build-plan.md](docs/03-build-plan.md): milestones and how each part works
+- [docs/documents-guide.md](docs/documents-guide.md): what the documents workstream delivers
+
+## Limitations
+
+- Error rates will be scored by independent AI judges, not by people with legal training. See the PRD, section 9.
+- The sensitive-content screen is a keyword safety net. It does not prove that a judgment is safe to publish.
+- Citation patterns are tuned on synthetic text and will need checking against the real corpus.
+- Answers drawn from translated judgments can carry translation errors beyond the citations that are checked.
