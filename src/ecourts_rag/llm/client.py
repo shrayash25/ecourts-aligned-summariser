@@ -103,6 +103,7 @@ class LLMClient:
         if not api_key:
             raise LLMError("LLM_API_KEY is not set")
         self.model = model
+        self._api_key = api_key
         self.cache = cache or NoCache()
         self.max_retries = max_retries
         self.backoff_base = backoff_base
@@ -159,11 +160,17 @@ class LLMClient:
                     self.cache.put(key, self.model, text)
                     return LLMResponse(text, self.model, cached=False)
                 if response.status_code not in RETRYABLE:
-                    raise LLMError(f"provider returned HTTP {response.status_code}")
+                    detail = self._safe_detail(response)
+                    raise LLMError(f"provider returned HTTP {response.status_code}: {detail}")
                 last_error = f"HTTP {response.status_code}"
             if attempt < self.max_retries:
                 self._sleep(self._delay(attempt, response))
         raise ServiceBusy(f"gave up after {self.max_retries + 1} attempts ({last_error})")
+
+    def _safe_detail(self, response: httpx.Response, limit: int = 300) -> str:
+        """Short provider error text for diagnosis, with the API key removed."""
+        text = response.text.replace(self._api_key, "***") if self._api_key else response.text
+        return " ".join(text.split())[:limit]
 
     def close(self) -> None:
         self._http.close()

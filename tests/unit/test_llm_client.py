@@ -105,11 +105,13 @@ def test_client_errors_are_not_retried(status: int):
     assert len(server.requests) == 1
 
 
-def test_error_message_does_not_leak_the_key():
-    server = Server(httpx.Response(401, text="bad key test-key"))
+def test_error_message_has_provider_detail_but_not_the_key():
+    server = Server(httpx.Response(404, text='{"error": {"message": "model test-key not found"}}'))
     with pytest.raises(LLMError) as e:
         client(server, []).chat(MSGS, prompt_version="v1")
-    assert "test-key" not in str(e.value)
+    msg = str(e.value)
+    assert "HTTP 404" in msg and "not found" in msg
+    assert "test-key" not in msg and "***" in msg
 
 
 @pytest.mark.parametrize(
