@@ -75,9 +75,10 @@ class AnswerService:
             return refused(request_id, verdict.reason, f"{verdict.rule}: question rule")
 
         # R17: a follow-up like "what about the second appeal?" retrieves better with the
-        # previous question attached. Evidence still comes only from retrieval.
+        # previous question attached. Only an answered turn may steer retrieval: a refused or
+        # abstained question would otherwise lift an unrelated follow-up past R18.
         search_text = question
-        if history:
+        if history and history[-1].status == "answered":
             search_text = f"{history[-1].question}\n{question}"
         chunks = self.retriever.search(search_text, filters=filters, top_k=self.top_k)
         trace: dict[str, object] = {

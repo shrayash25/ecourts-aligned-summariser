@@ -165,3 +165,17 @@ def test_service_abstains_without_calling_llm_when_nothing_retrieved():
 def test_service_rejects_bad_question_length(q: str):
     with pytest.raises(ValueError):
         AnswerService(FakeRetriever(CHUNKS), FakeLLM("")).answer(q)
+
+
+def test_only_an_answered_turn_steers_retrieval():
+    from ecourts_rag.answer.models import Turn
+
+    for status, expected in [
+        ("answered", "Why bail?\nAnd then?"),
+        ("refused", "And then?"),
+        ("abstained", "And then?"),
+    ]:
+        retr = FakeRetriever(CHUNKS)
+        llm = FakeLLM(raw(("Bail was granted.", ["A#p4-5"])))
+        AnswerService(retr, llm).answer("And then?", history=[Turn("Why bail?", ["x"], status)])
+        assert retr.calls[0][0] == expected, status

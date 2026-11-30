@@ -405,4 +405,110 @@ def test_openapi_lists_every_route(loaded: Engine):
         "/cases/{case_id}/paragraphs/{n}",
         "/stats",
         "/health",
+        "/sessions",
+        "/sessions/{session_id}",
     }
+
+
+# --- chat sessions: new, list, read, continue ----------------------------------------------
+
+
+def test_new_chat_then_continue_with_context(loaded: Engine):
+    provider = Provider(first_excerpt_reply())
+    client = make_client(loaded, provider)
+    new = client.post("/sessions")
+    assert new.status_code == 201
+    sid = new.json()["session_id"]
+    assert new.json()["title"] == "New chat" and new.json()["turn_count"] == 0
+
+    a1 = client.post("/chat", json={"question": "Why was bail granted?", "session_id": sid})
+    a2 = client.post("/chat", json={"question": "And what were the conditions?", "session_id": sid})
+    assert a1.json()["session_id"] == sid == a2.json()["session_id"]
+    assert "Why was bail granted?" in provider.prompts[-1]  # turn 1 is context for turn 2
+
+    info = client.get(f"/sessions/{sid}").json()
+    assert info["title"] == "Why was bail granted?"  # titled by its first question
+    assert [t["question"] for t in info["turns"]] == [
+        "Why was bail granted?",
+        "And what were the conditions?",
+    ]
+
+
+def test_read_back_matches_what_was_shown(loaded: Engine):
+    client = make_client(loaded, Provider(first_excerpt_reply()))
+    shown = client.post("/chat", json={"question": "Why was bail granted?"}).json()
+    (turn,) = client.get(f"/sessions/{shown['session_id']}").json()["turns"]
+    assert turn["answer"] == shown and turn["status"] == shown["status"]
+
+
+def test_chat_without_session_id_starts_and_lists_a_new_chat(loaded: Engine):
+    client = make_client(loaded, Provider(first_excerpt_reply()))
+    sid = client.post("/chat", json={"question": "Why was bail granted?"}).json()["session_id"]
+    listed = client.get("/sessions").json()
+    assert listed["total"] == 1 and listed["items"][0]["session_id"] == sid
+    assert listed["items"][0]["turn_count"] == 1
+
+
+def test_chats_do_not_share_context(loaded: Engine):
+    provider = Provider(first_excerpt_reply())
+    client = make_client(loaded, provider)
+    a = client.post("/sessions").json()["session_id"]
+    b = client.post("/sessions").json()["session_id"]
+    client.post("/chat", json={"question": "Why was bail granted?", "session_id": a})
+    client.post("/chat", json={"question": "What did the commission order?", "session_id": b})
+    assert "<earlier_turn>" not in provider.prompts[-1]  # b's first turn sees nothing of a
+    client.post("/chat", json={"question": "Any conditions?", "session_id": a})
+    assert "Why was bail granted?" in provider.prompts[-1]
+    assert "What did the commission order?" not in provider.prompts[-1]
+
+
+def test_refused_and_abstained_turns_are_kept(loaded: Engine):
+    client = make_client(loaded, Provider(first_excerpt_reply()))
+    sid = client.post("/sessions").json()["session_id"]
+    client.post("/chat", json={"question": "Will I win my appeal?", "session_id": sid})
+    client.post(
+        "/chat", json={"question": "What is the boiling point of water?", "session_id": sid}
+    )
+    turns = client.get(f"/sessions/{sid}").json()["turns"]
+    assert [t["status"] for t in turns] == ["refused", "abstained"]
+    assert turns[0]["answer"]["refusal_reason"] == "legal_advice"
+    assert all(t["answer"]["ai_generated"] for t in turns)
+
+
+def test_recent_chats_first_and_paged(loaded: Engine):
+    client = make_client(loaded, Provider(first_excerpt_reply()))
+    old = client.post("/sessions").json()["session_id"]
+    new = client.post("/sessions").json()["session_id"]
+    client.post("/chat", json={"question": "Why was bail granted?", "session_id": old})
+    items = client.get("/sessions").json()["items"]
+    assert [i["session_id"] for i in items] == [old, new]  # using a chat moves it to the top
+    page = client.get("/sessions", params={"page": 2, "page_size": 1}).json()
+    assert page["total"] == 2 and [i["session_id"] for i in page["items"]] == [new]
+
+
+def test_chats_survive_a_restart(loaded: Engine):
+    first = make_client(loaded, Provider(first_excerpt_reply()))
+    sid = first.post("/chat", json={"question": "Why was bail granted?"}).json()["session_id"]
+    provider = Provider(first_excerpt_reply())
+    fresh = make_client(loaded, provider)  # a new app instance on the same database
+    assert fresh.get(f"/sessions/{sid}").json()["turn_count"] == 1
+    fresh.post("/chat", json={"question": "Any conditions?", "session_id": sid})
+    assert "Why was bail granted?" in provider.prompts[-1]
+
+
+def test_unknown_session_is_404_not_a_silent_new_chat(loaded: Engine):
+    provider = Provider(first_excerpt_reply())
+    client = make_client(loaded, provider)
+    r = client.post("/chat", json={"question": "Why was bail granted?", "session_id": "nope"})
+    assert r.status_code == 404 and r.json()["error"] == "session_not_found"
+    assert provider.prompts == []
+    assert client.get("/sessions/nope").status_code == 404
+    assert client.get("/sessions/bad%20id").status_code == 422
+
+
+def test_long_question_titles_are_shortened(loaded: Engine):
+    client = make_client(loaded, Provider(first_excerpt_reply()))
+    q = "Why was bail granted " + "in this matter " * 20
+    sid = client.post("/chat", json={"question": q}).json()["session_id"]
+    title = client.get(f"/sessions/{sid}").json()["title"]
+    assert len(title) <= 80 and title.endswith("…")

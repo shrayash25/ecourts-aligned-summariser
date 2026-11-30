@@ -30,13 +30,17 @@ from ecourts_rag.api.schemas import (
     HealthOut,
     ListedCitationOut,
     ParagraphOut,
+    SessionDetail,
+    SessionOut,
+    SessionPage,
     StatsOut,
+    TurnOut,
 )
 from ecourts_rag.audit import AuditLog, answer_to_json
 from ecourts_rag.ingest.loader import paragraph_id
 from ecourts_rag.llm.client import LLMError, ServiceBusy
 from ecourts_rag.retrieval.search import Filters
-from ecourts_rag.sessions import SessionStore
+from ecourts_rag.sessions import SessionInfo, SessionStore
 from ecourts_rag.store.models import Case, Chunk, ListedCitation, Paragraph
 
 STATS_NOTE = "Counts describe this sample of indexed judgments only, not Indian courts in general."
@@ -98,6 +102,14 @@ def create_app(deps: AppDeps) -> FastAPI:
         """Shared by /chat and /chat/stream so both give the same answer (R30)."""
         session_id = req.session_id or uuid.uuid4().hex
         filters_dict = req.filters.model_dump()
+        if req.session_id and not deps.sessions.exists(req.session_id):
+            return (
+                None,
+                session_id,
+                _error(
+                    404, "session_not_found", "No such chat. Start a new one with POST /sessions."
+                ),
+            )
         if deps.service is None:
             return None, session_id, _error(503, "llm_not_configured", "LLM_MODEL is not set.")
         history = deps.sessions.history(req.session_id) if req.session_id else []
@@ -122,12 +134,60 @@ def create_app(deps: AppDeps) -> FastAPI:
             session_id=session_id,
             latency_ms=latency_ms,
         )
-        if answer.status == "answered":
-            deps.sessions.append(session_id, req.question.strip(), answer)
+        # Every turn is kept (answered, abstained or refused) so the chat reads back in full.
+        stored = {**answer_to_json(answer), "session_id": session_id}
+        deps.sessions.append(session_id, req.question.strip(), stored, answer)
         return answer, session_id, None
 
     def to_response(answer: Answer, session_id: str) -> ChatResponse:
         return ChatResponse.model_validate({**answer_to_json(answer), "session_id": session_id})
+
+    # --- chat sessions ---------------------------------------------------------------------
+
+    def session_out(info: SessionInfo) -> SessionOut:
+        return SessionOut(
+            session_id=info.session_id,
+            title=info.title,
+            created_at=info.created_at,
+            updated_at=info.updated_at,
+            turn_count=info.turn_count,
+        )
+
+    @app.post("/sessions", response_model=SessionOut, status_code=201)
+    def new_session() -> SessionOut:
+        """Start a new chat. Send the returned session_id with each /chat question."""
+        return session_out(deps.sessions.create())
+
+    @app.get("/sessions", response_model=SessionPage)
+    def list_sessions(
+        page: Annotated[int, Query(ge=1, le=10_000)] = 1,
+        page_size: Annotated[int, Query(ge=1, le=100)] = 20,
+    ) -> SessionPage:
+        """Previous chats, most recently used first."""
+        items, total = deps.sessions.recent(page=page, page_size=page_size)
+        return SessionPage(
+            items=[session_out(i) for i in items], total=total, page=page, page_size=page_size
+        )
+
+    @app.get("/sessions/{session_id}", response_model=SessionDetail, responses=ERROR_RESPONSES)
+    def get_session(
+        session_id: Annotated[str, Path(pattern=SAFE_ID)],
+    ) -> SessionDetail | JSONResponse:
+        """Read a chat back: every question with the answer exactly as it was shown."""
+        info = deps.sessions.info(session_id)
+        if info is None:
+            return _error(404, "session_not_found", f"No chat {session_id}.")
+        turns = [
+            TurnOut(
+                turn=t.turn,
+                question=t.question,
+                status=t.status,
+                answer=ChatResponse.model_validate(t.answer) if t.answer else None,
+                created_at=t.created_at,
+            )
+            for t in deps.sessions.turns(session_id)
+        ]
+        return SessionDetail(**session_out(info).model_dump(), turns=turns)
 
     @app.post("/chat", response_model=ChatResponse, responses=ERROR_RESPONSES)
     def chat(req: ChatRequest) -> ChatResponse | JSONResponse:

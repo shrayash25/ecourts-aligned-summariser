@@ -24,6 +24,7 @@ class Turn:
 
     question: str
     answer_sentences: list[str]
+    status: str | None = "answered"
 
 
 @dataclass(frozen=True)

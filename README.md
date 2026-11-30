@@ -112,8 +112,16 @@ Changing the embedder re-indexes every case on the next `rag etl` run.
 | `GET /cases/{case_id}/paragraphs/{n}` | One paragraph, so the UI can show the source of a citation |
 | `GET /stats` | Counts by case type, category, court, year, language and outcome, with a "this sample only" note |
 | `GET /health` | Database, case and chunk counts, embedder, whether the LLM is configured |
+| `POST /sessions` | Start a new chat. Returns a `session_id` |
+| `GET /sessions` | Previous chats, most recently used first: title (the first question), turn count, times. Pages: `page`, `page_size` |
+| `GET /sessions/{session_id}` | Read a chat back: every question with its answer exactly as it was shown, including refusals and abstentions |
 
-- **Follow-up questions:** send back the `session_id` from the previous answer. The last 3 turns give context, but every fact still comes from retrieved excerpts.
+- **Chats:**
+  - **Start:** `POST /sessions`, or send `/chat` without a `session_id`. A new chat is created, and its id is in the answer.
+  - **Continue:** send that `session_id` with each question. The last 3 turns are given to the model as context, but every fact still has to come from retrieved excerpts.
+  - **Follow-up retrieval:** only an *answered* previous turn is used to widen the search. A refused or abstained turn is not.
+  - **Unknown id:** an unknown `session_id` returns `404 session_not_found`, rather than silently starting a new chat.
+  - **Local, single-user:** there are no accounts, so every chat is visible to whoever runs the API.
 - **Errors:** `422` for invalid input, `503` for `service_busy` or `llm_not_configured`, `502` for `llm_error`, and `404` for `not_found`. Every error body carries `ai_generated` and the disclaimer.
 - **Audit log:** one `audit_log` row per `/chat` request, with the question, retrieved chunks and scores, raw model output, guardrail notes, final answer, model, prompt version and latency. No IP address or user agent is stored.
 - **CORS:** only the origins in `CORS_ORIGINS` (default: local dev ports 3000 and 5173).
@@ -173,7 +181,7 @@ src/ecourts_rag/
   guardrails/      question rules, weak-evidence check, per-sentence checks, claim checkers
   api/             FastAPI app and request/response schemas
   audit.py         audit log writer
-  sessions.py      chat turns for follow-up questions
+  sessions.py      chat sessions: start, list, read back, continue
   store/           database models, sessions, migrations runner
 alembic/           database migrations
 tests/

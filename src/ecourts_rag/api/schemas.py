@@ -1,7 +1,7 @@
 """Request and response models for the HTTP API (PRD section 4.2). Limits are part of the
 contract: question <= 2000 chars, page_size <= 100, session_id <= 64 safe chars."""
 
-from datetime import date
+from datetime import date, datetime
 from typing import Literal
 
 from pydantic import BaseModel, ConfigDict, Field
@@ -140,3 +140,30 @@ class HealthOut(BaseModel):
     chunks: int
     embedder: str
     llm_configured: bool
+
+
+class SessionOut(BaseModel):
+    session_id: str
+    title: str
+    created_at: datetime
+    updated_at: datetime
+    turn_count: int
+
+
+class SessionPage(BaseModel):
+    items: list[SessionOut]
+    total: int
+    page: int
+    page_size: int
+
+
+class TurnOut(BaseModel):
+    turn: int
+    question: str
+    status: str | None
+    answer: ChatResponse | None
+    created_at: datetime
+
+
+class SessionDetail(SessionOut):
+    turns: list[TurnOut]
