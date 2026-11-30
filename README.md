@@ -23,8 +23,8 @@ The RAG backend works in **English only**. For regional-language judgments it us
 | M3 ETL: paragraph-bounded chunks, embeddings, idempotent loading | Done |
 | M4 Hybrid retrieval: keyword + vector search, rank fusion, filters, single-case mode | Done |
 | M5 LLM client and grounded answers | Done |
-| M6 Guardrails: abstain, citation firewall, claim checks, refusals | Next |
-| M7 HTTP API and audit log | Planned |
+| M6 Guardrails: abstain, citation firewall, claim checks, refusals | Done |
+| M7 HTTP API and audit log | Next |
 | M8 Evaluation against a plain-LLM baseline | Planned |
 
 ## How it works
@@ -49,6 +49,16 @@ flowchart LR
 - **Idempotent ETL.** A fingerprint covers the case files, the embedder and the chunking settings. Re-running the pipeline skips unchanged cases and rewrites a changed case in one transaction.
 - **Hybrid retrieval.** Postgres full-text search (English stemming) and cosine vector search, merged with reciprocal rank fusion. Results can be filtered by case, court, case type, category, outcome, original language and year.
 - **Grounded answers.** The LLM sees only the retrieved excerpts, each tagged with its ID, and must cite an excerpt ID for every sentence. Citations to anything that was not retrieved are dropped. A citation to one paragraph inside a retrieved chunk is mapped to that chunk. If nothing is retrieved, or the model says the excerpts are not enough, the answer abstains. Every answer carries `ai_generated: true` and a disclaimer.
+- **Guardrails.** Checked in this order, and each removal is recorded with its requirement ID:
+  1. **Before any LLM call:** clear requests for personal legal advice are refused with a pointer to free legal aid (R24). Attempts to override instructions or extract the prompt are refused (R26). Weak evidence, meaning no keyword match and low vector similarity, abstains (R18).
+  2. **The model** may also answer `legal_advice` or `out_of_scope` (R24, R25). Excerpt text is escaped, so a judgment cannot close its own tag and inject instructions (R26).
+  3. **Per sentence after the answer**, a sentence is removed if it:
+     - has no valid citation (R19);
+     - repeats the system prompt (R26);
+     - quotes a case citation, statute, article or case name that is not in the excerpts it cites (R20);
+     - names a case without citing it (R22);
+     - states an outcome that differs from the case metadata (R23).
+  4. **Claim support (R21):** what is left is checked against its cited excerpts. The default is an offline lexical check: changed numbers and low word overlap mean "unsupported". An LLM judge can be turned on, but it costs one extra call per answer. Unsupported sentences are removed. If nothing is left, the answer abstains.
 - **LLM client.** One client for any OpenAI-compatible endpoint, with retry, backoff and a Postgres response cache. Re-running the same request costs no quota.
 
 ## Quick start
@@ -103,6 +113,10 @@ All settings come from environment variables or `.env`. See [.env.example](.env.
 | `LLM_BASE_URL` | Gemini's OpenAI-compatible endpoint | Any OpenAI-compatible chat endpoint (Gemini, Groq, OpenRouter, …) |
 | `LLM_API_KEY` | empty | Provider key. Keep it in `.env` only; `.env` is git-ignored |
 | `LLM_MODEL` | empty | Model name. No default, so no real call can happen by accident |
+| `GEMINI_API_KEY` | — | Accepted in place of `LLM_API_KEY` (the name Google's docs use); `LLM_API_KEY` wins if both are set |
+| `GUARD_MIN_SIMILARITY` | `0.3` | R18 threshold. Set for the hashing embedder; **calibrate for `bge-base-en`** on the real corpus |
+| `CLAIM_CHECKER` | `lexical` | `lexical` (offline), `llm_judge` (**one extra LLM call per answer**), or `off` |
+| `JUDGE_BASE_URL` / `JUDGE_API_KEY` / `JUDGE_MODEL` | empty | Judge for `llm_judge`; empty values fall back to the `LLM_*` settings |
 | `LLM_TIMEOUT_SECONDS` / `LLM_MAX_RETRIES` | `60` / `4` | Retries cover rate limits (429) and server errors (5xx), with exponential backoff and `Retry-After` |
 
 ## Case package format
@@ -135,6 +149,7 @@ src/ecourts_rag/
   retrieval/       hybrid search
   llm/             LLM client, retry and backoff, response cache
   answer/          prompt, answer assembly, answer service
+  guardrails/      question rules, weak-evidence check, per-sentence checks, claim checkers
   store/           database models, sessions, migrations runner
 alembic/           database migrations
 tests/
@@ -155,6 +170,7 @@ docs/              project context, outline, PRD, build plan, documents guide
 ## Limitations
 
 - Error rates will be scored by independent AI judges, not by people with legal training. See the PRD, section 9.
+- The question rules (R24, R26) and the lexical claim check (R21) are pattern-based. They catch clear cases, but they miss reworded ones, and they cannot see negation. The LLM judge and the model's own refusal statuses cover more, at the cost of calls.
 - The sensitive-content screen is a keyword safety net. It does not prove that a judgment is safe to publish.
 - Citation patterns are tuned on synthetic text and will need checking against the real corpus.
 - Answers drawn from translated judgments can carry translation errors beyond the citations that are checked.

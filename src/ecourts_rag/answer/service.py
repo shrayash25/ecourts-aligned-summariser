@@ -1,11 +1,22 @@
-"""Retrieve, prompt, assemble (R13). Guardrails (M6) plug in after assembly."""
+"""Question in, guarded answer out.
+
+1. Question checks (R24, R26): refuse clear advice requests and injection attempts, no LLM call.
+2. Retrieval; abstain on weak evidence (R18), no LLM call.
+3. One LLM call with the grounded prompt (R13); the model may also refuse (R24, R25).
+4. Assembly (R15), then the post-answer guardrails (R19-R23, R26).
+Every outcome, including refusals and abstentions, carries the AI label (R27).
+"""
 
 import uuid
 from typing import Protocol
 
-from ecourts_rag.answer.assemble import abstained, assemble
+from ecourts_rag.answer.assemble import abstained, assemble, refused
 from ecourts_rag.answer.models import Answer
-from ecourts_rag.answer.prompts import PROMPT_VERSION, build_messages
+from ecourts_rag.answer.prompts import PROMPT_VERSION, SYSTEM, build_messages
+from ecourts_rag.guardrails.claims import ClaimChecker
+from ecourts_rag.guardrails.evidence import evidence_is_weak
+from ecourts_rag.guardrails.pipeline import apply_guardrails
+from ecourts_rag.guardrails.question import check_question
 from ecourts_rag.llm.client import LLMResponse, Message
 from ecourts_rag.retrieval.search import Filters, RetrievedChunk
 
@@ -32,10 +43,20 @@ class Searcher(Protocol):
 
 
 class AnswerService:
-    def __init__(self, retriever: Searcher, llm: ChatModel, *, top_k: int = 8) -> None:
+    def __init__(
+        self,
+        retriever: Searcher,
+        llm: ChatModel,
+        *,
+        top_k: int = 8,
+        min_similarity: float = 0.0,
+        claim_checker: ClaimChecker | None = None,
+    ) -> None:
         self.retriever = retriever
         self.llm = llm
         self.top_k = top_k
+        self.min_similarity = min_similarity
+        self.claim_checker = claim_checker
 
     def answer(self, question: str, *, filters: Filters | None = None) -> Answer:
         question = question.strip()
@@ -43,17 +64,24 @@ class AnswerService:
             raise ValueError(f"question must be 1-{MAX_QUESTION_CHARS} characters")
         request_id = uuid.uuid4().hex
 
+        verdict = check_question(question)
+        if verdict.refused and verdict.reason:
+            return refused(request_id, verdict.reason, f"{verdict.rule}: question rule")
+
         chunks = self.retriever.search(question, filters=filters, top_k=self.top_k)
-        if not chunks:
-            return abstained(request_id, "no chunks retrieved", prompt_version=PROMPT_VERSION)
+        if evidence_is_weak(chunks, self.min_similarity):
+            return abstained(request_id, "R18: weak or no evidence", prompt_version=PROMPT_VERSION)
 
         response = self.llm.chat(
             build_messages(question, chunks), prompt_version=PROMPT_VERSION, json_output=True
         )
-        return assemble(
+        draft = assemble(
             response.text,
             chunks,
             request_id=request_id,
             model=response.model,
             prompt_version=PROMPT_VERSION,
+        )
+        return apply_guardrails(
+            draft, chunks, system_prompt=SYSTEM, claim_checker=self.claim_checker
         )

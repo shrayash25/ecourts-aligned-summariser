@@ -24,7 +24,9 @@ def chunk(cid: str, lo: int, hi: int, text: str = "text", translated: bool = Fal
         para_to=hi,
         text=text,
         is_translation=translated,
+        outcome="allowed",
         score=1.0,
+        similarity=0.9,
         keyword_rank=1,
         vector_rank=1,
     )
