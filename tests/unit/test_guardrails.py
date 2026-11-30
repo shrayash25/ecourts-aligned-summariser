@@ -416,3 +416,27 @@ def test_gemini_api_key_is_accepted(monkeypatch: pytest.MonkeyPatch):
     assert Settings(_env_file=None).llm_api_key == "g-key"  # type: ignore[call-arg]
     monkeypatch.setenv("LLM_API_KEY", "l-key")
     assert Settings(_env_file=None).llm_api_key == "l-key"  # type: ignore[call-arg]
+
+
+def _lexical(sentence: str, retrieved: list) -> Answer:
+    return apply_guardrails(
+        draft((sentence, [retrieved[0].chunk_id])),
+        retrieved,
+        system_prompt=SYSTEM,
+        claim_checker=LexicalClaimChecker(),
+    )
+
+
+def test_case_title_and_court_count_as_evidence():
+    court = replace(BAIL, court="High Court of Fictionland")
+    s = "In Arjun Mehta v. State of Fictionland, the High Court of Fictionland released him."
+    a = _lexical(s, [court, SALE])
+    assert a.status == "answered" and a.sentences[0].support == "supported", a.notes
+
+
+def test_linking_words_are_not_facts():
+    # Two fact words, both in the evidence, and three linking words. Counted as facts, the
+    # linking words would push word overlap to 2/5, below the 0.6 threshold.
+    s = "Bail released, because and therefore, hence."
+    a = _lexical(s, [BAIL, SALE])
+    assert a.status == "answered" and a.sentences[0].support == "supported", a.notes

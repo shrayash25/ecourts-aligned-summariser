@@ -21,6 +21,13 @@ from ecourts_rag.guardrails.sentences import (
 from ecourts_rag.retrieval.search import RetrievedChunk
 
 
+def _evidence(cited: list[RetrievedChunk]) -> list[str]:
+    """Excerpt texts plus each cited case's title and court, so that naming the court or
+    the parties is not counted as an unsupported claim."""
+    meta = {f"{c.case_title}. {c.court}" for c in cited}
+    return [c.text for c in cited] + sorted(meta)
+
+
 def apply_guardrails(
     answer: Answer,
     retrieved: list[RetrievedChunk],
@@ -50,9 +57,7 @@ def apply_guardrails(
 
     final: list[AnswerSentence] = []
     if kept and claim_checker is not None:
-        labels = claim_checker.check(
-            [ClaimInput(s.text, [c.text for c in cited]) for s, cited in kept]
-        )
+        labels = claim_checker.check([ClaimInput(s.text, _evidence(cited)) for s, cited in kept])
         for (s, _), label in zip(kept, labels, strict=True):
             if label == "unsupported":
                 notes.append(f"removed sentence: R21 ({claim_checker.name}): {s.text[:80]!r}")

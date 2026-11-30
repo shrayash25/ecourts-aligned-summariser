@@ -106,6 +106,17 @@ _STOP = frozenset(
         "any",
         "all",
         "said",
+        # linking words: not facts
+        "because",
+        "since",
+        "therefore",
+        "thus",
+        "hence",
+        "however",
+        "while",
+        "although",
+        "though",
+        "but",
     ]
 )
 _NUMBER = re.compile(r"\d[\d,]*(?:\.\d+)?")
