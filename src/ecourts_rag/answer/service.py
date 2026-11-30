@@ -11,7 +11,7 @@ import uuid
 from typing import Protocol
 
 from ecourts_rag.answer.assemble import abstained, assemble, refused
-from ecourts_rag.answer.models import Answer
+from ecourts_rag.answer.models import Answer, Turn
 from ecourts_rag.answer.prompts import PROMPT_VERSION, SYSTEM, build_messages
 from ecourts_rag.guardrails.claims import ClaimChecker
 from ecourts_rag.guardrails.evidence import evidence_is_weak
@@ -58,7 +58,13 @@ class AnswerService:
         self.min_similarity = min_similarity
         self.claim_checker = claim_checker
 
-    def answer(self, question: str, *, filters: Filters | None = None) -> Answer:
+    def answer(
+        self,
+        question: str,
+        *,
+        filters: Filters | None = None,
+        history: list[Turn] | None = None,
+    ) -> Answer:
         question = question.strip()
         if not 1 <= len(question) <= MAX_QUESTION_CHARS:
             raise ValueError(f"question must be 1-{MAX_QUESTION_CHARS} characters")
@@ -68,13 +74,36 @@ class AnswerService:
         if verdict.refused and verdict.reason:
             return refused(request_id, verdict.reason, f"{verdict.rule}: question rule")
 
-        chunks = self.retriever.search(question, filters=filters, top_k=self.top_k)
+        # R17: a follow-up like "what about the second appeal?" retrieves better with the
+        # previous question attached. Evidence still comes only from retrieval.
+        search_text = question
+        if history:
+            search_text = f"{history[-1].question}\n{question}"
+        chunks = self.retriever.search(search_text, filters=filters, top_k=self.top_k)
+        trace: dict[str, object] = {
+            "retrieved": [
+                {
+                    "chunk_id": c.chunk_id,
+                    "score": c.score,
+                    "keyword_rank": c.keyword_rank,
+                    "vector_rank": c.vector_rank,
+                    "similarity": c.similarity,
+                }
+                for c in chunks
+            ]
+        }
         if evidence_is_weak(chunks, self.min_similarity):
-            return abstained(request_id, "R18: weak or no evidence", prompt_version=PROMPT_VERSION)
+            weak = abstained(request_id, "R18: weak or no evidence", prompt_version=PROMPT_VERSION)
+            weak.trace = trace
+            return weak
 
         response = self.llm.chat(
-            build_messages(question, chunks), prompt_version=PROMPT_VERSION, json_output=True
+            build_messages(question, chunks, history),
+            prompt_version=PROMPT_VERSION,
+            json_output=True,
         )
+        trace["raw_output"] = response.text
+        trace["cached"] = response.cached
         draft = assemble(
             response.text,
             chunks,
@@ -82,6 +111,8 @@ class AnswerService:
             model=response.model,
             prompt_version=PROMPT_VERSION,
         )
-        return apply_guardrails(
+        final = apply_guardrails(
             draft, chunks, system_prompt=SYSTEM, claim_checker=self.claim_checker
         )
+        final.trace = trace
+        return final

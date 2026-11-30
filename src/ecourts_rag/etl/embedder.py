@@ -17,7 +17,7 @@ import numpy as np
 from numpy.typing import NDArray
 
 from ecourts_rag.config import EMBEDDING_DIM
-from ecourts_rag.text import word_tokens
+from ecourts_rag.text import STOPWORDS, word_tokens
 
 Vectors = NDArray[np.float32]
 
@@ -31,13 +31,13 @@ class Embedder(Protocol):
 
 
 class HashingEmbedder:
-    name = "hashing-v1"
+    name = "hashing-v2"  # v2: stopwords ignored, so similarity reflects content words
 
     def __init__(self, dim: int = EMBEDDING_DIM) -> None:
         self.dim = dim
 
     def _features(self, text: str) -> list[str]:
-        toks = [t.lower() for t in word_tokens(text)]
+        toks = [t.lower() for t in word_tokens(text) if t.lower() not in STOPWORDS]
         return toks + [f"{a} {b}" for a, b in itertools.pairwise(toks)]
 
     def embed_documents(self, texts: list[str]) -> Vectors:
