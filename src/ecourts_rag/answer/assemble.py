@@ -17,6 +17,7 @@ from ecourts_rag.answer.models import (
     AnswerSentence,
     CitationOut,
 )
+from ecourts_rag.guardrails.messages import LEGAL_AID_MESSAGE, OUT_OF_SCOPE_MESSAGE
 from ecourts_rag.retrieval.search import RetrievedChunk
 
 _FENCE = re.compile(r"^\s*```(?:json)?\s*(.*?)\s*```\s*$", re.S)
@@ -61,7 +62,7 @@ def resolve_citation(raw_id: str, chunks: dict[str, RetrievedChunk]) -> str | No
     return None
 
 
-def _citation_out(c: RetrievedChunk) -> CitationOut:
+def citation_out(c: RetrievedChunk) -> CitationOut:
     return CitationOut(
         chunk_id=c.chunk_id,
         case_id=c.case_id,
@@ -90,6 +91,28 @@ def abstained(
     )
 
 
+def refused(
+    request_id: str,
+    reason: str,
+    note: str,
+    *,
+    model: str | None = None,
+    prompt_version: str | None = None,
+) -> Answer:
+    """R24/R25: a refusal still carries the AI label and disclaimer (R27)."""
+    return Answer(
+        status="refused",
+        sentences=[],
+        citations=[],
+        request_id=request_id,
+        refusal_reason=reason,
+        message=LEGAL_AID_MESSAGE if reason == "legal_advice" else OUT_OF_SCOPE_MESSAGE,
+        notes=[note],
+        model=model,
+        prompt_version=prompt_version,
+    )
+
+
 def assemble(
     raw: str,
     retrieved: list[RetrievedChunk],
@@ -102,6 +125,8 @@ def assemble(
     parsed = parse_model_output(raw)
     if parsed is None:
         return abstained(request_id, "model output was not valid JSON", **meta)
+    if parsed.status in ("legal_advice", "out_of_scope"):
+        return refused(request_id, parsed.status, f"model status: {parsed.status}", **meta)
     if parsed.status != "answered" or not parsed.sentences:
         return abstained(request_id, f"model status: {parsed.status}", **meta)
 
@@ -123,7 +148,7 @@ def assemble(
     return Answer(
         status="answered",
         sentences=sentences,
-        citations=[_citation_out(by_id[c]) for c in used],
+        citations=[citation_out(by_id[c]) for c in used],
         request_id=request_id,
         notes=notes,
         model=model,

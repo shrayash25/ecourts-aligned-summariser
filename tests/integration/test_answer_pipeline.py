@@ -64,3 +64,26 @@ def test_question_to_cited_answer_with_stub_provider(
     # Same question again: served from the Postgres cache, no provider call (R39).
     AnswerService(retriever, make_llm(), top_k=4).answer("Why was bail granted to the appellant?")
     assert len(calls) == 1
+
+
+@pytest.mark.parametrize(
+    ("question", "weak"),
+    [
+        ("Why was bail granted to the appellant?", False),
+        ("Does an unregistered agreement to sell transfer ownership?", False),
+        ("What is the boiling point of water at sea level?", True),
+        ("Who won the cricket world cup?", True),
+    ],
+)
+def test_default_threshold_separates_answerable_from_unrelated(
+    engine: Engine, good_cases: Path, embedder: HashingEmbedder, question: str, weak: bool
+):
+    from ecourts_rag.config import Settings
+    from ecourts_rag.guardrails.evidence import evidence_is_weak
+
+    run_etl(engine, good_cases, embedder, min_words=40, max_words=350)
+    chunks = Retriever(engine, embedder).search(question, top_k=8)
+    default = Settings(_env_file=None).guard_min_similarity  # type: ignore[call-arg]
+    assert evidence_is_weak(chunks, default) is weak, [
+        (c.chunk_id, c.keyword_rank, c.similarity) for c in chunks[:3]
+    ]

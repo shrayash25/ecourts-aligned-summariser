@@ -5,11 +5,13 @@ from pathlib import Path
 from typing import Annotated
 
 import typer
+from sqlalchemy import Engine
 
 from ecourts_rag.answer.service import AnswerService
-from ecourts_rag.config import get_settings
+from ecourts_rag.config import Settings, get_settings
 from ecourts_rag.etl.embedder import get_embedder
 from ecourts_rag.etl.pipeline import run_etl
+from ecourts_rag.guardrails.claims import ClaimChecker, LexicalClaimChecker, LLMJudgeClaimChecker
 from ecourts_rag.llm.client import LLMClient, LLMError
 from ecourts_rag.llm.pg_cache import PgCache
 from ecourts_rag.retrieval.search import Filters, Retriever
@@ -81,13 +83,29 @@ def search(
         typer.echo(f"        {r.text[:160].replace(chr(10), ' ')}")
 
 
+def make_claim_checker(st: Settings, engine: Engine) -> ClaimChecker | None:
+    if st.claim_checker == "off":
+        return None
+    if st.claim_checker == "lexical":
+        return LexicalClaimChecker(min_overlap=st.claim_min_overlap)
+    judge = LLMClient(
+        base_url=st.judge_base_url or st.llm_base_url,
+        api_key=st.judge_api_key or st.llm_api_key,
+        model=st.judge_model or st.llm_model,
+        cache=PgCache(engine),
+        timeout=st.llm_timeout_seconds,
+        max_retries=st.llm_max_retries,
+    )
+    return LLMJudgeClaimChecker(judge)
+
+
 @app.command()
 def ask(
     question: str,
     case_id: Annotated[str | None, typer.Option(help="Single-case mode")] = None,
 ) -> None:
     """Answer a question with citations. Makes a REAL LLM call (uses your quota) unless the
-    exact same request is already cached."""
+    exact same request is already cached. CLAIM_CHECKER=llm_judge adds a second call."""
     st = get_settings()
     engine = make_engine(st.database_url)
     try:
@@ -102,10 +120,17 @@ def ask(
     except LLMError as e:
         raise typer.BadParameter(str(e)) from e
     retriever = Retriever(engine, get_embedder(st.embedder), candidates=st.retrieval_candidates)
-    answer = AnswerService(retriever, llm, top_k=st.retrieval_top_k).answer(
-        question, filters=Filters(case_id=case_id)
+    service = AnswerService(
+        retriever,
+        llm,
+        top_k=st.retrieval_top_k,
+        min_similarity=st.guard_min_similarity,
+        claim_checker=make_claim_checker(st, engine),
     )
+    answer = service.answer(question, filters=Filters(case_id=case_id))
     typer.echo(f"[{answer.status}] {answer.disclaimer}")
+    if answer.refusal_reason:
+        typer.echo(f"refusal reason: {answer.refusal_reason}")
     if answer.message:
         typer.echo(answer.message)
     for s in answer.sentences:

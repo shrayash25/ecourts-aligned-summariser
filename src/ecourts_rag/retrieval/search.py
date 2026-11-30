@@ -142,7 +142,9 @@ class RetrievedChunk:
     para_to: int
     text: str
     is_translation: bool  # from case metadata: the text is a translation of the original
+    outcome: str  # case outcome from metadata (used by the outcome guardrail, R23)
     score: float
+    similarity: float | None  # cosine similarity to the question; None if not a vector hit
     keyword_rank: int | None
     vector_rank: int | None
 
@@ -212,17 +214,20 @@ class Retriever:
         )
         return list(s.scalars(stmt))
 
-    def _vector_ids(self, s: Session, question: str, where: list[ColumnElement[bool]]) -> list[str]:
+    def _vector_hits(
+        self, s: Session, question: str, where: list[ColumnElement[bool]]
+    ) -> list[tuple[str, float]]:
+        """(chunk_id, cosine similarity), best first."""
         vec = self.embedder.embed_query(question).tolist()
         dist = Chunk.embedding.cosine_distance(vec)
         stmt = (
-            select(Chunk.chunk_id)
+            select(Chunk.chunk_id, dist)
             .join(Case, Case.case_id == Chunk.case_id)
             .where(and_(Chunk.embedder == self.embedder.name, *where))
             .order_by(dist, Chunk.chunk_id)
             .limit(self.candidates)
         )
-        return list(s.scalars(stmt))
+        return [(cid, 1.0 - float(d)) for cid, d in s.execute(stmt).all()]
 
     def search(
         self, question: str, *, filters: Filters | None = None, top_k: int = 8
@@ -230,7 +235,8 @@ class Retriever:
         where = _filter_clauses(filters or Filters())
         with Session(self.engine) as s:
             kw = self._keyword_ids(s, question, where)
-            vec = self._vector_ids(s, question, where)
+            vec_hits = self._vector_hits(s, question, where)
+            vec = [cid for cid, _ in vec_hits]
 
             scores: dict[str, float] = {}
             for ids in (kw, vec):
@@ -249,6 +255,7 @@ class Retriever:
                     Case.decision_date,
                     Case.source_url,
                     Case.language_original,
+                    Case.outcome,
                 )
                 .join(Case, Case.case_id == Chunk.case_id)
                 .where(Chunk.chunk_id.in_(keep))
@@ -256,6 +263,7 @@ class Retriever:
 
         kw_rank = {c: i for i, c in enumerate(kw, start=1)}
         vec_rank = {c: i for i, c in enumerate(vec, start=1)}
+        similarity = dict(vec_hits)
         by_id = {
             chunk.chunk_id: RetrievedChunk(
                 chunk_id=chunk.chunk_id,
@@ -268,11 +276,13 @@ class Retriever:
                 para_to=chunk.para_to,
                 text=chunk.text,
                 is_translation=lang != "en",
+                outcome=outcome,
                 score=scores[chunk.chunk_id],
+                similarity=similarity.get(chunk.chunk_id),
                 keyword_rank=kw_rank.get(chunk.chunk_id),
                 vector_rank=vec_rank.get(chunk.chunk_id),
             )
-            for chunk, title, court, decided, url, lang in rows
+            for chunk, title, court, decided, url, lang, outcome in rows
         }
         results = [by_id[c] for c in keep if c in by_id]
         if self.reranker:
