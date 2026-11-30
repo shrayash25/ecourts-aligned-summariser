@@ -7,3 +7,5 @@ __pycache__/
 .ruff_cache/
 reports/
 .DS_Store
+# Course materials: never publish
+hci-slides/

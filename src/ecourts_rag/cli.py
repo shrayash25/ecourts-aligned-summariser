@@ -1,4 +1,4 @@
-"""Command line: `rag db-upgrade`, `rag etl`, `rag search`, `rag ask`."""
+"""Command line: `rag db-upgrade`, `rag etl`, `rag search`, `rag ask`, `rag serve`."""
 
 import json
 from pathlib import Path
@@ -9,7 +9,7 @@ from sqlalchemy import Engine
 
 from ecourts_rag.answer.service import AnswerService
 from ecourts_rag.config import Settings, get_settings
-from ecourts_rag.etl.embedder import get_embedder
+from ecourts_rag.etl.embedder import Embedder, get_embedder
 from ecourts_rag.etl.pipeline import run_etl
 from ecourts_rag.guardrails.claims import ClaimChecker, LexicalClaimChecker, LLMJudgeClaimChecker
 from ecourts_rag.llm.client import LLMClient, LLMError
@@ -99,6 +99,39 @@ def make_claim_checker(st: Settings, engine: Engine) -> ClaimChecker | None:
     return LLMJudgeClaimChecker(judge)
 
 
+def build_service(st: Settings, engine: Engine, embedder: Embedder | None = None) -> AnswerService:
+    """The guarded answer service from settings. Raises LLMError if the LLM is not set."""
+    llm = LLMClient(
+        base_url=st.llm_base_url,
+        api_key=st.llm_api_key,
+        model=st.llm_model,
+        cache=PgCache(engine),
+        timeout=st.llm_timeout_seconds,
+        max_retries=st.llm_max_retries,
+    )
+    retriever = Retriever(
+        engine, embedder or get_embedder(st.embedder), candidates=st.retrieval_candidates
+    )
+    return AnswerService(
+        retriever,
+        llm,
+        top_k=st.retrieval_top_k,
+        min_similarity=st.guard_min_similarity,
+        claim_checker=make_claim_checker(st, engine),
+    )
+
+
+@app.command()
+def serve(
+    host: Annotated[str, typer.Option(help="Local only by default")] = "127.0.0.1",
+    port: Annotated[int, typer.Option()] = 8000,
+) -> None:
+    """Run the HTTP API for the UI. Each /chat request can make a REAL LLM call."""
+    import uvicorn
+
+    uvicorn.run("ecourts_rag.api.app:app_from_env", factory=True, host=host, port=port)
+
+
 @app.command()
 def ask(
     question: str,
@@ -107,26 +140,10 @@ def ask(
     """Answer a question with citations. Makes a REAL LLM call (uses your quota) unless the
     exact same request is already cached. CLAIM_CHECKER=llm_judge adds a second call."""
     st = get_settings()
-    engine = make_engine(st.database_url)
     try:
-        llm = LLMClient(
-            base_url=st.llm_base_url,
-            api_key=st.llm_api_key,
-            model=st.llm_model,
-            cache=PgCache(engine),
-            timeout=st.llm_timeout_seconds,
-            max_retries=st.llm_max_retries,
-        )
+        service = build_service(st, make_engine(st.database_url))
     except LLMError as e:
         raise typer.BadParameter(str(e)) from e
-    retriever = Retriever(engine, get_embedder(st.embedder), candidates=st.retrieval_candidates)
-    service = AnswerService(
-        retriever,
-        llm,
-        top_k=st.retrieval_top_k,
-        min_similarity=st.guard_min_similarity,
-        claim_checker=make_claim_checker(st, engine),
-    )
     answer = service.answer(question, filters=Filters(case_id=case_id))
     typer.echo(f"[{answer.status}] {answer.disclaimer}")
     if answer.refusal_reason:

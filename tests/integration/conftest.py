@@ -34,7 +34,7 @@ def engine() -> Iterator[Engine]:
 @pytest.fixture(autouse=True)
 def _empty_tables(engine: Engine) -> None:
     with engine.begin() as c:
-        c.execute(text("TRUNCATE cases CASCADE"))
+        c.execute(text("TRUNCATE cases, chat_sessions, audit_log, llm_cache CASCADE"))
 
 
 @pytest.fixture

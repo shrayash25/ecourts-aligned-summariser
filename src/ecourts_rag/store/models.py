@@ -22,7 +22,7 @@ from sqlalchemy import (
     UniqueConstraint,
     func,
 )
-from sqlalchemy.dialects.postgresql import TSVECTOR
+from sqlalchemy.dialects.postgresql import JSONB, TSVECTOR
 from sqlalchemy.orm import DeclarativeBase, Mapped, mapped_column
 
 from ecourts_rag.config import EMBEDDING_DIM
@@ -122,4 +122,61 @@ class LLMCacheEntry(Base):
     key: Mapped[str] = mapped_column(String(64), primary_key=True)
     model: Mapped[str] = mapped_column(String(128))
     response: Mapped[str] = mapped_column(Text)
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), server_default=func.now())
+
+
+class AuditRecord(Base):
+    """One row per /chat request (R28). Holds no user identity: no IP, no user agent."""
+
+    __tablename__ = "audit_log"
+
+    request_id: Mapped[str] = mapped_column(String(32), primary_key=True)
+    created_at: Mapped[datetime] = mapped_column(
+        DateTime(timezone=True), server_default=func.now(), index=True
+    )
+    session_id: Mapped[str | None] = mapped_column(String(64))
+    question: Mapped[str] = mapped_column(Text)
+    filters: Mapped[dict[str, object]] = mapped_column(JSONB)
+    retrieved: Mapped[list[dict[str, object]]] = mapped_column(JSONB)
+    raw_output: Mapped[str | None] = mapped_column(Text)
+    guardrail_notes: Mapped[list[str]] = mapped_column(JSONB)
+    status: Mapped[str] = mapped_column(String(16))
+    refusal_reason: Mapped[str | None] = mapped_column(String(32))
+    final_answer: Mapped[dict[str, object]] = mapped_column(JSONB)
+    model: Mapped[str | None] = mapped_column(String(128))
+    prompt_version: Mapped[str | None] = mapped_column(String(32))
+    latency_ms: Mapped[int] = mapped_column(Integer)
+
+
+class ChatSession(Base):
+    """One chat. Local, single-user: there are no accounts, so every session is visible to
+    whoever runs the API."""
+
+    __tablename__ = "chat_sessions"
+
+    session_id: Mapped[str] = mapped_column(String(64), primary_key=True)
+    title: Mapped[str] = mapped_column(Text)
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), server_default=func.now())
+    updated_at: Mapped[datetime] = mapped_column(
+        DateTime(timezone=True), server_default=func.now(), index=True
+    )
+
+
+class ChatTurn(Base):
+    """One question and its answer in a chat (R17). The full answer is kept so a chat can
+    be read back exactly as it was shown."""
+
+    __tablename__ = "chat_turns"
+    __table_args__ = (UniqueConstraint("session_id", "turn"),)
+
+    id: Mapped[int] = mapped_column(Integer, primary_key=True, autoincrement=True)
+    session_id: Mapped[str] = mapped_column(
+        ForeignKey("chat_sessions.session_id", ondelete="CASCADE"), index=True
+    )
+    turn: Mapped[int] = mapped_column(Integer)
+    question: Mapped[str] = mapped_column(Text)
+    answer_sentences: Mapped[list[str]] = mapped_column(JSONB)
+    request_id: Mapped[str | None] = mapped_column(String(32))
+    status: Mapped[str | None] = mapped_column(String(16))
+    answer: Mapped[dict[str, object] | None] = mapped_column(JSONB)
     created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), server_default=func.now())

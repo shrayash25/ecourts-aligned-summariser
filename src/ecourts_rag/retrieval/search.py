@@ -20,102 +20,9 @@ from sqlalchemy.orm import Session
 
 from ecourts_rag.etl.embedder import Embedder
 from ecourts_rag.store.models import Case, Chunk
-from ecourts_rag.text import word_tokens
+from ecourts_rag.text import STOPWORDS, word_tokens
 
 RRF_K = 60
-
-_STOPWORDS = frozenset(
-    [
-        "a",
-        "an",
-        "the",
-        "of",
-        "in",
-        "on",
-        "at",
-        "to",
-        "for",
-        "from",
-        "by",
-        "with",
-        "and",
-        "or",
-        "not",
-        "no",
-        "is",
-        "are",
-        "was",
-        "were",
-        "be",
-        "been",
-        "being",
-        "what",
-        "which",
-        "who",
-        "whom",
-        "whose",
-        "why",
-        "how",
-        "when",
-        "where",
-        "did",
-        "does",
-        "do",
-        "has",
-        "have",
-        "had",
-        "this",
-        "that",
-        "these",
-        "those",
-        "it",
-        "its",
-        "as",
-        "into",
-        "than",
-        "then",
-        "there",
-        "their",
-        "they",
-        "he",
-        "she",
-        "his",
-        "her",
-        "him",
-        "i",
-        "we",
-        "you",
-        "your",
-        "our",
-        "can",
-        "could",
-        "should",
-        "would",
-        "will",
-        "shall",
-        "may",
-        "might",
-        "must",
-        "about",
-        "any",
-        "all",
-        "case",
-        "court",
-        "का",
-        "की",
-        "के",
-        "है",
-        "में",
-        "और",
-        "से",
-        "को",
-        "ने",
-        "पर",
-        "यह",
-        "क्या",
-        "कि",
-    ]
-)
 
 
 @dataclass(frozen=True)
@@ -157,7 +64,7 @@ def keyword_query(question: str) -> str | None:
     """OR-query of the content words, or None if the question has none."""
     words: list[str] = []
     for tok in word_tokens(question.lower()):
-        if len(tok) > 1 and tok not in _STOPWORDS and tok not in words:
+        if len(tok) > 1 and tok not in STOPWORDS and tok not in words:
             words.append(tok)
     return " | ".join(words) if words else None
 

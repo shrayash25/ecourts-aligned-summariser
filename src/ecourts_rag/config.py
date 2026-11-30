@@ -31,9 +31,12 @@ class Settings(BaseSettings):
     llm_timeout_seconds: float = 60.0
     llm_max_retries: int = 4
 
+    # API (local only). Comma-separated origins allowed to call the API from a browser.
+    cors_origins: str = "http://localhost:3000,http://localhost:5173,http://127.0.0.1:3000"
+
     # Guardrails
     # R18: abstain when no chunk matched keywords and the best vector similarity is below this.
-    # 0.3 is set for the hashing embedder (unrelated questions reach ~0.25 on the fixtures).
+    # 0.3 is set for the hashing embedder (unrelated questions score ~0.04 on the fixtures).
     # bge-base-en has a different scale: calibrate it on the real corpus with the
     # unanswerable test questions (R32) before relying on it.
     guard_min_similarity: float = 0.3

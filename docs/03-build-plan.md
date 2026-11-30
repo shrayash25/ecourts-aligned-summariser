@@ -61,7 +61,7 @@ tests/
 | M7 | API and audit log | R16, R17, R28, R29, R30 | Contract tests pass for every endpoint |
 | M8 | Evaluation harness | R32–R37 | Runs on the real corpus once it arrives |
 
-M1–M6 are built. M5 talks to any OpenAI-compatible endpoint; the provider is Gemini (free tier), set by config. M6 adds the guardrails; the claim check (R21) defaults to an offline lexical checker, with an optional LLM judge.
+M1–M6 are built. M5 talks to any OpenAI-compatible endpoint; the provider is Gemini (free tier), set by config. M6 adds the guardrails; the claim check (R21) defaults to an offline lexical checker, with an optional LLM judge. M7 adds the local HTTP API, the audit log and follow-up sessions. M8 waits for the real corpus.
 
 ## How the key parts work
 

@@ -24,8 +24,8 @@ The RAG backend works in **English only**. For regional-language judgments it us
 | M4 Hybrid retrieval: keyword + vector search, rank fusion, filters, single-case mode | Done |
 | M5 LLM client and grounded answers | Done |
 | M6 Guardrails: abstain, citation firewall, claim checks, refusals | Done |
-| M7 HTTP API and audit log | Next |
-| M8 Evaluation against a plain-LLM baseline | Planned |
+| M7 HTTP API and audit log | Done |
+| M8 Evaluation against a plain-LLM baseline | Next (needs the real corpus) |
 
 ## How it works
 
@@ -96,7 +96,35 @@ Changing the embedder re-indexes every case on the next `rag etl` run.
 | `rag db-upgrade` | Apply database migrations |
 | `rag etl --cases-dir DIR [--report PATH] [--prune]` | Validate, chunk, embed and load every case folder in `DIR`. `--prune` deletes stored cases that are no longer in `DIR` |
 | `rag search "QUESTION" [--case-id ID] [--top-k N]` | Show the top chunks for a question, with keyword and vector ranks |
+| `rag serve [--host 127.0.0.1] [--port 8000]` | Run the HTTP API for the UI (local only). OpenAPI docs at `/docs`. **Each `/chat` request can make a real LLM call** |
 | `rag ask "QUESTION" [--case-id ID]` | Answer with paragraph citations. **Makes a real LLM call** (uses your quota) unless the same request is cached |
+
+## HTTP API
+
+`uv run rag serve` starts the API on `http://127.0.0.1:8000`. Interactive docs are at `/docs`; the contract is at `/openapi.json`.
+
+| Endpoint | Returns |
+|---|---|
+| `POST /chat` | A guarded answer: `status` (`answered`, `abstained`, `refused`), `sentences` with citations and `support`, `citations` (quote, case, court, date, paragraphs, `is_translation`, `source_url`), `ai_generated`, `disclaimer`, `request_id`, `session_id` |
+| `POST /chat/stream` | The same answer as server-sent events: a `status` event, then one `answer` (or `error`) event. The answer is sent whole, after the guardrails. Raw model text is never streamed |
+| `GET /cases` | Case list. Filters: `court`, `case_type`, `category`, `outcome`, `language`, `year_from`, `year_to`, `q` (title). Pages: `page`, `page_size` (at most 100) |
+| `GET /cases/{case_id}` | Metadata, summary (with `summary_ai_generated`), citation list with `found_in_text` |
+| `GET /cases/{case_id}/paragraphs/{n}` | One paragraph, so the UI can show the source of a citation |
+| `GET /stats` | Counts by case type, category, court, year, language and outcome, with a "this sample only" note |
+| `GET /health` | Database, case and chunk counts, embedder, whether the LLM is configured |
+| `POST /sessions` | Start a new chat. Returns a `session_id` |
+| `GET /sessions` | Previous chats, most recently used first: title (the first question), turn count, times. Pages: `page`, `page_size` |
+| `GET /sessions/{session_id}` | Read a chat back: every question with its answer exactly as it was shown, including refusals and abstentions |
+
+- **Chats:**
+  - **Start:** `POST /sessions`, or send `/chat` without a `session_id`. A new chat is created, and its id is in the answer.
+  - **Continue:** send that `session_id` with each question. The last 3 turns are given to the model as context, but every fact still has to come from retrieved excerpts.
+  - **Follow-up retrieval:** only an *answered* previous turn is used to widen the search. A refused or abstained turn is not.
+  - **Unknown id:** an unknown `session_id` returns `404 session_not_found`, rather than silently starting a new chat.
+  - **Local, single-user:** there are no accounts, so every chat is visible to whoever runs the API.
+- **Errors:** `422` for invalid input, `503` for `service_busy` or `llm_not_configured`, `502` for `llm_error`, and `404` for `not_found`. Every error body carries `ai_generated` and the disclaimer.
+- **Audit log:** one `audit_log` row per `/chat` request, with the question, retrieved chunks and scores, raw model output, guardrail notes, final answer, model, prompt version and latency. No IP address or user agent is stored.
+- **CORS:** only the origins in `CORS_ORIGINS` (default: local dev ports 3000 and 5173).
 
 ## Configuration
 
@@ -114,6 +142,7 @@ All settings come from environment variables or `.env`. See [.env.example](.env.
 | `LLM_API_KEY` | empty | Provider key. Keep it in `.env` only; `.env` is git-ignored |
 | `LLM_MODEL` | empty | Model name. No default, so no real call can happen by accident |
 | `GEMINI_API_KEY` | — | Accepted in place of `LLM_API_KEY` (the name Google's docs use); `LLM_API_KEY` wins if both are set |
+| `CORS_ORIGINS` | local dev ports | Browser origins allowed to call the API |
 | `GUARD_MIN_SIMILARITY` | `0.3` | R18 threshold. Set for the hashing embedder; **calibrate for `bge-base-en`** on the real corpus |
 | `CLAIM_CHECKER` | `lexical` | `lexical` (offline), `llm_judge` (**one extra LLM call per answer**), or `off` |
 | `JUDGE_BASE_URL` / `JUDGE_API_KEY` / `JUDGE_MODEL` | empty | Judge for `llm_judge`; empty values fall back to the `LLM_*` settings |
@@ -150,6 +179,9 @@ src/ecourts_rag/
   llm/             LLM client, retry and backoff, response cache
   answer/          prompt, answer assembly, answer service
   guardrails/      question rules, weak-evidence check, per-sentence checks, claim checkers
+  api/             FastAPI app and request/response schemas
+  audit.py         audit log writer
+  sessions.py      chat sessions: start, list, read back, continue
   store/           database models, sessions, migrations runner
 alembic/           database migrations
 tests/
@@ -166,6 +198,7 @@ docs/              project context, outline, PRD, build plan, documents guide
 - [docs/02-prd.md](docs/02-prd.md): requirements (R1–R39), API contract, acceptance criteria, limitations
 - [docs/03-build-plan.md](docs/03-build-plan.md): milestones and how each part works
 - [docs/documents-guide.md](docs/documents-guide.md): what the documents workstream delivers
+- [docs/ui-ux-directions.md](docs/ui-ux-directions.md): design philosophy and UI directions for the UI workstream
 
 ## Limitations
 
