@@ -5,6 +5,7 @@ description = "Grounded retrieval over public Indian court judgments, with trace
 requires-python = ">=3.12,<3.13"
 dependencies = [
   "alembic>=1.13",
+  "httpx>=0.29.0",
   "numpy>=1.26",
   "pgvector>=0.3",
   "psycopg[binary]>=3.2",

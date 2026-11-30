@@ -22,8 +22,8 @@ The RAG backend works in **English only**. For regional-language judgments it us
 | M2 Ingest and validation: schema, paragraph IDs, citation extraction, citation-list check, sensitive-content screen | Done |
 | M3 ETL: paragraph-bounded chunks, embeddings, idempotent loading | Done |
 | M4 Hybrid retrieval: keyword + vector search, rank fusion, filters, single-case mode | Done |
-| M5 LLM client and grounded answers | Next |
-| M6 Guardrails: abstain, citation firewall, claim checks, refusals | Planned |
+| M5 LLM client and grounded answers | Done |
+| M6 Guardrails: abstain, citation firewall, claim checks, refusals | Next |
 | M7 HTTP API and audit log | Planned |
 | M8 Evaluation against a plain-LLM baseline | Planned |
 
@@ -48,6 +48,8 @@ flowchart LR
 - **Validation report.** Each problem is reported with case, field and message. Errors (bad metadata, missing files, broken numbering, sensitive content) stop a case from loading. Warnings (for example, a listed citation not found in the text) let it load and flag it for review.
 - **Idempotent ETL.** A fingerprint covers the case files, the embedder and the chunking settings. Re-running the pipeline skips unchanged cases and rewrites a changed case in one transaction.
 - **Hybrid retrieval.** Postgres full-text search (English stemming) and cosine vector search, merged with reciprocal rank fusion. Results can be filtered by case, court, case type, category, outcome, original language and year.
+- **Grounded answers.** The LLM sees only the retrieved excerpts, each tagged with its ID, and must cite an excerpt ID for every sentence. Citations to anything that was not retrieved are dropped. A citation to one paragraph inside a retrieved chunk is mapped to that chunk. If nothing is retrieved, or the model says the excerpts are not enough, the answer abstains. Every answer carries `ai_generated: true` and a disclaimer.
+- **LLM client.** One client for any OpenAI-compatible endpoint, with retry, backoff and a Postgres response cache. Re-running the same request costs no quota.
 
 ## Quick start
 
@@ -84,6 +86,7 @@ Changing the embedder re-indexes every case on the next `rag etl` run.
 | `rag db-upgrade` | Apply database migrations |
 | `rag etl --cases-dir DIR [--report PATH] [--prune]` | Validate, chunk, embed and load every case folder in `DIR`. `--prune` deletes stored cases that are no longer in `DIR` |
 | `rag search "QUESTION" [--case-id ID] [--top-k N]` | Show the top chunks for a question, with keyword and vector ranks |
+| `rag ask "QUESTION" [--case-id ID]` | Answer with paragraph citations. **Makes a real LLM call** (uses your quota) unless the same request is cached |
 
 ## Configuration
 
@@ -96,6 +99,11 @@ All settings come from environment variables or `.env`. See [.env.example](.env.
 | `EMBEDDER` | `hashing` | `hashing` or `bge-base-en` |
 | `CHUNK_MIN_WORDS` / `CHUNK_MAX_WORDS` | `40` / `350` | Short paragraphs merge until a chunk has at least the minimum; a merge never passes the maximum; one paragraph is never split |
 | `RETRIEVAL_CANDIDATES` | `50` | Results taken from each search before fusion |
+| `RETRIEVAL_TOP_K` | `8` | Chunks given to the LLM per question |
+| `LLM_BASE_URL` | Gemini's OpenAI-compatible endpoint | Any OpenAI-compatible chat endpoint (Gemini, Groq, OpenRouter, …) |
+| `LLM_API_KEY` | empty | Provider key. Keep it in `.env` only; `.env` is git-ignored |
+| `LLM_MODEL` | empty | Model name. No default, so no real call can happen by accident |
+| `LLM_TIMEOUT_SECONDS` / `LLM_MAX_RETRIES` | `60` / `4` | Retries cover rate limits (429) and server errors (5xx), with exponential backoff and `Retry-After` |
 
 ## Case package format
 
@@ -111,7 +119,7 @@ uv run pytest -q              # unit + integration tests (needs docker compose u
 uv run pytest -q tests/unit   # unit tests only, no database
 ```
 
-- Tests run **offline**: no network, no model download, no API key. They use synthetic fixtures in `tests/fixtures/`; every party, court and URL in them is fictional.
+- Tests run **offline**: no network, no model download, no API key. LLM tests use a fake server. They use synthetic fixtures in `tests/fixtures/`; every party, court and URL in them is fictional.
 - To change the fixtures, edit `tests/fixtures/make_fixtures.py` and run `uv run python tests/fixtures/make_fixtures.py`.
 
 ## Repository layout
@@ -125,6 +133,8 @@ src/ecourts_rag/
                    sensitive-content screen, validation report
   etl/             chunker, embedders, pipeline
   retrieval/       hybrid search
+  llm/             LLM client, retry and backoff, response cache
+  answer/          prompt, answer assembly, answer service
   store/           database models, sessions, migrations runner
 alembic/           database migrations
 tests/

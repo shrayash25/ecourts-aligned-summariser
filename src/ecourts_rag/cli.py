@@ -1,4 +1,4 @@
-"""Command line: `rag db-upgrade`, `rag etl`, `rag search`."""
+"""Command line: `rag db-upgrade`, `rag etl`, `rag search`, `rag ask`."""
 
 import json
 from pathlib import Path
@@ -6,9 +6,12 @@ from typing import Annotated
 
 import typer
 
+from ecourts_rag.answer.service import AnswerService
 from ecourts_rag.config import get_settings
 from ecourts_rag.etl.embedder import get_embedder
 from ecourts_rag.etl.pipeline import run_etl
+from ecourts_rag.llm.client import LLMClient, LLMError
+from ecourts_rag.llm.pg_cache import PgCache
 from ecourts_rag.retrieval.search import Filters, Retriever
 from ecourts_rag.store.db import make_engine
 from ecourts_rag.store.migrate import upgrade
@@ -76,3 +79,38 @@ def search(
     for r in retriever.search(question, filters=Filters(case_id=case_id), top_k=top_k):
         typer.echo(f"{r.score:.4f}  {r.chunk_id}  kw={r.keyword_rank} vec={r.vector_rank}")
         typer.echo(f"        {r.text[:160].replace(chr(10), ' ')}")
+
+
+@app.command()
+def ask(
+    question: str,
+    case_id: Annotated[str | None, typer.Option(help="Single-case mode")] = None,
+) -> None:
+    """Answer a question with citations. Makes a REAL LLM call (uses your quota) unless the
+    exact same request is already cached."""
+    st = get_settings()
+    engine = make_engine(st.database_url)
+    try:
+        llm = LLMClient(
+            base_url=st.llm_base_url,
+            api_key=st.llm_api_key,
+            model=st.llm_model,
+            cache=PgCache(engine),
+            timeout=st.llm_timeout_seconds,
+            max_retries=st.llm_max_retries,
+        )
+    except LLMError as e:
+        raise typer.BadParameter(str(e)) from e
+    retriever = Retriever(engine, get_embedder(st.embedder), candidates=st.retrieval_candidates)
+    answer = AnswerService(retriever, llm, top_k=st.retrieval_top_k).answer(
+        question, filters=Filters(case_id=case_id)
+    )
+    typer.echo(f"[{answer.status}] {answer.disclaimer}")
+    if answer.message:
+        typer.echo(answer.message)
+    for s in answer.sentences:
+        typer.echo(f"- {s.text}  {' '.join(s.citations)}  ({s.support})")
+    for c in answer.citations:
+        typer.echo(f"  {c.chunk_id}: {c.case_title}, {c.court}, {c.decision_date}  {c.source_url}")
+    for n in answer.notes:
+        typer.echo(f"  note: {n}")
