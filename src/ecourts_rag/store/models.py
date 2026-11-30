@@ -112,3 +112,14 @@ class Chunk(Base):
         TSVECTOR, Computed("to_tsvector('english', text)", persisted=True)
     )
     embedder: Mapped[str] = mapped_column(String(64))
+
+
+class LLMCacheEntry(Base):
+    """Cached LLM responses, keyed by model, prompt version, messages and parameters (R39)."""
+
+    __tablename__ = "llm_cache"
+
+    key: Mapped[str] = mapped_column(String(64), primary_key=True)
+    model: Mapped[str] = mapped_column(String(128))
+    response: Mapped[str] = mapped_column(Text)
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), server_default=func.now())

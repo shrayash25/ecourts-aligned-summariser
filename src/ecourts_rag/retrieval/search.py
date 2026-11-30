@@ -135,6 +135,9 @@ class RetrievedChunk:
     chunk_id: str
     case_id: str
     case_title: str
+    court: str
+    decision_date: date
+    source_url: str
     para_from: int
     para_to: int
     text: str
@@ -239,7 +242,14 @@ class Retriever:
                 return []
 
             rows = s.execute(
-                select(Chunk, Case.title, Case.language_original)
+                select(
+                    Chunk,
+                    Case.title,
+                    Case.court,
+                    Case.decision_date,
+                    Case.source_url,
+                    Case.language_original,
+                )
                 .join(Case, Case.case_id == Chunk.case_id)
                 .where(Chunk.chunk_id.in_(keep))
             ).all()
@@ -251,6 +261,9 @@ class Retriever:
                 chunk_id=chunk.chunk_id,
                 case_id=chunk.case_id,
                 case_title=title,
+                court=court,
+                decision_date=decided,
+                source_url=url,
                 para_from=chunk.para_from,
                 para_to=chunk.para_to,
                 text=chunk.text,
@@ -259,7 +272,7 @@ class Retriever:
                 keyword_rank=kw_rank.get(chunk.chunk_id),
                 vector_rank=vec_rank.get(chunk.chunk_id),
             )
-            for chunk, title, lang in rows
+            for chunk, title, court, decided, url, lang in rows
         }
         results = [by_id[c] for c in keep if c in by_id]
         if self.reranker:

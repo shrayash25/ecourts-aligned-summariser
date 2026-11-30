@@ -20,6 +20,13 @@ class Settings(BaseSettings):
     retrieval_candidates: int = 50
     retrieval_top_k: int = 8
 
+    # LLM: any OpenAI-compatible chat endpoint (Gemini, Groq, OpenRouter, ...).
+    llm_base_url: str = "https://generativelanguage.googleapis.com/v1beta/openai"
+    llm_api_key: str = ""
+    llm_model: str = ""  # required for real calls; no default, so nothing runs by accident
+    llm_timeout_seconds: float = 60.0
+    llm_max_retries: int = 4
+
 
 @lru_cache
 def get_settings() -> Settings:

@@ -61,7 +61,7 @@ tests/
 | M7 | API and audit log | R16, R17, R28, R29, R30 | Contract tests pass for every endpoint |
 | M8 | Evaluation harness | R32–R37 | Runs on the real corpus once it arrives |
 
-**This round builds M1–M4.** M1–M4 need no LLM and no provider choice. M5 starts after you pick the provider.
+M1–M5 are built. M5 talks to any OpenAI-compatible endpoint; the provider is Gemini (free tier), set by config.
 
 ## How the key parts work
 
