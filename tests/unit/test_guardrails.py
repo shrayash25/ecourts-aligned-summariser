@@ -113,6 +113,10 @@ def test_weak_evidence():
     assert not evidence_is_weak([kw], 0.9)  # a keyword match is enough
     assert evidence_is_weak([vec_only_low], 0.1)
     assert not evidence_is_weak([vec_only_high], 0.1)
+    # A zero query vector gives NaN similarity; NaN must not pass as evidence.
+    nan_only = replace(BAIL, keyword_rank=None, similarity=float("nan"))
+    assert evidence_is_weak([nan_only], 0.1)
+    assert not evidence_is_weak([nan_only, vec_only_high], 0.1)
 
 
 # --- R20: legal reference firewall ----------------------------------------------------------

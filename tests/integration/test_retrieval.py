@@ -87,9 +87,44 @@ def test_keyword_search_uses_english_stemming(retriever: Retriever):
     assert any(i.startswith("FX-003#") for i in ids)
 
 
-def test_question_with_no_content_words_still_uses_vectors(retriever: Retriever):
-    assert retriever.search("what is the", top_k=3)
+def test_question_with_no_content_words_returns_nothing(retriever: Retriever):
+    # No keywords, and the hashing embedder ignores stopwords, so the query vector is zero.
+    # Its cosine similarity is NaN; returning arbitrary chunks would slip past R18.
+    assert retriever.search("what is the", top_k=3) == []
 
 
 def test_unknown_case_returns_nothing(retriever: Retriever):
     assert retriever.search("bail", filters=Filters(case_id="NOPE")) == []
+
+
+def test_party_names_from_the_title_find_the_case(engine, good_cases, embedder):
+    """Judgment text says "the appellant"; the party names are in the title. A question that
+    names the parties must still reach that case through the keyword index."""
+    from sqlalchemy import select, update
+    from sqlalchemy.orm import Session
+
+    from ecourts_rag.etl.pipeline import run_etl
+    from ecourts_rag.store.models import Case, Chunk
+
+    run_etl(engine, good_cases, embedder, min_words=40, max_words=350)
+    with Session(engine) as s:
+        # The ETL stores the case title with every chunk.
+        pairs = s.execute(select(Chunk.context, Case.title).join(Case)).all()
+        assert pairs and all(ctx == title for ctx, title in pairs)
+        case_id = s.scalars(select(Case.case_id).order_by(Case.case_id)).first()
+        assert case_id
+        # A name that appears nowhere in any judgment text, only in this case's title.
+        s.execute(
+            update(Case).where(Case.case_id == case_id).values(title="Zorawarkin v. Quillfeather")
+        )
+        s.execute(
+            update(Chunk)
+            .where(Chunk.case_id == case_id)
+            .values(context="Zorawarkin v. Quillfeather")
+        )
+        s.commit()
+    hits = Retriever(engine, embedder).search(
+        "what happened in zorawarkin vs quillfeather?", top_k=3
+    )
+    assert hits and all(c.case_id == case_id for c in hits)
+    assert all(c.keyword_rank is not None for c in hits)

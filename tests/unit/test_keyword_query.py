@@ -27,3 +27,10 @@ def test_word_tokens_match_postgres_parser():
         "1",
         "a",
     ]
+
+
+def test_question_filler_dropped_so_party_names_count():
+    assert (
+        keyword_query("Can you tell me about the Sugirtha vs Gowtham case?") == "sugirtha | gowtham"
+    )
+    assert keyword_query("summarise this judgment") is None
