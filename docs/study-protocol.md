@@ -44,7 +44,7 @@ In Study 2, both tools show the same disclaimer, the same "Checking…" wait (1.
 
 Do both in the week before the pilots. Each takes about two hours.
 
-1. **Heuristic evaluation.** Three to five team members, each working alone, walk the app (`ui/index.html`) and the study screens (`ui/study.html`) against Nielsen's 10 heuristics and the 18 HAI guidelines, using the checklist in [hci-course-context.md §3](hci-course-context.md). Each logs problems with heuristic, location, severity 0–4 and the course ID. Pool the logs, merge duplicates, and fix every severity 3–4 issue before piloting.
+1. **Heuristic evaluation.** Three to five team members, each working alone, walk the app (`ui/app.html`) and the study screens (`ui/study.html`) against Nielsen's 10 heuristics and the 18 HAI guidelines, using the checklist in [hci-course-context.md §3](hci-course-context.md). Each logs problems with heuristic, location, severity 0–4 and the course ID. Pool the logs, merge duplicates, and fix every severity 3–4 issue before piloting.
 2. **Cognitive walkthrough.** For three tasks:
    1. find out why bail was refused in a case;
    2. check whether one sentence is supported by the judgment;
