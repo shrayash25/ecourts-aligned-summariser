@@ -1,0 +1,117 @@
+{
+  "case_id": "SC-2023-0009",
+  "title": "EX-CONST/DVR MUKESH KUMAR RAIGAR v. UNION OF INDIA & ORS",
+  "court": "Supreme Court of India",
+  "bench": [
+    "AJAY RASTOGI",
+    "BELA M. TRIVEDI"
+  ],
+  "decision_date": "2023-01-16",
+  "case_number": "SPECIAL LEAVE PETITION (CIVIL) No. 10499/2022",
+  "neutral_citation": "2023 INSC 42",
+  "case_type": "service",
+  "category": "disciplinary proceedings",
+  "outcome": "dismissed",
+  "statutes": [
+    "Article 226",
+    "Article 136"
+  ],
+  "language_original": "te",
+  "translation_method": "human",
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2023/regional/2023_1_797_808_TEL.pdf",
+  "summary": "The petitioner, a former CISF constable, sought special leave to appeal against a Rajasthan High Court Division Bench judgment. He had been appointed in 2007. In 2009 he was charged with suppressing, in his character verification, a pending criminal case under Sections 323, 324 and 341 of the IPC. After disciplinary proceedings the Commandant first reduced his pay by one stage, but the Deputy Inspector General revised that order and ordered a fresh inquiry. The petitioner was removed from service in 2010, and his appeal and revision failed. A Single Judge set aside the removal and directed reconsideration in light of the Avtar Singh judgment, and the Commandant again held him unsuitable. The Single Judge then ordered reinstatement with consequential benefits, but the Division Bench allowed the Union's appeal and set that order aside. The petitioner argued that the offence was trivial, he was about 19, the case ended in compromise, and removal was too harsh. The Supreme Court applied the principles in Avtar Singh and Satish Chandra Yadav and the limited scope of judicial review of disciplinary penalties. It found a deliberate suppression, no mala fides, no breach of natural justice and no breach of statutory rules, and held that the Single Judge had wrongly interfered. It declined to exercise its Article 136 jurisdiction and dismissed the special leave petition.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 323 IPC",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 324 IPC",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 341 IPC",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "(2016) 8 SCC 471",
+      "kind": "case_citation",
+      "paragraph": 5
+    },
+    {
+      "text": "(2019) 17 SCC 696",
+      "kind": "case_citation",
+      "paragraph": 8
+    },
+    {
+      "text": "(2021) 10 SCC 136",
+      "kind": "case_citation",
+      "paragraph": 8
+    },
+    {
+      "text": "(2022) 1 SCC 1",
+      "kind": "case_citation",
+      "paragraph": 8
+    },
+    {
+      "text": "(2022) 6 Scale 108",
+      "kind": "case_citation",
+      "paragraph": 8
+    },
+    {
+      "text": "Article 226",
+      "kind": "constitution",
+      "paragraph": 9
+    },
+    {
+      "text": "AIR 1963 SC 779",
+      "kind": "case_citation",
+      "paragraph": 10
+    },
+    {
+      "text": "Article 226",
+      "kind": "constitution",
+      "paragraph": 10
+    },
+    {
+      "text": "Article 226",
+      "kind": "constitution",
+      "paragraph": 11
+    },
+    {
+      "text": "(1995) 6 SCC 749",
+      "kind": "case_citation",
+      "paragraph": 12
+    },
+    {
+      "text": "(2001) 2 SCC 386",
+      "kind": "case_citation",
+      "paragraph": 12
+    },
+    {
+      "text": "(2021) 2 SCC 612",
+      "kind": "case_citation",
+      "paragraph": 12
+    },
+    {
+      "text": "Article 136",
+      "kind": "constitution",
+      "paragraph": 12
+    },
+    {
+      "text": "Article 226",
+      "kind": "constitution",
+      "paragraph": 12
+    },
+    {
+      "text": "Article 136",
+      "kind": "constitution",
+      "paragraph": 13
+    }
+  ]
+}

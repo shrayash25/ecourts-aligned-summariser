@@ -1,0 +1,247 @@
+{
+  "case_id": "SC-2022-0020",
+  "title": "STATE OF MADHYA PRADESH v. JOGENDRA & ANR.",
+  "court": "Supreme Court of India",
+  "bench": [
+    "N.V. RAMANA",
+    "A.S. BOPANNA",
+    "HIMA KOHLI"
+  ],
+  "decision_date": "2022-01-11",
+  "case_number": "CRIMINAL APPEAL No. 190/2012",
+  "neutral_citation": "2022 INSC 30",
+  "case_type": "criminal",
+  "category": "dowry",
+  "outcome": "partly_allowed",
+  "statutes": [
+    "Section 306 IPC"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2022/english/2022_2_295_315_EN.pdf",
+  "summary": "The State of Madhya Pradesh appealed against a High Court judgment that set aside the convictions of the respondents, the husband (A1) and father-in-law (A2) of the deceased, Geeta Bai, under Sections 304-B and 306 of the Indian Penal Code. The High Court kept A1's conviction under Section 498-A with a reduced sentence and acquitted A2 of that offence as well. Geeta Bai, married in 1998, set herself on fire at her matrimonial home in 2002 while five months pregnant. The trial court had convicted both respondents under Sections 304-B, 306 and 498-A, relying mainly on her maternal uncles, who said the respondents demanded money for building a house. The High Court held that such a demand was not a dowry demand. The Supreme Court held that this was wrong because the definition of dowry in the Dowry Prohibition Act, 1961 is wide, and any money demanded and connected with the death of a married woman is in connection with the marriage unless the facts clearly show otherwise. The four ingredients of Section 304-B were satisfied. The Court restored the convictions under Sections 304-B and 498-A for both respondents and left the acquittal under Section 306 undisturbed. It reduced the life sentence to seven years' rigorous imprisonment, partly allowed the appeal, and directed the respondents to surrender within four weeks.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 304",
+      "kind": "statute",
+      "paragraph": 1
+    },
+    {
+      "text": "Section 498",
+      "kind": "statute",
+      "paragraph": 1
+    },
+    {
+      "text": "Section 304",
+      "kind": "statute",
+      "paragraph": 3
+    },
+    {
+      "text": "(2003) 1 SCC 217",
+      "kind": "case_citation",
+      "paragraph": 4
+    },
+    {
+      "text": "(2007) 9 SCC 721",
+      "kind": "case_citation",
+      "paragraph": 4
+    },
+    {
+      "text": "2005 Crl.L.J. 65",
+      "kind": "case_citation",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 304",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 304B IPC",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 306 IPC",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 498",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 304",
+      "kind": "statute",
+      "paragraph": 5
+    },
+    {
+      "text": "Section 304",
+      "kind": "statute",
+      "paragraph": 9
+    },
+    {
+      "text": "Section 2 Dowry Prohibition Act, 1961",
+      "kind": "statute",
+      "paragraph": 10
+    },
+    {
+      "text": "Section 30 IPC",
+      "kind": "statute",
+      "paragraph": 10
+    },
+    {
+      "text": "(2015) 6 SCC 477",
+      "kind": "case_citation",
+      "paragraph": 11
+    },
+    {
+      "text": "Section 2 Dowry Act",
+      "kind": "statute",
+      "paragraph": 11
+    },
+    {
+      "text": "(2007) 3 SCC (Cri) 468",
+      "kind": "case_citation",
+      "paragraph": 12
+    },
+    {
+      "text": "(2007) 9 SCC 721",
+      "kind": "case_citation",
+      "paragraph": 12
+    },
+    {
+      "text": "(2011) 4 SCC 427",
+      "kind": "case_citation",
+      "paragraph": 12
+    },
+    {
+      "text": "(2013) 2 SCC (Cri) 15",
+      "kind": "case_citation",
+      "paragraph": 12
+    },
+    {
+      "text": "(2013) 3 SCC 684",
+      "kind": "case_citation",
+      "paragraph": 12
+    },
+    {
+      "text": "(2013) 4 SCC 177",
+      "kind": "case_citation",
+      "paragraph": 12
+    },
+    {
+      "text": "(2014) 12 SCC 582",
+      "kind": "case_citation",
+      "paragraph": 12
+    },
+    {
+      "text": "(2014) 4 SCC 129",
+      "kind": "case_citation",
+      "paragraph": 12
+    },
+    {
+      "text": "Section 2 Dowry Prohibition Act",
+      "kind": "statute",
+      "paragraph": 12
+    },
+    {
+      "text": "Section 304",
+      "kind": "statute",
+      "paragraph": 12
+    },
+    {
+      "text": "Section 304",
+      "kind": "statute",
+      "paragraph": 13
+    },
+    {
+      "text": "(2000) 5 SCC 207",
+      "kind": "case_citation",
+      "paragraph": 15
+    },
+    {
+      "text": "Section 113",
+      "kind": "statute",
+      "paragraph": 15
+    },
+    {
+      "text": "Section 114",
+      "kind": "statute",
+      "paragraph": 15
+    },
+    {
+      "text": "Section 304",
+      "kind": "statute",
+      "paragraph": 15
+    },
+    {
+      "text": "(2000) 5 SCC 207",
+      "kind": "case_citation",
+      "paragraph": 16
+    },
+    {
+      "text": "(2014) 12 SCC 532",
+      "kind": "case_citation",
+      "paragraph": 16
+    },
+    {
+      "text": "(2015) 3 SCC 724",
+      "kind": "case_citation",
+      "paragraph": 16
+    },
+    {
+      "text": "Section 304",
+      "kind": "statute",
+      "paragraph": 16
+    },
+    {
+      "text": "(2021) 6 SCC 1",
+      "kind": "case_citation",
+      "paragraph": 17
+    },
+    {
+      "text": "(2021) 6 SCC 108",
+      "kind": "case_citation",
+      "paragraph": 17
+    },
+    {
+      "text": "Section 113",
+      "kind": "statute",
+      "paragraph": 17
+    },
+    {
+      "text": "Section 304",
+      "kind": "statute",
+      "paragraph": 17
+    },
+    {
+      "text": "Section 304",
+      "kind": "statute",
+      "paragraph": 19
+    },
+    {
+      "text": "Section 498",
+      "kind": "statute",
+      "paragraph": 19
+    },
+    {
+      "text": "Section 304",
+      "kind": "statute",
+      "paragraph": 20
+    },
+    {
+      "text": "Section 306 IPC",
+      "kind": "statute",
+      "paragraph": 20
+    },
+    {
+      "text": "Section 498",
+      "kind": "statute",
+      "paragraph": 20
+    }
+  ]
+}

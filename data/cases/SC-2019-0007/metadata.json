@@ -1,0 +1,102 @@
+{
+  "case_id": "SC-2019-0007",
+  "title": "DNYANESHWAR SURESH BORKAR v. STATE OF MAHARASHTRA",
+  "court": "Supreme Court of India",
+  "bench": [
+    "A.K. SIKRI",
+    "S. ABDUL NAZEER",
+    "M.R. SHAH"
+  ],
+  "decision_date": "2019-02-20",
+  "case_number": "CRIMINAL APPEAL No. 1411/2018",
+  "neutral_citation": "2019 INSC 229",
+  "case_type": "criminal",
+  "category": "murder",
+  "outcome": "partly_allowed",
+  "statutes": [
+    "Section 34 IPC"
+  ],
+  "language_original": "mr",
+  "translation_method": "human",
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2019/regional/2019_4_863_867_MAR.pdf",
+  "summary": "The appellant, Dnyaneshwar Suresh Borkar, had been convicted by an Additional Sessions Judge, Pune, under Sections 302, 364 and 201 read with Section 34 of the Indian Penal Code for killing a minor child, and sentenced to death. The Bombay High Court confirmed the conviction and the death sentence. Before the Supreme Court, his senior counsel did not challenge the conviction and asked only that the death sentence be commuted. He pointed to the appellant's age of 22 or 23 at the time, the absence of a criminal record, 18 years already spent in jail, good jail conduct, a B.A. completed in jail and poems written there showing remorse. The State relied on the fact that a child was killed for ransom in a pre-planned manner. The Court weighed the aggravating and mitigating circumstances and found the offence brutal but not within the rarest of rare category. It noted that he was not a previous convict or professional killer and could be reformed. The appeal was partly allowed. The conviction was confirmed, the death sentence was commuted to life imprisonment, and he could apply to the State Government for remission.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "(1980) 2 SCC 684",
+      "kind": "case_citation",
+      "paragraph": 1
+    },
+    {
+      "text": "(2017) 11 SCC 265",
+      "kind": "case_citation",
+      "paragraph": 1
+    },
+    {
+      "text": "(2017) 4 SCC 393",
+      "kind": "case_citation",
+      "paragraph": 1
+    },
+    {
+      "text": "Section 302 IPC",
+      "kind": "statute",
+      "paragraph": 1
+    },
+    {
+      "text": "Section 201",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 302",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 34 IPC",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 364",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "(2017) 4 SCC 393",
+      "kind": "case_citation",
+      "paragraph": 4
+    },
+    {
+      "text": "(1980) 2 SCC 684",
+      "kind": "case_citation",
+      "paragraph": 8
+    },
+    {
+      "text": "(2017) 11 SCC 265",
+      "kind": "case_citation",
+      "paragraph": 8
+    },
+    {
+      "text": "Section 201",
+      "kind": "statute",
+      "paragraph": 9
+    },
+    {
+      "text": "Section 302",
+      "kind": "statute",
+      "paragraph": 9
+    },
+    {
+      "text": "Section 34 IPC",
+      "kind": "statute",
+      "paragraph": 9
+    },
+    {
+      "text": "Section 364",
+      "kind": "statute",
+      "paragraph": 9
+    }
+  ]
+}

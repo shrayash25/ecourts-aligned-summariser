@@ -1,0 +1,35 @@
+{
+  "case_id": "HC-GUJ-2023-0007",
+  "title": "MOHAMMADRAIS ALIAS MOHAMMADRAUF MOHAMMADROF SHAIKH v. MANOJBHAI SURESHBHAI HUMBLE",
+  "court": "High Court of Gujarat",
+  "bench": [
+    "HONOURABLE MS. JUSTICE GITA GOPI"
+  ],
+  "decision_date": "2023-03-03",
+  "case_number": "FA/3432/2018",
+  "neutral_citation": null,
+  "case_type": "civil",
+  "category": "motor accident",
+  "outcome": "partly_allowed",
+  "statutes": [
+    "Section 173 Motor Vehicles Act, 1988"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-high-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2023/court=24_17/bench=gujarathc/GJHC240476042018_1_2023-03-03.pdf",
+  "summary": "The appellant, a truck driver aged 31 at the time, appealed under Section 173 of the Motor Vehicles Act, 1988 against a 2018 award of the Motor Accident Claims Tribunal, Ahmedabad (Rural). He had been injured in 2005 when another truck, driven at excessive speed, hit his truck from the front, causing fractures of the right leg. He argued that the Tribunal had not allowed any rise in future income and had awarded too little for pain, shock and suffering. The parties agreed on 18 percent disability. The Tribunal had taken income at Rs.3,000 per month and had found 60 percent negligence on the claimant, deducting that share. The High Court held that a 40 percent rise in future income should be added, applying the Supreme Court's decision in Pranay Sethi, with a multiplier of 16. It raised the amounts for pain, shock and suffering and special diet, and allowed four months of lost income. It held that the deduction for negligence was wrong in view of the package policy on record, under which premium was paid for the driver. The total compensation was Rs.2,51,752, an increase of Rs.1,80,840, payable by the two insurers in the 60:40 ratio fixed by the Tribunal within six weeks, with interest at 7.5 percent. The appeal was allowed to that extent.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 173 Motor Vehicles Act, 1988",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "(2017) 16 SCC 680",
+      "kind": "case_citation",
+      "paragraph": 4
+    }
+  ]
+}

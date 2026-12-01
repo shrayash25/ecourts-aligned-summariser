@@ -1,0 +1,51 @@
+{
+  "case_id": "SC-2020-0017",
+  "title": "M/S. SS GROUP PVT. LTD. v. AADITIYA J. GARG & ANR.",
+  "court": "Supreme Court of India",
+  "bench": [
+    "VINEET SARAN",
+    "S. RAVINDRA BHAT"
+  ],
+  "decision_date": "2020-12-17",
+  "case_number": "CIVIL APPEAL No. 4085/2020",
+  "neutral_citation": "2020 INSC 708",
+  "case_type": "consumer",
+  "category": "consumer dispute",
+  "outcome": "allowed",
+  "statutes": [
+    "Section 38(2)(a) Consumer Protection Act, 2019"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2020/english/2020_13_779_782_EN.pdf",
+  "summary": "The appellant, a builder, challenged an order of the National Consumer Disputes Redressal Commission refusing to take its written statement on record in consumer complaints filed by flat buyers who sought refund of their money for late delivery. Notices were received on 13 July 2020. Under Section 38(2)(a) of the Consumer Protection Act, 2019, the 30-day period expired on 12 August 2020 and the 15-day extension on 27 August 2020, but the written statement was filed on 31 August 2020. The Commission declined to accept it, relying on the Constitution Bench decision that a consumer forum cannot extend the time for a response beyond 45 days. The Supreme Court accepted that the rule exists. It then referred to its order of 23 March 2020 in the suo motu case on extension of limitation, passed because of the Covid-19 situation under Article 142. That order extended limitation in all proceedings, whether condonable or not, from 15 March 2020 until further orders, and it was still operative. Because the 45 days expired while that order operated, the Court held that limitation was deemed extended and the four-day delay was allowed. It allowed the appeals, set aside the Commission's order, directed that the written statement be taken on record and that the matter proceed expeditiously, with no order as to costs.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 38(2)(a) Consumer Protection Act, 2019",
+      "kind": "statute",
+      "paragraph": 5
+    },
+    {
+      "text": "(2020) 5 SCC 757",
+      "kind": "case_citation",
+      "paragraph": 6
+    },
+    {
+      "text": "Section 38 Consumer Protection Act, 2019",
+      "kind": "statute",
+      "paragraph": 9
+    },
+    {
+      "text": "Article 141",
+      "kind": "constitution",
+      "paragraph": 12
+    },
+    {
+      "text": "Article 142",
+      "kind": "constitution",
+      "paragraph": 12
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "case_id": "SC-2022-0011",
+  "title": "MAHANAGAR TELEPHONE NIGAM LTD. (EAST-I) v. THE ASSISTANT COMMISSIONER BIHANMUMBAI MAHANAGARPALIKA AND ORS.",
+  "court": "Supreme Court of India",
+  "bench": [
+    "K.M. JOSEPH",
+    "HRISHIKESH ROY"
+  ],
+  "decision_date": "2022-04-28",
+  "case_number": "CIVIL APPEAL No. 6745/2009",
+  "neutral_citation": "2022 INSC 488",
+  "case_type": "civil",
+  "category": "property",
+  "outcome": "dismissed",
+  "statutes": [
+    "Section 299 Mumbai Municipal Corporation Act, 1888"
+  ],
+  "language_original": "mr",
+  "translation_method": "human",
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2022/regional/2022_16_1045_1059_MAR.pdf",
+  "summary": "Mahanagar Telephone Nigam Ltd. appealed against a High Court Division Bench order rejecting its writ petition against notices of 27.9.2006 and 01.03.2008 issued under Sections 299 and 488 of the Bombay Municipal Corporation Act, 1888. The notices called on it to hand over 308.37 square metres of open set back land at the Chembur Telephone Exchange for road widening. The appellant had earlier surrendered 387.5 square metres of land and said it received no compensation. It argued that previous sanction of the Central Government was needed under the proviso to Section 299, that the regular line of the street had not been fixed with public notice as Section 297 requires, that its objections were not considered, and that vital installations stood on the land. The Supreme Court held that the compensation grievance was not part of the writ petition and could not be used to attack the notices. It held that the appellant, a public limited company registered under the Companies Act, is not a corporation constituted by an Indian law, so the sanction proviso did not apply, and that the High Court found the regular line had been fixed in 1988 following procedure. It also stressed the public interest in maintaining the street line. The appeal was dismissed, but if compensation for the earlier surrender was unpaid, the Court allowed an application under Section 301 within one month, with compensation to follow within four months.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Article 226",
+      "kind": "constitution",
+      "paragraph": 1
+    },
+    {
+      "text": "Section 299 Mumbai Municipal Corporation Act, 1888",
+      "kind": "statute",
+      "paragraph": 1
+    },
+    {
+      "text": "Section 488 Mumbai Municipal Corporation Act, 1888",
+      "kind": "statute",
+      "paragraph": 1
+    },
+    {
+      "text": "Section 297 Bombay Municipal Corporation Act",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 299 Bombay Municipal Corporation Act",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 299 Bombay Municipal Corporation Act, 1888",
+      "kind": "statute",
+      "paragraph": 5
+    },
+    {
+      "text": "Section 299 MMC Act, 1888",
+      "kind": "statute",
+      "paragraph": 5
+    },
+    {
+      "text": "Section 299 Mumbai Municipal Corporation Act, 1888",
+      "kind": "statute",
+      "paragraph": 5
+    },
+    {
+      "text": "Section 4 Indian Telegraph Act, 1885",
+      "kind": "statute",
+      "paragraph": 5
+    },
+    {
+      "text": "Section 297",
+      "kind": "statute",
+      "paragraph": 7
+    },
+    {
+      "text": "Section 297(1)(b)",
+      "kind": "statute",
+      "paragraph": 7
+    },
+    {
+      "text": "Section 299",
+      "kind": "statute",
+      "paragraph": 7
+    },
+    {
+      "text": "Section 299(2)",
+      "kind": "statute",
+      "paragraph": 7
+    },
+    {
+      "text": "Section 297",
+      "kind": "statute",
+      "paragraph": 8
+    },
+    {
+      "text": "Section 299",
+      "kind": "statute",
+      "paragraph": 8
+    },
+    {
+      "text": "Section 299(2)",
+      "kind": "statute",
+      "paragraph": 8
+    },
+    {
+      "text": "Section 301",
+      "kind": "statute",
+      "paragraph": 8
+    },
+    {
+      "text": "Section 299",
+      "kind": "statute",
+      "paragraph": 10
+    },
+    {
+      "text": "Section 353A",
+      "kind": "statute",
+      "paragraph": 10
+    },
+    {
+      "text": "Section 299",
+      "kind": "statute",
+      "paragraph": 11
+    },
+    {
+      "text": "Section 299(1)",
+      "kind": "statute",
+      "paragraph": 11
+    },
+    {
+      "text": "Section 297",
+      "kind": "statute",
+      "paragraph": 12
+    },
+    {
+      "text": "Section 297(1)(b)",
+      "kind": "statute",
+      "paragraph": 12
+    },
+    {
+      "text": "Section 299 Mumbai Municipal Corporation Act, 1888",
+      "kind": "statute",
+      "paragraph": 12
+    },
+    {
+      "text": "Section 299",
+      "kind": "statute",
+      "paragraph": 14
+    },
+    {
+      "text": "Section 299(1)",
+      "kind": "statute",
+      "paragraph": 14
+    },
+    {
+      "text": "Section 301",
+      "kind": "statute",
+      "paragraph": 15
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "case_id": "HC-BOM-2023-0005",
+  "title": "TATYABA DAGADU SURYAVANSHI SINCE DEC HIS LEGAL HEIR SUMAN TATYABA SURYAVANSHI v. SATARA DIST. AGRUCULTURAL RURAL AND MULTIPURPOSE DEV CO OP BANK LTD. AND ORS",
+  "court": "High Court of Bombay",
+  "bench": [
+    "SHRI JUSTICE SANDEEP V. MARNE"
+  ],
+  "decision_date": "2023-10-16",
+  "case_number": "WP/8960/2022",
+  "neutral_citation": "2023:BHC-AS:30961",
+  "case_type": "labour",
+  "category": "industrial dispute",
+  "outcome": "partly_allowed",
+  "statutes": [
+    "Section 2(p) Industrial Disputes Act, 1947"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-high-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2023/court=27_1/bench=newas/HCBM010075132022_1_2023-10-16.pdf",
+  "summary": "The petitioners were former employees of a district co-operative bank, now represented by its liquidator. Under a settlement of 27/10/1996 with the recognised trade union, the bank had agreed to pay wage raises in dearness allowance, but did not pay. The Industrial Court, Satara allowed the union's complaint in 2009, the union having given up its claim for interest up to that decision. When the bank still did not pay, the petitioners sought recovery certificates and claimed 18% interest, but on 04/04/2012 the Industrial Court directed certificates only for the principal amounts, with no discussion of interest. The principal was paid in August 2019. The petitioners' review applications, filed in 2018, were rejected as not maintainable under Regulation 44(6) of the Industrial Court Regulations, 1975. The High Court held that failure to consider the interest prayer might be an accidental slip or omission, but was not a clerical or arithmetical mistake, so the review applications were not maintainable. However, because the petitioners had always pursued interest after 25/03/2009, were elderly and the bank had kept their dues for years, the Court entertained the challenge to the 2012 order and rejected the objection of delay. It directed the bank to pay interest at 6% per annum on the principal amounts from 25/03/2009 until payment, within four months. The petitions were disposed of in these terms, with the rule made partly absolute.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 2(p) Industrial Disputes Act, 1947",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 44(6) Industrial Court Regulations",
+      "kind": "statute",
+      "paragraph": 6
+    },
+    {
+      "text": "Section 33 Maharashtra Recognition of Trade Unions and Prevention of Unfair Labour Practices Act, 1971",
+      "kind": "statute",
+      "paragraph": 13
+    }
+  ]
+}

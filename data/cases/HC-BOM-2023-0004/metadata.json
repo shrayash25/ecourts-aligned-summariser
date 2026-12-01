@@ -1,0 +1,22 @@
+{
+  "case_id": "HC-BOM-2023-0004",
+  "title": "PANJAB RAJARAM KACHARE v. THE CHAIRMAN, THE KARAD JANATA SAHAKARI BANK LTD. AND ANR.",
+  "court": "High Court of Bombay",
+  "bench": [
+    "SHRI JUSTICE SANDEEP V. MARNE"
+  ],
+  "decision_date": "2023-11-28",
+  "case_number": "WP/8/2019",
+  "neutral_citation": null,
+  "case_type": "labour",
+  "category": "disciplinary proceedings",
+  "outcome": "dismissed",
+  "statutes": [],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-high-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2023/court=27_1/bench=newas/HCBM010423732018_1_2023-11-28.pdf",
+  "summary": "The petitioner, a former cashier of The Karad Janata Sahakari Bank Ltd., was dismissed from service in 2006 after two disciplinary enquiries into charges of misappropriating amounts belonging to a depositor and a borrower. He filed two complaints before the Labour Court, which at one stage ordered reinstatement; the Industrial Court remanded the matter, and after remand the Labour Court upheld the dismissal. The Industrial Court later confirmed the decisions, and the petitioner filed two writ petitions in the High Court. In the first petition, one charge had been repeatedly held disproved, but the second charge, misappropriating Rs.1,300 from a fixed deposit encashment by forging the depositor's signature, had been held proved twice and was supported by evidence. The Court held that it could interfere with findings of a domestic enquiry only if they were perverse, which they were not. It rejected the argument that dismissal was shockingly disproportionate, observing that misappropriation of customers' funds by a bank employee is the highest degree of misconduct. Because dismissal was upheld in the first petition, the second petition's charges did not need discussion. Both writ petitions were dismissed without costs.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": []
+}

@@ -1,0 +1,56 @@
+{
+  "case_id": "HC-DEL-2023-0013",
+  "title": "CLH GASEOUS FUEL APPLICATIONS PVT LTD v. NATIONAL E ASSESSMENT CENTRE INCOME TAX DEPARTMENT, NEW DELHI",
+  "court": "High Court of Delhi",
+  "bench": [
+    "RAJIV SHAKDHER",
+    "TARA VITASTA GANJU"
+  ],
+  "decision_date": "2023-04-25",
+  "case_number": "W.P.(C)/5272/2021",
+  "neutral_citation": null,
+  "case_type": "tax",
+  "category": "income tax",
+  "outcome": "remanded",
+  "statutes": [
+    "Section 68 Income Tax Act, 1961"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-high-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2023/court=7_26/bench=dhcdb/DLHC010174202021_1_2023-04-25.pdf",
+  "summary": "The petitioner, CLH Gaseous Fuel Applications Pvt Ltd, filed a writ petition against an assessment order for Assessment Year 2018-2019 passed under the Faceless Assessment Scheme, 2019. The Assessing Officer had made additions under Section 68 of the Income Tax Act, 1961 for share capital, share premium and unsecured loan, disallowed prior period expenses, and raised a demand. The petitioner said the officer had not issued a show-cause notice as required by paragraph 4 of the CBDT Instruction dated 29.12.2015 before making additions. At the first hearing in 2021 the Court had stayed the assessment order and called for a counter-affidavit. The Revenue never filed one. The High Court therefore assumed the petitioner's assertions to be correct, including that no show-cause notice was issued and no opportunity to respond was given. It set aside the assessment order and gave the Assessing Officer liberty to proceed as per law. If proceedings were recommenced, the officer was to issue a show-cause notice, allow a response and grant a personal hearing to the petitioner's authorized representative. The writ petition was disposed of on those terms.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 142(1)",
+      "kind": "statute",
+      "paragraph": 1
+    },
+    {
+      "text": "Section 143(2)",
+      "kind": "statute",
+      "paragraph": 1
+    },
+    {
+      "text": "Section 156",
+      "kind": "statute",
+      "paragraph": 1
+    },
+    {
+      "text": "Section 2(24)(x)",
+      "kind": "statute",
+      "paragraph": 1
+    },
+    {
+      "text": "Section 36(1)(va)",
+      "kind": "statute",
+      "paragraph": 1
+    },
+    {
+      "text": "Section 68 Income Tax Act, 1961",
+      "kind": "statute",
+      "paragraph": 1
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "case_id": "HC-MAD-2023-0005",
+  "title": "DIRECTOR & ADDL COMMISSIONER v. SILVER SPRING SPINNERS INDIA",
+  "court": "Madras High Court",
+  "bench": [
+    "HONOURABLE MR JUSTICE R.VIJAYAKUMAR"
+  ],
+  "decision_date": "2023-06-13",
+  "case_number": "CMA(MD)/1339/2012",
+  "neutral_citation": null,
+  "case_type": "labour",
+  "category": "other labour",
+  "outcome": "dismissed",
+  "statutes": [
+    "Order 41 Rule 22 CPC"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-high-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2023/court=33_10/bench=mdubench/HCMD010001752012_1_2023-06-13.pdf",
+  "summary": "The Employees' State Insurance Corporation appealed against an order of the ESI Court, Madurai, which had waived 80 percent of damages the Corporation imposed under Section 85-B of the ESI Act; the employer, Silver Spring Spinners India (P) Ltd., filed a cross objection against the remaining 20 percent. The Corporation had earlier ordered the employer under Section 45-A to pay contribution of Rs.3,07,887 on gratuity, leave encashment, performance incentives, ex gratia and food expenses, which the employer paid within the time given, and it then imposed damages of Rs.2,45,530 for delay. The Corporation argued that mens rea is presumed for late payment and the court could not reduce the damages. The employer argued these items were not wages. The High Court examined the definition of wages in Section 2(22) and held that none of the five items fell within it, since gratuity and annual payments are paid at intervals above two months and food expenses are a special expense. Non-payment could not be treated as intentional, and penalising delayed payment of an amount not actually due would be harsh. The Corporation's appeal was dismissed and the employer's cross objection allowed, without costs.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 82",
+      "kind": "statute",
+      "paragraph": 0
+    },
+    {
+      "text": "Section 85B",
+      "kind": "statute",
+      "paragraph": 0
+    },
+    {
+      "text": "Section 45",
+      "kind": "statute",
+      "paragraph": 3
+    },
+    {
+      "text": "Section 85",
+      "kind": "statute",
+      "paragraph": 5
+    },
+    {
+      "text": "Section 85",
+      "kind": "statute",
+      "paragraph": 7
+    },
+    {
+      "text": "Section 2(22)",
+      "kind": "statute",
+      "paragraph": 8
+    },
+    {
+      "text": "Section 45",
+      "kind": "statute",
+      "paragraph": 8
+    },
+    {
+      "text": "Section 2(22)(d)",
+      "kind": "statute",
+      "paragraph": 10
+    },
+    {
+      "text": "Section 45",
+      "kind": "statute",
+      "paragraph": 10
+    },
+    {
+      "text": "Section 2(22)(c)",
+      "kind": "statute",
+      "paragraph": 11
+    },
+    {
+      "text": "Section 2(22)",
+      "kind": "statute",
+      "paragraph": 12
+    },
+    {
+      "text": "Section 45",
+      "kind": "statute",
+      "paragraph": 12
+    },
+    {
+      "text": "Section 85",
+      "kind": "statute",
+      "paragraph": 12
+    }
+  ]
+}

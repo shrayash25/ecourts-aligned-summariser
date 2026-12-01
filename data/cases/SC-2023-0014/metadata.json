@@ -1,0 +1,975 @@
+{
+  "case_id": "SC-2023-0014",
+  "title": "GOVT. OF NCT OF DELHI THROUGH THE SECRETARY, LAND AND BUILDING DEPARTMENT & ANOTHER v. M/S. K.L. RATHI STEELS LIMITED AND OTHERS",
+  "court": "Supreme Court of India",
+  "bench": [
+    "M.R. SHAH",
+    "B.V. NAGARATHNA"
+  ],
+  "decision_date": "2023-03-17",
+  "case_number": "MISCELLANEOUS APPLICATION No. 414/2023",
+  "neutral_citation": "2023 INSC 259",
+  "case_type": "other",
+  "category": "land acquisition",
+  "outcome": "other",
+  "statutes": [
+    "Order XLVII Rule 1 CPC",
+    "Article 137",
+    "Section 24(2) L.A. Act, 2013",
+    "Article 145",
+    "Section 24 L.A. Act, 2013"
+  ],
+  "language_original": "te",
+  "translation_method": "human",
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2023/regional/2023_6_209_258_TEL.pdf",
+  "summary": "A group of review and recall applications was filed by the Government of NCT of Delhi and the Delhi Development Authority against Supreme Court orders that dismissed or disposed of civil appeals and upheld High Court rulings that land acquisitions had lapsed under Section 24(2) of the 2013 Land Acquisition Act, relying on Pune Municipal Corporation. The applicants said that decision had since been overruled by the Constitution Bench in Indore Development Authority v. Manohar Lal, which also overruled decisions following it. The landowner respondents said a later change in law is no ground for review under Article 137 and Order 47 Rule 1 of the Code of Civil Procedure, as its Explanation excludes it, and that finality between the parties should stand. Shah J. held that the Constitution Bench's paragraph 365 and earlier liberty in Indore Development Authority v. Shailendra justified review. He added that possession taken and used for public purposes weighed in favour of rehearing, so he allowed the applications, recalled the orders and restored the appeals for fresh consideration on merits. Nagarathna J. disagreed, holding the review petitions not maintainable because of the Explanation to Order 47 Rule 1 and the need for finality. She would grant only limited relief, extending the time for fresh acquisition by one year. Because the judges differed, the matter was directed to be placed before the Chief Justice of India.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "(1970) 1 SCC 613",
+      "kind": "case_citation",
+      "paragraph": 0
+    },
+    {
+      "text": "(1978) 2 SCC 50",
+      "kind": "case_citation",
+      "paragraph": 0
+    },
+    {
+      "text": "(1979) 1 SCC 380",
+      "kind": "case_citation",
+      "paragraph": 0
+    },
+    {
+      "text": "(1997) 8 SCC 715",
+      "kind": "case_citation",
+      "paragraph": 0
+    },
+    {
+      "text": "(1999) 5 SCC 703",
+      "kind": "case_citation",
+      "paragraph": 0
+    },
+    {
+      "text": "(2000) 6 SCC 224",
+      "kind": "case_citation",
+      "paragraph": 0
+    },
+    {
+      "text": "(2000) 9 SCC 252",
+      "kind": "case_citation",
+      "paragraph": 0
+    },
+    {
+      "text": "(2005) 4 SCC 741",
+      "kind": "case_citation",
+      "paragraph": 0
+    },
+    {
+      "text": "(2005) 5 SCC 390",
+      "kind": "case_citation",
+      "paragraph": 0
+    },
+    {
+      "text": "(2006) 3 SCC 1",
+      "kind": "case_citation",
+      "paragraph": 0
+    },
+    {
+      "text": "(2006) 4 SCC 1",
+      "kind": "case_citation",
+      "paragraph": 0
+    },
+    {
+      "text": "(2006) 4 SCC 78",
+      "kind": "case_citation",
+      "paragraph": 0
+    },
+    {
+      "text": "(2007) 15 SCC 513",
+      "kind": "case_citation",
+      "paragraph": 0
+    },
+    {
+      "text": "(2008) 14 SCC 171",
+      "kind": "case_citation",
+      "paragraph": 0
+    },
+    {
+      "text": "(2008) 8 SCC 612",
+      "kind": "case_citation",
+      "paragraph": 0
+    },
+    {
+      "text": "(2013) 3 SCC 1",
+      "kind": "case_citation",
+      "paragraph": 0
+    },
+    {
+      "text": "(2013) 8 SCC 320",
+      "kind": "case_citation",
+      "paragraph": 0
+    },
+    {
+      "text": "(2013) 8 SCC 337",
+      "kind": "case_citation",
+      "paragraph": 0
+    },
+    {
+      "text": "(2014) 3 SCC 183",
+      "kind": "case_citation",
+      "paragraph": 0
+    },
+    {
+      "text": "(2014) 5 SCC 75",
+      "kind": "case_citation",
+      "paragraph": 0
+    },
+    {
+      "text": "(2014) 6 SCC 351",
+      "kind": "case_citation",
+      "paragraph": 0
+    },
+    {
+      "text": "(2014) 7 SCC 663",
+      "kind": "case_citation",
+      "paragraph": 0
+    },
+    {
+      "text": "(2015) 3 SCC 353",
+      "kind": "case_citation",
+      "paragraph": 0
+    },
+    {
+      "text": "(2018) 1 SCC 733",
+      "kind": "case_citation",
+      "paragraph": 0
+    },
+    {
+      "text": "(2018) 3 SCC 412",
+      "kind": "case_citation",
+      "paragraph": 0
+    },
+    {
+      "text": "(2018) 3 SCC 585",
+      "kind": "case_citation",
+      "paragraph": 0
+    },
+    {
+      "text": "(2019) 1 SCC 1",
+      "kind": "case_citation",
+      "paragraph": 0
+    },
+    {
+      "text": "(2020) 8 SCC 129",
+      "kind": "case_citation",
+      "paragraph": 0
+    },
+    {
+      "text": "(2021) 3 SCC 1",
+      "kind": "case_citation",
+      "paragraph": 0
+    },
+    {
+      "text": "2021 SCC OnLine SC 610",
+      "kind": "case_citation",
+      "paragraph": 0
+    },
+    {
+      "text": "AIR 1922 P.C. 112",
+      "kind": "case_citation",
+      "paragraph": 0
+    },
+    {
+      "text": "AIR 1922 PC 112",
+      "kind": "case_citation",
+      "paragraph": 0
+    },
+    {
+      "text": "AIR 1934 P.C. 213",
+      "kind": "case_citation",
+      "paragraph": 0
+    },
+    {
+      "text": "AIR 1949 FC 106",
+      "kind": "case_citation",
+      "paragraph": 0
+    },
+    {
+      "text": "AIR 1954 SC 526",
+      "kind": "case_citation",
+      "paragraph": 0
+    },
+    {
+      "text": "AIR 1955 SC 661",
+      "kind": "case_citation",
+      "paragraph": 0
+    },
+    {
+      "text": "AIR 1964 SC 1372",
+      "kind": "case_citation",
+      "paragraph": 0
+    },
+    {
+      "text": "AIR 1971 SC 2355",
+      "kind": "case_citation",
+      "paragraph": 0
+    },
+    {
+      "text": "AIR 1978 SC 803",
+      "kind": "case_citation",
+      "paragraph": 0
+    },
+    {
+      "text": "AIR 1981 HP 1",
+      "kind": "case_citation",
+      "paragraph": 0
+    },
+    {
+      "text": "AIR 1987 All 40",
+      "kind": "case_citation",
+      "paragraph": 0
+    },
+    {
+      "text": "AIR 1992 SC 1360",
+      "kind": "case_citation",
+      "paragraph": 0
+    },
+    {
+      "text": "[1964] 5 SCR 174",
+      "kind": "case_citation",
+      "paragraph": 0
+    },
+    {
+      "text": "[1970] 3 SCR 830",
+      "kind": "case_citation",
+      "paragraph": 0
+    },
+    {
+      "text": "[1978] 3 SCR 334",
+      "kind": "case_citation",
+      "paragraph": 0
+    },
+    {
+      "text": "[1979] 2 SCR 476",
+      "kind": "case_citation",
+      "paragraph": 0
+    },
+    {
+      "text": "[1992] 2 SCR 440",
+      "kind": "case_citation",
+      "paragraph": 0
+    },
+    {
+      "text": "[2000] 3 SCR 1081",
+      "kind": "case_citation",
+      "paragraph": 0
+    },
+    {
+      "text": "[2005] 1 SCR 173",
+      "kind": "case_citation",
+      "paragraph": 0
+    },
+    {
+      "text": "[2006] 2 SCR 823",
+      "kind": "case_citation",
+      "paragraph": 0
+    },
+    {
+      "text": "[2006] 3 SCR 87",
+      "kind": "case_citation",
+      "paragraph": 0
+    },
+    {
+      "text": "[2006] 3 SCR 953",
+      "kind": "case_citation",
+      "paragraph": 0
+    },
+    {
+      "text": "[2008] 10 SCR 4",
+      "kind": "case_citation",
+      "paragraph": 0
+    },
+    {
+      "text": "[2008] 13 SCR 421",
+      "kind": "case_citation",
+      "paragraph": 0
+    },
+    {
+      "text": "[2013] 1 SCR 1",
+      "kind": "case_citation",
+      "paragraph": 0
+    },
+    {
+      "text": "[2013] 11 SCR 25",
+      "kind": "case_citation",
+      "paragraph": 0
+    },
+    {
+      "text": "[2013] 2 SCR 1045",
+      "kind": "case_citation",
+      "paragraph": 0
+    },
+    {
+      "text": "[2014] 1 SCR 308",
+      "kind": "case_citation",
+      "paragraph": 0
+    },
+    {
+      "text": "[2014] 1 SCR 783",
+      "kind": "case_citation",
+      "paragraph": 0
+    },
+    {
+      "text": "[2014] 4 SCR 1076",
+      "kind": "case_citation",
+      "paragraph": 0
+    },
+    {
+      "text": "[2014] 4 SCR 327",
+      "kind": "case_citation",
+      "paragraph": 0
+    },
+    {
+      "text": "[2014] 7 SCR 799",
+      "kind": "case_citation",
+      "paragraph": 0
+    },
+    {
+      "text": "[2018] 2 SCR 1",
+      "kind": "case_citation",
+      "paragraph": 0
+    },
+    {
+      "text": "[2018] 8 SCR 1",
+      "kind": "case_citation",
+      "paragraph": 0
+    },
+    {
+      "text": "[2020] 3 SCR 1",
+      "kind": "case_citation",
+      "paragraph": 0
+    },
+    {
+      "text": "Article 137",
+      "kind": "constitution",
+      "paragraph": 0
+    },
+    {
+      "text": "Section 24(2)",
+      "kind": "statute",
+      "paragraph": 0
+    },
+    {
+      "text": "Article 137",
+      "kind": "constitution",
+      "paragraph": 3
+    },
+    {
+      "text": "Section 47 Civil Procedure Code",
+      "kind": "statute",
+      "paragraph": 3
+    },
+    {
+      "text": "(1970) 1 SCC 613",
+      "kind": "case_citation",
+      "paragraph": 4
+    },
+    {
+      "text": "(2005) 4 SCC 741",
+      "kind": "case_citation",
+      "paragraph": 4
+    },
+    {
+      "text": "(2008) 14 SCC 171",
+      "kind": "case_citation",
+      "paragraph": 4
+    },
+    {
+      "text": "(2014) 3 SCC 183",
+      "kind": "case_citation",
+      "paragraph": 4
+    },
+    {
+      "text": "(2018) 3 SCC 412",
+      "kind": "case_citation",
+      "paragraph": 4
+    },
+    {
+      "text": "(2020) 8 SCC 129",
+      "kind": "case_citation",
+      "paragraph": 4
+    },
+    {
+      "text": "Article 137",
+      "kind": "constitution",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 24(2) Right to Fair Compensation and Transparency in Land Acquisition, Rehabilitation and Resettlement Act, 2013",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "(2006) 3 SCC 1",
+      "kind": "case_citation",
+      "paragraph": 5
+    },
+    {
+      "text": "(2013) 8 SCC 320",
+      "kind": "case_citation",
+      "paragraph": 5
+    },
+    {
+      "text": "(2015) 3 SCC 353",
+      "kind": "case_citation",
+      "paragraph": 5
+    },
+    {
+      "text": "(2021) 3 SCC 1",
+      "kind": "case_citation",
+      "paragraph": 5
+    },
+    {
+      "text": "2021 SCC OnLine SC 610",
+      "kind": "case_citation",
+      "paragraph": 5
+    },
+    {
+      "text": "Article 137",
+      "kind": "constitution",
+      "paragraph": 5
+    },
+    {
+      "text": "Article 145",
+      "kind": "constitution",
+      "paragraph": 5
+    },
+    {
+      "text": "Order 47 Rule 1 CPC",
+      "kind": "statute",
+      "paragraph": 5
+    },
+    {
+      "text": "(2014) 3 SCC 183",
+      "kind": "case_citation",
+      "paragraph": 6
+    },
+    {
+      "text": "(2015) 3 SCC 353",
+      "kind": "case_citation",
+      "paragraph": 6
+    },
+    {
+      "text": "(2018) 1 SCC 733",
+      "kind": "case_citation",
+      "paragraph": 6
+    },
+    {
+      "text": "(2018) 3 SCC 412",
+      "kind": "case_citation",
+      "paragraph": 6
+    },
+    {
+      "text": "Section 24(2)",
+      "kind": "statute",
+      "paragraph": 6
+    },
+    {
+      "text": "(2014) 3 SCC 183",
+      "kind": "case_citation",
+      "paragraph": 10
+    },
+    {
+      "text": "(2018) 1 SCC 733",
+      "kind": "case_citation",
+      "paragraph": 10
+    },
+    {
+      "text": "(2018) 3 SCC 412",
+      "kind": "case_citation",
+      "paragraph": 10
+    },
+    {
+      "text": "(2020) 8 SCC 129",
+      "kind": "case_citation",
+      "paragraph": 10
+    },
+    {
+      "text": "Article 137",
+      "kind": "constitution",
+      "paragraph": 10
+    },
+    {
+      "text": "Article 145",
+      "kind": "constitution",
+      "paragraph": 10
+    },
+    {
+      "text": "Order XLVII Rule 1 CPC",
+      "kind": "statute",
+      "paragraph": 10
+    },
+    {
+      "text": "Section 11",
+      "kind": "statute",
+      "paragraph": 10
+    },
+    {
+      "text": "Section 16",
+      "kind": "statute",
+      "paragraph": 10
+    },
+    {
+      "text": "Section 2",
+      "kind": "statute",
+      "paragraph": 10
+    },
+    {
+      "text": "Section 24 L.A. Act, 2013",
+      "kind": "statute",
+      "paragraph": 10
+    },
+    {
+      "text": "Section 24 Right to Fair Compensation and Transparency in Land Acquisition, Rehabilitation and Resettlement Act, 2013",
+      "kind": "statute",
+      "paragraph": 10
+    },
+    {
+      "text": "Section 24(1)(a)",
+      "kind": "statute",
+      "paragraph": 10
+    },
+    {
+      "text": "Section 24(1)(b) L.A. Act, 2013",
+      "kind": "statute",
+      "paragraph": 10
+    },
+    {
+      "text": "Section 24(2) L.A. Act, 2013",
+      "kind": "statute",
+      "paragraph": 10
+    },
+    {
+      "text": "Section 31 Land Acquisition Act, 1894",
+      "kind": "statute",
+      "paragraph": 10
+    },
+    {
+      "text": "Section 31(1)",
+      "kind": "statute",
+      "paragraph": 10
+    },
+    {
+      "text": "Section 31(2)",
+      "kind": "statute",
+      "paragraph": 10
+    },
+    {
+      "text": "Section 34",
+      "kind": "statute",
+      "paragraph": 10
+    },
+    {
+      "text": "Section 4",
+      "kind": "statute",
+      "paragraph": 10
+    },
+    {
+      "text": "(2008) 14 SCC 171",
+      "kind": "case_citation",
+      "paragraph": 14
+    },
+    {
+      "text": "AIR 1971 SC 2355",
+      "kind": "case_citation",
+      "paragraph": 14
+    },
+    {
+      "text": "Order XLVII Rule 1 CPC",
+      "kind": "statute",
+      "paragraph": 15
+    },
+    {
+      "text": "Section 24 L.A. Act, 2013",
+      "kind": "statute",
+      "paragraph": 15
+    },
+    {
+      "text": "(2006) 3 SCC 1",
+      "kind": "case_citation",
+      "paragraph": 17
+    },
+    {
+      "text": "(2007) 15 SCC 513",
+      "kind": "case_citation",
+      "paragraph": 17
+    },
+    {
+      "text": "(2013) 8 SCC 320",
+      "kind": "case_citation",
+      "paragraph": 17
+    },
+    {
+      "text": "(2014) 5 SCC 75",
+      "kind": "case_citation",
+      "paragraph": 17
+    },
+    {
+      "text": "(2019) 1 SCC 1",
+      "kind": "case_citation",
+      "paragraph": 17
+    },
+    {
+      "text": "(2021) 3 SCC 1",
+      "kind": "case_citation",
+      "paragraph": 17
+    },
+    {
+      "text": "Order XLVII Rule 1 CPC",
+      "kind": "statute",
+      "paragraph": 17
+    },
+    {
+      "text": "AIR 1955 SC 661",
+      "kind": "case_citation",
+      "paragraph": 18
+    },
+    {
+      "text": "Order XLVII Rule 1 CPC",
+      "kind": "statute",
+      "paragraph": 18
+    },
+    {
+      "text": "Order XLVII Rule 1 CPC",
+      "kind": "statute",
+      "paragraph": 19
+    },
+    {
+      "text": "Section 11",
+      "kind": "statute",
+      "paragraph": 21
+    },
+    {
+      "text": "Section 24(2) Right to Fair Compensation and Transparency in Land Acquisition, Rehabilitation and Resettlement Act, 2013",
+      "kind": "statute",
+      "paragraph": 21
+    },
+    {
+      "text": "Order XLVII Rule 1 CPC",
+      "kind": "statute",
+      "paragraph": 25
+    },
+    {
+      "text": "Article 137",
+      "kind": "constitution",
+      "paragraph": 26
+    },
+    {
+      "text": "Article 145",
+      "kind": "constitution",
+      "paragraph": 26
+    },
+    {
+      "text": "Article 145",
+      "kind": "constitution",
+      "paragraph": 27
+    },
+    {
+      "text": "Order XLVII Rule 1 CPC",
+      "kind": "statute",
+      "paragraph": 27
+    },
+    {
+      "text": "Order XLVII Rule 1 CPC",
+      "kind": "statute",
+      "paragraph": 29
+    },
+    {
+      "text": "Order XLVII Rule 1 CPC",
+      "kind": "statute",
+      "paragraph": 30
+    },
+    {
+      "text": "Section 24(2) L.A. Act, 2013",
+      "kind": "statute",
+      "paragraph": 30
+    },
+    {
+      "text": "Order XLVII Rule 1 CPC",
+      "kind": "statute",
+      "paragraph": 32
+    },
+    {
+      "text": "Order XLVII Rule 1 CPC",
+      "kind": "statute",
+      "paragraph": 33
+    },
+    {
+      "text": "AIR 1922 P.C. 112",
+      "kind": "case_citation",
+      "paragraph": 34
+    },
+    {
+      "text": "AIR 1934 P.C. 213",
+      "kind": "case_citation",
+      "paragraph": 34
+    },
+    {
+      "text": "AIR 1949 FC 106",
+      "kind": "case_citation",
+      "paragraph": 34
+    },
+    {
+      "text": "AIR 1954 SC 526",
+      "kind": "case_citation",
+      "paragraph": 34
+    },
+    {
+      "text": "Order XLVII Rule 1 CPC",
+      "kind": "statute",
+      "paragraph": 35
+    },
+    {
+      "text": "Order XLVII Rule 1 CPC",
+      "kind": "statute",
+      "paragraph": 36
+    },
+    {
+      "text": "Order XLVII Rule 1 CPC",
+      "kind": "statute",
+      "paragraph": 37
+    },
+    {
+      "text": "AIR 1992 SC 1360",
+      "kind": "case_citation",
+      "paragraph": 38
+    },
+    {
+      "text": "Order XLVII Rule 1 CPC",
+      "kind": "statute",
+      "paragraph": 38
+    },
+    {
+      "text": "Order XLVII Rule 1 CPC",
+      "kind": "statute",
+      "paragraph": 39
+    },
+    {
+      "text": "Order XLVII Rule 1 CPC",
+      "kind": "statute",
+      "paragraph": 41
+    },
+    {
+      "text": "(2006) 3 SCC 1",
+      "kind": "case_citation",
+      "paragraph": 42
+    },
+    {
+      "text": "(2000) 6 SCC 224",
+      "kind": "case_citation",
+      "paragraph": 43
+    },
+    {
+      "text": "(2005) 5 SCC 390",
+      "kind": "case_citation",
+      "paragraph": 43
+    },
+    {
+      "text": "Order XLVII Rule 1 CPC",
+      "kind": "statute",
+      "paragraph": 43
+    },
+    {
+      "text": "Section 11 CPC",
+      "kind": "statute",
+      "paragraph": 43
+    },
+    {
+      "text": "Section 14 Hindu Succession Act, 1956",
+      "kind": "statute",
+      "paragraph": 43
+    },
+    {
+      "text": "Section 254(2) Income Tax Act, 1961",
+      "kind": "statute",
+      "paragraph": 43
+    },
+    {
+      "text": "Order XLVII Rule 1 CPC",
+      "kind": "statute",
+      "paragraph": 44
+    },
+    {
+      "text": "(1964) 5 SCR 174",
+      "kind": "case_citation",
+      "paragraph": 45
+    },
+    {
+      "text": "(1999) 5 SCC 703",
+      "kind": "case_citation",
+      "paragraph": 45
+    },
+    {
+      "text": "(2000) 9 SCC 252",
+      "kind": "case_citation",
+      "paragraph": 45
+    },
+    {
+      "text": "(2006) 4 SCC 78",
+      "kind": "case_citation",
+      "paragraph": 45
+    },
+    {
+      "text": "(2014) 7 SCC 663",
+      "kind": "case_citation",
+      "paragraph": 45
+    },
+    {
+      "text": "AIR 1964 SC 1372",
+      "kind": "case_citation",
+      "paragraph": 45
+    },
+    {
+      "text": "Order XLVII Rule 1 CPC",
+      "kind": "statute",
+      "paragraph": 45
+    },
+    {
+      "text": "(1978) 2 SCC 50",
+      "kind": "case_citation",
+      "paragraph": 46
+    },
+    {
+      "text": "(1979) 1 SCC 380",
+      "kind": "case_citation",
+      "paragraph": 46
+    },
+    {
+      "text": "(1997) 8 SCC 715",
+      "kind": "case_citation",
+      "paragraph": 46
+    },
+    {
+      "text": "(2006) 4 SCC 1",
+      "kind": "case_citation",
+      "paragraph": 46
+    },
+    {
+      "text": "(2008) 8 SCC 612",
+      "kind": "case_citation",
+      "paragraph": 46
+    },
+    {
+      "text": "(2013) 3 SCC 1",
+      "kind": "case_citation",
+      "paragraph": 46
+    },
+    {
+      "text": "(2013) 8 SCC 337",
+      "kind": "case_citation",
+      "paragraph": 46
+    },
+    {
+      "text": "(2014) 6 SCC 351",
+      "kind": "case_citation",
+      "paragraph": 46
+    },
+    {
+      "text": "AIR 1978 SC 803",
+      "kind": "case_citation",
+      "paragraph": 46
+    },
+    {
+      "text": "AIR 1981 HP 1",
+      "kind": "case_citation",
+      "paragraph": 46
+    },
+    {
+      "text": "AIR 1987 All 40",
+      "kind": "case_citation",
+      "paragraph": 46
+    },
+    {
+      "text": "Article 137",
+      "kind": "constitution",
+      "paragraph": 46
+    },
+    {
+      "text": "Article 143(1)",
+      "kind": "constitution",
+      "paragraph": 46
+    },
+    {
+      "text": "Order XLVII Rule 1 CPC",
+      "kind": "statute",
+      "paragraph": 46
+    },
+    {
+      "text": "Order XLVII Rule 2 CPC",
+      "kind": "statute",
+      "paragraph": 46
+    },
+    {
+      "text": "Section 22(3) Administrative Tribunal Act, 1985",
+      "kind": "statute",
+      "paragraph": 46
+    },
+    {
+      "text": "(2018) 3 SCC 585",
+      "kind": "case_citation",
+      "paragraph": 47
+    },
+    {
+      "text": "Section 24 L.A. Act, 2013",
+      "kind": "statute",
+      "paragraph": 47
+    },
+    {
+      "text": "Section 24(2) L.A. Act, 2013",
+      "kind": "statute",
+      "paragraph": 47
+    },
+    {
+      "text": "Order XLVII Rule 1 CPC",
+      "kind": "statute",
+      "paragraph": 48
+    },
+    {
+      "text": "Order XLVII Rule 1 CPC",
+      "kind": "statute",
+      "paragraph": 50
+    },
+    {
+      "text": "Section 24(2) L.A. Act, 2013",
+      "kind": "statute",
+      "paragraph": 50
+    },
+    {
+      "text": "Order XLVII Rule 1 CPC",
+      "kind": "statute",
+      "paragraph": 51
+    },
+    {
+      "text": "Section 11",
+      "kind": "statute",
+      "paragraph": 52
+    },
+    {
+      "text": "Section 2",
+      "kind": "statute",
+      "paragraph": 52
+    },
+    {
+      "text": "Section 24 L.A. Act, 2013",
+      "kind": "statute",
+      "paragraph": 52
+    },
+    {
+      "text": "Section 24(2) L.A. Act, 2013",
+      "kind": "statute",
+      "paragraph": 54
+    }
+  ]
+}

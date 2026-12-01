@@ -1,0 +1,400 @@
+{
+  "case_id": "SC-2023-0019",
+  "title": "COMMISSIONER OF CUSTOMS (IMPORTS), MUMBAI v. M/S GANPATI OVERSEAS THROUGH ITS PROPRIETOR SHRI YASHPAL SHARMA & ANR.",
+  "court": "Supreme Court of India",
+  "bench": [
+    "B.V. NAGARATHNA",
+    "UJJAL BHUYAN"
+  ],
+  "decision_date": "2023-10-06",
+  "case_number": "CIVIL APPEAL No. 4735/2009",
+  "neutral_citation": "2023 INSC 881",
+  "case_type": "tax",
+  "category": "customs and excise",
+  "outcome": "dismissed",
+  "statutes": [
+    "Section 108 Customs Act",
+    "Section 14(1) Customs Act",
+    "Section 135 Customs Act",
+    "Section 14 Customs Act",
+    "Section 111(d) Customs Act"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2023/english/2023_13_172_209_EN.pdf",
+  "summary": "The appellant, the Commissioner of Customs (Imports), Mumbai, appealed under Section 130-E of the Customs Act, 1962 against a CESTAT order that set aside an enhancement of value and penalties imposed on M/s Ganpati Overseas and its proprietor. The Directorate of Revenue Intelligence alleged that the firm had imported tuners and saw filters from a Hong Kong supplier owned by a relative at under-invoiced prices, and the adjudicating authority had enhanced the value under Rule 8 of the Customs Valuation Rules, demanding about Rs. 1.16 crore in differential duty with penalties. This relied on the supplier's initial export declarations in Hong Kong and statements made under Section 108 of the Customs Act that were later retracted. The Supreme Court agreed with CESTAT that the export declarations were unattested photocopies without evidentiary value, and that the supplier had filed a second set matching the invoices, which the Hong Kong authority accepted with a penalty. It noted that a Section 108 statement is admissible but a statement obtained under duress cannot be used. It held that the department must prove under-valuation through evidence of contemporaneous imports of like goods, otherwise the invoice price is accepted. It also held that Rule 8 could not be invoked without proceeding sequentially through Rules 5 to 7. Finding no error in CESTAT's order, the Court dismissed the department's appeals with no costs.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 130",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 108 Customs Act",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 108 Customs Act, 1962",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 111(d) Customs Act",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 111(m) Customs Act",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 112(a) Customs Act",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 124 Customs Act",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 135 Customs Act",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 14 Customs Act",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 28(1) Customs Act",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 108 Customs Act",
+      "kind": "statute",
+      "paragraph": 5
+    },
+    {
+      "text": "Section 111(d) Customs Act",
+      "kind": "statute",
+      "paragraph": 5
+    },
+    {
+      "text": "Section 111(m) Customs Act",
+      "kind": "statute",
+      "paragraph": 5
+    },
+    {
+      "text": "Section 108 Customs Act",
+      "kind": "statute",
+      "paragraph": 6
+    },
+    {
+      "text": "Section 111(d) Customs Act",
+      "kind": "statute",
+      "paragraph": 6
+    },
+    {
+      "text": "Section 111(m) Customs Act",
+      "kind": "statute",
+      "paragraph": 6
+    },
+    {
+      "text": "Section 112(a) Customs Act",
+      "kind": "statute",
+      "paragraph": 6
+    },
+    {
+      "text": "Section 114A Customs Act",
+      "kind": "statute",
+      "paragraph": 6
+    },
+    {
+      "text": "Section 14(1) Customs Act",
+      "kind": "statute",
+      "paragraph": 6
+    },
+    {
+      "text": "Section 28(1) Customs Act",
+      "kind": "statute",
+      "paragraph": 6
+    },
+    {
+      "text": "(1997) 3 SCC 721",
+      "kind": "case_citation",
+      "paragraph": 7
+    },
+    {
+      "text": "(2007) 6 SCC 373",
+      "kind": "case_citation",
+      "paragraph": 7
+    },
+    {
+      "text": "Section 108 Customs Act",
+      "kind": "statute",
+      "paragraph": 11
+    },
+    {
+      "text": "Section 14(1) Customs Act",
+      "kind": "statute",
+      "paragraph": 11
+    },
+    {
+      "text": "(2007) 3 SCC 93",
+      "kind": "case_citation",
+      "paragraph": 12
+    },
+    {
+      "text": "Section 108 Customs Act",
+      "kind": "statute",
+      "paragraph": 14
+    },
+    {
+      "text": "Section 135 Customs Act",
+      "kind": "statute",
+      "paragraph": 14
+    },
+    {
+      "text": "Section 108 Customs Act",
+      "kind": "statute",
+      "paragraph": 18
+    },
+    {
+      "text": "Section 135 Customs Act",
+      "kind": "statute",
+      "paragraph": 18
+    },
+    {
+      "text": "Section 108 Customs Act",
+      "kind": "statute",
+      "paragraph": 19
+    },
+    {
+      "text": "Section 132 CPC",
+      "kind": "statute",
+      "paragraph": 19
+    },
+    {
+      "text": "Section 193",
+      "kind": "statute",
+      "paragraph": 19
+    },
+    {
+      "text": "Section 228 IPC",
+      "kind": "statute",
+      "paragraph": 19
+    },
+    {
+      "text": "Section 108 Customs Act",
+      "kind": "statute",
+      "paragraph": 20
+    },
+    {
+      "text": "Section 193 IPC",
+      "kind": "statute",
+      "paragraph": 20
+    },
+    {
+      "text": "Section 228 IPC",
+      "kind": "statute",
+      "paragraph": 20
+    },
+    {
+      "text": "Section 108 Customs Act",
+      "kind": "statute",
+      "paragraph": 21
+    },
+    {
+      "text": "Section 24 Evidence Act",
+      "kind": "statute",
+      "paragraph": 21
+    },
+    {
+      "text": "1962 (3) SCR 338",
+      "kind": "case_citation",
+      "paragraph": 22
+    },
+    {
+      "text": "AIR 1970 SC 940",
+      "kind": "case_citation",
+      "paragraph": 22
+    },
+    {
+      "text": "Section 24 Evidence Act",
+      "kind": "statute",
+      "paragraph": 22
+    },
+    {
+      "text": "Section 25 Evidence Act",
+      "kind": "statute",
+      "paragraph": 22
+    },
+    {
+      "text": "(1974) 2 SCC 544",
+      "kind": "case_citation",
+      "paragraph": 23
+    },
+    {
+      "text": "Section 167(8) Sea Customs Act",
+      "kind": "statute",
+      "paragraph": 23
+    },
+    {
+      "text": "Section 178 (A) of the Sea Customs Act, 1878",
+      "kind": "statute",
+      "paragraph": 23
+    },
+    {
+      "text": "Section 25 Evidence Act",
+      "kind": "statute",
+      "paragraph": 24
+    },
+    {
+      "text": "AIR 1996 SC 522",
+      "kind": "case_citation",
+      "paragraph": 25
+    },
+    {
+      "text": "Section 108 Customs Act",
+      "kind": "statute",
+      "paragraph": 25
+    },
+    {
+      "text": "Section 161 CrPC",
+      "kind": "statute",
+      "paragraph": 25
+    },
+    {
+      "text": "(1997) 3 SCC 721",
+      "kind": "case_citation",
+      "paragraph": 26
+    },
+    {
+      "text": "Section 108 Customs Act",
+      "kind": "statute",
+      "paragraph": 26
+    },
+    {
+      "text": "AIR 2009 SC 254",
+      "kind": "case_citation",
+      "paragraph": 27
+    },
+    {
+      "text": "Section 108 Customs Act",
+      "kind": "statute",
+      "paragraph": 27
+    },
+    {
+      "text": "Section 108 Customs Act",
+      "kind": "statute",
+      "paragraph": 28
+    },
+    {
+      "text": "Section 14",
+      "kind": "statute",
+      "paragraph": 30
+    },
+    {
+      "text": "Section 2(41) Customs Act",
+      "kind": "statute",
+      "paragraph": 30
+    },
+    {
+      "text": "Section 14 Customs Act",
+      "kind": "statute",
+      "paragraph": 31
+    },
+    {
+      "text": "Section 2 Foreign Exchange Management Act, 1999",
+      "kind": "statute",
+      "paragraph": 31
+    },
+    {
+      "text": "Section 46",
+      "kind": "statute",
+      "paragraph": 31
+    },
+    {
+      "text": "Section 50",
+      "kind": "statute",
+      "paragraph": 31
+    },
+    {
+      "text": "Section 156 Customs Act",
+      "kind": "statute",
+      "paragraph": 32
+    },
+    {
+      "text": "Section 156 Customs Act",
+      "kind": "statute",
+      "paragraph": 33
+    },
+    {
+      "text": "Section 2(1)(e)",
+      "kind": "statute",
+      "paragraph": 33
+    },
+    {
+      "text": "Section 22 General Clauses Act, 1897",
+      "kind": "statute",
+      "paragraph": 33
+    },
+    {
+      "text": "(2001) 1 SCC 315",
+      "kind": "case_citation",
+      "paragraph": 38
+    },
+    {
+      "text": "Section 14",
+      "kind": "statute",
+      "paragraph": 38
+    },
+    {
+      "text": "Section 14(1) Customs Act, 1962",
+      "kind": "statute",
+      "paragraph": 38
+    },
+    {
+      "text": "Section 14(2)",
+      "kind": "statute",
+      "paragraph": 38
+    },
+    {
+      "text": "Section 14 Customs Act, 1962",
+      "kind": "statute",
+      "paragraph": 39
+    },
+    {
+      "text": "Section 14(1) Customs Act",
+      "kind": "statute",
+      "paragraph": 39
+    },
+    {
+      "text": "Section 2(41) Customs Act",
+      "kind": "statute",
+      "paragraph": 39
+    },
+    {
+      "text": "(2001) 1 SCC 315",
+      "kind": "case_citation",
+      "paragraph": 40
+    },
+    {
+      "text": "Section 14 Customs Act",
+      "kind": "statute",
+      "paragraph": 40
+    },
+    {
+      "text": "Section 14(1) Customs Act",
+      "kind": "statute",
+      "paragraph": 40
+    }
+  ]
+}

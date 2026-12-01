@@ -1,0 +1,31 @@
+{
+  "case_id": "SC-2022-0019",
+  "title": "NEPPALI SAI VIKASH & ORS v. UNION OF INDIA & ORS",
+  "court": "Supreme Court of India",
+  "bench": [
+    "D.Y. CHANDRACHUD",
+    "SURYA KANT"
+  ],
+  "decision_date": "2022-05-02",
+  "case_number": "MISCELLANEOUS APPLICATION No. 735/2022",
+  "neutral_citation": "2022 INSC 496",
+  "case_type": "other",
+  "category": "education",
+  "outcome": "dismissed",
+  "statutes": [
+    "Article 32"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2022/english/2022_3_591_596_EN.pdf",
+  "summary": "The applicants, who were petitioners in a petition under Article 32 of the Constitution about vacant post graduate medical seats, filed a Miscellaneous Application to revive it. The petition had been disposed of on 14 March 2022. They asked for a further reduction of five percentile in the NEET PG cut-off, saying that about 1,500 seats were still vacant in the states' quota and that a larger reduction had been made the previous year. The Union Ministry of Health and Family Welfare had already reduced the cut-off by 15 percentile across all categories on 12 March 2022. It filed a statement that the extra reduction made another 25,000 candidates eligible, that most vacant seats were in teaching subjects that usually stay vacant, that only 282 seats remained vacant after the stray round, and that another round of counselling was not in the best academic interest because the term was already behind schedule. The petitioners relied on Harshit Agarwal, which the Court distinguished because a regulator had there recommended the reduction. The Court held that the power to lower marks lies with the Central Government in consultation with the National Medical Commission. It found no manifest arbitrariness, because vacancies also arise from course and college preferences. It said directing a further cut would trench on the academic and policy domain and could dilute standards. The Miscellaneous Application was dismissed, and the impleadment application was disposed of.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Article 32",
+      "kind": "constitution",
+      "paragraph": 1
+    }
+  ]
+}

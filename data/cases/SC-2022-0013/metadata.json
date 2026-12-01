@@ -1,0 +1,36 @@
+{
+  "case_id": "SC-2022-0013",
+  "title": "KUMARI LAXMI SAROJ & ORS. v. STATE OF U.P. & ORS.",
+  "court": "Supreme Court of India",
+  "bench": [
+    "M.R. SHAH",
+    "HIMA KOHLI"
+  ],
+  "decision_date": "2022-12-15",
+  "case_number": "CIVIL APPEAL No. 9040/2022",
+  "neutral_citation": "2022 INSC 1286",
+  "case_type": "service",
+  "category": "recruitment and appointment",
+  "outcome": "allowed",
+  "statutes": [
+    "Article 142"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2022/english/2022_17_696_700_EN.pdf",
+  "summary": "The appellants, Kumari Laxmi Saroj and others, were candidates for the post of Health Worker (Female) in Uttar Pradesh under an advertisement of 15.12.2021, with 05.01.2022 as the last date to apply. The advertisement required candidates to hold an ANM training qualification and registration with the Uttar Pradesh Nurses and Midwife Council. All the appellants were registered with the M.P. Council and had applied for registration in Uttar Pradesh, all but one before the advertisement. The M.P. Council took time to issue a no objection certificate and the U.P. Council then took time to issue registration, so they could not produce it at the last date or at document verification, and their candidatures were rejected. The High Court dismissed their writ petition and declined to follow a Supreme Court decision, Narender Singh, saying it was given under Article 142. The Supreme Court held that this misread the decision, which laid down that an applicant cannot be punished where there was no lapse or delay on his part. The appellants were not at fault. The Court set aside the High Court judgment, directed the respondents to appoint the appellants within six weeks if otherwise meritorious and eligible, with benefits from actual appointment, and allowed the appeal without costs.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "(2022) 3 SCC 286",
+      "kind": "case_citation",
+      "paragraph": 4
+    },
+    {
+      "text": "Article 142",
+      "kind": "constitution",
+      "paragraph": 4
+    }
+  ]
+}

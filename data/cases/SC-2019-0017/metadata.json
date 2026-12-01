@@ -1,0 +1,481 @@
+{
+  "case_id": "SC-2019-0017",
+  "title": "INTERNATIONAL SPIRITS AND WINES ASSOCIATION OF INDIA v. STATE OF HARYANA AND OTHERS",
+  "court": "Supreme Court of India",
+  "bench": [
+    "RANJAN GOGOI",
+    "NAVIN SINHA",
+    "K.M. JOSEPH"
+  ],
+  "decision_date": "2019-02-12",
+  "case_number": "CIVIL APPEAL No. 9533/2018",
+  "neutral_citation": "2019 INSC 178",
+  "case_type": "constitutional",
+  "category": "customs and excise",
+  "outcome": "allowed",
+  "statutes": [
+    "Section 58(2)(e) Punjab Excise Act, 1914",
+    "Article 14",
+    "Section 59(a) Punjab Excise Act, 1914",
+    "Article 19(6)",
+    "Section 8 Punjab Excise Act, 1914"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2019/english/2019_3_234_272_EN.pdf",
+  "summary": "The appellant, the International Spirits and Wines Association of India, challenged Rule 24(i-eeee) of the Haryana Liquor License Rules 1970, as amended in 2017, and a related clause of the State Excise Policy. The rule provided for a single L-1BF licence for the whole State to deal in imported bottled foreign liquor, to be allotted by e-bidding with a reserve price of Rs.50 crores. The High Court had rejected the challenge. The appellant argued that the rule was ultra vires the Punjab Excise Act, 1914, and also relied on Article 14 and monopoly arguments. The judgment of Navin Sinha J. held that under Sections 6, 13(a) and 58(2)(e) of the Act, the power to fix the number of licences, which are granted for a local area, belongs exclusively to the State Government and cannot be delegated to the Financial Commissioner. The Excise Commissioner's amendment, made under Section 59 as a sub-delegate, was therefore ultra vires and struck down, and other grounds were not examined. K.M. Joseph J. disagreed on the interpretation, held that the Financial Commissioner could fix the number of licences, rejected the other grounds, and would have dismissed the appeal. The appeal was allowed.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "(1995)1 SCC 574",
+      "kind": "case_citation",
+      "paragraph": 2
+    },
+    {
+      "text": "(1996) 10 SCC 304",
+      "kind": "case_citation",
+      "paragraph": 2
+    },
+    {
+      "text": "AIR 1963 SC 1047",
+      "kind": "case_citation",
+      "paragraph": 2
+    },
+    {
+      "text": "Article 14",
+      "kind": "constitution",
+      "paragraph": 2
+    },
+    {
+      "text": "Article 19(6)",
+      "kind": "constitution",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 58(2)(e) Punjab Excise Act, 1914",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 59(a) Punjab Excise Act, 1914",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "(2005) 1 SCC 679",
+      "kind": "case_citation",
+      "paragraph": 3
+    },
+    {
+      "text": "Section 13",
+      "kind": "statute",
+      "paragraph": 3
+    },
+    {
+      "text": "Section 58(2)(e)",
+      "kind": "statute",
+      "paragraph": 3
+    },
+    {
+      "text": "Section 59(a)",
+      "kind": "statute",
+      "paragraph": 3
+    },
+    {
+      "text": "Section 13(a)",
+      "kind": "statute",
+      "paragraph": 5
+    },
+    {
+      "text": "Section 13(b)",
+      "kind": "statute",
+      "paragraph": 5
+    },
+    {
+      "text": "Section 58",
+      "kind": "statute",
+      "paragraph": 5
+    },
+    {
+      "text": "Section 58(2)(e) Punjab Excise Act, 1914",
+      "kind": "statute",
+      "paragraph": 5
+    },
+    {
+      "text": "Section 59(a)",
+      "kind": "statute",
+      "paragraph": 5
+    },
+    {
+      "text": "Section 13",
+      "kind": "statute",
+      "paragraph": 6
+    },
+    {
+      "text": "Section 13(a) Punjab Excise Act, 1914",
+      "kind": "statute",
+      "paragraph": 6
+    },
+    {
+      "text": "Section 14",
+      "kind": "statute",
+      "paragraph": 6
+    },
+    {
+      "text": "Section 21",
+      "kind": "statute",
+      "paragraph": 6
+    },
+    {
+      "text": "Section 22",
+      "kind": "statute",
+      "paragraph": 6
+    },
+    {
+      "text": "Section 31",
+      "kind": "statute",
+      "paragraph": 6
+    },
+    {
+      "text": "Section 56",
+      "kind": "statute",
+      "paragraph": 6
+    },
+    {
+      "text": "Section 58",
+      "kind": "statute",
+      "paragraph": 6
+    },
+    {
+      "text": "Section 8 Punjab Excise Act, 1914",
+      "kind": "statute",
+      "paragraph": 6
+    },
+    {
+      "text": "Section 9",
+      "kind": "statute",
+      "paragraph": 6
+    },
+    {
+      "text": "Section 58 Punjab Excise Act, 1914",
+      "kind": "statute",
+      "paragraph": 7
+    },
+    {
+      "text": "Section 58(2)(e) Punjab Excise Act, 1914",
+      "kind": "statute",
+      "paragraph": 7
+    },
+    {
+      "text": "Section 8 Punjab Excise Act, 1914",
+      "kind": "statute",
+      "paragraph": 8
+    },
+    {
+      "text": "Section 13(a)",
+      "kind": "statute",
+      "paragraph": 10
+    },
+    {
+      "text": "Section 58(2)(e) Punjab Excise Act, 1914",
+      "kind": "statute",
+      "paragraph": 10
+    },
+    {
+      "text": "Section 8",
+      "kind": "statute",
+      "paragraph": 10
+    },
+    {
+      "text": "Section 5",
+      "kind": "statute",
+      "paragraph": 12
+    },
+    {
+      "text": "Section 6",
+      "kind": "statute",
+      "paragraph": 12
+    },
+    {
+      "text": "Section 6(a) Punjab Excise Act, 1914",
+      "kind": "statute",
+      "paragraph": 12
+    },
+    {
+      "text": "Section 58(2)(e) Punjab Excise Act, 1914",
+      "kind": "statute",
+      "paragraph": 13
+    },
+    {
+      "text": "Section 59(a)",
+      "kind": "statute",
+      "paragraph": 13
+    },
+    {
+      "text": "Section 59 Punjab Excise Act, 1914",
+      "kind": "statute",
+      "paragraph": 14
+    },
+    {
+      "text": "Section 13(a)",
+      "kind": "statute",
+      "paragraph": 15
+    },
+    {
+      "text": "Section 58(2)(e)",
+      "kind": "statute",
+      "paragraph": 15
+    },
+    {
+      "text": "Section 59 Punjab Excise Act, 1914",
+      "kind": "statute",
+      "paragraph": 15
+    },
+    {
+      "text": "Section 6",
+      "kind": "statute",
+      "paragraph": 15
+    },
+    {
+      "text": "Section 13(a)",
+      "kind": "statute",
+      "paragraph": 16
+    },
+    {
+      "text": "Section 58(2)(e) Punjab Excise Act, 1914",
+      "kind": "statute",
+      "paragraph": 16
+    },
+    {
+      "text": "Section 59(a) Punjab Excise Act, 1914",
+      "kind": "statute",
+      "paragraph": 16
+    },
+    {
+      "text": "Section 6",
+      "kind": "statute",
+      "paragraph": 16
+    },
+    {
+      "text": "Section 13(a) Punjab Excise Act, 1914",
+      "kind": "statute",
+      "paragraph": 18
+    },
+    {
+      "text": "Section 58(2)(e) Punjab Excise Act, 1914",
+      "kind": "statute",
+      "paragraph": 18
+    },
+    {
+      "text": "Section 59(a) Punjab Excise Act, 1914",
+      "kind": "statute",
+      "paragraph": 18
+    },
+    {
+      "text": "Section 6",
+      "kind": "statute",
+      "paragraph": 18
+    },
+    {
+      "text": "1995 (1) SCC 351",
+      "kind": "case_citation",
+      "paragraph": 19
+    },
+    {
+      "text": "1996 (10) SCC 304",
+      "kind": "case_citation",
+      "paragraph": 19
+    },
+    {
+      "text": "Section 13 Mines and Minerals (Regulation & Development) Act, 1957",
+      "kind": "statute",
+      "paragraph": 19
+    },
+    {
+      "text": "Section 13(1)",
+      "kind": "statute",
+      "paragraph": 19
+    },
+    {
+      "text": "Section 14",
+      "kind": "statute",
+      "paragraph": 19
+    },
+    {
+      "text": "Section 15(1)",
+      "kind": "statute",
+      "paragraph": 19
+    },
+    {
+      "text": "Section 25 Companies Act",
+      "kind": "statute",
+      "paragraph": 19
+    },
+    {
+      "text": "Section 34",
+      "kind": "statute",
+      "paragraph": 19
+    },
+    {
+      "text": "Section 35",
+      "kind": "statute",
+      "paragraph": 19
+    },
+    {
+      "text": "Section 5",
+      "kind": "statute",
+      "paragraph": 19
+    },
+    {
+      "text": "Section 58 Punjab Excise Act, 1914",
+      "kind": "statute",
+      "paragraph": 19
+    },
+    {
+      "text": "Section 58(2)(e) Punjab Excise Act",
+      "kind": "statute",
+      "paragraph": 19
+    },
+    {
+      "text": "Section 58(2)(e) Punjab Excise Act, 1914",
+      "kind": "statute",
+      "paragraph": 19
+    },
+    {
+      "text": "Section 59 Punjab Excise Act",
+      "kind": "statute",
+      "paragraph": 19
+    },
+    {
+      "text": "Section 59 Punjab Excise Act, 1914",
+      "kind": "statute",
+      "paragraph": 19
+    },
+    {
+      "text": "Section 6",
+      "kind": "statute",
+      "paragraph": 19
+    },
+    {
+      "text": "Section 6(a)",
+      "kind": "statute",
+      "paragraph": 19
+    },
+    {
+      "text": "Section 71",
+      "kind": "statute",
+      "paragraph": 19
+    },
+    {
+      "text": "Section 71(1)",
+      "kind": "statute",
+      "paragraph": 19
+    },
+    {
+      "text": "Section 8 Punjab Excise Act, 1914",
+      "kind": "statute",
+      "paragraph": 19
+    },
+    {
+      "text": "Section 9",
+      "kind": "statute",
+      "paragraph": 19
+    },
+    {
+      "text": "1995(1) SCC 574",
+      "kind": "case_citation",
+      "paragraph": 21
+    },
+    {
+      "text": "AIR 1954 SC 220",
+      "kind": "case_citation",
+      "paragraph": 21
+    },
+    {
+      "text": "Article 19(1)(g)",
+      "kind": "constitution",
+      "paragraph": 21
+    },
+    {
+      "text": "Article 19(6)",
+      "kind": "constitution",
+      "paragraph": 21
+    },
+    {
+      "text": "2005(1)SCC 679",
+      "kind": "case_citation",
+      "paragraph": 22
+    },
+    {
+      "text": "AIR 1957 SC 1368",
+      "kind": "case_citation",
+      "paragraph": 23
+    },
+    {
+      "text": "AIR 2016 SC 163",
+      "kind": "case_citation",
+      "paragraph": 23
+    },
+    {
+      "text": "Article 14",
+      "kind": "constitution",
+      "paragraph": 23
+    },
+    {
+      "text": "Article 19",
+      "kind": "constitution",
+      "paragraph": 23
+    },
+    {
+      "text": "Article 19(1)(g)",
+      "kind": "constitution",
+      "paragraph": 23
+    },
+    {
+      "text": "Article 19(6)",
+      "kind": "constitution",
+      "paragraph": 23
+    },
+    {
+      "text": "Article 47",
+      "kind": "constitution",
+      "paragraph": 23
+    },
+    {
+      "text": "Article 14",
+      "kind": "constitution",
+      "paragraph": 24
+    },
+    {
+      "text": "Article 19",
+      "kind": "constitution",
+      "paragraph": 24
+    },
+    {
+      "text": "Article 21",
+      "kind": "constitution",
+      "paragraph": 24
+    },
+    {
+      "text": "AIR 1954 SC 220",
+      "kind": "case_citation",
+      "paragraph": 25
+    },
+    {
+      "text": "Article 14",
+      "kind": "constitution",
+      "paragraph": 27
+    },
+    {
+      "text": "Article 12",
+      "kind": "constitution",
+      "paragraph": 28
+    },
+    {
+      "text": "Article 14",
+      "kind": "constitution",
+      "paragraph": 28
+    }
+  ]
+}

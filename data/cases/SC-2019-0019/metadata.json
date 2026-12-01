@@ -1,0 +1,57 @@
+{
+  "case_id": "SC-2019-0019",
+  "title": "G H DSG v. AKG",
+  "court": "Supreme Court of India",
+  "bench": [
+    "UDAY UMESH LALIT",
+    "INDU MALHOTRA",
+    "KRISHNA MURARI"
+  ],
+  "decision_date": "2019-12-16",
+  "case_number": "SPECIAL LEAVE PETITION (CIVIL) No. 25098/2019",
+  "neutral_citation": "2019 INSC 1376",
+  "case_type": "family",
+  "category": "child custody",
+  "outcome": "dismissed",
+  "statutes": [
+    "Section 151 CPC"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2019/english/2019_15_144_150_EN.pdf",
+  "summary": "The petitioner mother filed a Special Leave Petition against a Delhi High Court order that dismissed her appeal and confirmed Family Court orders on the custody of her minor daughter, then over 12 years old. The respondent father had filed a guardianship petition seeking custody on the ground that the mother suffered from Paranoid Schizophrenia and ill-treated the child. The mother resisted and made allegations against the father. Three court-appointed counsellors reported that the child wished to live with her father, and one opined that the mother showed symptoms of the illness. The mother later failed to return the child after vacation custody, leading to contempt proceedings, and visitation was restricted to a Children's Room. The Supreme Court interviewed both parents and the child, found her capable of forming an intelligent preference, and noted her clear wish to live with her father. Applying the principle that the welfare of the child is paramount, it affirmed the Family Court's order granting custody to the father with specified visitation rights for the mother. It stated that the findings were prima facie as the order was passed at an intermediate stage, and disposed of the petition.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 151 CPC",
+      "kind": "statute",
+      "paragraph": 14
+    },
+    {
+      "text": "Section 12 Contempt of Courts Act",
+      "kind": "statute",
+      "paragraph": 17
+    },
+    {
+      "text": "Section 14 Contempt of Courts Act",
+      "kind": "statute",
+      "paragraph": 17
+    },
+    {
+      "text": "Section 151 CPC",
+      "kind": "statute",
+      "paragraph": 17
+    },
+    {
+      "text": "(2008) 9 SCC 413",
+      "kind": "case_citation",
+      "paragraph": 24
+    },
+    {
+      "text": "2008 (11) SCALE 437",
+      "kind": "case_citation",
+      "paragraph": 24
+    }
+  ]
+}

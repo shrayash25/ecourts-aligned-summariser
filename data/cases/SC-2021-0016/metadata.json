@@ -1,0 +1,138 @@
+{
+  "case_id": "SC-2021-0016",
+  "title": "GUJARAT STATE DISASTER MANAGEMENT AUTHORITY v. M/S ASKA EQUIPMENTS LIMITED",
+  "court": "Supreme Court of India",
+  "bench": [
+    "M.R. SHAH",
+    "A.S. BOPANNA"
+  ],
+  "decision_date": "2021-10-08",
+  "case_number": "CIVIL APPEAL No. 6252/2021",
+  "neutral_citation": "2021 INSC 641",
+  "case_type": "civil",
+  "category": "arbitration",
+  "outcome": "disposed",
+  "statutes": [
+    "Section 19 Medium Enterprises Development Act, 2006",
+    "Section 34 Arbitration & Conciliation Act, 1996",
+    "Section 34 Arbitration & Conciliation Act"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2021/english/2021_8_720_727_EN.pdf",
+  "summary": "The appellant, an applicant who had challenged an award, appealed against a High Court of Uttarakhand judgment that dismissed its writ petition. The dispute concerned payment for goods under the Micro, Small and Medium Enterprises Development Act, 2006. The Facilitation Council had awarded the respondent about Rs.10.5 crore. The appellant applied to the Additional District Judge (Commercial), Dehradun under Section 34 of the Arbitration and Conciliation Act, 1996 read with Section 19 of the MSME Act. That court directed it to deposit 75% of the awarded amount and refused to waive this, and the High Court upheld that and gave eight more weeks. When it issued notice in 2019, the Supreme Court had directed a deposit of Rs.2.5 crore before the appellate authority, and the application had since been heard. The question was whether the court has discretion to depart from the 75% pre-deposit. Following an earlier decision on Goodyear India Limited, the Court held that the 75% pre-deposit under Section 19 is mandatory, though the court may allow it to be made in instalments for undue hardship. The High Court and the Additional District Judge were justified in directing it. The Court answered the question against the appellant and disposed of the appeal. It continued the 2019 interim arrangement until the Section 34 application was finally decided, and said this should not be treated as a precedent.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 19 Micro, Small and Medium Enterprises Development Act, 2006",
+      "kind": "statute",
+      "paragraph": 1
+    },
+    {
+      "text": "Section 19 Medium Enterprises Development Act, 2006",
+      "kind": "statute",
+      "paragraph": 3
+    },
+    {
+      "text": "Section 34 Arbitration & Conciliation Act, 1996",
+      "kind": "statute",
+      "paragraph": 3
+    },
+    {
+      "text": "Section 19 Medium Enterprises Development Act, 2006",
+      "kind": "statute",
+      "paragraph": 6
+    },
+    {
+      "text": "Section 34 Arbitration & Conciliation Act, 1996",
+      "kind": "statute",
+      "paragraph": 6
+    },
+    {
+      "text": "(2012) 6 SCC 345",
+      "kind": "case_citation",
+      "paragraph": 7
+    },
+    {
+      "text": "Section 19 Medium Enterprises Development Act, 2006",
+      "kind": "statute",
+      "paragraph": 7
+    },
+    {
+      "text": "Section 34 Arbitration & Conciliation Act, 1996",
+      "kind": "statute",
+      "paragraph": 7
+    },
+    {
+      "text": "Section 19 Medium Enterprises Development Act, 2006",
+      "kind": "statute",
+      "paragraph": 8
+    },
+    {
+      "text": "Section 34 Arbitration & Conciliation Act",
+      "kind": "statute",
+      "paragraph": 8
+    },
+    {
+      "text": "Section 19 Medium Enterprises Development Act, 2006",
+      "kind": "statute",
+      "paragraph": 9
+    },
+    {
+      "text": "Section 34 Arbitration & Conciliation Act",
+      "kind": "statute",
+      "paragraph": 9
+    },
+    {
+      "text": "Section 34 Arbitration & Conciliation Act, 1996",
+      "kind": "statute",
+      "paragraph": 9
+    },
+    {
+      "text": "(2010) 3 SCC 34",
+      "kind": "case_citation",
+      "paragraph": 10
+    },
+    {
+      "text": "Section 19",
+      "kind": "statute",
+      "paragraph": 10
+    },
+    {
+      "text": "Section 34 Arbitration Act",
+      "kind": "statute",
+      "paragraph": 10
+    },
+    {
+      "text": "Section 34 Arbitration and Conciliation Act, 1996",
+      "kind": "statute",
+      "paragraph": 10
+    },
+    {
+      "text": "(2010) 1 KLT 65",
+      "kind": "case_citation",
+      "paragraph": 11
+    },
+    {
+      "text": "Section 19 Medium Enterprises Development Act, 2006",
+      "kind": "statute",
+      "paragraph": 11
+    },
+    {
+      "text": "Section 34 Arbitration & Conciliation Act",
+      "kind": "statute",
+      "paragraph": 11
+    },
+    {
+      "text": "Section 19 Medium Enterprises Development Act, 2006",
+      "kind": "statute",
+      "paragraph": 12
+    },
+    {
+      "text": "Section 34 Arbitration & Conciliation Act, 1996",
+      "kind": "statute",
+      "paragraph": 12
+    }
+  ]
+}

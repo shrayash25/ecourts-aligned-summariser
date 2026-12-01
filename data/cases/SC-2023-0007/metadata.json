@@ -1,0 +1,23 @@
+{
+  "case_id": "SC-2023-0007",
+  "title": "DISTRICT BAR ASSOCIATION DEHRADUN v. ISHWAR SHANDILYA & ORS",
+  "court": "Supreme Court of India",
+  "bench": [
+    "M.R. SHAH",
+    "AHSANUDDIN AMANULLAH"
+  ],
+  "decision_date": "2023-04-20",
+  "case_number": "MISCELLANEOUS APPLICATION No. 859/2020",
+  "neutral_citation": "2023 INSC 405",
+  "case_type": "other",
+  "category": "other",
+  "outcome": "disposed",
+  "statutes": [],
+  "language_original": "mr",
+  "translation_method": "human",
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2023/regional/2023_3_508_510_MAR.pdf",
+  "summary": "The Bar Council of India filed a Miscellaneous Application in the Supreme Court, arising from a matter titled District Bar Association Dehradun v. Ishwar Shandilya. It asked for directions to the High Courts to set up Grievance Redressal Committees at state and district levels to hear grievances of advocates and Bar Associations. The Chairman of the Bar Council of India said the Council had already suggested measures to control strikes and boycotts and did not approve illegal or unreasonable strikes. He said members of the Bar often have genuine grievances, for example over procedural changes in filing or listing, or the behaviour of lower judiciary members. If these went unresolved, advocates might strike, so a forum was needed. The Court reiterated that no member of the Bar can go on strike or abstain from court work, and that it had repeatedly criticised such strikes. It requested every High Court to constitute a Grievance Redressal Committee headed by the Chief Justice, with two senior Judges, one from the service and one from the Bar, the Advocate General, the Chairman of the State Bar Council and the President of the High Court Bar Association. High Courts could also consider similar committees at district level. The grievances must be genuine and not used to pressure any judicial officer. The application and a connected interlocutory application were disposed of in those terms, and copies of the order went to the Registrar General of all High Courts.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": []
+}

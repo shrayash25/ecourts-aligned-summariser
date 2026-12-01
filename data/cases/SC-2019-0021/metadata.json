@@ -1,0 +1,86 @@
+{
+  "case_id": "SC-2019-0021",
+  "title": "GLOBE GROUND INDIA EMPLOYEES UNION v. LUFTHANSA GERMAN AIRLINES & ANR.",
+  "court": "Supreme Court of India",
+  "bench": [
+    "R. BANUMATHI",
+    "R. SUBHASH REDDY"
+  ],
+  "decision_date": "2019-04-23",
+  "case_number": "CIVIL APPEAL No. 4076/2019",
+  "neutral_citation": "2019 INSC 559",
+  "case_type": "labour",
+  "category": "industrial dispute",
+  "outcome": "dismissed",
+  "statutes": [
+    "Section 10(4) Industrial Disutes Act, 1947"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2019/english/2019_6_641_652_EN.pdf",
+  "summary": "The appellant, Globe Ground India Employees Union, raised an industrial dispute that was referred to the Industrial Tribunal-cum-Labour Court. The reference asked whether the management of Globe Ground India Private Ltd., a subsidiary of Lufthansa German Airlines, was justified in closing its establishment on 15 December 2009 and retrenching 106 workmen. The union applied to implead Lufthansa German Airlines, the first respondent, as a party, and the Tribunal allowed it on the ground that Lufthansa was the holding company. A Single Judge of the Delhi High Court set that order aside, and the Division Bench dismissed the union's Letters Patent appeal and its review petition. The Supreme Court asked whether Lufthansa was a necessary or proper party. It noted that under Section 10(4) of the Industrial Disputes Act, 1947 the Tribunal must confine itself to the points of the reference and incidental matters. Lufthansa had never employed the workmen and the union sought no relief against it. The Court held that the union's decisions did not help it and that share-holding in a subsidiary company is by itself no ground to implead the parent company. It also noted that the corporate veil is lifted only where the corporate form is misused for wrongful purposes. The Court found Lufthansa neither a necessary nor a proper party, found no error in the High Court's orders, and dismissed the appeals with no costs.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 25",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 10(4) Industrial Disutes Act, 1947",
+      "kind": "statute",
+      "paragraph": 8
+    },
+    {
+      "text": "(1978) 4 SCC 257",
+      "kind": "case_citation",
+      "paragraph": 9
+    },
+    {
+      "text": "(2005) 6 SCC 733",
+      "kind": "case_citation",
+      "paragraph": 9
+    },
+    {
+      "text": "(2014) 9 SCC 407",
+      "kind": "case_citation",
+      "paragraph": 9
+    },
+    {
+      "text": "AIR 1964 SC 1746",
+      "kind": "case_citation",
+      "paragraph": 9
+    },
+    {
+      "text": "Section 10 Industrial Disputes Act",
+      "kind": "statute",
+      "paragraph": 10
+    },
+    {
+      "text": "Section 10(1) Industrial Disputes Act",
+      "kind": "statute",
+      "paragraph": 12
+    },
+    {
+      "text": "Section 11(3) Industrial Disputes Act",
+      "kind": "statute",
+      "paragraph": 12
+    },
+    {
+      "text": "Section 18(3)(b) Industrial Disputes Act",
+      "kind": "statute",
+      "paragraph": 12
+    },
+    {
+      "text": "Section 10(4) Industrial Disputes Act, 1947",
+      "kind": "statute",
+      "paragraph": 15
+    },
+    {
+      "text": "Section 10(4) Industrial Dispute Act, 1947",
+      "kind": "statute",
+      "paragraph": 19
+    }
+  ]
+}

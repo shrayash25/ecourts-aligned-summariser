@@ -1,0 +1,40 @@
+{
+  "case_id": "HC-BOM-2023-0002",
+  "title": "SIDDHAPPA BABU ERANDOLE v. ADWAIT NIKHIL ERANDOLE (THR.MOTHER RES.NO.2) AND OTHERS",
+  "court": "High Court of Bombay",
+  "bench": [
+    "SHRI JUSTICE SANDEEP V. MARNE"
+  ],
+  "decision_date": "2023-10-26",
+  "case_number": "AO/500/2023",
+  "neutral_citation": "2023:BHC-AS:32012",
+  "case_type": "civil",
+  "category": "partition",
+  "outcome": "partly_allowed",
+  "statutes": [
+    "Section 38 Specific Relief Act"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-high-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2023/court=27_1/bench=newas/HCBM010186622023_1_2023-10-26.pdf",
+  "summary": "Two appeals from orders were filed by the grandfather, Siddhappa, and by the branch of his late brother Shivputra, challenging a Sangli trial court order granting a temporary injunction. The plaintiffs were a young boy and his mother, the estranged wife of Siddhappa's son Nikhil. They had sued for partition of properties claimed to be joint family property, and also challenged earlier sale deeds. The trial court restrained all defendants from creating third party rights or changing the nature of the suit property during the suit. The High Court noted that it was doubtful whether one coparcener could obtain an injunction against other coparceners, and that many issues were open, including the effect of the sisters' release deeds, whether Shivputra's branch could be restrained when the boy claimed no share through it, and whether a challenge to sales made years before his birth could succeed. It held that a blanket injunction against all defendants was an error, since any third party rights created during the suit would not bind the boy if he later succeeded. Instead, it modified the order so that defendants were restrained only in respect of one parcel of 1543 square metres, which the grandfather had offered to keep unencumbered. The appeals were disposed of on those terms.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "(1988) 2 SCC 77",
+      "kind": "case_citation",
+      "paragraph": 10
+    },
+    {
+      "text": "Section 38 Specific Relief Act",
+      "kind": "statute",
+      "paragraph": 10
+    },
+    {
+      "text": "Section 41 Specific Relief Act",
+      "kind": "statute",
+      "paragraph": 10
+    }
+  ]
+}

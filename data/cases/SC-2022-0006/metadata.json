@@ -1,0 +1,54 @@
+{
+  "case_id": "SC-2022-0006",
+  "title": "THOMAS DANIEL v. STATE OF KERALA AND ORS.",
+  "court": "Supreme Court of India",
+  "bench": [
+    "S. ABDUL NAZEER",
+    "VIKRAM NATH"
+  ],
+  "decision_date": "2022-05-02",
+  "case_number": "CIVIL APPEAL No. 7115/2010",
+  "neutral_citation": "2022 INSC 498",
+  "case_type": "service",
+  "category": "pension and retirement",
+  "outcome": "allowed",
+  "statutes": [],
+  "language_original": "pa",
+  "translation_method": "human",
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2022/regional/2022_4_606_614_PUN.pdf",
+  "summary": "The appellant was a teacher who joined an aided high school in Kollam in 1966, took leave without allowance in 1972-74 to do a postgraduate course, was promoted Headmaster in 1989 with senior grade, and retired on 31.03.1999. In 1997, after an audit report from the Accountant General, the District Educational Officer served a notice saying the leave for higher study should not count as qualifying service and that the pay and increments given to him should be recovered. His retirement benefits were delayed and his death-cum-retirement gratuity was released in stages. His complaint to the Chief Minister's Public Redressal Complaint Cell was rejected in 2000, and the Single Judge and Division Bench of the High Court upheld the State's right to correct the mistake and recover from his gratuity. The Supreme Court asked whether increments given during service could be recovered about ten years after retirement on the ground of error. It noted that there was no allegation of misrepresentation or fraud and that the excess arose from a mistaken reading of the Kerala Service Rules. Following its settled decisions, including Sahib Ram, Col. B.J. Akkara and Rafiq Masih, under which recovery from retired employees is impermissible, it held the recovery unjustified. The appeal was allowed, the High Court judgments, the 2000 order and the recovery notice were set aside, with no costs.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "(1994) 2 SCC 521",
+      "kind": "case_citation",
+      "paragraph": 10
+    },
+    {
+      "text": "(1996) 4 SCC 416",
+      "kind": "case_citation",
+      "paragraph": 10
+    },
+    {
+      "text": "(1997) 6 SCC 139",
+      "kind": "case_citation",
+      "paragraph": 10
+    },
+    {
+      "text": "(2006) 11 SCC 709",
+      "kind": "case_citation",
+      "paragraph": 10
+    },
+    {
+      "text": "(2009) 3 SCC 475",
+      "kind": "case_citation",
+      "paragraph": 14
+    },
+    {
+      "text": "(2015) 4 SCC 334",
+      "kind": "case_citation",
+      "paragraph": 16
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "case_id": "SC-2023-0003",
+  "title": "M/S. RAJASTHAN ART EMPORIUM  v. KUWAIT AIRWAYS & ANR.",
+  "court": "Supreme Court of India",
+  "bench": [
+    "A.S. BOPANNA",
+    "PRASHANT KUMAR MISHRA"
+  ],
+  "decision_date": "2023-11-09",
+  "case_number": "CIVIL APPEAL No. 9106/2012",
+  "neutral_citation": "2023 INSC 996",
+  "case_type": "consumer",
+  "category": "consumer dispute",
+  "outcome": "dismissed",
+  "statutes": [
+    "Section 186 Contract Act, 1872"
+  ],
+  "language_original": "hi",
+  "translation_method": "human",
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2023/regional/2023_14_283_292_HIN.pdf",
+  "summary": "These were cross appeals against an order of the National Consumer Disputes Redressal Commission (NCDRC) in a complaint by M/s. Rajasthan Art Emporium, an exporter of handicrafts, against Kuwait Airways and its booking agent. The exporter had tendered three urgent shipments for delivery to Memphis by 31.07.1996, but they arrived only between 03.09.1996 and 12.09.1996, and some cartons were short delivered. After the Supreme Court remitted the question of delay, the NCDRC found delay and awarded Rs. 20 lakhs with 9% interest from 31.07.1996, along with Rs. 5 lakhs for litigation charges and harassment. The airline argued that time was not of the essence and the compensation was excessive. The exporter argued that compensation should exceed Rs. 20 lakhs under Rule 22 of the Carriage by Air Act, 1972. The Supreme Court found no illegality or perversity in the finding of delay. It held that the agent's delivery schedule bound the airline, which had not denied the agency, and that Sections 19 and 13(3) of the Carriage by Air Act, 1972 made the carrier liable for delay. It also held that no relief beyond the Rs. 20 lakhs claimed could be granted. Both appeals were dismissed, with each party bearing its own costs.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 13(3)",
+      "kind": "statute",
+      "paragraph": 20
+    },
+    {
+      "text": "Section 19",
+      "kind": "statute",
+      "paragraph": 20
+    },
+    {
+      "text": "Section 13(3)",
+      "kind": "statute",
+      "paragraph": 21
+    },
+    {
+      "text": "Section 19",
+      "kind": "statute",
+      "paragraph": 21
+    },
+    {
+      "text": "(2010) 5 SCC 754",
+      "kind": "case_citation",
+      "paragraph": 22
+    },
+    {
+      "text": "Section 186 Contract Act, 1872",
+      "kind": "statute",
+      "paragraph": 22
+    },
+    {
+      "text": "Section 187 Contract Act, 1872",
+      "kind": "statute",
+      "paragraph": 22
+    },
+    {
+      "text": "Section 188 Contract Act, 1872",
+      "kind": "statute",
+      "paragraph": 22
+    },
+    {
+      "text": "Section 237 Contract Act, 1872",
+      "kind": "statute",
+      "paragraph": 22
+    },
+    {
+      "text": "Section 21(a)(i) Consumer Protection Act, 1986",
+      "kind": "statute",
+      "paragraph": 24
+    },
+    {
+      "text": "2010 (11) SCC 557",
+      "kind": "case_citation",
+      "paragraph": 25
+    },
+    {
+      "text": "AIR 1953 SC 235",
+      "kind": "case_citation",
+      "paragraph": 25
+    },
+    {
+      "text": "AIR 1984 SC 186",
+      "kind": "case_citation",
+      "paragraph": 25
+    },
+    {
+      "text": "AIR 1991 SC 409",
+      "kind": "case_citation",
+      "paragraph": 25
+    },
+    {
+      "text": "AIR 2010 SC 475",
+      "kind": "case_citation",
+      "paragraph": 25
+    }
+  ]
+}

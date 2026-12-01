@@ -1,0 +1,142 @@
+{
+  "case_id": "SC-2019-0020",
+  "title": "SOUTH DELHI MUNICIPAL CORPORATION & ANR. v. M/S. TODAY HOMES AND INFRASTRUCTURE PVT. LTD. ETC.",
+  "court": "Supreme Court of India",
+  "bench": [
+    "L. NAGESWARA RAO",
+    "HEMANT GUPTA"
+  ],
+  "decision_date": "2019-08-19",
+  "case_number": "CIVIL APPEAL No. 6377/2019",
+  "neutral_citation": "2019 INSC 916",
+  "case_type": "civil",
+  "category": "other tax",
+  "outcome": "allowed",
+  "statutes": [
+    "Section 169 Delhi Municipal Corporation Act, 1957",
+    "Section 171 Delhi Municipal Corporation Act, 1957"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2019/english/2019_10_707_720_EN.pdf",
+  "summary": "The appeal was brought by the South Delhi Municipal Corporation against the respondents, which were commercial property developers in Delhi. An assessment order dated 01.03.2013 and a demand for property tax were raised on a mall and commercial complex they had built. The respondents had filed an appeal before the Municipal Taxation Tribunal under Section 169 of the Delhi Municipal Corporation Act, 1957 but withdrew it, and then filed a civil suit in the Delhi High Court challenging the assessment. A Single Judge rejected the plaint as not maintainable. A Division Bench set that aside, saying the Single Judge had not considered whether the statutory remedy was onerous, and sent the matter back to decide the jurisdiction point afresh. The question before the Supreme Court was whether a civil suit lies in tax disputes under the Act. It found no express bar, but held that the jurisdiction of civil courts was impliedly barred because the tax liability was created by the Act, which also gave an appeal to the Tribunal, Section 171 made the Tribunal's orders final, and the appeal was an adequate remedy despite the pre-deposit condition. It noted the plaint alleged no breach of the statute or of fundamental principles of procedure, only an erroneous order, so there was no reason to remand. The Court set aside the Division Bench's judgment and allowed the appeals.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 169 Delhi Municipal Corporation Act, 1957",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "(2003) 10 SCC 38",
+      "kind": "case_citation",
+      "paragraph": 3
+    },
+    {
+      "text": "Section 114",
+      "kind": "statute",
+      "paragraph": 5
+    },
+    {
+      "text": "Section 124",
+      "kind": "statute",
+      "paragraph": 5
+    },
+    {
+      "text": "Section 126",
+      "kind": "statute",
+      "paragraph": 5
+    },
+    {
+      "text": "Section 135 Delhi Municipal Corporation Act, 1957",
+      "kind": "statute",
+      "paragraph": 5
+    },
+    {
+      "text": "Section 169",
+      "kind": "statute",
+      "paragraph": 5
+    },
+    {
+      "text": "Section 9 CPC",
+      "kind": "statute",
+      "paragraph": 5
+    },
+    {
+      "text": "1968 (3) SCR 662",
+      "kind": "case_citation",
+      "paragraph": 8
+    },
+    {
+      "text": "AIR 1940 PC 105",
+      "kind": "case_citation",
+      "paragraph": 8
+    },
+    {
+      "text": "Section 17 Madhya Bharat Sales Tax Act, 1950",
+      "kind": "statute",
+      "paragraph": 8
+    },
+    {
+      "text": "Section 169 Delhi Municipal Corporation Act, 1957",
+      "kind": "statute",
+      "paragraph": 9
+    },
+    {
+      "text": "Section 171 Delhi Municipal Corporation Act, 1957",
+      "kind": "statute",
+      "paragraph": 9
+    },
+    {
+      "text": "(1988) 1 SCC 681",
+      "kind": "case_citation",
+      "paragraph": 11
+    },
+    {
+      "text": "(1993) 3 SCC 161",
+      "kind": "case_citation",
+      "paragraph": 11
+    },
+    {
+      "text": "(1966) 1 SCR 64",
+      "kind": "case_citation",
+      "paragraph": 14
+    },
+    {
+      "text": "AIR 1963 SC 1547",
+      "kind": "case_citation",
+      "paragraph": 14
+    },
+    {
+      "text": "AIR 1964 SC 322",
+      "kind": "case_citation",
+      "paragraph": 14
+    },
+    {
+      "text": "AIR 1966 SC 893",
+      "kind": "case_citation",
+      "paragraph": 14
+    },
+    {
+      "text": "Section 169 Delhi Municipal Corporation Act, 1957",
+      "kind": "statute",
+      "paragraph": 14
+    },
+    {
+      "text": "Section 171 Delhi Municipal Corporation Act, 1957",
+      "kind": "statute",
+      "paragraph": 14
+    },
+    {
+      "text": "Article 226",
+      "kind": "constitution",
+      "paragraph": 15
+    },
+    {
+      "text": "(1994) 6 SCC 572",
+      "kind": "case_citation",
+      "paragraph": 16
+    }
+  ]
+}

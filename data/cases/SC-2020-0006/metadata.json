@@ -1,0 +1,23 @@
+{
+  "case_id": "SC-2020-0006",
+  "title": "TODAY MERCHANDISE PVT LTD & v. ANIL KUMAR LUTHRA",
+  "court": "Supreme Court of India",
+  "bench": [
+    "D.Y. CHANDRACHUD",
+    "HRISHIKESH ROY"
+  ],
+  "decision_date": "2020-01-08",
+  "case_number": "CIVIL APPEAL No. 80/2020",
+  "neutral_citation": "2020 INSC 20",
+  "case_type": "consumer",
+  "category": "consumer dispute",
+  "outcome": "allowed",
+  "statutes": [],
+  "language_original": "pa",
+  "translation_method": "human",
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2020/regional/2020_4_471_475_PUN.pdf",
+  "summary": "The appellant, a company that advertised a holiday voucher scheme on its website, appealed against a judgment of the National Consumer Disputes Redressal Commission. The respondent had bought three vouchers for a total of Rs 17,994 after an employee of the appellant told him of the scheme, under which free gifts such as a laptop or mobile phone depended on the number of referrals a subscriber made. He claimed before the District Consumer Forum, Sikar that he was entitled to three free gifts, a laptop, a mobile phone and a 42-inch LED television. The District Forum allowed the claim and awarded Rs 5,000 for mental torture and Rs 2,000 costs, and the State Commission and the National Commission confirmed this. The Supreme Court noted that the scheme and an e-mail of 18 September 2012, which was referred to in the appellant's reply before the District Forum, showed that the gifts were contingent on referrals, which the respondent admittedly had not made. It found the District Forum's directions contrary to the terms of the agreement and manifestly absurd. The Court allowed the appeal, set aside the National Commission's judgment, dismissed the respondent's complaint and made no order as to costs.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": []
+}

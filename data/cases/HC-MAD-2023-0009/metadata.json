@@ -1,0 +1,110 @@
+{
+  "case_id": "HC-MAD-2023-0009",
+  "title": "EMPLOYEES STATE INSURANCE CORPORATION (SRO) v. M/S.SRI MATHA SPINNING MILLS PVT.LTD.,",
+  "court": "Madras High Court",
+  "bench": [
+    "HONOURABLE MR JUSTICE K.MURALI SHANKAR"
+  ],
+  "decision_date": "2023-07-26",
+  "case_number": "CMA(MD)/330/2020",
+  "neutral_citation": null,
+  "case_type": "labour",
+  "category": "other labour",
+  "outcome": "dismissed",
+  "statutes": [
+    "Section 2(22) ESI Act"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-high-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2023/court=33_10/bench=mdubench/HCMD010476402020_1_2023-07-26.pdf",
+  "summary": "The Employees State Insurance Corporation appealed to the Madurai Bench of the Madras High Court under Section 82(2) of the Employees State Insurance Act, 1948 against the order of the ESI Court, Madurai, in favour of the respondent, a spinning mill company. After an inspection of the mill, the Corporation had issued a notice proposing contribution of Rs.51,66,359/- and then passed an order under Section 45-A of the Act fixing contribution at Rs.4,04,335/-. The ESI Court set that order aside. The substantial questions of law were whether travelling or conveyance allowance and tiffin or meals allowance are excluded from wages under Section 2(22) of the Act without proof that they were paid against actual expenses, and on whom the burden lies. The High Court noted that the Social Security Officer had verified ledgers, the profit and loss account and the balance sheet. Relying on Supreme Court decisions, it held that conveyance allowance is not different from travelling allowance, which Section 2(22)(b) excludes from wages. It also held that tiffin or meals allowance defrays special expenses and is not wages. The Corporation had not countered the employer's stand that these allowances were not paid to absentees. The Court found no fault with the ESI Court's order and dismissed the appeal, with each party bearing its own costs.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 82(2) Employees State Insurance Act, 1948",
+      "kind": "statute",
+      "paragraph": 0
+    },
+    {
+      "text": "Section 45",
+      "kind": "statute",
+      "paragraph": 3
+    },
+    {
+      "text": "Section 75(i)(g) ESI Act",
+      "kind": "statute",
+      "paragraph": 3
+    },
+    {
+      "text": "Section 45",
+      "kind": "statute",
+      "paragraph": 5
+    },
+    {
+      "text": "Section 2(22) ESI Act",
+      "kind": "statute",
+      "paragraph": 6
+    },
+    {
+      "text": "Section 2(22)",
+      "kind": "statute",
+      "paragraph": 7
+    },
+    {
+      "text": "Section 2(22)",
+      "kind": "statute",
+      "paragraph": 8
+    },
+    {
+      "text": "(2000) 3 SCC 185",
+      "kind": "case_citation",
+      "paragraph": 12
+    },
+    {
+      "text": "Section 2(22) ESI Act",
+      "kind": "statute",
+      "paragraph": 12
+    },
+    {
+      "text": "Section 2(22) Employees' State Insurance Act, 1948",
+      "kind": "statute",
+      "paragraph": 12
+    },
+    {
+      "text": "Section 2(22)(b)",
+      "kind": "statute",
+      "paragraph": 12
+    },
+    {
+      "text": "Section 2(24) ESI Act",
+      "kind": "statute",
+      "paragraph": 12
+    },
+    {
+      "text": "(2002) 1 LLJ 14",
+      "kind": "case_citation",
+      "paragraph": 13
+    },
+    {
+      "text": "Section 2(22)(b) Employees' State Insurance Act",
+      "kind": "statute",
+      "paragraph": 13
+    },
+    {
+      "text": "Section 2(22)",
+      "kind": "statute",
+      "paragraph": 15
+    },
+    {
+      "text": "Section 2(22)",
+      "kind": "statute",
+      "paragraph": 16
+    },
+    {
+      "text": "Section 45(a)",
+      "kind": "statute",
+      "paragraph": 18
+    }
+  ]
+}

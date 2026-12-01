@@ -1,0 +1,56 @@
+{
+  "case_id": "SC-2021-0012",
+  "title": "SMT. MEENA PAWAIA & ORS. v. ASHRAF ALI & ORS.",
+  "court": "Supreme Court of India",
+  "bench": [
+    "M.R. SHAH",
+    "SANJIV KHANNA"
+  ],
+  "decision_date": "2021-11-18",
+  "case_number": "CIVIL APPEAL No. 6724/2021",
+  "neutral_citation": "2021 INSC 750",
+  "case_type": "civil",
+  "category": "motor accident",
+  "outcome": "partly_allowed",
+  "statutes": [
+    "Section 168 Motor Vehicles Act"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2021/english/2021_10_1009_1021_EN.pdf",
+  "summary": "The appellants, the mother, father, brother and sister of a 21-year-old bachelor who died in an accident on 12.09.2012 while a third-year B.E. student, appealed against a Madhya Pradesh High Court judgment. The Motor Accident Claims Tribunal had assessed his income at Rs 15,000 per month and awarded Rs 12,85,000 with interest at 7.5%. On the appeal of the Union of India, the High Court reduced his income to Rs 5,000 per month, applied a multiplier of 18, and awarded Rs 6,10,000. The Supreme Court held that Rs 5,000 was unsustainable, since even labourers earned that much under the Minimum Wages Act in 2012 and a young engineering student with a bright future could not be treated as worse off. It fixed his income at Rs 10,000 per month on guesswork. Relying on the Constitution Bench decision in Pranay Sethi, it also held that even a deceased who was not earning, dying below 40, is entitled to a 40% addition for future prospects, giving Rs 14,000 per month. With multiplier 18 it awarded Rs 15,12,000 for future economic loss, plus Rs 15,000 for loss of estate, Rs 15,000 for funeral expenses and Rs 40,000 for loss of love and affection, a total of Rs 15,82,000 with 7% interest from the date of the claim petition. It rejected the argument that accepting the High Court's amount in execution barred the appeal. The appeal was partly allowed with Rs 10,000 costs.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "(2009) 6 SCC 121",
+      "kind": "case_citation",
+      "paragraph": 10
+    },
+    {
+      "text": "(2012) 6 SCC 421",
+      "kind": "case_citation",
+      "paragraph": 10
+    },
+    {
+      "text": "(2013) 9 SCC 65",
+      "kind": "case_citation",
+      "paragraph": 10
+    },
+    {
+      "text": "(2017) 16 SCC 680",
+      "kind": "case_citation",
+      "paragraph": 10
+    },
+    {
+      "text": "Section 168",
+      "kind": "statute",
+      "paragraph": 10
+    },
+    {
+      "text": "Section 168 Motor Vehicles Act",
+      "kind": "statute",
+      "paragraph": 11
+    }
+  ]
+}

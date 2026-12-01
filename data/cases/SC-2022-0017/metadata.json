@@ -1,0 +1,36 @@
+{
+  "case_id": "SC-2022-0017",
+  "title": "HARKIRAT SINGH GHUMAN v. PUNJAB & HARYANA HIGH COURT & ORS.",
+  "court": "Supreme Court of India",
+  "bench": [
+    "AJAY RASTOGI",
+    "C.T. RAVIKUMAR"
+  ],
+  "decision_date": "2022-08-29",
+  "case_number": "CIVIL APPEAL No. 5874/2022",
+  "neutral_citation": "2022 INSC 881",
+  "case_type": "service",
+  "category": "recruitment and appointment",
+  "outcome": "allowed",
+  "statutes": [
+    "Article 226"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2022/english/2022_11_124_139_EN.pdf",
+  "summary": "The appellant, Harkirat Singh Ghuman, appearing in person, was an unsuccessful candidate in the 2019 direct recruitment examination for the Punjab and Haryana Superior Judicial Services. The written paper was common to both States, apart from the language paper. He challenged the examination in the Punjab and Haryana High Court, which dismissed his writ petition at the motion stage. His complaints concerned the minimum-marks condition, a defective Criminal Law paper (Paper V), the multiple-choice General Knowledge paper, Bare Acts, undue haste in evaluation and refusal of his marks under the Right to Information Act. In Paper V, question no.4, worth 40 marks, was missing and was supplied about an hour into the examination. The Supreme Court rejected the General Knowledge, Bare Acts, haste and Right to Information objections, but advised that such papers should use OMR sheets and published answer keys. It held that withholding marks until the process was complete was correct. It found the Paper V lapse serious and not mere human error, but chose to salvage the selection instead of cancelling it. The appeal succeeded and the High Court's judgment was set aside. The respondents were directed to evaluate Paper V on the four questions worth 160 marks, excluding question no.4, and to declare a fresh result. Candidates within three times the number of vacancies were to be called for viva-voce, and the intervenor's result was to be declared, all within two months.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Article 226",
+      "kind": "constitution",
+      "paragraph": 8
+    },
+    {
+      "text": "Article 226",
+      "kind": "constitution",
+      "paragraph": 19
+    }
+  ]
+}

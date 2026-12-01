@@ -1,0 +1,23 @@
+{
+  "case_id": "SC-2019-0026",
+  "title": "DAV PUBLIC SCHOOL v. THE SENIOR MANAGER, INDIAN BANK, MIDNAPUR BRANCH & ORS.",
+  "court": "Supreme Court of India",
+  "bench": [
+    "D.Y. CHANDRACHUD",
+    "HRISHIKESH ROY"
+  ],
+  "decision_date": "2019-12-18",
+  "case_number": "CIVIL APPEAL No. 9352/2019",
+  "neutral_citation": "2019 INSC 1402",
+  "case_type": "consumer",
+  "category": "consumer dispute",
+  "outcome": "allowed",
+  "statutes": [],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2019/english/2019_15_333_341_EN.pdf",
+  "summary": "DAV Public School appealed against the judgment of the National Consumer Disputes Redressal Commission, which had upheld the West Bengal State Commission's order limiting the liability of the respondent Indian Bank to Rs 1,00,000, although Rs 30,00,000 had been siphoned from the school's accounts. The school complained of deficiency in service because its accounts, which had no net banking facility, were tagged to the personal customer file of its Principal, enabling online transfers of Rs 25,00,000 and then a further Rs 5,00,000. Both consumer fora found the bank deficient, but limited compensation because they suspected the Principal's complicity or negligence. The Supreme Court noted that the Banking Ombudsman had also found the bank at fault but could not award the sum because of its limit. It also noted that the police charge sheet named two other persons as having siphoned the money and found no complicity by the Principal. The Court held that the bank had made itself liable by enabling net banking without request, and that the school was not responsible for the Rs 25,00,000 lost until 9.9.2014. It thought the further Rs 5,00,000 taken the next day may have resulted from the school's contributory negligence in not reporting immediately. The bank was directed to compensate the school Rs 25,00,000, and the appeal was allowed on those terms.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": []
+}

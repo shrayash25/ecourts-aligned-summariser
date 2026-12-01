@@ -1,0 +1,23 @@
+{
+  "case_id": "HC-KER-2023-0014",
+  "title": "RATHEESH.R v. NEETHU",
+  "court": "High Court of Kerala",
+  "bench": [
+    "HONOURABLE MR. JUSTICE AMIT RAWAL",
+    "HONOURABLE MRS. JUSTICE C.S. SUDHA"
+  ],
+  "decision_date": "2023-10-03",
+  "case_number": "Mat.Appeal/259/2023",
+  "neutral_citation": null,
+  "case_type": "family",
+  "category": "other family",
+  "outcome": "dismissed",
+  "statutes": [],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-high-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2023/court=32_4/bench=highcourtofkerala/KLHC010287832023_1_2023-10-03.pdf",
+  "summary": "The appellants, a husband and his mother, appealed against a Family Court judgment decreeing the wife's petition for recovery of gold ornaments. The wife said she was given about 89 sovereigns of gold at her 2016 marriage, that the ornaments were kept in a joint bank locker, that the husband sold some without her consent and kept the proceeds, and that only 35 sovereigns were found in the locker when it was opened by an advocate commissioner. She sought recovery of 41 sovereigns or their value with interest. The respondents denied she was given that much gold and said she had left taking everything. The husband separately sought a declaration that the marriage was void because of her alleged unsound mind. The Family Court tried both matters together and decreed the wife's petition. The High Court noted that her purchase bills were not challenged, the locker register showed the husband had opened the locker without explanation, and the respondents had admitted before the Dowry Prohibition Officer selling 10 sovereigns of her gold. The Court found no perversity in the findings and no reason to interfere. It dismissed the appeal and also dismissed the husband's connected petition seeking to keep execution in abeyance.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": []
+}

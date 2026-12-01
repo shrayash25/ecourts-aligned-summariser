@@ -1,0 +1,54 @@
+{
+  "case_id": "SC-2023-0004",
+  "title": "BANK OF BARODA & ORS v. BALJIT SINGH",
+  "court": "Supreme Court of India",
+  "bench": [
+    "B.V. NAGARATHNA",
+    "MANOJ MISRA"
+  ],
+  "decision_date": "2023-06-21",
+  "case_number": "CIVIL APPEAL No. 624/2017",
+  "neutral_citation": "2023 INSC 584",
+  "case_type": "service",
+  "category": "recruitment and appointment",
+  "outcome": "allowed",
+  "statutes": [],
+  "language_original": "pa",
+  "translation_method": "human",
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2023/regional/2023_10_977_985_PUN.pdf",
+  "summary": "Bank of Baroda and others appealed against a Punjab and Haryana High Court judgment in a second appeal, which had set aside the first appellate court and restored a trial court decree declaring that the respondent should be appointed on compassionate grounds. The respondent's father, a bank employee, died in harness on 16.05.1999, and the application for compassionate appointment as a peon, made in 2000 under the Bank's Scheme of 18 August 1998, was rejected on 08.06.2004. The respondent then filed a suit for a declaration and mandatory injunction. The Supreme Court restated that compassionate appointment creates no vested right and is available only to those who satisfy all clauses of the applicable scheme, and that courts cannot rewrite a scheme. The scheme required the family to be without means of livelihood, with family income computed by a formula and less than 60% of the deceased's total emoluments. Applying it, the Court found the family's monthly income, including the widow's salary and family pension, exceeded 60% of the father's emoluments of Rs 3,210 per month, so the respondent was ineligible regardless of having passed the 8th standard. The High Court had erred in answering the questions of law for the respondent. The appeal was allowed, the High Court judgment set aside, the respondent's suit dismissed, and parties bore their own costs.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "(2000) 6 SCC 493",
+      "kind": "case_citation",
+      "paragraph": 8
+    },
+    {
+      "text": "(2004) 7 SCC 271",
+      "kind": "case_citation",
+      "paragraph": 8
+    },
+    {
+      "text": "(2019) 7 SCC 617",
+      "kind": "case_citation",
+      "paragraph": 8
+    },
+    {
+      "text": "(2019) 4 SCC 285",
+      "kind": "case_citation",
+      "paragraph": 14
+    },
+    {
+      "text": "(2020) 2 SCC 729",
+      "kind": "case_citation",
+      "paragraph": 14
+    },
+    {
+      "text": "(2019) 3 SCC 653",
+      "kind": "case_citation",
+      "paragraph": 15
+    }
+  ]
+}

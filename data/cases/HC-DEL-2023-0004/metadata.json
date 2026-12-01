@@ -1,0 +1,46 @@
+{
+  "case_id": "HC-DEL-2023-0004",
+  "title": "PR. COMMISSIONER OF INCOME TAX-10 v. M/S. RAJAT FINVEST",
+  "court": "High Court of Delhi",
+  "bench": [
+    "RAJIV SHAKDHER",
+    "TARA VITASTA GANJU"
+  ],
+  "decision_date": "2023-01-12",
+  "case_number": "ITA/15/2023",
+  "neutral_citation": null,
+  "case_type": "tax",
+  "category": "income tax",
+  "outcome": "dismissed",
+  "statutes": [
+    "Section 133A Income Tax Act, 1961"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-high-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2023/court=7_26/bench=dhcdb/DLHC010000032020_1_2023-01-12.pdf",
+  "summary": "The appellant, the Principal Commissioner of Income Tax, appealed against a common order of the Income Tax Appellate Tribunal for Assessment Years 2008-09, 2009-10 and 2010-11 in favour of the respondent assessee, a firm trading and investing in shares. The Revenue alleged that the assessee had introduced unaccounted income in its books as bogus long term capital gains by buying and selling shares of REI Agro Ltd. and REI Six Ten Ltd., relying on a survey and statements recorded during it. The assessment, reopened under Section 148 of the Income Tax Act, 1961, had treated the transactions as sham. The Commissioner (Appeals) partly allowed the assessee's appeals and the Tribunal confirmed this. The High Court observed that the Tribunal found no material of collusion or price manipulation, that the shares were traded on the stock exchange after paying securities transaction tax with money received through banking channels, and that the Assessing Officer's conclusions rested on assumptions. These were concurrent findings of fact, and the Revenue had not claimed they were perverse. The Court found no substantial question of law and dismissed the appeals. It also condoned the delay in re-filing.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 133A Income Tax Act, 1961",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 148",
+      "kind": "statute",
+      "paragraph": 12
+    },
+    {
+      "text": "Section 147",
+      "kind": "statute",
+      "paragraph": 16
+    },
+    {
+      "text": "Section 68",
+      "kind": "statute",
+      "paragraph": 16
+    }
+  ]
+}

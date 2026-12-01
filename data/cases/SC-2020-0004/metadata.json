@@ -1,0 +1,1591 @@
+{
+  "case_id": "SC-2020-0004",
+  "title": "UNION OF INDIA & ORS. v. M/S G S CHATHA RICE MILLS & ANR.",
+  "court": "Supreme Court of India",
+  "bench": [
+    "D.Y. CHANDRACHUD",
+    "INDU MALHOTRA",
+    "K.M. JOSEPH"
+  ],
+  "decision_date": "2020-09-23",
+  "case_number": "CIVIL APPEAL No. 3249/2020",
+  "neutral_citation": "2020 INSC 561",
+  "case_type": "tax",
+  "category": "customs and excise",
+  "outcome": "dismissed",
+  "statutes": [
+    "Section 8A Customs Tariff Act",
+    "Section 8A Customs Tariff Act, 1975",
+    "Section 46 Customs Act",
+    "Section 15 Customs Act",
+    "Section 8A(1) Customs Tariff Act"
+  ],
+  "language_original": "pa",
+  "translation_method": "human",
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2020/regional/2020_14_571_690_PUN.pdf",
+  "summary": "The Union of India appealed against a Punjab and Haryana High Court judgment that allowed writ petitions by importers of goods, such as cement, from Pakistan. After the Pulwama attack, notification 5/2019, issued under Section 8A of the Customs Tariff Act, 1975, imposed 200% duty on goods originating in or exported from Pakistan and was uploaded in the e-Gazette at 20:46:58 hours on 16 February 2019. The importers had presented bills of entry and self-assessed duty earlier that day, but customs authorities recalled and reassessed them at the enhanced rate. The Union argued that under Section 15 of the Customs Act, 1962 the rate is that on the date of presentation of the bill of entry, and that a notification takes effect from the start of the day it is issued. The Supreme Court held that the rate is fixed once a bill of entry is deemed presented under Section 46 and Regulation 4(2) of the 2018 Bill of Entry Regulations, and that a Section 8A notification operates only prospectively from its publication. It said the notification is delegated legislation, not a Central Act under the General Clauses Act, and the Information Technology Act and e-gazette time stamps make the time of publication relevant. Reassessment under Section 17(4) was not available as the self-assessment had been correct. The appeals were dismissed with no order as to costs, and a concurring opinion by Justice Joseph also found the appeals without merit.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 15 Customs Act, 1962",
+      "kind": "statute",
+      "paragraph": 0
+    },
+    {
+      "text": "Section 8A Customs Tariff Act",
+      "kind": "statute",
+      "paragraph": 0
+    },
+    {
+      "text": "Section 8A Customs Tariff Act, 1975",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "Article 226",
+      "kind": "constitution",
+      "paragraph": 3
+    },
+    {
+      "text": "Section 46 Customs Act, 1962",
+      "kind": "statute",
+      "paragraph": 3
+    },
+    {
+      "text": "Article 136",
+      "kind": "constitution",
+      "paragraph": 5
+    },
+    {
+      "text": "Section 17(1) Customs Act, 1962",
+      "kind": "statute",
+      "paragraph": 6
+    },
+    {
+      "text": "Section 8A Customs Tariff Act, 1975",
+      "kind": "statute",
+      "paragraph": 6
+    },
+    {
+      "text": "Article 226",
+      "kind": "constitution",
+      "paragraph": 7
+    },
+    {
+      "text": "Section 46 Customs Act",
+      "kind": "statute",
+      "paragraph": 8
+    },
+    {
+      "text": "Section 15 Customs Act, 1962",
+      "kind": "statute",
+      "paragraph": 10
+    },
+    {
+      "text": "Section 17(4)",
+      "kind": "statute",
+      "paragraph": 10
+    },
+    {
+      "text": "Section 11A Customs Tariff Act, 1975",
+      "kind": "statute",
+      "paragraph": 11
+    },
+    {
+      "text": "Section 12 Customs Act,1962",
+      "kind": "statute",
+      "paragraph": 11
+    },
+    {
+      "text": "Section 15 Customs Act,1962",
+      "kind": "statute",
+      "paragraph": 11
+    },
+    {
+      "text": "Section 17 Customs Act,1962",
+      "kind": "statute",
+      "paragraph": 11
+    },
+    {
+      "text": "Section 46 Customs Act,1962",
+      "kind": "statute",
+      "paragraph": 11
+    },
+    {
+      "text": "Section 47 Customs Act,1962",
+      "kind": "statute",
+      "paragraph": 11
+    },
+    {
+      "text": "Section 8A Customs Tariff Act, 1975",
+      "kind": "statute",
+      "paragraph": 11
+    },
+    {
+      "text": "(2016) 16 SCC 692",
+      "kind": "case_citation",
+      "paragraph": 13
+    },
+    {
+      "text": "Section 15 Customs Act",
+      "kind": "statute",
+      "paragraph": 13
+    },
+    {
+      "text": "Section 3(13)",
+      "kind": "statute",
+      "paragraph": 13
+    },
+    {
+      "text": "Section 3(7) General Clauses Act",
+      "kind": "statute",
+      "paragraph": 13
+    },
+    {
+      "text": "Section 46",
+      "kind": "statute",
+      "paragraph": 13
+    },
+    {
+      "text": "Section 5(3) General Clauses Act",
+      "kind": "statute",
+      "paragraph": 13
+    },
+    {
+      "text": "Section 7",
+      "kind": "statute",
+      "paragraph": 13
+    },
+    {
+      "text": "Section 8A Customs Tariff Act",
+      "kind": "statute",
+      "paragraph": 13
+    },
+    {
+      "text": "Section 8A(1) Customs Tariff Act",
+      "kind": "statute",
+      "paragraph": 13
+    },
+    {
+      "text": "Section 12 Customs Act",
+      "kind": "statute",
+      "paragraph": 14
+    },
+    {
+      "text": "Section 15 Customs Act",
+      "kind": "statute",
+      "paragraph": 14
+    },
+    {
+      "text": "Section 15(1)(a)",
+      "kind": "statute",
+      "paragraph": 14
+    },
+    {
+      "text": "Section 157",
+      "kind": "statute",
+      "paragraph": 14
+    },
+    {
+      "text": "Section 17(4)",
+      "kind": "statute",
+      "paragraph": 14
+    },
+    {
+      "text": "Section 46 Customs Act",
+      "kind": "statute",
+      "paragraph": 14
+    },
+    {
+      "text": "Section 47 Customs Act",
+      "kind": "statute",
+      "paragraph": 14
+    },
+    {
+      "text": "Section 8A(1) Customs Tariff Act",
+      "kind": "statute",
+      "paragraph": 14
+    },
+    {
+      "text": "Section 15 Customs Act, 1962",
+      "kind": "statute",
+      "paragraph": 15
+    },
+    {
+      "text": "Section 12(1)",
+      "kind": "statute",
+      "paragraph": 16
+    },
+    {
+      "text": "Section 15(1)",
+      "kind": "statute",
+      "paragraph": 16
+    },
+    {
+      "text": "Section 46",
+      "kind": "statute",
+      "paragraph": 16
+    },
+    {
+      "text": "Section 68",
+      "kind": "statute",
+      "paragraph": 16
+    },
+    {
+      "text": "Section 12",
+      "kind": "statute",
+      "paragraph": 17
+    },
+    {
+      "text": "Section 15",
+      "kind": "statute",
+      "paragraph": 17
+    },
+    {
+      "text": "Section 15(1)",
+      "kind": "statute",
+      "paragraph": 17
+    },
+    {
+      "text": "Section 46",
+      "kind": "statute",
+      "paragraph": 17
+    },
+    {
+      "text": "Section 68",
+      "kind": "statute",
+      "paragraph": 17
+    },
+    {
+      "text": "Section 15(1)",
+      "kind": "statute",
+      "paragraph": 18
+    },
+    {
+      "text": "Section 46(3)",
+      "kind": "statute",
+      "paragraph": 18
+    },
+    {
+      "text": "Section 68",
+      "kind": "statute",
+      "paragraph": 18
+    },
+    {
+      "text": "Section 17",
+      "kind": "statute",
+      "paragraph": 19
+    },
+    {
+      "text": "Section 46",
+      "kind": "statute",
+      "paragraph": 19
+    },
+    {
+      "text": "Section 57",
+      "kind": "statute",
+      "paragraph": 19
+    },
+    {
+      "text": "Section 1",
+      "kind": "statute",
+      "paragraph": 20
+    },
+    {
+      "text": "Section 17",
+      "kind": "statute",
+      "paragraph": 20
+    },
+    {
+      "text": "Section 46",
+      "kind": "statute",
+      "paragraph": 20
+    },
+    {
+      "text": "Section 50",
+      "kind": "statute",
+      "paragraph": 20
+    },
+    {
+      "text": "Section 85",
+      "kind": "statute",
+      "paragraph": 20
+    },
+    {
+      "text": "Section 157",
+      "kind": "statute",
+      "paragraph": 21
+    },
+    {
+      "text": "Section 157(2)(a)",
+      "kind": "statute",
+      "paragraph": 21
+    },
+    {
+      "text": "Section 17",
+      "kind": "statute",
+      "paragraph": 21
+    },
+    {
+      "text": "Section 2(32)",
+      "kind": "statute",
+      "paragraph": 21
+    },
+    {
+      "text": "Section 46",
+      "kind": "statute",
+      "paragraph": 21
+    },
+    {
+      "text": "Section 46(1)",
+      "kind": "statute",
+      "paragraph": 21
+    },
+    {
+      "text": "Section 47",
+      "kind": "statute",
+      "paragraph": 21
+    },
+    {
+      "text": "Section 15(1)(a)",
+      "kind": "statute",
+      "paragraph": 23
+    },
+    {
+      "text": "Section 17(4)",
+      "kind": "statute",
+      "paragraph": 23
+    },
+    {
+      "text": "Section 46",
+      "kind": "statute",
+      "paragraph": 23
+    },
+    {
+      "text": "Section 47(2)(a)",
+      "kind": "statute",
+      "paragraph": 23
+    },
+    {
+      "text": "Section 15(1)",
+      "kind": "statute",
+      "paragraph": 24
+    },
+    {
+      "text": "Section 15(1)(a)",
+      "kind": "statute",
+      "paragraph": 24
+    },
+    {
+      "text": "Section 46",
+      "kind": "statute",
+      "paragraph": 24
+    },
+    {
+      "text": "(1989) 4 SCC 21",
+      "kind": "case_citation",
+      "paragraph": 25
+    },
+    {
+      "text": "Section 15",
+      "kind": "statute",
+      "paragraph": 25
+    },
+    {
+      "text": "Section 15(1)",
+      "kind": "statute",
+      "paragraph": 25
+    },
+    {
+      "text": "Section 15(1)(b) Customs Act",
+      "kind": "statute",
+      "paragraph": 25
+    },
+    {
+      "text": "Section 31",
+      "kind": "statute",
+      "paragraph": 25
+    },
+    {
+      "text": "Section 31(1)",
+      "kind": "statute",
+      "paragraph": 25
+    },
+    {
+      "text": "Section 46",
+      "kind": "statute",
+      "paragraph": 25
+    },
+    {
+      "text": "Section 68",
+      "kind": "statute",
+      "paragraph": 25
+    },
+    {
+      "text": "Section 15(1)(a)",
+      "kind": "statute",
+      "paragraph": 26
+    },
+    {
+      "text": "Section 46",
+      "kind": "statute",
+      "paragraph": 26
+    },
+    {
+      "text": "(2005) 3 SCC 601",
+      "kind": "case_citation",
+      "paragraph": 27
+    },
+    {
+      "text": "Section 81 Representation of the People Act, 1951",
+      "kind": "statute",
+      "paragraph": 27
+    },
+    {
+      "text": "(1990) 2 SCC 680",
+      "kind": "case_citation",
+      "paragraph": 30
+    },
+    {
+      "text": "(2009) 5 SCC 462",
+      "kind": "case_citation",
+      "paragraph": 30
+    },
+    {
+      "text": "(2010) 15 SCC 670",
+      "kind": "case_citation",
+      "paragraph": 30
+    },
+    {
+      "text": "Article 54",
+      "kind": "constitution",
+      "paragraph": 30
+    },
+    {
+      "text": "Article 54",
+      "kind": "constitution",
+      "paragraph": 31
+    },
+    {
+      "text": "Section 36(2)",
+      "kind": "statute",
+      "paragraph": 31
+    },
+    {
+      "text": "Section 36(2)(a) Representation of the People Act, 1951",
+      "kind": "statute",
+      "paragraph": 31
+    },
+    {
+      "text": "(1968) 2 SCR 812",
+      "kind": "case_citation",
+      "paragraph": 32
+    },
+    {
+      "text": "Section 15(1)",
+      "kind": "statute",
+      "paragraph": 34
+    },
+    {
+      "text": "Section 46",
+      "kind": "statute",
+      "paragraph": 34
+    },
+    {
+      "text": "Section 68",
+      "kind": "statute",
+      "paragraph": 34
+    },
+    {
+      "text": "Section 15(1)",
+      "kind": "statute",
+      "paragraph": 35
+    },
+    {
+      "text": "Section 17",
+      "kind": "statute",
+      "paragraph": 35
+    },
+    {
+      "text": "Section 46",
+      "kind": "statute",
+      "paragraph": 35
+    },
+    {
+      "text": "Section 15(1)",
+      "kind": "statute",
+      "paragraph": 36
+    },
+    {
+      "text": "Section 15(1)(a)",
+      "kind": "statute",
+      "paragraph": 36
+    },
+    {
+      "text": "Section 17",
+      "kind": "statute",
+      "paragraph": 36
+    },
+    {
+      "text": "Section 46",
+      "kind": "statute",
+      "paragraph": 36
+    },
+    {
+      "text": "Section 46(1)",
+      "kind": "statute",
+      "paragraph": 36
+    },
+    {
+      "text": "Section 47(2)(a)",
+      "kind": "statute",
+      "paragraph": 36
+    },
+    {
+      "text": "Section 8A Customs Tariff Act",
+      "kind": "statute",
+      "paragraph": 36
+    },
+    {
+      "text": "Section 8A(1) Customs Tariff Act",
+      "kind": "statute",
+      "paragraph": 36
+    },
+    {
+      "text": "Section 8A(1) Customs Tariff Act",
+      "kind": "statute",
+      "paragraph": 37
+    },
+    {
+      "text": "(1990) 3 SCC 87",
+      "kind": "case_citation",
+      "paragraph": 38
+    },
+    {
+      "text": "(2008) 7 SCC 353",
+      "kind": "case_citation",
+      "paragraph": 38
+    },
+    {
+      "text": "Section 11A",
+      "kind": "statute",
+      "paragraph": 38
+    },
+    {
+      "text": "Section 12 Customs Act, 1962",
+      "kind": "statute",
+      "paragraph": 38
+    },
+    {
+      "text": "Section 7",
+      "kind": "statute",
+      "paragraph": 38
+    },
+    {
+      "text": "Section 8A",
+      "kind": "statute",
+      "paragraph": 38
+    },
+    {
+      "text": "Section 12 Customs Act",
+      "kind": "statute",
+      "paragraph": 39
+    },
+    {
+      "text": "Section 8A",
+      "kind": "statute",
+      "paragraph": 39
+    },
+    {
+      "text": "Section 8A(1)",
+      "kind": "statute",
+      "paragraph": 39
+    },
+    {
+      "text": "Article 240",
+      "kind": "constitution",
+      "paragraph": 40
+    },
+    {
+      "text": "Article 243",
+      "kind": "constitution",
+      "paragraph": 40
+    },
+    {
+      "text": "Section 3(13)",
+      "kind": "statute",
+      "paragraph": 40
+    },
+    {
+      "text": "Section 3(50)",
+      "kind": "statute",
+      "paragraph": 40
+    },
+    {
+      "text": "Section 3(7)",
+      "kind": "statute",
+      "paragraph": 40
+    },
+    {
+      "text": "Section 5(3) General Clauses Act, 1897",
+      "kind": "statute",
+      "paragraph": 40
+    },
+    {
+      "text": "Section 3(50) General Clauses Act",
+      "kind": "statute",
+      "paragraph": 41
+    },
+    {
+      "text": "Section 8A",
+      "kind": "statute",
+      "paragraph": 41
+    },
+    {
+      "text": "Section 8A Customs Tariff Act",
+      "kind": "statute",
+      "paragraph": 42
+    },
+    {
+      "text": "Section 3(7) General Clauses Act",
+      "kind": "statute",
+      "paragraph": 43
+    },
+    {
+      "text": "AIR 2000 SC 811",
+      "kind": "case_citation",
+      "paragraph": 44
+    },
+    {
+      "text": "Section 3(7) General Clauses Act",
+      "kind": "statute",
+      "paragraph": 44
+    },
+    {
+      "text": "Section 6",
+      "kind": "statute",
+      "paragraph": 44
+    },
+    {
+      "text": "(2015) 16 SCC 721",
+      "kind": "case_citation",
+      "paragraph": 45
+    },
+    {
+      "text": "Section 13",
+      "kind": "statute",
+      "paragraph": 45
+    },
+    {
+      "text": "Section 13(2)",
+      "kind": "statute",
+      "paragraph": 45
+    },
+    {
+      "text": "Section 3 General Clauses Act, 1897",
+      "kind": "statute",
+      "paragraph": 45
+    },
+    {
+      "text": "Section 3(7) General Clauses Act",
+      "kind": "statute",
+      "paragraph": 45
+    },
+    {
+      "text": "Section 30 SEBI Act, 1992",
+      "kind": "statute",
+      "paragraph": 45
+    },
+    {
+      "text": "Section 31 SEBI Act",
+      "kind": "statute",
+      "paragraph": 45
+    },
+    {
+      "text": "Section 8A Customs Tariff Act, 1975",
+      "kind": "statute",
+      "paragraph": 46
+    },
+    {
+      "text": "Section 1",
+      "kind": "statute",
+      "paragraph": 48
+    },
+    {
+      "text": "Section 2(t)",
+      "kind": "statute",
+      "paragraph": 48
+    },
+    {
+      "text": "Section 4",
+      "kind": "statute",
+      "paragraph": 48
+    },
+    {
+      "text": "Section 5",
+      "kind": "statute",
+      "paragraph": 48
+    },
+    {
+      "text": "Section 6",
+      "kind": "statute",
+      "paragraph": 48
+    },
+    {
+      "text": "Section 6A",
+      "kind": "statute",
+      "paragraph": 48
+    },
+    {
+      "text": "Section 7",
+      "kind": "statute",
+      "paragraph": 48
+    },
+    {
+      "text": "Section 7(1)(c)",
+      "kind": "statute",
+      "paragraph": 48
+    },
+    {
+      "text": "Section 13 Information Technology Act, 2000",
+      "kind": "statute",
+      "paragraph": 49
+    },
+    {
+      "text": "Section 2",
+      "kind": "statute",
+      "paragraph": 49
+    },
+    {
+      "text": "Section 13 Information Technology Act",
+      "kind": "statute",
+      "paragraph": 50
+    },
+    {
+      "text": "Section 15",
+      "kind": "statute",
+      "paragraph": 50
+    },
+    {
+      "text": "Section 46",
+      "kind": "statute",
+      "paragraph": 50
+    },
+    {
+      "text": "Section 8 Information Technology Act, 2000",
+      "kind": "statute",
+      "paragraph": 51
+    },
+    {
+      "text": "Section 8 Information Technology Act, 2000",
+      "kind": "statute",
+      "paragraph": 52
+    },
+    {
+      "text": "(2016) 16 SCC 692",
+      "kind": "case_citation",
+      "paragraph": 55
+    },
+    {
+      "text": "1952 (1) SCR 110",
+      "kind": "case_citation",
+      "paragraph": 55
+    },
+    {
+      "text": "AIR 1987 SC 1059",
+      "kind": "case_citation",
+      "paragraph": 55
+    },
+    {
+      "text": "Section 8 IT Act",
+      "kind": "statute",
+      "paragraph": 55
+    },
+    {
+      "text": "Section 8 Information Technology Act, 2000",
+      "kind": "statute",
+      "paragraph": 55
+    },
+    {
+      "text": "Section 8",
+      "kind": "statute",
+      "paragraph": 56
+    },
+    {
+      "text": "Section 8A Customs Tariff Act, 1975",
+      "kind": "statute",
+      "paragraph": 58
+    },
+    {
+      "text": "2002 (150) E.L.T. 3",
+      "kind": "case_citation",
+      "paragraph": 59
+    },
+    {
+      "text": "(1965) 1 Cri LJ 641",
+      "kind": "case_citation",
+      "paragraph": 60
+    },
+    {
+      "text": "(1965) 1 SCR 123",
+      "kind": "case_citation",
+      "paragraph": 60
+    },
+    {
+      "text": "(1987) 1 SCC 658",
+      "kind": "case_citation",
+      "paragraph": 60
+    },
+    {
+      "text": "(1994) 5 SCC 198",
+      "kind": "case_citation",
+      "paragraph": 60
+    },
+    {
+      "text": "(1996) 5 SCC 538",
+      "kind": "case_citation",
+      "paragraph": 60
+    },
+    {
+      "text": "(2000) 9 SCC 461",
+      "kind": "case_citation",
+      "paragraph": 60
+    },
+    {
+      "text": "(2016) 16 SCC 692",
+      "kind": "case_citation",
+      "paragraph": 60
+    },
+    {
+      "text": "AIR 1965 SC 722",
+      "kind": "case_citation",
+      "paragraph": 60
+    },
+    {
+      "text": "AIR 1987 SC 1059",
+      "kind": "case_citation",
+      "paragraph": 60
+    },
+    {
+      "text": "Section 14(2) Customs Act",
+      "kind": "statute",
+      "paragraph": 60
+    },
+    {
+      "text": "Section 159",
+      "kind": "statute",
+      "paragraph": 60
+    },
+    {
+      "text": "Section 25 Customs Act",
+      "kind": "statute",
+      "paragraph": 60
+    },
+    {
+      "text": "Section 25(1)",
+      "kind": "statute",
+      "paragraph": 60
+    },
+    {
+      "text": "Section 25(4)",
+      "kind": "statute",
+      "paragraph": 60
+    },
+    {
+      "text": "Section 14(2) Customs Act, 1962",
+      "kind": "statute",
+      "paragraph": 61
+    },
+    {
+      "text": "Section 7",
+      "kind": "statute",
+      "paragraph": 62
+    },
+    {
+      "text": "Section 8A Customs Tariff Act",
+      "kind": "statute",
+      "paragraph": 62
+    },
+    {
+      "text": "Section 8A(2)",
+      "kind": "statute",
+      "paragraph": 62
+    },
+    {
+      "text": "Section 11A",
+      "kind": "statute",
+      "paragraph": 63
+    },
+    {
+      "text": "Section 8A",
+      "kind": "statute",
+      "paragraph": 63
+    },
+    {
+      "text": "(1987) 4 SCC 431",
+      "kind": "case_citation",
+      "paragraph": 64
+    },
+    {
+      "text": "(1996) 8 SCC 407",
+      "kind": "case_citation",
+      "paragraph": 64
+    },
+    {
+      "text": "AIR 1961 SC 838",
+      "kind": "case_citation",
+      "paragraph": 64
+    },
+    {
+      "text": "Article 245",
+      "kind": "constitution",
+      "paragraph": 64
+    },
+    {
+      "text": "Article 246",
+      "kind": "constitution",
+      "paragraph": 64
+    },
+    {
+      "text": "Section 40",
+      "kind": "statute",
+      "paragraph": 64
+    },
+    {
+      "text": "Section 45 Banking Regulation Act, 1949",
+      "kind": "statute",
+      "paragraph": 64
+    },
+    {
+      "text": "Section 45(11)",
+      "kind": "statute",
+      "paragraph": 64
+    },
+    {
+      "text": "Section 7 Customs Tariff Act",
+      "kind": "statute",
+      "paragraph": 64
+    },
+    {
+      "text": "Section 8A Customs Tariff Act",
+      "kind": "statute",
+      "paragraph": 64
+    },
+    {
+      "text": "Section 9 Banking Companies (Acquisition and Transfer of Undertakings) Act, 1980",
+      "kind": "statute",
+      "paragraph": 64
+    },
+    {
+      "text": "(1972) 2 SCC 601",
+      "kind": "case_citation",
+      "paragraph": 65
+    },
+    {
+      "text": "(1973) 1 SCR 896",
+      "kind": "case_citation",
+      "paragraph": 65
+    },
+    {
+      "text": "(1980) 4 SCC 597",
+      "kind": "case_citation",
+      "paragraph": 65
+    },
+    {
+      "text": "(1992) 3 SCC 285",
+      "kind": "case_citation",
+      "paragraph": 65
+    },
+    {
+      "text": "(2006) 3 SCC 620",
+      "kind": "case_citation",
+      "paragraph": 65
+    },
+    {
+      "text": "(2009) 1 SCC (L&S) 408",
+      "kind": "case_citation",
+      "paragraph": 65
+    },
+    {
+      "text": "(2009) 2 SCC 589",
+      "kind": "case_citation",
+      "paragraph": 65
+    },
+    {
+      "text": "(2013) 15 SCC 1",
+      "kind": "case_citation",
+      "paragraph": 65
+    },
+    {
+      "text": "Section 4(1)",
+      "kind": "statute",
+      "paragraph": 65
+    },
+    {
+      "text": "Section 7",
+      "kind": "statute",
+      "paragraph": 65
+    },
+    {
+      "text": "Section 8A Customs Tariff Act",
+      "kind": "statute",
+      "paragraph": 65
+    },
+    {
+      "text": "(2013) 15 SCC 1",
+      "kind": "case_citation",
+      "paragraph": 66
+    },
+    {
+      "text": "(2017) 16 SCC 186",
+      "kind": "case_citation",
+      "paragraph": 66
+    },
+    {
+      "text": "Section 15",
+      "kind": "statute",
+      "paragraph": 67
+    },
+    {
+      "text": "Section 17",
+      "kind": "statute",
+      "paragraph": 67
+    },
+    {
+      "text": "Section 17(4)",
+      "kind": "statute",
+      "paragraph": 67
+    },
+    {
+      "text": "Section 46",
+      "kind": "statute",
+      "paragraph": 67
+    },
+    {
+      "text": "Section 47",
+      "kind": "statute",
+      "paragraph": 67
+    },
+    {
+      "text": "(1967) 3 SCR 661",
+      "kind": "case_citation",
+      "paragraph": 69
+    },
+    {
+      "text": "(1985)155 ITR 568",
+      "kind": "case_citation",
+      "paragraph": 69
+    },
+    {
+      "text": "(1987) 1 SCC 658",
+      "kind": "case_citation",
+      "paragraph": 69
+    },
+    {
+      "text": "(1990) 2 SCC 680",
+      "kind": "case_citation",
+      "paragraph": 69
+    },
+    {
+      "text": "(1994) 5 SCC 198",
+      "kind": "case_citation",
+      "paragraph": 69
+    },
+    {
+      "text": "(1995) ILR 2",
+      "kind": "case_citation",
+      "paragraph": 69
+    },
+    {
+      "text": "(1996) 6 SCC 634",
+      "kind": "case_citation",
+      "paragraph": 69
+    },
+    {
+      "text": "(1997) 1 SCC 66",
+      "kind": "case_citation",
+      "paragraph": 69
+    },
+    {
+      "text": "(1998) 1 SCC 365",
+      "kind": "case_citation",
+      "paragraph": 69
+    },
+    {
+      "text": "1997 (1) SCC 66",
+      "kind": "case_citation",
+      "paragraph": 69
+    },
+    {
+      "text": "1998 (1) SCC 365",
+      "kind": "case_citation",
+      "paragraph": 69
+    },
+    {
+      "text": "2000 (9) SCC 461",
+      "kind": "case_citation",
+      "paragraph": 69
+    },
+    {
+      "text": "2010 (15) SCC 670",
+      "kind": "case_citation",
+      "paragraph": 69
+    },
+    {
+      "text": "AIR 1924 Madras 257",
+      "kind": "case_citation",
+      "paragraph": 69
+    },
+    {
+      "text": "AIR 1961 SC 21",
+      "kind": "case_citation",
+      "paragraph": 69
+    },
+    {
+      "text": "Article 13",
+      "kind": "constitution",
+      "paragraph": 69
+    },
+    {
+      "text": "Article 14",
+      "kind": "constitution",
+      "paragraph": 69
+    },
+    {
+      "text": "Article 19",
+      "kind": "constitution",
+      "paragraph": 69
+    },
+    {
+      "text": "Article 240",
+      "kind": "constitution",
+      "paragraph": 69
+    },
+    {
+      "text": "Article 243",
+      "kind": "constitution",
+      "paragraph": 69
+    },
+    {
+      "text": "Article 265",
+      "kind": "constitution",
+      "paragraph": 69
+    },
+    {
+      "text": "Section 1",
+      "kind": "statute",
+      "paragraph": 69
+    },
+    {
+      "text": "Section 11",
+      "kind": "statute",
+      "paragraph": 69
+    },
+    {
+      "text": "Section 11A",
+      "kind": "statute",
+      "paragraph": 69
+    },
+    {
+      "text": "Section 11A(2)",
+      "kind": "statute",
+      "paragraph": 69
+    },
+    {
+      "text": "Section 12 Customs Act",
+      "kind": "statute",
+      "paragraph": 69
+    },
+    {
+      "text": "Section 128 Customs Act, 1962",
+      "kind": "statute",
+      "paragraph": 69
+    },
+    {
+      "text": "Section 129 Customs Act, 1962",
+      "kind": "statute",
+      "paragraph": 69
+    },
+    {
+      "text": "Section 15 Customs Act",
+      "kind": "statute",
+      "paragraph": 69
+    },
+    {
+      "text": "Section 15(1)(a)",
+      "kind": "statute",
+      "paragraph": 69
+    },
+    {
+      "text": "Section 16",
+      "kind": "statute",
+      "paragraph": 69
+    },
+    {
+      "text": "Section 17",
+      "kind": "statute",
+      "paragraph": 69
+    },
+    {
+      "text": "Section 17(1)",
+      "kind": "statute",
+      "paragraph": 69
+    },
+    {
+      "text": "Section 17(3)",
+      "kind": "statute",
+      "paragraph": 69
+    },
+    {
+      "text": "Section 17(4)",
+      "kind": "statute",
+      "paragraph": 69
+    },
+    {
+      "text": "Section 18(1)",
+      "kind": "statute",
+      "paragraph": 69
+    },
+    {
+      "text": "Section 18(1)(a)",
+      "kind": "statute",
+      "paragraph": 69
+    },
+    {
+      "text": "Section 2 Tariff Act",
+      "kind": "statute",
+      "paragraph": 69
+    },
+    {
+      "text": "Section 2(25)",
+      "kind": "statute",
+      "paragraph": 69
+    },
+    {
+      "text": "Section 2(32)",
+      "kind": "statute",
+      "paragraph": 69
+    },
+    {
+      "text": "Section 25 Customs Act",
+      "kind": "statute",
+      "paragraph": 69
+    },
+    {
+      "text": "Section 28 Customs Act",
+      "kind": "statute",
+      "paragraph": 69
+    },
+    {
+      "text": "Section 3(3) COFEPOSA Act",
+      "kind": "statute",
+      "paragraph": 69
+    },
+    {
+      "text": "Section 3(50)",
+      "kind": "statute",
+      "paragraph": 69
+    },
+    {
+      "text": "Section 3(7)",
+      "kind": "statute",
+      "paragraph": 69
+    },
+    {
+      "text": "Section 4",
+      "kind": "statute",
+      "paragraph": 69
+    },
+    {
+      "text": "Section 46 Customs Act",
+      "kind": "statute",
+      "paragraph": 69
+    },
+    {
+      "text": "Section 46(1) Customs Act",
+      "kind": "statute",
+      "paragraph": 69
+    },
+    {
+      "text": "Section 46(3)",
+      "kind": "statute",
+      "paragraph": 69
+    },
+    {
+      "text": "Section 46(4)",
+      "kind": "statute",
+      "paragraph": 69
+    },
+    {
+      "text": "Section 47 Customs Act",
+      "kind": "statute",
+      "paragraph": 69
+    },
+    {
+      "text": "Section 47(1)",
+      "kind": "statute",
+      "paragraph": 69
+    },
+    {
+      "text": "Section 47(1)(c)",
+      "kind": "statute",
+      "paragraph": 69
+    },
+    {
+      "text": "Section 47(2)",
+      "kind": "statute",
+      "paragraph": 69
+    },
+    {
+      "text": "Section 47(2)(a)",
+      "kind": "statute",
+      "paragraph": 69
+    },
+    {
+      "text": "Section 47(2)(b)",
+      "kind": "statute",
+      "paragraph": 69
+    },
+    {
+      "text": "Section 5(3) General Clauses Act",
+      "kind": "statute",
+      "paragraph": 69
+    },
+    {
+      "text": "Section 5(3) General Clauses Act, 1897",
+      "kind": "statute",
+      "paragraph": 69
+    },
+    {
+      "text": "Section 51 Companies Act, 1862",
+      "kind": "statute",
+      "paragraph": 69
+    },
+    {
+      "text": "Section 68",
+      "kind": "statute",
+      "paragraph": 69
+    },
+    {
+      "text": "Section 7(3)",
+      "kind": "statute",
+      "paragraph": 69
+    },
+    {
+      "text": "Section 7(4)",
+      "kind": "statute",
+      "paragraph": 69
+    },
+    {
+      "text": "Section 85",
+      "kind": "statute",
+      "paragraph": 69
+    },
+    {
+      "text": "Section 8A Customs Tariff Act, 1975",
+      "kind": "statute",
+      "paragraph": 69
+    },
+    {
+      "text": "Section 8A Tariff Act",
+      "kind": "statute",
+      "paragraph": 69
+    },
+    {
+      "text": "Section 8A(1) Customs Tariff Act, 1975",
+      "kind": "statute",
+      "paragraph": 69
+    },
+    {
+      "text": "Section 9 General Clauses Act",
+      "kind": "statute",
+      "paragraph": 69
+    },
+    {
+      "text": "Section 9 General Clauses Act, 1897",
+      "kind": "statute",
+      "paragraph": 69
+    },
+    {
+      "text": "Section 48 Transfer of Property Act, 1882",
+      "kind": "statute",
+      "paragraph": 72
+    },
+    {
+      "text": "Section 47 Registration Act, 1908",
+      "kind": "statute",
+      "paragraph": 74
+    },
+    {
+      "text": "Section 5",
+      "kind": "statute",
+      "paragraph": 75
+    },
+    {
+      "text": "Section 5(1) General Clauses Act, 1897",
+      "kind": "statute",
+      "paragraph": 75
+    },
+    {
+      "text": "Section 8A Tariff Act",
+      "kind": "statute",
+      "paragraph": 75
+    },
+    {
+      "text": "Article 14",
+      "kind": "constitution",
+      "paragraph": 77
+    },
+    {
+      "text": "Section 47",
+      "kind": "statute",
+      "paragraph": 77
+    },
+    {
+      "text": "Section 8A",
+      "kind": "statute",
+      "paragraph": 78
+    },
+    {
+      "text": "Section 46 Customs Act",
+      "kind": "statute",
+      "paragraph": 79
+    },
+    {
+      "text": "Section 17(4)",
+      "kind": "statute",
+      "paragraph": 80
+    },
+    {
+      "text": "1989 (4) SCC 21",
+      "kind": "case_citation",
+      "paragraph": 81
+    },
+    {
+      "text": "Section 12",
+      "kind": "statute",
+      "paragraph": 81
+    },
+    {
+      "text": "Section 15 Customs Act",
+      "kind": "statute",
+      "paragraph": 81
+    },
+    {
+      "text": "Section 15(1)",
+      "kind": "statute",
+      "paragraph": 81
+    },
+    {
+      "text": "Section 15(1)(a)",
+      "kind": "statute",
+      "paragraph": 81
+    },
+    {
+      "text": "Section 15(1)(b) Customs Act",
+      "kind": "statute",
+      "paragraph": 81
+    },
+    {
+      "text": "Section 31 Customs Act",
+      "kind": "statute",
+      "paragraph": 81
+    },
+    {
+      "text": "Section 46 Customs Act",
+      "kind": "statute",
+      "paragraph": 81
+    },
+    {
+      "text": "Section 68",
+      "kind": "statute",
+      "paragraph": 81
+    },
+    {
+      "text": "Section 8A",
+      "kind": "statute",
+      "paragraph": 81
+    },
+    {
+      "text": "2009 (5) SCC 462",
+      "kind": "case_citation",
+      "paragraph": 82
+    },
+    {
+      "text": "AIR 1968 SC 1064",
+      "kind": "case_citation",
+      "paragraph": 82
+    },
+    {
+      "text": "AIR 1994 Bom 87",
+      "kind": "case_citation",
+      "paragraph": 82
+    },
+    {
+      "text": "Article 54",
+      "kind": "constitution",
+      "paragraph": 82
+    },
+    {
+      "text": "Section 81",
+      "kind": "statute",
+      "paragraph": 82
+    },
+    {
+      "text": "2015 (9) SCC 502",
+      "kind": "case_citation",
+      "paragraph": 83
+    },
+    {
+      "text": "Article 173",
+      "kind": "constitution",
+      "paragraph": 83
+    },
+    {
+      "text": "Section 36",
+      "kind": "statute",
+      "paragraph": 83
+    },
+    {
+      "text": "Section 36(2)",
+      "kind": "statute",
+      "paragraph": 83
+    },
+    {
+      "text": "Section 36(2)(a)",
+      "kind": "statute",
+      "paragraph": 83
+    },
+    {
+      "text": "1975 (2) SCC 274",
+      "kind": "case_citation",
+      "paragraph": 84
+    },
+    {
+      "text": "1990 (3) SCC 87",
+      "kind": "case_citation",
+      "paragraph": 84
+    },
+    {
+      "text": "2008 (7) SCC 353",
+      "kind": "case_citation",
+      "paragraph": 84
+    },
+    {
+      "text": "Section 15",
+      "kind": "statute",
+      "paragraph": 84
+    },
+    {
+      "text": "Section 5 General Clauses Act",
+      "kind": "statute",
+      "paragraph": 85
+    },
+    {
+      "text": "Section 8A Tariff Act",
+      "kind": "statute",
+      "paragraph": 85
+    }
+  ]
+}

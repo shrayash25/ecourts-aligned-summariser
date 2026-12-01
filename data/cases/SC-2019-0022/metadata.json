@@ -1,0 +1,92 @@
+{
+  "case_id": "SC-2019-0022",
+  "title": "SHREE SHREE RAM JANKI JI ASTHAN TAPOVAN MANDIR & ANR. v. THE STATE OF JHARKHAND & ORS.",
+  "court": "Supreme Court of India",
+  "bench": [
+    "D.Y. CHANDRACHUD",
+    "HEMANT GUPTA"
+  ],
+  "decision_date": "2019-05-01",
+  "case_number": "CIVIL APPEAL No. 4003/2019",
+  "neutral_citation": "2019 INSC 609",
+  "case_type": "constitutional",
+  "category": "other constitutional",
+  "outcome": "allowed",
+  "statutes": [
+    "Article 226",
+    "Article 21"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2019/english/2019_8_137_150_EN.pdf",
+  "summary": "The appellants, a temple trust (Shree Shree Ram Janki Ji Asthan Tapovan Mandir) and its pujari, challenged an order of the Jharkhand High Court in a public interest writ petition filed by respondent No. 8, who described himself as a vigilant citizen and Hindu. The High Court had held that the deity's land at Ranchi could not have been transferred in view of earlier trust deeds. It found that a 2005 trust deed was made to facilitate illegal transfers and that permissions rested on misrepresentation and fraud. It directed the Central Bureau of Investigation to investigate. The appellants said the trust had statutory approvals and sold property for better management. The Supreme Court noted that the petitioner had made no police complaint or complaint to any authority and that the High Court returned findings on disputed facts in a public interest case. It held that a religious endowment has no public element for such litigation. Citing the Constitution Bench in State of West Bengal v. Committee for Protection of Democratic Rights and other decisions, it said a CBI investigation may be ordered only sparingly, in exceptional cases with sufficient prima facie material. The sale of trust property gave rise to a civil dispute, and the High Court's remarks against the Government and the Board were untenable. The Court allowed the appeal, set aside the High Court's order and dismissed the writ petition.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 28(j)",
+      "kind": "statute",
+      "paragraph": 11
+    },
+    {
+      "text": "Section 44 Bihar Hindu Religious Trust Act, 1950",
+      "kind": "statute",
+      "paragraph": 11
+    },
+    {
+      "text": "Article 226",
+      "kind": "constitution",
+      "paragraph": 12
+    },
+    {
+      "text": "Article 32",
+      "kind": "constitution",
+      "paragraph": 12
+    },
+    {
+      "text": "Article 21",
+      "kind": "constitution",
+      "paragraph": 13
+    },
+    {
+      "text": "Article 226",
+      "kind": "constitution",
+      "paragraph": 13
+    },
+    {
+      "text": "(2016) 7 SCC 597",
+      "kind": "case_citation",
+      "paragraph": 15
+    },
+    {
+      "text": "(2011) 12 SCC 328",
+      "kind": "case_citation",
+      "paragraph": 18
+    },
+    {
+      "text": "Article 21",
+      "kind": "constitution",
+      "paragraph": 18
+    },
+    {
+      "text": "Article 226",
+      "kind": "constitution",
+      "paragraph": 18
+    },
+    {
+      "text": "Section 154(3) CrPC",
+      "kind": "statute",
+      "paragraph": 18
+    },
+    {
+      "text": "Section 156(3) CrPC",
+      "kind": "statute",
+      "paragraph": 18
+    },
+    {
+      "text": "Section 482 CrPC",
+      "kind": "statute",
+      "paragraph": 18
+    }
+  ]
+}

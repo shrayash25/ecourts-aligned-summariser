@@ -1,0 +1,173 @@
+{
+  "case_id": "SC-2022-0023",
+  "title": "MUSSTT REHANA BEGUM v. STATE OF ASSAM & ANR.",
+  "court": "Supreme Court of India",
+  "bench": [
+    "D.Y. CHANDRACHUD",
+    "BELA M. TRIVEDI"
+  ],
+  "decision_date": "2022-01-21",
+  "case_number": "CRIMINAL APPEAL No. 118/2022",
+  "neutral_citation": "2022 INSC 80",
+  "case_type": "criminal",
+  "category": "quashing",
+  "outcome": "allowed",
+  "statutes": [
+    "Section 482 CrPC",
+    "Section 495 IPC",
+    "Section 494 IPC"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2022/english/2022_3_962_976_EN.pdf",
+  "summary": "The appellant, Musstt Rehana Begum, appealed against a Gauhati High Court judgment dismissing her application under Section 482 of the Code of Criminal Procedure to quash a complaint pending before a magistrate in Guwahati for offences under Sections 494 and 495 of the Indian Penal Code. The second respondent, her husband by a 1996 marriage under Muslim law, alleged that she married him while concealing a subsisting marriage to another man. She said the complaint was a counter blast to her own complaints, including one about a forged divorce certificate sent by him. The Family Court had declared his purported divorce null and void and had found that he failed to prove she was already married to that other man when she married him. His appeal against that judgment was dismissed for non-prosecution. The High Court had called the prior marriage highly contentious and a matter for trial. The Supreme Court examined the principles for quashing in Neeharika Infrastructure and Bhajan Lal. It held that the civil court finding on the very issue, binding between the parties, could be relied on and that the High Court was not justified in treating the issue as contentious. The Court allowed the appeal, set aside the High Court judgment, allowed the quashing petition and quashed the complaint.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 482 CrPC",
+      "kind": "statute",
+      "paragraph": 3
+    },
+    {
+      "text": "Section 494 IPC",
+      "kind": "statute",
+      "paragraph": 3
+    },
+    {
+      "text": "Section 495 IPC",
+      "kind": "statute",
+      "paragraph": 3
+    },
+    {
+      "text": "Section 495 IPC",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 34 IPC",
+      "kind": "statute",
+      "paragraph": 5
+    },
+    {
+      "text": "Section 406 IPC",
+      "kind": "statute",
+      "paragraph": 5
+    },
+    {
+      "text": "Section 420 IPC",
+      "kind": "statute",
+      "paragraph": 5
+    },
+    {
+      "text": "Section 468 IPC",
+      "kind": "statute",
+      "paragraph": 5
+    },
+    {
+      "text": "Section 495 IPC",
+      "kind": "statute",
+      "paragraph": 5
+    },
+    {
+      "text": "Section 498A IPC",
+      "kind": "statute",
+      "paragraph": 5
+    },
+    {
+      "text": "Section 482 CrPC",
+      "kind": "statute",
+      "paragraph": 6
+    },
+    {
+      "text": "Section 482 CrPC",
+      "kind": "statute",
+      "paragraph": 10
+    },
+    {
+      "text": "Section 494 IPC",
+      "kind": "statute",
+      "paragraph": 11
+    },
+    {
+      "text": "(2004) 6 SCC 522",
+      "kind": "case_citation",
+      "paragraph": 14
+    },
+    {
+      "text": "1960 Cri LJ 1239",
+      "kind": "case_citation",
+      "paragraph": 14
+    },
+    {
+      "text": "2021 SCC OnLine SC 315",
+      "kind": "case_citation",
+      "paragraph": 14
+    },
+    {
+      "text": "AIR 1960 SC 866",
+      "kind": "case_citation",
+      "paragraph": 14
+    },
+    {
+      "text": "Article 226",
+      "kind": "constitution",
+      "paragraph": 14
+    },
+    {
+      "text": "Section 155(2)",
+      "kind": "statute",
+      "paragraph": 14
+    },
+    {
+      "text": "Section 156(1)",
+      "kind": "statute",
+      "paragraph": 14
+    },
+    {
+      "text": "Section 482 CrPC",
+      "kind": "statute",
+      "paragraph": 14
+    },
+    {
+      "text": "(1996) 9 SCC 1",
+      "kind": "case_citation",
+      "paragraph": 15
+    },
+    {
+      "text": "(2004) 1 SCC 691",
+      "kind": "case_citation",
+      "paragraph": 15
+    },
+    {
+      "text": "(2007) 12 SCC 369",
+      "kind": "case_citation",
+      "paragraph": 15
+    },
+    {
+      "text": "Section 482 CrPC",
+      "kind": "statute",
+      "paragraph": 15
+    },
+    {
+      "text": "Section 494 IPC",
+      "kind": "statute",
+      "paragraph": 15
+    },
+    {
+      "text": "Section 495 IPC",
+      "kind": "statute",
+      "paragraph": 15
+    },
+    {
+      "text": "Section 7(1) Family Courts Act, 1984",
+      "kind": "statute",
+      "paragraph": 15
+    },
+    {
+      "text": "Section 7(2)",
+      "kind": "statute",
+      "paragraph": 15
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "case_id": "HC-DEL-2023-0007",
+  "title": "EMPLOYEES STATE INSURANCE CORPORATION & ANR. v. AJAY KUMAR & ORS.",
+  "court": "High Court of Delhi",
+  "bench": [
+    "V. KAMESWAR RAO",
+    "ANOOP KUMAR MENDIRATTA"
+  ],
+  "decision_date": "2023-05-09",
+  "case_number": "W.P.(C)/6070/2023",
+  "neutral_citation": null,
+  "case_type": "service",
+  "category": "other service",
+  "outcome": "dismissed",
+  "statutes": [
+    "Article 226"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-high-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2023/court=7_26/bench=dhcdb/DLHC010174052023_1_2023-05-09.pdf",
+  "summary": "The Employees State Insurance Corporation and another challenged an order of the Central Administrative Tribunal, Principal Bench, which had allowed the application of the respondents, para medics working with the Corporation. The respondents had taken an advance for Leave Travel Concession for the 2018-2021 block year, travelled by air with their families and booked tickets through an airline's web portal rather than through the authorised agents named in a circular. The Corporation ordered recovery of the LTC amount, and the Tribunal set that order aside and directed refund of the claimed amount on proof of travel. The Corporation argued that the circular barred booking from private agents or websites. The High Court noted earlier decisions of its own in which, in similar cases, claims were reimbursed at the price charged by authorised agents with any excess recovered, and a case where interference was refused under Article 226 of the Constitution of India. It observed that the respondents held Group-C posts and that the Corporation had not claimed they sought more than they would have paid an authorised agent. The Court therefore upheld the Tribunal's order, modifying it so that the Corporation may recover any excess over the authorised agent's price within four weeks and pay any balance within four weeks after. The writ petition was dismissed.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Article 226",
+      "kind": "constitution",
+      "paragraph": 9
+    }
+  ]
+}

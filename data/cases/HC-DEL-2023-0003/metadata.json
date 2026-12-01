@@ -1,0 +1,203 @@
+{
+  "case_id": "HC-DEL-2023-0003",
+  "title": "THE COMMISSIONER OF INCOME TAX - INTERNATIONAL TAXATION -3 v. SPRINGER NATURE CUSTOMER SERVICES CENTRE GMBH (EARLIER KNOWN AS SPRINGER CUSTOMERS CENTRE GMBH)",
+  "court": "High Court of Delhi",
+  "bench": [
+    "RAJIV SHAKDHER",
+    "MR. GIRISH KATHPALIA"
+  ],
+  "decision_date": "2023-07-12",
+  "case_number": "ITA/306/2023",
+  "neutral_citation": null,
+  "case_type": "tax",
+  "category": "income tax",
+  "outcome": "dismissed",
+  "statutes": [
+    "Article 12",
+    "Article 12(4)",
+    "Article 4"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-high-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2023/court=7_26/bench=dhcdb/DLHC010207482023_1_2023-07-12.pdf",
+  "summary": "The Commissioner of Income Tax (International Taxation-3) appealed to the High Court of Delhi against an order of the Income Tax Appellate Tribunal for Assessment Year 2013-14. The respondent, a German company that acted as a non-exclusive global sales representative of Springer affiliates under a Commissionaire Agreement with an Indian entity, had three additions made to its income by the Assessing Officer, who treated them as royalty. The first appellate authority treated the commission of Rs. 22,89,835 as fees for technical services and upheld the subscription fee additions as royalty. The Tribunal deleted the commission addition and the subscription fee addition. The question was whether the commission was for managerial, technical or consultancy services, and whether the subscription fee was royalty or fees for technical services. The Court held that promotion, sale, distribution and support services required no special skill or knowledge, involved no managerial control and were not technical or consultancy services, and that human intervention alone did not make them so. It refused to entertain the new argument that the subscription fee was fees for technical services, and found no grant of copyright rights, so the fee was not royalty. Finding no substantial question of law, the Court closed the appeal, in effect leaving the Tribunal's order undisturbed.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 143(1) Income Tax Act, 1961",
+      "kind": "statute",
+      "paragraph": 3
+    },
+    {
+      "text": "Section 143(2)",
+      "kind": "statute",
+      "paragraph": 3
+    },
+    {
+      "text": "Article 12",
+      "kind": "constitution",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 143(3)",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 144C(3)(a)",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 9(1)(vi)",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "Article 12(4)",
+      "kind": "constitution",
+      "paragraph": 5
+    },
+    {
+      "text": "Section 9(1)(vii)",
+      "kind": "statute",
+      "paragraph": 5
+    },
+    {
+      "text": "3826/DEL/2019",
+      "kind": "case_citation",
+      "paragraph": 6
+    },
+    {
+      "text": "[2021] 432 ITR 471",
+      "kind": "case_citation",
+      "paragraph": 6
+    },
+    {
+      "text": "[2014] 227 taxmann.com 351",
+      "kind": "case_citation",
+      "paragraph": 9
+    },
+    {
+      "text": "[2016] 383 ITR 1",
+      "kind": "case_citation",
+      "paragraph": 9
+    },
+    {
+      "text": "Article 12",
+      "kind": "constitution",
+      "paragraph": 9
+    },
+    {
+      "text": "Section 9",
+      "kind": "statute",
+      "paragraph": 9
+    },
+    {
+      "text": "[2005] 278 ITR 97",
+      "kind": "case_citation",
+      "paragraph": 11
+    },
+    {
+      "text": "[2015] 371 ITR 453",
+      "kind": "case_citation",
+      "paragraph": 11
+    },
+    {
+      "text": "[2021] 126 taxmann.com 25",
+      "kind": "case_citation",
+      "paragraph": 11
+    },
+    {
+      "text": "(2012) 23 taxmann.com 393",
+      "kind": "case_citation",
+      "paragraph": 13
+    },
+    {
+      "text": "[1977] 106 ITR 895",
+      "kind": "case_citation",
+      "paragraph": 13
+    },
+    {
+      "text": "[2001] 251 ITR 53",
+      "kind": "case_citation",
+      "paragraph": 13
+    },
+    {
+      "text": "[2015] 57 taxmann.com 450",
+      "kind": "case_citation",
+      "paragraph": 13
+    },
+    {
+      "text": "[2018] 94 taxmann.com 449",
+      "kind": "case_citation",
+      "paragraph": 13
+    },
+    {
+      "text": "[2020] 428 ITR 285",
+      "kind": "case_citation",
+      "paragraph": 13
+    },
+    {
+      "text": "Article 12(4)",
+      "kind": "constitution",
+      "paragraph": 15
+    },
+    {
+      "text": "Article 15",
+      "kind": "constitution",
+      "paragraph": 15
+    },
+    {
+      "text": "Section 9",
+      "kind": "statute",
+      "paragraph": 15
+    },
+    {
+      "text": "Section 9(1)(vii)(b)",
+      "kind": "statute",
+      "paragraph": 15
+    },
+    {
+      "text": "Article 4",
+      "kind": "constitution",
+      "paragraph": 17
+    },
+    {
+      "text": "Article 1",
+      "kind": "constitution",
+      "paragraph": 20
+    },
+    {
+      "text": "Article 12",
+      "kind": "constitution",
+      "paragraph": 20
+    },
+    {
+      "text": "Article 3",
+      "kind": "constitution",
+      "paragraph": 20
+    },
+    {
+      "text": "Article 33",
+      "kind": "constitution",
+      "paragraph": 20
+    },
+    {
+      "text": "Article 5",
+      "kind": "constitution",
+      "paragraph": 20
+    },
+    {
+      "text": "Article 3",
+      "kind": "constitution",
+      "paragraph": 22
+    },
+    {
+      "text": "Article 4",
+      "kind": "constitution",
+      "paragraph": 22
+    }
+  ]
+}

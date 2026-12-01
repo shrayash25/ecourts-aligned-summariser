@@ -1,0 +1,102 @@
+{
+  "case_id": "HC-KER-2023-0009",
+  "title": "BIPIN SUNNY v. STATE OF KERALA",
+  "court": "High Court of Kerala",
+  "bench": [
+    "HONOURABLE MR. JUSTICE A. BADHARUDEEN"
+  ],
+  "decision_date": "2023-03-02",
+  "case_number": "Bail Appl./269/2023",
+  "neutral_citation": null,
+  "case_type": "criminal",
+  "category": "anticipatory bail",
+  "outcome": "dismissed",
+  "statutes": [
+    "Section 341 IPC",
+    "Section 325 IPC",
+    "Section 308 IPC"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-high-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2023/court=32_4/bench=highcourtofkerala/KLHC010017742023_1_2023-03-02.pdf",
+  "summary": "The petitioner, the sole accused in Crime No.27 of 2023 of Aloor Police Station, Thrissur, applied under Section 438 of the Code of Criminal Procedure for anticipatory bail. The prosecution alleged that on 07.01.2023 he wrongfully restrained the de facto complainant and stabbed him, causing injuries to the abdomen and right wrist, and it charged offences under Sections 341, 325 and 308 of the Indian Penal Code. The petitioner said he was innocent and that the case was a counterblast to Crime No.26 of 2023, which he had himself reported and which arose from a dispute within a church group, 'Muriyad Zion Sabha'. He offered to cooperate with the investigation. The de facto complainant, a native of Tamil Nadu with no connection to those disputes, opposed bail with photographs and medical documents. The Public Prosecutor said custodial interrogation was needed to recover the weapon. The High Court noted the wound certificate and the one-hour gap between the two occurrences, and held that this occurrence was separate from the other. It found the petitioner's involvement established prima facie and held that custodial interrogation was necessary to recover the weapon. It held that this was not a fit case for anticipatory bail and dismissed the petition.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 438 CrPC",
+      "kind": "statute",
+      "paragraph": 1
+    },
+    {
+      "text": "Section 308 IPC",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 325 IPC",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 341 IPC",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 144",
+      "kind": "statute",
+      "paragraph": 10
+    },
+    {
+      "text": "Section 148",
+      "kind": "statute",
+      "paragraph": 10
+    },
+    {
+      "text": "Section 149 IPC",
+      "kind": "statute",
+      "paragraph": 10
+    },
+    {
+      "text": "Section 206",
+      "kind": "statute",
+      "paragraph": 10
+    },
+    {
+      "text": "Section 323",
+      "kind": "statute",
+      "paragraph": 10
+    },
+    {
+      "text": "Section 324",
+      "kind": "statute",
+      "paragraph": 10
+    },
+    {
+      "text": "Section 342",
+      "kind": "statute",
+      "paragraph": 10
+    },
+    {
+      "text": "Section 427",
+      "kind": "statute",
+      "paragraph": 10
+    },
+    {
+      "text": "Section 308 IPC",
+      "kind": "statute",
+      "paragraph": 11
+    },
+    {
+      "text": "Section 325 IPC",
+      "kind": "statute",
+      "paragraph": 11
+    },
+    {
+      "text": "Section 341 IPC",
+      "kind": "statute",
+      "paragraph": 11
+    }
+  ]
+}

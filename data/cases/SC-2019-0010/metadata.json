@@ -1,0 +1,66 @@
+{
+  "case_id": "SC-2019-0010",
+  "title": "THE STATE OF RAJASTHAN & ORS. v. TRILOK RAM",
+  "court": "Supreme Court of India",
+  "bench": [
+    "SANJAY KISHAN KAUL",
+    "K.M. JOSEPH"
+  ],
+  "decision_date": "2019-09-12",
+  "case_number": "CIVIL APPEAL No. 7215/2019",
+  "neutral_citation": "2019 INSC 1026",
+  "case_type": "civil",
+  "category": "recruitment and appointment",
+  "outcome": "allowed",
+  "statutes": [
+    "Section 23 Right of Children to Free and Compulsory Education Act, 2009"
+  ],
+  "language_original": "bn",
+  "translation_method": "human",
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2019/regional/2019_12_373_389_BEN.pdf",
+  "summary": "The State of Rajasthan and others appealed against a Division Bench judgment of the High Court that allowed the writ petition of the respondent, Trilok Ram. A 2013 advertisement invited applications for Teachers Grade III in the Zila Parishads and required the educational qualifications to be held on the last date for applications. The respondent was still undergoing the B.S.T.C. course on that date, which is an essential qualification, but applied and later scored above the cut-off. He was left out of the select list. The Single Judge dismissed his petition. The Division Bench allowed it, holding that a proviso to Rule 266(3) of the Rajasthan Panchayati Raj Rules, 1996 survived the substitution of the rule in 2011. That proviso let candidates who had appeared in the examination apply if they gave proof of the qualification before the result. The Supreme Court held that substitution repeals the old provision and enacts a new one. The proviso was an integral part of clause (3), had been expressly re-inserted after the 2006 substitution, and had not been restored after the 2011 substitution. It therefore ceased to exist, and the advertisement did not conflict with the rules. The Court allowed the appeal and set aside the High Court judgment.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 23 Right of Children to Free and Compulsory Education Act, 2009",
+      "kind": "statute",
+      "paragraph": 11
+    },
+    {
+      "text": "Section 102 Rajasthan Panchayati Raj Act, 1994",
+      "kind": "statute",
+      "paragraph": 12
+    },
+    {
+      "text": "Section 23 Right of Children to Free and Compulsory Education Act, 2009",
+      "kind": "statute",
+      "paragraph": 12
+    },
+    {
+      "text": "(1969) 1 SCC 255",
+      "kind": "case_citation",
+      "paragraph": 17
+    },
+    {
+      "text": "(1969) 3 SCR 40",
+      "kind": "case_citation",
+      "paragraph": 17
+    },
+    {
+      "text": "(1974) 1 SCC 202",
+      "kind": "case_citation",
+      "paragraph": 17
+    },
+    {
+      "text": "(1974) 2 SCR 530",
+      "kind": "case_citation",
+      "paragraph": 17
+    },
+    {
+      "text": "AIR 1996 SC 2181",
+      "kind": "case_citation",
+      "paragraph": 17
+    }
+  ]
+}

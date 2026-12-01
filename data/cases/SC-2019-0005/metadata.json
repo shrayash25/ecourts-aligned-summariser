@@ -1,0 +1,23 @@
+{
+  "case_id": "SC-2019-0005",
+  "title": "RAGINI SINHA v. STATE OF BIHAR & ORS.",
+  "court": "Supreme Court of India",
+  "bench": [
+    "ABHAY MANOHAR SAPRE",
+    "INDU MALHOTRA"
+  ],
+  "decision_date": "2019-01-07",
+  "case_number": "CIVIL APPEAL No. 7224/2012",
+  "neutral_citation": "2019 INSC 20",
+  "case_type": "labour",
+  "category": "other labour",
+  "outcome": "dismissed",
+  "statutes": [],
+  "language_original": "pa",
+  "translation_method": "human",
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2019/regional/2019_1_68_73_PUN.pdf",
+  "summary": "The appellant, Ragini Sinha, an employer, appealed against Patna High Court orders that upheld minimum wage awards in favour of two workers. The workers, Santosh Kumar and Hira Singh, had claimed under the Minimum Wages Act, 1948 that they worked on her land from 01.01.1991 to 30.10.1992 and were not paid. The competent authority allowed their claims and directed payment of wages with a penalty, and the appellate authority affirmed this. A Single Judge dismissed her writ petitions and a Division Bench dismissed her appeals. The Supreme Court held that the case turned on a pure question of fact on which the two authorities had given a concurrent finding binding on the High Court. It also noted that the workers were not impleaded in the writ petitions, that her later impleadment application in the intra-court appeals was rightly rejected for delay, and that the workers had died and their legal representatives were not joined. Examining the merits anyway, it found she had been given sufficient opportunity and that the penalty was justified by the proven breaches. The appeals were dismissed, and she was directed to pay the amount due to the workers' legal representatives within three months.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": []
+}

@@ -1,0 +1,136 @@
+{
+  "case_id": "SC-2019-0002",
+  "title": "R. S. ANJAYYA GUPTA v. THIPPAIAH SETTY & ORS.",
+  "court": "Supreme Court of India",
+  "bench": [
+    "A.M. KHANWILKAR",
+    "AJAY RASTOGI"
+  ],
+  "decision_date": "2019-07-01",
+  "case_number": "CIVIL APPEAL No. 7418/2009",
+  "neutral_citation": "2019 INSC 699",
+  "case_type": "family",
+  "category": "partition",
+  "outcome": "remanded",
+  "statutes": [
+    "Order 41 Rule 31 CPC"
+  ],
+  "language_original": "hi",
+  "translation_method": "human",
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2019/regional/2019_8_869_882_HIN.pdf",
+  "summary": "The appellant, the eldest son of the original defendant No.3, challenged the High Court of Karnataka's judgment in a first appeal arising from a partition suit filed by his younger brother, respondent No.1. The plaintiff claimed that the properties in Schedules A and B were bought in the appellant's name with joint family funds, while the appellant said he bought them with his own funds and loans and was their absolute owner. The Trial Court found the properties to be joint family properties, held that the appellant had not discharged the burden of proving self-acquisition once a joint family nucleus was shown, and ordered partition with 5/12 share each to the three brothers and the remaining 1/12 to the three sisters. The High Court upheld this in a short judgment, and the review petition was dismissed. The Supreme Court held that the first appellate court must analyse the evidence and give reasons under Section 96 and Order 41 Rule 31 of the Code of Civil Procedure. It found the High Court's judgment cryptic, since its first five paragraphs only reproduced the submissions of counsel. It expressed no opinion on the merits. It allowed the appeals, set aside the High Court's judgment and the review order, and remanded the first appeal to the High Court for fresh decision, requesting that it be disposed of expeditiously.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 1300",
+      "kind": "statute",
+      "paragraph": 3
+    },
+    {
+      "text": "(1969) 1 SCC 386",
+      "kind": "case_citation",
+      "paragraph": 14
+    },
+    {
+      "text": "(2001) 4 SCC 756",
+      "kind": "case_citation",
+      "paragraph": 14
+    },
+    {
+      "text": "(2007) 1 SCC 521",
+      "kind": "case_citation",
+      "paragraph": 14
+    },
+    {
+      "text": "(2018) 1 SCC 604",
+      "kind": "case_citation",
+      "paragraph": 14
+    },
+    {
+      "text": "AIR 1968 SC 1276",
+      "kind": "case_citation",
+      "paragraph": 14
+    },
+    {
+      "text": "(1968) 2 SCR 62",
+      "kind": "case_citation",
+      "paragraph": 16
+    },
+    {
+      "text": "(2001) 3 SCC 179",
+      "kind": "case_citation",
+      "paragraph": 16
+    },
+    {
+      "text": "(2017) 15 SCC 309",
+      "kind": "case_citation",
+      "paragraph": 16
+    },
+    {
+      "text": "(2001) 3 SCC 179",
+      "kind": "case_citation",
+      "paragraph": 17
+    },
+    {
+      "text": "(2005) 10 SCC 243",
+      "kind": "case_citation",
+      "paragraph": 17
+    },
+    {
+      "text": "(2011) 12 SCC 174",
+      "kind": "case_citation",
+      "paragraph": 17
+    },
+    {
+      "text": "AIR 1951 SC 120",
+      "kind": "case_citation",
+      "paragraph": 17
+    },
+    {
+      "text": "AIR 1967 SC 1124",
+      "kind": "case_citation",
+      "paragraph": 17
+    },
+    {
+      "text": "Order 41 Rule 31 CPC",
+      "kind": "statute",
+      "paragraph": 17
+    },
+    {
+      "text": "Section 96",
+      "kind": "statute",
+      "paragraph": 17
+    },
+    {
+      "text": "(1974) 2 SCC 492",
+      "kind": "case_citation",
+      "paragraph": 18
+    },
+    {
+      "text": "(2005) 12 SCC 303",
+      "kind": "case_citation",
+      "paragraph": 18
+    },
+    {
+      "text": "(2010) 13 SCC 530",
+      "kind": "case_citation",
+      "paragraph": 18
+    },
+    {
+      "text": "(2016) 13 SCC 124",
+      "kind": "case_citation",
+      "paragraph": 18
+    },
+    {
+      "text": "AIR 1969 Kerala 316",
+      "kind": "case_citation",
+      "paragraph": 18
+    },
+    {
+      "text": "Section 96 CPC",
+      "kind": "statute",
+      "paragraph": 18
+    }
+  ]
+}

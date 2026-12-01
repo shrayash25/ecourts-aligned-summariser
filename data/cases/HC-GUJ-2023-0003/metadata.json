@@ -1,0 +1,40 @@
+{
+  "case_id": "HC-GUJ-2023-0003",
+  "title": "MANHAR MALJIBHAI PARMAR v. UDAYSINH MALJI PARMAR",
+  "court": "High Court of Gujarat",
+  "bench": [
+    "HONOURABLE MS. JUSTICE GITA GOPI"
+  ],
+  "decision_date": "2023-11-01",
+  "case_number": "FA/2574/2012",
+  "neutral_citation": null,
+  "case_type": "civil",
+  "category": "motor accident",
+  "outcome": "partly_allowed",
+  "statutes": [
+    "Section 163A Motor Vehicles Act, 1988"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-high-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2023/court=24_17/bench=gujarathc/GJHC240397662012_1_2023-11-01.pdf",
+  "summary": "The appellant, a driver employed by the first opponent, was injured when the Tata Spacio vehicle he was driving met with an accident after an animal suddenly came on the road and the brakes failed. His claim petition under Section 163A of the Motor Vehicles Act, 1988 was rejected by the Motor Accident Claims Tribunal on the ground of his sole negligence, relying on a Supreme Court decision treating a driver as stepping into the owner's shoes. In the High Court, the insurance company supported the Tribunal. The question was whether the insurer could avoid liability towards the paid driver. The Court noted that it was admitted that the appellant was an employee of the first opponent and that the insurer had received the workmen's compensation employee premium, so under a Gujarat High Court decision the insurer could not escape liability. Taking income of Rs. 36,000 a year, the age of 37 and the Section 163A schedule, it computed Rs. 5,40,000, applied 35 percent disability, and added amounts for pain and medical expenses, awarding Rs. 2,09,000 with 7.5 percent interest from the filing of the claim. The award was modified and the appeal was partly allowed.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 163A Motor Vehicles Act, 1988",
+      "kind": "statute",
+      "paragraph": 1
+    },
+    {
+      "text": "2009 ACJ 2020",
+      "kind": "case_citation",
+      "paragraph": 3
+    },
+    {
+      "text": "Section 163A MV Act",
+      "kind": "statute",
+      "paragraph": 4
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "case_id": "SC-2021-0003",
+  "title": "GEETA GUPTA v. RAMESH CHANDRA DWIVEDI & ORS.",
+  "court": "Supreme Court of India",
+  "bench": [
+    "AJAY RASTOGI",
+    "ABHAY S. OKA"
+  ],
+  "decision_date": "2021-09-20",
+  "case_number": "CIVIL APPEAL No. 4750/2011",
+  "neutral_citation": "2021 INSC 500",
+  "case_type": "civil",
+  "category": "eviction",
+  "outcome": "dismissed",
+  "statutes": [
+    "Section 16 Uttar Pradesh Urban Buildings (Regulation of Letting, Rent and Eviction) Act, 1972"
+  ],
+  "language_original": "ml",
+  "translation_method": "human",
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2021/regional/2021_9_73_80_MAL.pdf",
+  "summary": "The appellant, Geeta Gupta, claimed to own premises in Kanpur Nagar that she bought by a sale deed dated 13th March 1994 from the original owners through a power of attorney holder. An application for allotment of the premises, said to have fallen vacant, was made under Section 16 of the Uttar Pradesh Urban Buildings (Regulation of Letting, Rent and Eviction) Act, 1972. The Additional City Magistrate held that the first respondent had been inducted as tenant in 1975 by one Dhruv Narayan Tripathi, acting for the owners, so the premises were not vacant. The Allahabad High Court rejected her writ petition. She argued that Tripathi had no authority to induct the respondent and that the premises were vacant on 5th July 1976. The Supreme Court found no error in the inference that the respondent was inducted with the owners' consent, since they had never objected from 1975. Under Section 14 of the Act he was therefore a deemed tenant. The appeal was dismissed. The Court said she would have to seek eviction under Section 20, or possibly Section 21. It directed the respondent to deposit arrears of rent within six weeks and keep paying rent, and asked that any eviction proceedings be given priority.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 12",
+      "kind": "statute",
+      "paragraph": 3
+    },
+    {
+      "text": "Section 16 Uttar Pradesh Urban Buildings (Regulation of Letting, Rent and Eviction) Act, 1972",
+      "kind": "statute",
+      "paragraph": 3
+    },
+    {
+      "text": "(1995) 1 SCC 537",
+      "kind": "case_citation",
+      "paragraph": 7
+    },
+    {
+      "text": "(2005) 5 SCC 531",
+      "kind": "case_citation",
+      "paragraph": 7
+    },
+    {
+      "text": "(2017) 15 SCC 230",
+      "kind": "case_citation",
+      "paragraph": 7
+    },
+    {
+      "text": "Section 30",
+      "kind": "statute",
+      "paragraph": 7
+    },
+    {
+      "text": "Section 12",
+      "kind": "statute",
+      "paragraph": 9
+    },
+    {
+      "text": "Section 16",
+      "kind": "statute",
+      "paragraph": 10
+    },
+    {
+      "text": "Section 14",
+      "kind": "statute",
+      "paragraph": 11
+    },
+    {
+      "text": "Section 2",
+      "kind": "statute",
+      "paragraph": 11
+    },
+    {
+      "text": "Section 14",
+      "kind": "statute",
+      "paragraph": 13
+    },
+    {
+      "text": "Section 14",
+      "kind": "statute",
+      "paragraph": 14
+    },
+    {
+      "text": "Section 20",
+      "kind": "statute",
+      "paragraph": 14
+    },
+    {
+      "text": "Section 21",
+      "kind": "statute",
+      "paragraph": 14
+    },
+    {
+      "text": "Section 12",
+      "kind": "statute",
+      "paragraph": 15
+    },
+    {
+      "text": "Section 18",
+      "kind": "statute",
+      "paragraph": 15
+    },
+    {
+      "text": "Section 30",
+      "kind": "statute",
+      "paragraph": 16
+    },
+    {
+      "text": "Section 30",
+      "kind": "statute",
+      "paragraph": 17
+    }
+  ]
+}

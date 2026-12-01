@@ -1,0 +1,96 @@
+{
+  "case_id": "SC-2021-0009",
+  "title": "RANBIR SINGH v. EXECUTIVE ENG. P.W.D",
+  "court": "Supreme Court of India",
+  "bench": [
+    "K.M. JOSEPH",
+    "PAMIDIGHANTAM SRI NARASIMHA"
+  ],
+  "decision_date": "2021-09-02",
+  "case_number": "CIVIL APPEAL No. 4483/2010",
+  "neutral_citation": "2021 INSC 439",
+  "case_type": "labour",
+  "category": "industrial dispute",
+  "outcome": "partly_allowed",
+  "statutes": [
+    "Section 25F Industrial Disputes Act, 1947"
+  ],
+  "language_original": "ml",
+  "translation_method": "human",
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2021/regional/2021_6_102_108_MAL.pdf",
+  "summary": "The appellant, Ranbir Singh, a daily wager who said he was appointed verbally in 1983 and terminated verbally in 1991, appealed against a High Court judgment. The Labour Court at Hisar had found that he worked 240 days, that his termination violated Section 25F of the Industrial Disputes Act, 1947, and had awarded reinstatement with 25 percent back wages. The High Court set that award aside and directed lump sum compensation of Rs.25,000. The appellant relied on a decision holding that Section 25F applies to daily wagers even in public bodies, and said juniors had been regularised. The State relied on Umadevi and on later decisions that reinstatement is not automatic for daily wagers whose termination is illegal only for breach of Section 25F. The Supreme Court noted the termination breached Section 25F, the respondent was a public authority, and the appellant was a daily wager. The Labour Court had found no convincing evidence that juniors were retained and there was no finding of unfair labour practice. The Court held that compensation, not reinstatement, was the appropriate remedy. As he had not worked since 2009 and was likely employed elsewhere, it modified the order to direct compensation of Rs.3.25 lakhs within eight weeks, in full and final settlement, and partly allowed the appeal.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 25F Industrial Disputes Act, 1947",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "(2015) 6 SCC 321",
+      "kind": "case_citation",
+      "paragraph": 3
+    },
+    {
+      "text": "Article 14",
+      "kind": "constitution",
+      "paragraph": 4
+    },
+    {
+      "text": "Article 16",
+      "kind": "constitution",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 25F Industrial Disputes Act, 1947",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "(2006) 4 SCC 1",
+      "kind": "case_citation",
+      "paragraph": 5
+    },
+    {
+      "text": "(2014) 2 SCC (L&S) 373",
+      "kind": "case_citation",
+      "paragraph": 5
+    },
+    {
+      "text": "(2014) 7 SCC 177",
+      "kind": "case_citation",
+      "paragraph": 5
+    },
+    {
+      "text": "(2015) 5 SCC 786",
+      "kind": "case_citation",
+      "paragraph": 5
+    },
+    {
+      "text": "(2018) 12 SCC 298",
+      "kind": "case_citation",
+      "paragraph": 5
+    },
+    {
+      "text": "(2018) 2 SCC (L&S) 276",
+      "kind": "case_citation",
+      "paragraph": 5
+    },
+    {
+      "text": "(2019) 14 SCC 353",
+      "kind": "case_citation",
+      "paragraph": 5
+    },
+    {
+      "text": "Section 25",
+      "kind": "statute",
+      "paragraph": 5
+    },
+    {
+      "text": "Section 25F Industrial Disputes Act, 1947",
+      "kind": "statute",
+      "paragraph": 6
+    }
+  ]
+}

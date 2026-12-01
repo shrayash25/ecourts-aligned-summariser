@@ -1,0 +1,101 @@
+{
+  "case_id": "SC-2023-0001",
+  "title": "DELHI DEVELOPMENT AUTHORITY v. NEM CHAND SHARMA AND ORS.",
+  "court": "Supreme Court of India",
+  "bench": [
+    "M.R. SHAH",
+    "C.T. RAVIKUMAR"
+  ],
+  "decision_date": "2023-01-20",
+  "case_number": "CIVIL APPEAL No. 395/2023",
+  "neutral_citation": "2023 INSC 73",
+  "case_type": "civil",
+  "category": "land acquisition",
+  "outcome": "allowed",
+  "statutes": [
+    "Section 24(2) Right to Fair Compensation and Transparency in Land Acquisition, Rehabilitation and Resettlement Act, 2013"
+  ],
+  "language_original": "hi",
+  "translation_method": "human",
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2023/regional/2023_1_725_730_HIN.pdf",
+  "summary": "The Delhi Development Authority appealed against a Delhi High Court judgment that allowed a writ petition by the original landowners and declared that acquisition proceedings under the Land Acquisition Act, 1894 had lapsed under Section 24(2) of the Right to Fair Compensation and Transparency in Land Acquisition, Rehabilitation and Resettlement Act, 2013. The High Court accepted that possession of the land had been taken, but held the acquisition lapsed solely because it was unclear what compensation was paid, who raised a dispute, and whether Sections 30 and 31 of the 1894 Act were followed. It relied heavily on the earlier decision in Pune Municipal Corporation. The Supreme Court noted that this decision had since been overruled by the Constitution Bench in Indore Development Authority v. Manoharlal. That decision held that a deemed lapse under Section 24(2) requires both that possession has not been taken and that compensation has not been paid, so no lapse arises if either condition is not met. Here possession had been taken and handed to the beneficiary department, in part in 1990 and the rest in 2007. Applying the Constitution Bench ruling, the Court held the High Court's judgment unsustainable and quashed it. The appeal was allowed with no costs and pending applications were disposed of.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 24(2) Right to Fair Compensation and Transparency in Land Acquisition, Rehabilitation and Resettlement Act, 2013",
+      "kind": "statute",
+      "paragraph": 1
+    },
+    {
+      "text": "(2014) 3 SCC 183",
+      "kind": "case_citation",
+      "paragraph": 2
+    },
+    {
+      "text": "(2015) 3 SCC 353",
+      "kind": "case_citation",
+      "paragraph": 2
+    },
+    {
+      "text": "(2018) 3 SCC 412",
+      "kind": "case_citation",
+      "paragraph": 2
+    },
+    {
+      "text": "(2020) 8 SCC 129",
+      "kind": "case_citation",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 16",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 24",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 24(1)(a)",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 24(1)(b)",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 24(2)",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 30",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 31 Land Acquisition Act, 1894",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 31(1)",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 34",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 4",
+      "kind": "statute",
+      "paragraph": 2
+    }
+  ]
+}

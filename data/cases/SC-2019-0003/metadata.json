@@ -1,0 +1,31 @@
+{
+  "case_id": "SC-2019-0003",
+  "title": "HAMMAD AHMED v. ABDUL MAJEED AND ORS.",
+  "court": "Supreme Court of India",
+  "bench": [
+    "UDAY UMESH LALIT",
+    "HEMANT GUPTA"
+  ],
+  "decision_date": "2019-07-09",
+  "case_number": "MISCELLANEOUS APPLICATION No. 883/2019",
+  "neutral_citation": "2019 INSC 741",
+  "case_type": "civil",
+  "category": "other civil",
+  "outcome": "disposed",
+  "statutes": [
+    "Section 138 NI Act"
+  ],
+  "language_original": "hi",
+  "translation_method": "human",
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2019/regional/2019_6_437_442_HIN.pdf",
+  "summary": "These were miscellaneous applications, contempt petitions and an interlocutory application filed in a Supreme Court case over the management of Hamdard Laboratories (India), a wakf institution. The appellant-plaintiff, appointed Chief Mutawalli, sought to stop respondents 1 and 2 from interfering in the management, and sought orders on countersigning and releasing payments. His case was that the Court's earlier judgment had upheld his appointment but still directed the parties to continue the arrangements for 'management' under a resolution of 28 April 2015. The respondents said that resolution concerned only the operation of two bank accounts and that the appellant had never been granted exclusive power to operate them. The Court found that the use of the word 'management' in paragraph 59 of the earlier judgment was an inadvertent mistake, because the resolution related only to two bank accounts. It substituted the words 'banking operations' and disposed of the applications on that basis, expressing the hope that the two groups would resolve their disputes amicably. The contempt petitions were dismissed since no orders were called for. A separate application about who should represent Hamdard in criminal proceedings against the appellant was disposed of, leaving the applicant to seek relief in the pending civil suit.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 138 NI Act",
+      "kind": "statute",
+      "paragraph": 14
+    }
+  ]
+}

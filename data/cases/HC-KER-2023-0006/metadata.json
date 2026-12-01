@@ -1,0 +1,41 @@
+{
+  "case_id": "HC-KER-2023-0006",
+  "title": "STATE OF KERALA ,REPRESENTED BY THE SECRETARY TO GOVERNMENT, v. MANJU PAPPACHAN,",
+  "court": "High Court of Kerala",
+  "bench": [
+    "HONOURABLE MR. JUSTICE ALEXANDER THOMAS",
+    "HONOURABLE MR.JUSTICE C. JAYACHANDRAN"
+  ],
+  "decision_date": "2023-07-07",
+  "case_number": "OP(KAT)/178/2022",
+  "neutral_citation": null,
+  "case_type": "service",
+  "category": "recruitment and appointment",
+  "outcome": "remanded",
+  "statutes": [
+    "Article 323A"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-high-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2023/court=32_4/bench=highcourtofkerala/KLHC010410562022_1_2023-07-07.pdf",
+  "summary": "The State of Kerala and its officers filed a group of original petitions against a common order of the Kerala Administrative Tribunal, Thiruvananthapuram Bench. The respondents were candidates on a Public Service Commission rank list for Livestock Inspector Grade II in Kollam District, which expired on 19.06.2020. On their applications the Tribunal found that 13 substantive vacancies had arisen in Kollam District, through promotions of Grade II incumbents to Grade I, before the list expired, and directed the Commission to advise candidates against them. The State argued that those vacancies were not available for reporting. It said promotions to Grade I are made on a state-wide seniority list, that vacancies had for long been reported from the wrong district through a practice it conceded was wrong, and that the vacancies had already been reported to the Commission before November 2019. It said some vacancies were fewer than claimed and had already been filled. The High Court found that these contentions, raised in the State's reply statements, were not considered by the Tribunal. It would not decide them in the first instance in its supervisory jurisdiction. It set aside the Tribunal's order, restored the applications for fresh decision, asked for priority disposal within about two months, and directed that the claimed vacancies not be used for candidates on a newer rank list.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "2020/GW/38",
+      "kind": "case_citation",
+      "paragraph": 20
+    },
+    {
+      "text": "Article 226",
+      "kind": "constitution",
+      "paragraph": 20
+    },
+    {
+      "text": "Article 323A",
+      "kind": "constitution",
+      "paragraph": 20
+    }
+  ]
+}

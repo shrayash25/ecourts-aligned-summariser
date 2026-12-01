@@ -1,0 +1,473 @@
+{
+  "case_id": "SC-2021-0006",
+  "title": "SMALL SCALE INDUSTRIAL MANUFACTURES ASSOCIATION (REGD.) v. UNION OF INDIA AND OTHERS",
+  "court": "Supreme Court of India",
+  "bench": [
+    "ASHOK BHUSHAN",
+    "M.R. SHAH",
+    "R. SUBHASH REDDY"
+  ],
+  "decision_date": "2021-03-23",
+  "case_number": "WRIT PETITION (CIVIL) No. 476/2020",
+  "neutral_citation": "2021 INSC 203",
+  "case_type": "constitutional",
+  "category": "other constitutional",
+  "outcome": "partly_allowed",
+  "statutes": [
+    "Article 32",
+    "Article 14"
+  ],
+  "language_original": "pa",
+  "translation_method": "human",
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2021/regional/2021_15_1_95_PUN.pdf",
+  "summary": "A large group of writ petitions under Article 32 was filed by industry associations, real estate bodies, companies and individuals affected by the Covid-19 pandemic. They challenged the Reserve Bank of India's notifications of 27 March 2020 and 23 May 2020, which allowed a moratorium on loan instalments but let interest continue to accrue, and sought wider relief. The reliefs sought fell into four groups: waiver of compound interest, waiver of total interest during the moratorium, extension of the moratorium, and sector-wise relief packages. Some petitioners argued that the National Authority had failed to act under Section 13 of the Disaster Management Act, 2005. The Union and the RBI said that these were economic policy matters. The Court held that judicial review of economic policy is limited, and that it could not direct more or different relief when the Government had already announced many packages. Total waiver of interest would burden lenders and depositors, the other prayers were policy questions, and Section 13 used the word 'may'. The Court dismissed those prayers, but held that charging interest on interest, compound interest or penal interest during the moratorium was unjustified and that the Rs.2 crore limit in the Government's scheme was arbitrary. It directed that no such charge be made for the moratorium period and that amounts already recovered be refunded or adjusted in the next instalment. The petitions were partly allowed and interim protection against NPA classification was vacated.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Article 32",
+      "kind": "constitution",
+      "paragraph": 1
+    },
+    {
+      "text": "Section 12",
+      "kind": "statute",
+      "paragraph": 1
+    },
+    {
+      "text": "Section 13",
+      "kind": "statute",
+      "paragraph": 1
+    },
+    {
+      "text": "Section 21",
+      "kind": "statute",
+      "paragraph": 1
+    },
+    {
+      "text": "Section 35A Banking Regulation Act, 1949",
+      "kind": "statute",
+      "paragraph": 1
+    },
+    {
+      "text": "(1983) 1 SCC 305",
+      "kind": "case_citation",
+      "paragraph": 3
+    },
+    {
+      "text": "(1986) 3 SCC 385",
+      "kind": "case_citation",
+      "paragraph": 3
+    },
+    {
+      "text": "(1990) 1 SCC 613",
+      "kind": "case_citation",
+      "paragraph": 3
+    },
+    {
+      "text": "(1991) 4 SCC 584",
+      "kind": "case_citation",
+      "paragraph": 3
+    },
+    {
+      "text": "(1997) 2 SCC 267",
+      "kind": "case_citation",
+      "paragraph": 3
+    },
+    {
+      "text": "(2002) 6 SCC 562",
+      "kind": "case_citation",
+      "paragraph": 3
+    },
+    {
+      "text": "(2006) 8 SCC 212",
+      "kind": "case_citation",
+      "paragraph": 3
+    },
+    {
+      "text": "AIR 1952 SC 75",
+      "kind": "case_citation",
+      "paragraph": 3
+    },
+    {
+      "text": "Article 14",
+      "kind": "constitution",
+      "paragraph": 3
+    },
+    {
+      "text": "Article 19",
+      "kind": "constitution",
+      "paragraph": 3
+    },
+    {
+      "text": "Article 21",
+      "kind": "constitution",
+      "paragraph": 3
+    },
+    {
+      "text": "Article 32",
+      "kind": "constitution",
+      "paragraph": 3
+    },
+    {
+      "text": "Section 11",
+      "kind": "statute",
+      "paragraph": 3
+    },
+    {
+      "text": "Section 12",
+      "kind": "statute",
+      "paragraph": 3
+    },
+    {
+      "text": "Section 13",
+      "kind": "statute",
+      "paragraph": 3
+    },
+    {
+      "text": "Section 2(d)",
+      "kind": "statute",
+      "paragraph": 3
+    },
+    {
+      "text": "Section 2(e)",
+      "kind": "statute",
+      "paragraph": 3
+    },
+    {
+      "text": "Section 2(i)",
+      "kind": "statute",
+      "paragraph": 3
+    },
+    {
+      "text": "Section 2(p)",
+      "kind": "statute",
+      "paragraph": 3
+    },
+    {
+      "text": "Section 72",
+      "kind": "statute",
+      "paragraph": 3
+    },
+    {
+      "text": "Section 12",
+      "kind": "statute",
+      "paragraph": 5
+    },
+    {
+      "text": "Section 13",
+      "kind": "statute",
+      "paragraph": 5
+    },
+    {
+      "text": "(1977) 2 SCC 166",
+      "kind": "case_citation",
+      "paragraph": 7
+    },
+    {
+      "text": "(1981) 4 SCC 675",
+      "kind": "case_citation",
+      "paragraph": 7
+    },
+    {
+      "text": "(1982) 1 SCC 159",
+      "kind": "case_citation",
+      "paragraph": 7
+    },
+    {
+      "text": "(1986) 4 SCC 566",
+      "kind": "case_citation",
+      "paragraph": 7
+    },
+    {
+      "text": "(1992) 2 SCC 343",
+      "kind": "case_citation",
+      "paragraph": 7
+    },
+    {
+      "text": "(1996) 10 SCC 104",
+      "kind": "case_citation",
+      "paragraph": 7
+    },
+    {
+      "text": "(2000) 10 SCC 664",
+      "kind": "case_citation",
+      "paragraph": 7
+    },
+    {
+      "text": "(2002) 2 SCC 333",
+      "kind": "case_citation",
+      "paragraph": 7
+    },
+    {
+      "text": "(2003) 4 SCC 289",
+      "kind": "case_citation",
+      "paragraph": 7
+    },
+    {
+      "text": "(2007) 8 SCC 418",
+      "kind": "case_citation",
+      "paragraph": 7
+    },
+    {
+      "text": "(2008) 12 SCC 372",
+      "kind": "case_citation",
+      "paragraph": 7
+    },
+    {
+      "text": "(2009) 7 SCC 561",
+      "kind": "case_citation",
+      "paragraph": 7
+    },
+    {
+      "text": "(2012) 1 SCC 194",
+      "kind": "case_citation",
+      "paragraph": 7
+    },
+    {
+      "text": "(2013) 11 SCC 122",
+      "kind": "case_citation",
+      "paragraph": 7
+    },
+    {
+      "text": "(2013) 7 SCC 1",
+      "kind": "case_citation",
+      "paragraph": 7
+    },
+    {
+      "text": "(2017) 8 SCC 307",
+      "kind": "case_citation",
+      "paragraph": 7
+    },
+    {
+      "text": "Article 32",
+      "kind": "constitution",
+      "paragraph": 7
+    },
+    {
+      "text": "Section 10 Insolvency and Bankruptcy Code, 2016",
+      "kind": "statute",
+      "paragraph": 7
+    },
+    {
+      "text": "Section 10(2)(h)",
+      "kind": "statute",
+      "paragraph": 7
+    },
+    {
+      "text": "Section 11",
+      "kind": "statute",
+      "paragraph": 7
+    },
+    {
+      "text": "Section 12",
+      "kind": "statute",
+      "paragraph": 7
+    },
+    {
+      "text": "Section 13",
+      "kind": "statute",
+      "paragraph": 7
+    },
+    {
+      "text": "Section 2(a)",
+      "kind": "statute",
+      "paragraph": 7
+    },
+    {
+      "text": "Section 2(d)",
+      "kind": "statute",
+      "paragraph": 7
+    },
+    {
+      "text": "Section 2(l)",
+      "kind": "statute",
+      "paragraph": 7
+    },
+    {
+      "text": "Section 3",
+      "kind": "statute",
+      "paragraph": 7
+    },
+    {
+      "text": "Section 35",
+      "kind": "statute",
+      "paragraph": 7
+    },
+    {
+      "text": "Section 36",
+      "kind": "statute",
+      "paragraph": 7
+    },
+    {
+      "text": "Section 6",
+      "kind": "statute",
+      "paragraph": 7
+    },
+    {
+      "text": "Section 7 Insolvency and Bankruptcy Code, 2016",
+      "kind": "statute",
+      "paragraph": 7
+    },
+    {
+      "text": "Section 8",
+      "kind": "statute",
+      "paragraph": 7
+    },
+    {
+      "text": "Section 9 Insolvency and Bankruptcy Code, 2016",
+      "kind": "statute",
+      "paragraph": 7
+    },
+    {
+      "text": "Section 21 Banking Regulation Act, 1949",
+      "kind": "statute",
+      "paragraph": 8
+    },
+    {
+      "text": "Section 3 Reserve Bank of India Act, 1934",
+      "kind": "statute",
+      "paragraph": 8
+    },
+    {
+      "text": "Section 35A",
+      "kind": "statute",
+      "paragraph": 8
+    },
+    {
+      "text": "(1990) 3 SCC 223",
+      "kind": "case_citation",
+      "paragraph": 9
+    },
+    {
+      "text": "(1996) 5 SCC 268",
+      "kind": "case_citation",
+      "paragraph": 9
+    },
+    {
+      "text": "AIR 1978 SC 1296",
+      "kind": "case_citation",
+      "paragraph": 9
+    },
+    {
+      "text": "Article 14",
+      "kind": "constitution",
+      "paragraph": 10
+    },
+    {
+      "text": "Section 13",
+      "kind": "statute",
+      "paragraph": 10
+    },
+    {
+      "text": "Article 32",
+      "kind": "constitution",
+      "paragraph": 24
+    },
+    {
+      "text": "Article 14",
+      "kind": "constitution",
+      "paragraph": 26
+    },
+    {
+      "text": "Section 10",
+      "kind": "statute",
+      "paragraph": 28
+    },
+    {
+      "text": "Section 11",
+      "kind": "statute",
+      "paragraph": 28
+    },
+    {
+      "text": "Section 12",
+      "kind": "statute",
+      "paragraph": 28
+    },
+    {
+      "text": "Section 13",
+      "kind": "statute",
+      "paragraph": 28
+    },
+    {
+      "text": "Section 14",
+      "kind": "statute",
+      "paragraph": 28
+    },
+    {
+      "text": "Section 3",
+      "kind": "statute",
+      "paragraph": 28
+    },
+    {
+      "text": "Section 33",
+      "kind": "statute",
+      "paragraph": 28
+    },
+    {
+      "text": "Section 35",
+      "kind": "statute",
+      "paragraph": 28
+    },
+    {
+      "text": "Section 36",
+      "kind": "statute",
+      "paragraph": 28
+    },
+    {
+      "text": "Section 37",
+      "kind": "statute",
+      "paragraph": 28
+    },
+    {
+      "text": "Section 38",
+      "kind": "statute",
+      "paragraph": 28
+    },
+    {
+      "text": "Section 6",
+      "kind": "statute",
+      "paragraph": 28
+    },
+    {
+      "text": "Section 7",
+      "kind": "statute",
+      "paragraph": 28
+    },
+    {
+      "text": "Section 8",
+      "kind": "statute",
+      "paragraph": 28
+    },
+    {
+      "text": "Section 8(2)(b)",
+      "kind": "statute",
+      "paragraph": 28
+    },
+    {
+      "text": "Section 9",
+      "kind": "statute",
+      "paragraph": 28
+    },
+    {
+      "text": "Section 35",
+      "kind": "statute",
+      "paragraph": 29
+    },
+    {
+      "text": "Section 36",
+      "kind": "statute",
+      "paragraph": 29
+    },
+    {
+      "text": "Section 13",
+      "kind": "statute",
+      "paragraph": 30
+    },
+    {
+      "text": "Section 6",
+      "kind": "statute",
+      "paragraph": 30
+    }
+  ]
+}

@@ -1,0 +1,187 @@
+{
+  "case_id": "HC-DEL-2023-0006",
+  "title": "COMMISSIONER OF CENTRAL EXCISE AND SERVICE TAX v. ORIENTAL INSURANCE COMPANY LIMITED",
+  "court": "High Court of Delhi",
+  "bench": [
+    "YASHWANT VARMA",
+    "MR. DHARMESH SHARMA"
+  ],
+  "decision_date": "2023-09-20",
+  "case_number": "SERTA/3/2021",
+  "neutral_citation": null,
+  "case_type": "tax",
+  "category": "customs and excise",
+  "outcome": "dismissed",
+  "statutes": [
+    "Section 11B Central Excise Act, 1944",
+    "Section 11B CE Act"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-high-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2023/court=7_26/bench=dhcdb/DLHC010260482021_1_2023-09-20.pdf",
+  "summary": "The Department of Central Excise and Service Tax appealed against an order of the Customs, Excise & Service Tax Appellate Tribunal that had accepted the claim of the respondent, Oriental Insurance Company Limited, for a refund of service tax it had deposited. The respondent, a general insurer engaged by the Government of Uttar Pradesh under the Rashtriya Swasthya Bima Yojana, was exempt from service tax under a notification, but inadvertently paid it between March and November 2011 and claimed a refund in December 2013. The authorities had rejected the claim as time barred under Section 11B of the Central Excise Act, 1944 and as hit by unjust enrichment. The High Court noted that Delhi, Karnataka, Bombay and Madras High Courts had consistently held that where tax was paid by mistake and was never leviable, the one-year limit in Section 11B does not apply, and that under Article 265 of the Constitution the Union cannot retain tax not authorised by law. It found no ground to interfere with the Tribunal on limitation. However, the Tribunal had not dealt with unjust enrichment, so the respondent had to place material before the Assessing Authority showing that the incidence of tax was not passed on. The Court dismissed the Department's appeal subject to this observation.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 11B Central Excise Act, 1944",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "(1997) 5 SCC 536",
+      "kind": "case_citation",
+      "paragraph": 3
+    },
+    {
+      "text": "Section 11B",
+      "kind": "statute",
+      "paragraph": 3
+    },
+    {
+      "text": "Section 11BB",
+      "kind": "statute",
+      "paragraph": 5
+    },
+    {
+      "text": "Section 11B",
+      "kind": "statute",
+      "paragraph": 6
+    },
+    {
+      "text": "Section 65(105)(d)",
+      "kind": "statute",
+      "paragraph": 7
+    },
+    {
+      "text": "Section 11B",
+      "kind": "statute",
+      "paragraph": 8
+    },
+    {
+      "text": "1988 (37) E.L.T. 478",
+      "kind": "case_citation",
+      "paragraph": 9
+    },
+    {
+      "text": "1988 (37) ELT 480",
+      "kind": "case_citation",
+      "paragraph": 9
+    },
+    {
+      "text": "2018 SCC Online Del 10812",
+      "kind": "case_citation",
+      "paragraph": 9
+    },
+    {
+      "text": "1997 (89) ELT 247",
+      "kind": "case_citation",
+      "paragraph": 10
+    },
+    {
+      "text": "2008 (221) ELT 336",
+      "kind": "case_citation",
+      "paragraph": 10
+    },
+    {
+      "text": "Section 11B CE Act",
+      "kind": "statute",
+      "paragraph": 10
+    },
+    {
+      "text": "Section 11B Central Excise Act, 1944",
+      "kind": "statute",
+      "paragraph": 10
+    },
+    {
+      "text": "Section 83 Finance Act, 1994",
+      "kind": "statute",
+      "paragraph": 10
+    },
+    {
+      "text": "2010 SCC Online Kar 5419",
+      "kind": "case_citation",
+      "paragraph": 11
+    },
+    {
+      "text": "Section 11B",
+      "kind": "statute",
+      "paragraph": 11
+    },
+    {
+      "text": "2017 SCC Online Bom 9480",
+      "kind": "case_citation",
+      "paragraph": 12
+    },
+    {
+      "text": "Section 11B",
+      "kind": "statute",
+      "paragraph": 12
+    },
+    {
+      "text": "(1993) 67 ELT 3",
+      "kind": "case_citation",
+      "paragraph": 13
+    },
+    {
+      "text": "(2016) 339 ELT 21",
+      "kind": "case_citation",
+      "paragraph": 13
+    },
+    {
+      "text": "(2017) 354 ELT 577",
+      "kind": "case_citation",
+      "paragraph": 13
+    },
+    {
+      "text": "2018 SCC Online Mad 13637",
+      "kind": "case_citation",
+      "paragraph": 13
+    },
+    {
+      "text": "Article 226",
+      "kind": "constitution",
+      "paragraph": 13
+    },
+    {
+      "text": "Article 265",
+      "kind": "constitution",
+      "paragraph": 13
+    },
+    {
+      "text": "Section 115 Central Excise Act",
+      "kind": "statute",
+      "paragraph": 13
+    },
+    {
+      "text": "Section 11B CE Act",
+      "kind": "statute",
+      "paragraph": 13
+    },
+    {
+      "text": "Section 11B Central Excise Act, 1944",
+      "kind": "statute",
+      "paragraph": 13
+    },
+    {
+      "text": "Section 138 Finance Act, 2007",
+      "kind": "statute",
+      "paragraph": 13
+    },
+    {
+      "text": "Section 17 Limitation Act",
+      "kind": "statute",
+      "paragraph": 13
+    },
+    {
+      "text": "Section 93 Finance Act, 2004",
+      "kind": "statute",
+      "paragraph": 13
+    },
+    {
+      "text": "Section 11B",
+      "kind": "statute",
+      "paragraph": 16
+    }
+  ]
+}

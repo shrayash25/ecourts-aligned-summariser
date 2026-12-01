@@ -1,0 +1,55 @@
+{
+  "case_id": "HC-GUJ-2023-0005",
+  "title": "STATE OF GUJARAT v. PRAVINBHAI BHIKHABHAI PATEL",
+  "court": "High Court of Gujarat",
+  "bench": [
+    "HONOURABLE MR. JUSTICE A.Y. KOGJE"
+  ],
+  "decision_date": "2023-12-04",
+  "case_number": "CR.A/921/2009",
+  "neutral_citation": null,
+  "case_type": "criminal",
+  "category": "corruption",
+  "outcome": "dismissed",
+  "statutes": [
+    "Section 13(1)(d) Prevention of Corruption Act, 1988"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-high-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2023/court=24_17/bench=gujarathc/GJHC240413962009_2_2023-12-04.pdf",
+  "summary": "The State of Gujarat appealed against the acquittal of the respondent, an octroi clerk, by the Special Judge (ACB), Ahmedabad, of offences under Sections 7 and 13(c) read with Section 13(1)(d) of the Prevention of Corruption Act, 1988. The prosecution case was that he demanded and accepted Rs. 20 over the legal octroi from a truck driver in a trap laid with a decoy punch witness. The complainant driver turned hostile and did not support the demand or recovery of the tainted money from the respondent. The prosecution relied mainly on the decoy punch witness. The Court observed that the prosecution's own documents, a receipt for Rs. 64 and a register entry of Rs. 20, accounted for the amount received. The Investigating Officer was not examined, so there was no evidence why the trap was laid. Relying on a Gujarat High Court decision requiring demand, acceptance and recovery to be proved beyond reasonable doubt, the Court held that demand was not proved and that conviction on the punch witness alone would not be safe. It found no reason to differ from the Special Court. The appeal was dismissed and the acquittal confirmed.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 13(1)(d) Prevention of Corruption Act, 1988",
+      "kind": "statute",
+      "paragraph": 1
+    },
+    {
+      "text": "Section 13(c)",
+      "kind": "statute",
+      "paragraph": 1
+    },
+    {
+      "text": "Section 7",
+      "kind": "statute",
+      "paragraph": 1
+    },
+    {
+      "text": "Section 13(2) Prevention of Corruption Act",
+      "kind": "statute",
+      "paragraph": 6
+    },
+    {
+      "text": "Section 7 Prevention of Corruption Act",
+      "kind": "statute",
+      "paragraph": 6
+    },
+    {
+      "text": "2022 (1) GLR 487",
+      "kind": "case_citation",
+      "paragraph": 13
+    }
+  ]
+}

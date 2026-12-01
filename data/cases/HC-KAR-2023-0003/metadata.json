@@ -1,0 +1,36 @@
+{
+  "case_id": "HC-KAR-2023-0003",
+  "title": "BABU RATHOD v. SRI GOPALAKRISHNA C",
+  "court": "High Court of Karnataka",
+  "bench": [
+    "G.NARENDAR",
+    "C.M. POONACHA"
+  ],
+  "decision_date": "2023-06-22",
+  "case_number": "WP/201903/2019",
+  "neutral_citation": null,
+  "case_type": "service",
+  "category": "promotion and seniority",
+  "outcome": "disposed",
+  "statutes": [
+    "Article 162"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-high-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2023/court=29_3/bench=karnataka_bng_old/KAHC010571152019_1_2025-12-10.pdf",
+  "summary": "This was a set of interlocutory applications in writ petitions before the High Court of Karnataka concerning the State-wise seniority list of Panchayat Development Officers (PDOs), a Group-C post, published on 21.02.2014 and relevant for promotion to Assistant Director (Rural Development). The Karnataka State Administrative Tribunal had quashed that list in 2019, and in June 2023 a coordinate bench, on a joint memo of the parties, set aside the Tribunal's order and directed a three-member Committee to prepare the seniority list in accordance with law. The applicants challenged the Committee's report of 08.06.2024 and the notification of 13.06.2024. The Committee had held that seniority of direct recruits would follow the dates of appointment orders and merit, and that promotees would rank by date of promotion order. In an affidavit the State said the PDO cadre was a district level cadre, and, because selection lists and appointment orders were issued on four different dates in different districts for a common examination, a common date, preferably 19.03.2010, should be used for all direct recruits of the 2010 batch, with promotees reckoned from their promotion orders. The Court found the State's stand perfectly valid, just and proper and disposed of all the applications with a direction to prepare the seniority list accordingly.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Article 162",
+      "kind": "constitution",
+      "paragraph": 3
+    },
+    {
+      "text": "(2017) 4 SCC 620",
+      "kind": "case_citation",
+      "paragraph": 10
+    }
+  ]
+}

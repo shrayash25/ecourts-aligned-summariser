@@ -1,0 +1,29 @@
+{
+  "case_id": "SC-2024-0014",
+  "title": "BANK OF INDIA & ORS.  v. PANKAJ SRIVASTAVA",
+  "court": "Supreme Court of India",
+  "bench": [
+    "J.K. MAHESHWARI",
+    "SANJAY KAROL"
+  ],
+  "decision_date": "2024-04-30",
+  "case_number": "CIVIL APPEAL No. 6837/2023",
+  "neutral_citation": "2024 INSC 538",
+  "case_type": "service",
+  "category": "recruitment and appointment",
+  "outcome": "dismissed",
+  "statutes": [],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2024/english/2024_5_1305_1310_EN.pdf",
+  "summary": "Bank of India and others appealed against the Division Bench and Single Judge decisions of the High Court directing the bank to consider the respondent's claim for compassionate appointment as a Clerk after his father died in service on 28.07.2000. The bank had rejected the claim relying on its compassionate appointment scheme of 17.03.1999, in particular Clause 10(iv), and on a Board decision of 20.06.2002 that compassionate appointment need not be considered where a major penalty was awarded, considered or contemplated for fraud, forgery, misappropriation, a vigilance angle or negligence. The bank said a charge sheet against the father was under preparation when he died. The Supreme Court noted that Clause 10(iv) does not completely bar consideration where proceedings were pending or contemplated, but makes it subject to approval. It found that the father had not been suspended, no charge sheet had been issued, and the statement that a charge sheet was under preparation, without any material, could not be presumed to be a case of a prima facie major penalty. It agreed with the High Court's reasoning and found no merit in the appeal. The appeal was dismissed, and the Court directed that the High Court's order be implemented within four months.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "(2019) 3 SCC 653",
+      "kind": "case_citation",
+      "paragraph": 5
+    }
+  ]
+}

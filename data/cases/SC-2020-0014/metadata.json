@@ -1,0 +1,285 @@
+{
+  "case_id": "SC-2020-0014",
+  "title": "COMMISSIONER OF CENTRAL EXCISE, NAGPUR v. M/S UNIVERSAL FERRO & ALLIED CHEMICALS LTD. & ANR.CE F G H",
+  "court": "Supreme Court of India",
+  "bench": [
+    "S.A. BOBDE",
+    "BHUSHAN RAMKRISHNA GAVAI",
+    "SURYA KANT"
+  ],
+  "decision_date": "2020-03-06",
+  "case_number": "CIVIL APPEAL No. 848/2009",
+  "neutral_citation": "2020 INSC 285",
+  "case_type": "tax",
+  "category": "customs and excise",
+  "outcome": "dismissed",
+  "statutes": [
+    "Section 3 Central Excise Act, 1944",
+    "Section 5A Central Excise Act, 1944",
+    "Section 3(1) Central Excise Act, 1944",
+    "Section 3 Central Excise Act"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2020/english/2020_4_116_145_EN.pdf",
+  "summary": "The Revenue (Commissioner of Central Excise, Nagpur) appealed against orders of the Customs, Excise and Service Tax Appellate Tribunal in favour of Universal Ferro & Allied Chemicals Ltd., a 100 percent Export Oriented Unit, and its Chairman. The unit converted raw material supplied free by TISCO into silicon manganese and cleared it to TISCO in the Domestic Tariff Area on payment of excise duty under Notification No. 8/97. The Commissioner treated this as job work not permitted by the EXIM Policy, denied the concessional duty, and confirmed duty demands with interest, penalties and a redemption fine. The Tribunal reversed these orders. The Revenue argued that there was no sale because no property passed, and that a 2001 change in Section 5A of the Central Excise Act impliedly repealed the notification. The Supreme Court held that Section 2(h) of the Central Excise Act defines sale to include transfer of possession for valuable consideration. It found the activity permitted under paragraph 9.9(b) of the EXIM Policy, noted a 2000 Board circular extending job work to all sectors that the Commissioner had missed, and held that the unit met the notification's conditions. It found no conflict with the 2001 amendment and held the Tribunal made no error. The appeals were dismissed.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 3(1) Central Excise Act, 1944",
+      "kind": "statute",
+      "paragraph": 6
+    },
+    {
+      "text": "Section 11",
+      "kind": "statute",
+      "paragraph": 7
+    },
+    {
+      "text": "Section 38",
+      "kind": "statute",
+      "paragraph": 7
+    },
+    {
+      "text": "Section 3 Central Excise Act, 1944",
+      "kind": "statute",
+      "paragraph": 14
+    },
+    {
+      "text": "Section 4 Sale of Goods Act, 1930",
+      "kind": "statute",
+      "paragraph": 14
+    },
+    {
+      "text": "Section 5A",
+      "kind": "statute",
+      "paragraph": 14
+    },
+    {
+      "text": "Section 5A Central Excise Act, 1944",
+      "kind": "statute",
+      "paragraph": 15
+    },
+    {
+      "text": "(1979) 3 SCC 431",
+      "kind": "case_citation",
+      "paragraph": 17
+    },
+    {
+      "text": "(1985) 4 SCC 92",
+      "kind": "case_citation",
+      "paragraph": 17
+    },
+    {
+      "text": "(1989) 3 SCC 537",
+      "kind": "case_citation",
+      "paragraph": 17
+    },
+    {
+      "text": "(2000) 3 SCC 367",
+      "kind": "case_citation",
+      "paragraph": 17
+    },
+    {
+      "text": "(2016) 11 SCC 635",
+      "kind": "case_citation",
+      "paragraph": 17
+    },
+    {
+      "text": "Section 2 Central Excise Act, 1944",
+      "kind": "statute",
+      "paragraph": 19
+    },
+    {
+      "text": "Section 2(h) Central Excise Act, 1944",
+      "kind": "statute",
+      "paragraph": 19
+    },
+    {
+      "text": "(2009) 12 SCC 419",
+      "kind": "case_citation",
+      "paragraph": 21
+    },
+    {
+      "text": "(2011) 2 SCC 601",
+      "kind": "case_citation",
+      "paragraph": 21
+    },
+    {
+      "text": "(2012) 13 SCC 639",
+      "kind": "case_citation",
+      "paragraph": 21
+    },
+    {
+      "text": "Section 3 Central Excise Act, 1944",
+      "kind": "statute",
+      "paragraph": 40
+    },
+    {
+      "text": "Section 5A Central Excise Act, 1944",
+      "kind": "statute",
+      "paragraph": 40
+    },
+    {
+      "text": "Section 3 Central Excise Act, 1944",
+      "kind": "statute",
+      "paragraph": 41
+    },
+    {
+      "text": "Section 5A Central Excise Act, 1944",
+      "kind": "statute",
+      "paragraph": 41
+    },
+    {
+      "text": "Section 3 Central Excise Act, 1944",
+      "kind": "statute",
+      "paragraph": 42
+    },
+    {
+      "text": "Section 3 Central Excise Act, 1944",
+      "kind": "statute",
+      "paragraph": 43
+    },
+    {
+      "text": "Section 5A Central Excise Act, 1944",
+      "kind": "statute",
+      "paragraph": 44
+    },
+    {
+      "text": "Section 3 Central Excise Act, 1944",
+      "kind": "statute",
+      "paragraph": 45
+    },
+    {
+      "text": "Section 5A Central Excise Act, 1944",
+      "kind": "statute",
+      "paragraph": 45
+    },
+    {
+      "text": "Section 5A",
+      "kind": "statute",
+      "paragraph": 46
+    },
+    {
+      "text": "(1997) 1 SCC 373",
+      "kind": "case_citation",
+      "paragraph": 47
+    },
+    {
+      "text": "(1997) 2 SCC 453",
+      "kind": "case_citation",
+      "paragraph": 47
+    },
+    {
+      "text": "(1997) 6 SCC 312",
+      "kind": "case_citation",
+      "paragraph": 47
+    },
+    {
+      "text": "(1998) 2 SCC 580",
+      "kind": "case_citation",
+      "paragraph": 47
+    },
+    {
+      "text": "(2014) 3 SCC 92",
+      "kind": "case_citation",
+      "paragraph": 47
+    },
+    {
+      "text": "AIR 1965 SC 1457",
+      "kind": "case_citation",
+      "paragraph": 47
+    },
+    {
+      "text": "AIR 1966 SC 529",
+      "kind": "case_citation",
+      "paragraph": 47
+    },
+    {
+      "text": "AIR 1993 SC 1014",
+      "kind": "case_citation",
+      "paragraph": 47
+    },
+    {
+      "text": "AIR 1997 SC 1511",
+      "kind": "case_citation",
+      "paragraph": 47
+    },
+    {
+      "text": "AIR 1998 SC 703",
+      "kind": "case_citation",
+      "paragraph": 47
+    },
+    {
+      "text": "Section 319 CrPC",
+      "kind": "statute",
+      "paragraph": 47
+    },
+    {
+      "text": "Section 5A Central Excise Act, 1944",
+      "kind": "statute",
+      "paragraph": 48
+    },
+    {
+      "text": "Section 3 Central Excise Act",
+      "kind": "statute",
+      "paragraph": 49
+    },
+    {
+      "text": "Section 3 Central Excise Act, 1944",
+      "kind": "statute",
+      "paragraph": 49
+    },
+    {
+      "text": "Section 5A Central Excise Act, 1944",
+      "kind": "statute",
+      "paragraph": 49
+    },
+    {
+      "text": "Section 3 Central Excise Act",
+      "kind": "statute",
+      "paragraph": 50
+    },
+    {
+      "text": "Section 3 Central Excise Act, 1944",
+      "kind": "statute",
+      "paragraph": 50
+    },
+    {
+      "text": "Section 3 Central Excise Act, 1944",
+      "kind": "statute",
+      "paragraph": 51
+    },
+    {
+      "text": "AIR 1959 SC 648",
+      "kind": "case_citation",
+      "paragraph": 55
+    },
+    {
+      "text": "Section 3 Central Excise Act, 1944",
+      "kind": "statute",
+      "paragraph": 55
+    },
+    {
+      "text": "Section 5A Central Excise Act, 1944",
+      "kind": "statute",
+      "paragraph": 55
+    },
+    {
+      "text": "Section 3 Central Excise Act, 1944",
+      "kind": "statute",
+      "paragraph": 56
+    },
+    {
+      "text": "Section 3(1) Central Excise Act, 1944",
+      "kind": "statute",
+      "paragraph": 56
+    },
+    {
+      "text": "Section 3(1) Central Excise Act, 1944",
+      "kind": "statute",
+      "paragraph": 57
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "case_id": "HC-MAD-2023-0003",
+  "title": "THE REGIONAL DIRECTOR, v. MURUGA HOME INDUSTRIES,",
+  "court": "Madras High Court",
+  "bench": [
+    "HONOURABLE DR JUSTICE ANITA SUMANTH",
+    "HONOURABLE MR JUSTICE R.VIJAYAKUMAR"
+  ],
+  "decision_date": "2023-09-29",
+  "case_number": "WA(MD)/205/2019",
+  "neutral_citation": null,
+  "case_type": "labour",
+  "category": "other labour",
+  "outcome": "allowed",
+  "statutes": [
+    "Section 91A Employees' State Insurance Act, 1948"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-high-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2023/court=33_10/bench=mdubench/HCMD010408862019_1_2023-09-29.pdf",
+  "summary": "The appellants, the Regional Director and Joint Regional Director of the Employees' State Insurance Corporation, appealed against a Single Judge order allowing writ petitions by the first respondent, Muruga Home Industries, a beedi manufacturer. The petitioner had challenged Government Orders rejecting its requests for exemption under Section 87 of the Employees' State Insurance Act, 1948 for periods in 2011 and 2012-13. The Single Judge allowed the petitions following an earlier order on cooperative societies that found discrimination between identically placed bodies, and on the ground that the authorities gave no new reason for rejecting exemption in later years. The Division Bench held that no material showed identical service conditions or benefits across beedi manufacturers, so the earlier order did not help. It also held that exemption is specific to each year, that nothing showed conditions stayed the same from year to year, and that the statutory condition of substantially similar or superior benefits had not been established. A writ court could not find that exemption for one year automatically entitled the employer to exemption for the next. The Court held that the Single Judge's order could not be sustained, allowed the writ appeal and closed the connected petition, with no costs.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 87",
+      "kind": "statute",
+      "paragraph": 3
+    },
+    {
+      "text": "Section 87",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 88",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 90",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 91",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 91A Employees' State Insurance Act, 1948",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 87 Employees' State Insurance Act, 1948",
+      "kind": "statute",
+      "paragraph": 6
+    },
+    {
+      "text": "Article 14",
+      "kind": "constitution",
+      "paragraph": 9
+    },
+    {
+      "text": "Section 87",
+      "kind": "statute",
+      "paragraph": 18
+    },
+    {
+      "text": "Section 91 (A) of the Act",
+      "kind": "statute",
+      "paragraph": 18
+    }
+  ]
+}

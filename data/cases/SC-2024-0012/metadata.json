@@ -1,0 +1,104 @@
+{
+  "case_id": "SC-2024-0012",
+  "title": "M/S BRAHMAPUTRA CONCRETE PIPE INDUSTRIES ETC. ETC v. THE ASSAM STATE ELECTRICITY BOARD AND OTHERS",
+  "court": "Supreme Court of India",
+  "bench": [
+    "ANIRUDDHA BOSE",
+    "SUDHANSHU DHULIA"
+  ],
+  "decision_date": "2024-02-26",
+  "case_number": "MISCELLANEOUS APPLICATION No. 2045/2022",
+  "neutral_citation": "2024 INSC 145",
+  "case_type": "other",
+  "category": "other",
+  "outcome": "disposed",
+  "statutes": [
+    "Order XV Rule 5 CPC",
+    "Article 129",
+    "Article 142",
+    "Order LV Rule 2 CPC"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2024/english/2024_2_758_775_EN.pdf",
+  "summary": "The appellants, firms led by Brahmaputra Concrete Pipe Industries, appealed to the Supreme Court under Rule 5 of Order XV of the Supreme Court Rules, 2013 against a Registrar's refusal to register their curative petitions. The petitions arose from a suit for interest on delayed payments under the Interest on Delayed Payments to Small Scale and Ancillary Industrial Undertakings Act, 1993, which the High Court had held not maintainable. A three Judge Bench dismissed the appeal in 2019 and dismissed the review petition after an open court hearing. The Registrar declined registration because the curative petitions did not aver that the review was dismissed by circulation, as Order XLVIII Rule 2(1) requires. The Court, assisted by an amicus curiae, held that deciding whether a curative petition lacking that averment can proceed is a judicial exercise for a Bench, not the Registry. It held that the petitioner should seek to be excused from the requirement under Order LV Rule 2, and that the Registrar should obtain the Chamber Judge's instructions. It also held that limitation for review does not apply to curative petitions. The Court set aside the Registrar's order but did not remand because of the lapse of time. Having examined the earlier orders and the petitions, it found no case for invoking curative jurisdiction and declined to entertain them. The appeal and five similar appeals were disposed of.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Article 132",
+      "kind": "constitution",
+      "paragraph": 7
+    },
+    {
+      "text": "Article 134",
+      "kind": "constitution",
+      "paragraph": 7
+    },
+    {
+      "text": "Article 137",
+      "kind": "constitution",
+      "paragraph": 7
+    },
+    {
+      "text": "Article 139A",
+      "kind": "constitution",
+      "paragraph": 7
+    },
+    {
+      "text": "Article 143",
+      "kind": "constitution",
+      "paragraph": 7
+    },
+    {
+      "text": "Article 145",
+      "kind": "constitution",
+      "paragraph": 7
+    },
+    {
+      "text": "Article 317",
+      "kind": "constitution",
+      "paragraph": 7
+    },
+    {
+      "text": "(2002) 4 SCC 388",
+      "kind": "case_citation",
+      "paragraph": 8
+    },
+    {
+      "text": "Article 129",
+      "kind": "constitution",
+      "paragraph": 8
+    },
+    {
+      "text": "Article 142",
+      "kind": "constitution",
+      "paragraph": 8
+    },
+    {
+      "text": "Article 129",
+      "kind": "constitution",
+      "paragraph": 11
+    },
+    {
+      "text": "Article 142",
+      "kind": "constitution",
+      "paragraph": 11
+    },
+    {
+      "text": "(1980) 4 SCC 680",
+      "kind": "case_citation",
+      "paragraph": 12
+    },
+    {
+      "text": "(2002) 4 SCC 389",
+      "kind": "case_citation",
+      "paragraph": 14
+    },
+    {
+      "text": "(2014) 9 SCC 737",
+      "kind": "case_citation",
+      "paragraph": 16
+    }
+  ]
+}

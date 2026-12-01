@@ -1,0 +1,225 @@
+{
+  "case_id": "SC-2024-0008",
+  "title": "M K RANJITSINH & ORS. v. UNION OF INDIA & ORS.",
+  "court": "Supreme Court of India",
+  "bench": [
+    "D.Y. CHANDRACHUD",
+    "J.B. PARDIWALA",
+    "MANOJ MISRA"
+  ],
+  "decision_date": "2024-03-21",
+  "case_number": "WRIT PETITION (CIVIL) No. 838/2019",
+  "neutral_citation": "2024 INSC 280",
+  "case_type": "constitutional",
+  "category": "environment",
+  "outcome": "other",
+  "statutes": [
+    "Article 21",
+    "Article 14",
+    "Article 3(1)",
+    "Article 48A"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2024/english/2024_3_1320_1360_EN.pdf",
+  "summary": "In a writ petition under Article 32 seeking directions to protect the Great Indian Bustard and the Lesser Florican, both near extinction, the Supreme Court had earlier restricted overhead power transmission lines across a large area and ordered undergrounding of lines in the bird's priority and potential habitats. The Ministries of Environment, Power and New and Renewable Energy applied for modification of that order, arguing that it harmed the power sector and India's climate and renewable energy commitments under the UNFCCC and the Paris Agreement. They also said undergrounding high voltage lines was technically impracticable and that the area affected was far larger than the bird's actual habitat. The Union filed a status report describing conservation steps. The Court reviewed India's international climate commitments and the right to be free from the adverse effects of climate change, and said conservation of the bird and of the wider environment had to be balanced. It held that whether to underground lines is a matter of environmental policy best left to domain experts. It recalled the blanket injunction of 19 April 2021, subject to an Expert Committee it constituted, and defined the Committee's remit. It directed the Union to implement the undertaken conservation measures, substituted its earlier directions with those in this judgment, and listed the matter for the committee's report.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Article 32",
+      "kind": "constitution",
+      "paragraph": 4
+    },
+    {
+      "text": "Article 3",
+      "kind": "constitution",
+      "paragraph": 13
+    },
+    {
+      "text": "Article 3(1)",
+      "kind": "constitution",
+      "paragraph": 13
+    },
+    {
+      "text": "Article 3(3)",
+      "kind": "constitution",
+      "paragraph": 13
+    },
+    {
+      "text": "Article 7",
+      "kind": "constitution",
+      "paragraph": 13
+    },
+    {
+      "text": "Article 14",
+      "kind": "constitution",
+      "paragraph": 20
+    },
+    {
+      "text": "Article 21",
+      "kind": "constitution",
+      "paragraph": 20
+    },
+    {
+      "text": "Article 48A",
+      "kind": "constitution",
+      "paragraph": 20
+    },
+    {
+      "text": "Article 51A",
+      "kind": "constitution",
+      "paragraph": 20
+    },
+    {
+      "text": "Section 14(w)",
+      "kind": "statute",
+      "paragraph": 20
+    },
+    {
+      "text": "Article 21",
+      "kind": "constitution",
+      "paragraph": 21
+    },
+    {
+      "text": "Article 48A",
+      "kind": "constitution",
+      "paragraph": 21
+    },
+    {
+      "text": "Article 51A(g)",
+      "kind": "constitution",
+      "paragraph": 21
+    },
+    {
+      "text": "(1995) 2 SCC 577",
+      "kind": "case_citation",
+      "paragraph": 22
+    },
+    {
+      "text": "(2000) 6 SCC 213",
+      "kind": "case_citation",
+      "paragraph": 22
+    },
+    {
+      "text": "Article 16",
+      "kind": "constitution",
+      "paragraph": 22
+    },
+    {
+      "text": "Article 21",
+      "kind": "constitution",
+      "paragraph": 22
+    },
+    {
+      "text": "Article 14",
+      "kind": "constitution",
+      "paragraph": 24
+    },
+    {
+      "text": "Article 21",
+      "kind": "constitution",
+      "paragraph": 24
+    },
+    {
+      "text": "(2006) 3 SCC 434",
+      "kind": "case_citation",
+      "paragraph": 25
+    },
+    {
+      "text": "(2006) 6 SCC 371",
+      "kind": "case_citation",
+      "paragraph": 25
+    },
+    {
+      "text": "[2006] 2 SCR 920",
+      "kind": "case_citation",
+      "paragraph": 25
+    },
+    {
+      "text": "Article 21",
+      "kind": "constitution",
+      "paragraph": 25
+    },
+    {
+      "text": "Article 14",
+      "kind": "constitution",
+      "paragraph": 27
+    },
+    {
+      "text": "Article 21",
+      "kind": "constitution",
+      "paragraph": 27
+    },
+    {
+      "text": "Article 3(1)",
+      "kind": "constitution",
+      "paragraph": 44
+    },
+    {
+      "text": "Article 2",
+      "kind": "constitution",
+      "paragraph": 46
+    },
+    {
+      "text": "(1980) 3 SCC 526",
+      "kind": "case_citation",
+      "paragraph": 57
+    },
+    {
+      "text": "(1987) 2 SCC 469",
+      "kind": "case_citation",
+      "paragraph": 57
+    },
+    {
+      "text": "(1987) 3 SCC 50",
+      "kind": "case_citation",
+      "paragraph": 57
+    },
+    {
+      "text": "(1997) 1 SCC 416",
+      "kind": "case_citation",
+      "paragraph": 57
+    },
+    {
+      "text": "(1997) 3 SCC 433",
+      "kind": "case_citation",
+      "paragraph": 57
+    },
+    {
+      "text": "(1997) 6 SCC 241",
+      "kind": "case_citation",
+      "paragraph": 57
+    },
+    {
+      "text": "(1999) 1 SCC 759",
+      "kind": "case_citation",
+      "paragraph": 57
+    },
+    {
+      "text": "(2008) 13 SCC 30",
+      "kind": "case_citation",
+      "paragraph": 57
+    },
+    {
+      "text": "(2014) 5 SCC 438",
+      "kind": "case_citation",
+      "paragraph": 57
+    },
+    {
+      "text": "AIR 1980 SC 1535",
+      "kind": "case_citation",
+      "paragraph": 57
+    },
+    {
+      "text": "[1999] 1 SCR 117",
+      "kind": "case_citation",
+      "paragraph": 57
+    },
+    {
+      "text": "[2008] 9 SCR 165",
+      "kind": "case_citation",
+      "paragraph": 57
+    }
+  ]
+}

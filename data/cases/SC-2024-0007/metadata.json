@@ -1,0 +1,415 @@
+{
+  "case_id": "SC-2024-0007",
+  "title": "HONGKONG AND SHANGHAI BANKING CORP. LTD. v. AWAZ & ORS.",
+  "court": "Supreme Court of India",
+  "bench": [
+    "BELA M. TRIVEDI",
+    "SATISH CHANDRA SHARMA"
+  ],
+  "decision_date": "2024-12-19",
+  "case_number": "CIVIL APPEAL No. 5273/2008",
+  "neutral_citation": "2024 INSC 1044",
+  "case_type": "consumer",
+  "category": "consumer dispute",
+  "outcome": "allowed",
+  "statutes": [
+    "Section 21A Banking Regulation Act",
+    "Section 21A Banking Regulation Act, 1949",
+    "Section 35A Banking Regulation Act, 1949",
+    "Section 13(6) Consumer Protection Act, 1986",
+    "Section 2(1)(m) Consumer Protection Act, 1986"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2024/english/2024_12_1482_1516_EN.pdf",
+  "summary": "Four banks, Hongkong and Shanghai Banking Corporation, Citibank, American Express and Standard Chartered Bank, appealed against a 2008 judgment of the National Consumer Disputes Redressal Commission on a complaint by a consumer trust and others against high credit card interest. The Commission had held that charging more than 30 percent a year on late or defaulted payments is an unfair trade practice, that penal interest can be charged only once per default and not capitalised, and that monthly rests are unfair. The complainants filed a cross-appeal seeking a benchmark ceiling on rates. The banks argued that interest rates are within the Reserve Bank of India's domain, that Section 21A of the Banking Regulation Act, 1949 bars courts from reopening transactions on the ground of excessive interest, and that Reserve Bank circulars left banks free to set credit card rates. The Supreme Court held that the complaint did not meet Sections 12 and 13 of the Consumer Protection Act, 1986 because no permission to sue in a representative capacity was obtained and a trust is not a person under the Act. It found no deficiency in service and said the complaint was in substance a public interest petition, and that banks' interest rate policy is a regulatory matter for the Reserve Bank which the Commission could not take over. The contract terms were not unfair and no unfair trade practice was shown. The appeals were allowed and the Commission's judgment set aside.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 12 Consumer Protection Act, 1986",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 21A Banking Regulation Act",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 35A Banking Regulation Act",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 2(r)(l)(i)",
+      "kind": "statute",
+      "paragraph": 7
+    },
+    {
+      "text": "Section 2(1)(r)",
+      "kind": "statute",
+      "paragraph": 8
+    },
+    {
+      "text": "(2015) 4 SCC 770",
+      "kind": "case_citation",
+      "paragraph": 11
+    },
+    {
+      "text": "Section 21A Banking Regulation Act, 1949",
+      "kind": "statute",
+      "paragraph": 11
+    },
+    {
+      "text": "Section 35A Banking Regulation Act, 1949",
+      "kind": "statute",
+      "paragraph": 11
+    },
+    {
+      "text": "(2002) 1 SCC 367",
+      "kind": "case_citation",
+      "paragraph": 12
+    },
+    {
+      "text": "Section 21",
+      "kind": "statute",
+      "paragraph": 12
+    },
+    {
+      "text": "Section 21A",
+      "kind": "statute",
+      "paragraph": 12
+    },
+    {
+      "text": "Section 35A",
+      "kind": "statute",
+      "paragraph": 13
+    },
+    {
+      "text": "Section 56 Banking Regulation Act, 1959",
+      "kind": "statute",
+      "paragraph": 13
+    },
+    {
+      "text": "(2003) 6 SCC 195",
+      "kind": "case_citation",
+      "paragraph": 15
+    },
+    {
+      "text": "Section 12(c) Consumer Protection Act, 1986",
+      "kind": "statute",
+      "paragraph": 20
+    },
+    {
+      "text": "Section 13(6) Consumer Protection Act, 1986",
+      "kind": "statute",
+      "paragraph": 20
+    },
+    {
+      "text": "Section 2(1)(m) Consumer Protection Act, 1986",
+      "kind": "statute",
+      "paragraph": 20
+    },
+    {
+      "text": "Section 2(b)",
+      "kind": "statute",
+      "paragraph": 20
+    },
+    {
+      "text": "Section 2(d)",
+      "kind": "statute",
+      "paragraph": 20
+    },
+    {
+      "text": "(2017) 3 SCC 712",
+      "kind": "case_citation",
+      "paragraph": 21
+    },
+    {
+      "text": "Section 21(a) Consumer Protection Act",
+      "kind": "statute",
+      "paragraph": 21
+    },
+    {
+      "text": "Section 13(6) Consumer Protection Act, 1986",
+      "kind": "statute",
+      "paragraph": 22
+    },
+    {
+      "text": "(2008) 4 SCC 504",
+      "kind": "case_citation",
+      "paragraph": 23
+    },
+    {
+      "text": "2008 SCC OnLine SC 603",
+      "kind": "case_citation",
+      "paragraph": 23
+    },
+    {
+      "text": "Section 10 Consumer Protection Act, 2019",
+      "kind": "statute",
+      "paragraph": 24
+    },
+    {
+      "text": "Section 2(1)(o)",
+      "kind": "statute",
+      "paragraph": 28
+    },
+    {
+      "text": "Section 2 Banking Regulation Act, 1949",
+      "kind": "statute",
+      "paragraph": 29
+    },
+    {
+      "text": "Section 2(46) Consumer Protection Act, 1986",
+      "kind": "statute",
+      "paragraph": 30
+    },
+    {
+      "text": "(2019) 5 SCC 725",
+      "kind": "case_citation",
+      "paragraph": 32
+    },
+    {
+      "text": "(2021) 3 SCC 241",
+      "kind": "case_citation",
+      "paragraph": 32
+    },
+    {
+      "text": "(2022) 12 SCC 286",
+      "kind": "case_citation",
+      "paragraph": 32
+    },
+    {
+      "text": "(2023) 1 SCC 428",
+      "kind": "case_citation",
+      "paragraph": 32
+    },
+    {
+      "text": "Section 74 Indian Contract Act",
+      "kind": "statute",
+      "paragraph": 32
+    },
+    {
+      "text": "Section 12",
+      "kind": "statute",
+      "paragraph": 33
+    },
+    {
+      "text": "Section 12(1)(b) Consumer Protection Act, 1986",
+      "kind": "statute",
+      "paragraph": 33
+    },
+    {
+      "text": "Section 13",
+      "kind": "statute",
+      "paragraph": 33
+    },
+    {
+      "text": "Section 13(6)",
+      "kind": "statute",
+      "paragraph": 33
+    },
+    {
+      "text": "Section 21 Banking Regulation Act, 1949",
+      "kind": "statute",
+      "paragraph": 34
+    },
+    {
+      "text": "Section 35A Banking Regulation Act, 1949",
+      "kind": "statute",
+      "paragraph": 34
+    },
+    {
+      "text": "Article 226",
+      "kind": "constitution",
+      "paragraph": 38
+    },
+    {
+      "text": "Article 32",
+      "kind": "constitution",
+      "paragraph": 38
+    },
+    {
+      "text": "(1997) 3 SCC 261",
+      "kind": "case_citation",
+      "paragraph": 39
+    },
+    {
+      "text": "Section 12(1)",
+      "kind": "statute",
+      "paragraph": 40
+    },
+    {
+      "text": "Section 2(1)(d)",
+      "kind": "statute",
+      "paragraph": 40
+    },
+    {
+      "text": "Section 12(1)(b)",
+      "kind": "statute",
+      "paragraph": 41
+    },
+    {
+      "text": "Section 13",
+      "kind": "statute",
+      "paragraph": 41
+    },
+    {
+      "text": "Section 12(1)",
+      "kind": "statute",
+      "paragraph": 42
+    },
+    {
+      "text": "Section 13",
+      "kind": "statute",
+      "paragraph": 42
+    },
+    {
+      "text": "Section 13(6)",
+      "kind": "statute",
+      "paragraph": 42
+    },
+    {
+      "text": "Section 12(1)",
+      "kind": "statute",
+      "paragraph": 43
+    },
+    {
+      "text": "Section 13(6)",
+      "kind": "statute",
+      "paragraph": 43
+    },
+    {
+      "text": "Section 2(1)(m) Consumer Protection Act, 1986",
+      "kind": "statute",
+      "paragraph": 44
+    },
+    {
+      "text": "(2017) 3 SCC 712",
+      "kind": "case_citation",
+      "paragraph": 46
+    },
+    {
+      "text": "Section 2(1)(o) Consumer Protection Act, 1986",
+      "kind": "statute",
+      "paragraph": 46
+    },
+    {
+      "text": "(2002) 1 SCC 367",
+      "kind": "case_citation",
+      "paragraph": 49
+    },
+    {
+      "text": "Section 21A Banking Regulation Act, 1949",
+      "kind": "statute",
+      "paragraph": 50
+    },
+    {
+      "text": "Section 2(1)(r)(i)",
+      "kind": "statute",
+      "paragraph": 51
+    },
+    {
+      "text": "Section 21A",
+      "kind": "statute",
+      "paragraph": 51
+    },
+    {
+      "text": "[2002] 1 SCC 367",
+      "kind": "case_citation",
+      "paragraph": 52
+    },
+    {
+      "text": "Section 21",
+      "kind": "statute",
+      "paragraph": 52
+    },
+    {
+      "text": "Section 21A Banking Regulation Act",
+      "kind": "statute",
+      "paragraph": 52
+    },
+    {
+      "text": "Section 35A",
+      "kind": "statute",
+      "paragraph": 52
+    },
+    {
+      "text": "Section 35A",
+      "kind": "statute",
+      "paragraph": 53
+    },
+    {
+      "text": "(1990) 3 SCC 223",
+      "kind": "case_citation",
+      "paragraph": 57
+    },
+    {
+      "text": "(2012) 13 SCC 61",
+      "kind": "case_citation",
+      "paragraph": 58
+    },
+    {
+      "text": "(2014) 2 SCC (Civ) 131",
+      "kind": "case_citation",
+      "paragraph": 58
+    },
+    {
+      "text": "(2020) 10 SCC 274",
+      "kind": "case_citation",
+      "paragraph": 58
+    },
+    {
+      "text": "Section 35",
+      "kind": "statute",
+      "paragraph": 58
+    },
+    {
+      "text": "Section 5(ca)",
+      "kind": "statute",
+      "paragraph": 58
+    },
+    {
+      "text": "(2022) 3 SCC 56",
+      "kind": "case_citation",
+      "paragraph": 59
+    },
+    {
+      "text": "(1989) 4 SCC 187",
+      "kind": "case_citation",
+      "paragraph": 62
+    },
+    {
+      "text": "[2003] 1 SCC 129",
+      "kind": "case_citation",
+      "paragraph": 67
+    },
+    {
+      "text": "Section 2(u) Monopolies and Restrictive Trade Practices Act",
+      "kind": "statute",
+      "paragraph": 67
+    },
+    {
+      "text": "Section 36A(4)",
+      "kind": "statute",
+      "paragraph": 67
+    },
+    {
+      "text": "(1996) 4 SCC 704",
+      "kind": "case_citation",
+      "paragraph": 68
+    },
+    {
+      "text": "(2003) 1 SCC 129",
+      "kind": "case_citation",
+      "paragraph": 68
+    },
+    {
+      "text": "(2004) 4 SCC 19",
+      "kind": "case_citation",
+      "paragraph": 68
+    }
+  ]
+}

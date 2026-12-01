@@ -1,0 +1,22 @@
+{
+  "case_id": "HC-DEL-2023-0012",
+  "title": "SAMTEL GLASS LIMITED v. DEPUTY COMMISSIONER OF INCOME TAX CIRCLE 22(1) DELHI & ANR.",
+  "court": "High Court of Delhi",
+  "bench": [
+    "CASES PERTAINING TO SPL.DIVISION BENCHES"
+  ],
+  "decision_date": "2023-08-03",
+  "case_number": "ITA/422/2023",
+  "neutral_citation": null,
+  "case_type": "tax",
+  "category": "income tax",
+  "outcome": "dismissed",
+  "statutes": [],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-high-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2023/court=7_26/bench=dhcdb/DLHC010295822023_1_2023-08-03.pdf",
+  "summary": "The appellant, Samtel Glass Limited, an assessee, appealed to the High Court of Delhi against an order of the Income Tax Appellate Tribunal for Assessment Year 2015-16. The Tribunal had sustained an addition of Rs.8,55,17,103/- by disallowing what the assessee claimed was a genuine business loss. The loss arose from an agreement under which the assessee was to supply specialised glass to another company, which found defects in the product, forfeited the security deposit and wrote off a further amount. The High Court noted that the case turned on appreciation of the circumstances surrounding the agreement and the material produced. It agreed with the assessee that the Tribunal should not have remarked that better technology was available, but upheld the order because the assessee produced no material to establish that the transaction was genuine. The original agreement was never produced, the forfeited amount was an odd figure, the forfeiture notice came only in February 2015 although the defects were discovered in 2010, and the write-off was made only in the relevant financial year. The assessee also held 10% of the other company's equity and had common directors. A service tax document produced for the first time before the Tribunal did not change this. The Court declined to interfere and disposed of the appeal on those terms, leaving the addition in place.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": []
+}

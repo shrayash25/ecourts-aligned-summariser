@@ -1,0 +1,101 @@
+{
+  "case_id": "SC-2023-0006",
+  "title": "PR. COMMISSIONER OF INCOME TAX (EXEMPTIONS) DELHI v. SERVANTS OF PEOPLE SOCIETY",
+  "court": "Supreme Court of India",
+  "bench": [
+    "S. RAVINDRA BHAT",
+    "DIPANKAR DATTA"
+  ],
+  "decision_date": "2023-01-31",
+  "case_number": "CIVIL APPEAL No. 614/2023",
+  "neutral_citation": "2023 INSC 88",
+  "case_type": "tax",
+  "category": "income tax",
+  "outcome": "remanded",
+  "statutes": [
+    "Section 12AA Income Tax Act"
+  ],
+  "language_original": "te",
+  "translation_method": "human",
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2023/regional/2023_1_865_872_TEL.pdf",
+  "summary": "The appellant was the Commissioner of Income Tax (the revenue) and the respondent assessee was a registered society founded in 1921, which runs schools, a medical centre and an old age home and also manages a printing press and a newspaper. The Assessing Officer denied the assessee's exemption for the assessment years 2010-11 and 2011-12, invoking the proviso to Section 2(15) of the Income Tax Act on the ground that it was engaged in trade, commerce or business through its newspaper, which earned substantial advertisement revenue. The Appellate Commissioner, the Income Tax Appellate Tribunal and the Delhi High Court all upheld the assessee's claim to exemption, following an earlier Delhi High Court decision. Before the Supreme Court, the revenue argued that decision was no longer good law after the Supreme Court's judgment in Ahmedabad Urban Development Authority, which held that a general public utility trust may carry on business-type activity only if it is connected to its objects and its receipts stay within the quantified limit in the proviso to Section 2(15). The Court noted that the lower authorities had relied only on the earlier decision, and that the law had changed. It held that the nature of the assessee's receipts must be examined afresh under Section 2(15) or Section 11. The appeal was allowed in part and the Assessing Officer was directed to make fresh findings within four months.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 12AA Income Tax Act",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 80G Income Tax Act",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 10(23c)(iv)",
+      "kind": "statute",
+      "paragraph": 3
+    },
+    {
+      "text": "Section 11 Income Tax Act",
+      "kind": "statute",
+      "paragraph": 3
+    },
+    {
+      "text": "Section 11(1)",
+      "kind": "statute",
+      "paragraph": 3
+    },
+    {
+      "text": "Section 2(15)",
+      "kind": "statute",
+      "paragraph": 3
+    },
+    {
+      "text": "2022 SCC Online SC 1461",
+      "kind": "case_citation",
+      "paragraph": 5
+    },
+    {
+      "text": "Section 10(23c)",
+      "kind": "statute",
+      "paragraph": 9
+    },
+    {
+      "text": "Section 11(4a)",
+      "kind": "statute",
+      "paragraph": 9
+    },
+    {
+      "text": "Section 13(8)",
+      "kind": "statute",
+      "paragraph": 9
+    },
+    {
+      "text": "Section 143(3)",
+      "kind": "statute",
+      "paragraph": 9
+    },
+    {
+      "text": "Section 2(15)",
+      "kind": "statute",
+      "paragraph": 9
+    },
+    {
+      "text": "Section 2(15)",
+      "kind": "statute",
+      "paragraph": 10
+    },
+    {
+      "text": "Section 11",
+      "kind": "statute",
+      "paragraph": 11
+    },
+    {
+      "text": "Section 2(15)",
+      "kind": "statute",
+      "paragraph": 11
+    }
+  ]
+}

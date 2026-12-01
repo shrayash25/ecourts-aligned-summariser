@@ -1,0 +1,35 @@
+{
+  "case_id": "HC-KAR-2023-0004",
+  "title": "SRI M SURESH PRASAD v. SMT. L GIRIJA",
+  "court": "High Court of Karnataka",
+  "bench": [
+    "R. NATARAJ"
+  ],
+  "decision_date": "2023-02-23",
+  "case_number": "CRL.RP/309/2019",
+  "neutral_citation": null,
+  "case_type": "criminal",
+  "category": "domestic violence",
+  "outcome": "dismissed",
+  "statutes": [
+    "Section 12 Domestic Violence Act, 2005"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-high-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2023/court=29_3/bench=karnataka_bng_old/KAHC010073382019_1_2023-02-23.pdf",
+  "summary": "The petitioner, a husband, filed a criminal revision petition in the Karnataka High Court against orders in proceedings brought by his wife, the respondent, under Section 12 of the Domestic Violence Act, 2005. The Metropolitan Magistrate had awarded the wife maintenance of Rs.5,000 and her son Rs.3,000, and ordered Rs.2,00,000 as compensation for domestic violence. The appellate court upheld that order. The couple lived separately because of marital discord. The petitioner said he was a heart patient with no occupation or income, depended on his siblings, and argued the maintenance was excessive. The respondent said she had no means of livelihood, had to raise the seven-year-old child, and that the award was if anything inadequate. The High Court noted the relationship and the child were undisputed, held that the petitioner could not shrug off his responsibility, and found the quantum just and reasonable having regard to the cost of living and the child's educational needs. It found no error in the reasoning of the trial or appellate court, dismissed the revision petition as lacking merit, and ordered any amount deposited by the petitioner to be released to the respondent.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 397",
+      "kind": "statute",
+      "paragraph": 0
+    },
+    {
+      "text": "Section 12 Domestic Violence Act, 2005",
+      "kind": "statute",
+      "paragraph": 2
+    }
+  ]
+}

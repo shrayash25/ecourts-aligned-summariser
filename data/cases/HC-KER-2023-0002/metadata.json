@@ -1,0 +1,43 @@
+{
+  "case_id": "HC-KER-2023-0002",
+  "title": "SHYJA v. THE NEW INDIA ASSURANCE CO. LTD.",
+  "court": "High Court of Kerala",
+  "bench": [
+    "HONOURABLE MR.JUSTICE ZIYAD RAHMAN A.A."
+  ],
+  "decision_date": "2023-09-14",
+  "case_number": "MACA/311/2015",
+  "neutral_citation": null,
+  "case_type": "civil",
+  "category": "motor accident",
+  "outcome": "allowed",
+  "statutes": [],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-high-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2023/court=32_4/bench=highcourtofkerala/KLHC010280262015_1_2023-09-14.pdf",
+  "summary": "The appellants, the widow and two daughters of a man killed on 01.08.2011 when a car hit the rear of his scooter, appealed for enhancement of compensation awarded by the Motor Accidents Claims Tribunal, Perumbavoor. They had claimed Rs.25,00,000, saying the deceased was a businessman earning Rs.25,000 a month. The Tribunal held the car driver negligent, made the insurer, New India Assurance Co. Ltd., liable, fixed compensation at Rs.7,71,984 with 8% interest, and took the deceased's monthly income as Rs.5,000. The High Court found that no documents proved the claimed business income. Even so, relying on Supreme Court decisions, it held that for an accident in 2011 the monthly income could not be less than Rs.8,000, and it added 25% for future prospects for a person aged 40 to 50. It raised loss of dependency, loss of consortium and loss of estate. It reduced funeral expenses to Rs.15,000 and removed the awards for pain and suffering and for loss of love and affection. The net additional compensation was Rs.4,32,552. The appeal was allowed, the award modified, and the insurer was directed to deposit the additional sum with interest and proportionate costs within three months.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "2011 (13) SCC 236",
+      "kind": "case_citation",
+      "paragraph": 5
+    },
+    {
+      "text": "2014 (2) SCC 735",
+      "kind": "case_citation",
+      "paragraph": 5
+    },
+    {
+      "text": "2017 (16) SCC 680",
+      "kind": "case_citation",
+      "paragraph": 6
+    },
+    {
+      "text": "(2020) 9 SCC 644",
+      "kind": "case_citation",
+      "paragraph": 8
+    }
+  ]
+}

@@ -1,0 +1,235 @@
+{
+  "case_id": "HC-KER-2023-0011",
+  "title": "S.VENUGOPAL v. THE PRESIDING OFFICER",
+  "court": "High Court of Kerala",
+  "bench": [
+    "HONOURABLE MR. JUSTICE P.V.KUNHIKRISHNAN"
+  ],
+  "decision_date": "2023-06-26",
+  "case_number": "WP(C)/33527/2017",
+  "neutral_citation": null,
+  "case_type": "labour",
+  "category": "industrial dispute",
+  "outcome": "allowed",
+  "statutes": [
+    "Section 33C(2) Industrial Disputes Act, 1947"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-high-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2023/court=32_4/bench=highcourtofkerala/KLHC010814722017_1_2023-06-26.pdf",
+  "summary": "The petitioner, a workman reinstated under an Industrial Tribunal award that found the alleged misconduct unproved, filed a writ petition against an order of the Labour Court, Ernakulam. His employer, the second respondent, had challenged the award unsuccessfully up to a Division Bench and did not pay back wages. He then applied under Section 33C(2) of the Industrial Disputes Act, 1947, and the Labour Court allowed his claim for back wages of Rs.7,55,202 but refused interest. The question was whether interest could be allowed in a Section 33C(2) proceeding when the award itself did not grant it. Relying on an earlier Kerala High Court decision, the Court noted that a Labour Court under Section 33C(2) is not bound by the limits on an execution court under the Code of Civil Procedure and may award interest on equitable grounds for delay. It held that the Supreme Court decision relied on by the Labour Court concerned execution under Order 21 and did not apply. The Court allowed the writ petition, quashed the order to the extent it declined interest, and declared the petitioner entitled to interest at 9 percent a year on the back wages from 28.09.2009 until the date of the Labour Court's order.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 33C(2) Industrial Disputes Act, 1947",
+      "kind": "statute",
+      "paragraph": 1
+    },
+    {
+      "text": "1953 (1) MLJ 729",
+      "kind": "case_citation",
+      "paragraph": 3
+    },
+    {
+      "text": "1953 (23) Comp Cas 307",
+      "kind": "case_citation",
+      "paragraph": 3
+    },
+    {
+      "text": "1961 (3) SCR 676",
+      "kind": "case_citation",
+      "paragraph": 3
+    },
+    {
+      "text": "1963 (2) LLJ 608",
+      "kind": "case_citation",
+      "paragraph": 3
+    },
+    {
+      "text": "1963 (7) FLR 709",
+      "kind": "case_citation",
+      "paragraph": 3
+    },
+    {
+      "text": "1964 (3) SCR 709",
+      "kind": "case_citation",
+      "paragraph": 3
+    },
+    {
+      "text": "1969 (1) SCC 873",
+      "kind": "case_citation",
+      "paragraph": 3
+    },
+    {
+      "text": "1969 (18) FLR 373",
+      "kind": "case_citation",
+      "paragraph": 3
+    },
+    {
+      "text": "1969 (2) LLJ 651",
+      "kind": "case_citation",
+      "paragraph": 3
+    },
+    {
+      "text": "1969 (2) LLJ 771",
+      "kind": "case_citation",
+      "paragraph": 3
+    },
+    {
+      "text": "1969 (2) SCC 199",
+      "kind": "case_citation",
+      "paragraph": 3
+    },
+    {
+      "text": "1969 Lab IC 1538",
+      "kind": "case_citation",
+      "paragraph": 3
+    },
+    {
+      "text": "1970 (1) SCR 396",
+      "kind": "case_citation",
+      "paragraph": 3
+    },
+    {
+      "text": "1970 (20) FLR 153",
+      "kind": "case_citation",
+      "paragraph": 3
+    },
+    {
+      "text": "1976 (4) SCC 634",
+      "kind": "case_citation",
+      "paragraph": 3
+    },
+    {
+      "text": "1977 (1) SCR 996",
+      "kind": "case_citation",
+      "paragraph": 3
+    },
+    {
+      "text": "1999 (6) SCC 406",
+      "kind": "case_citation",
+      "paragraph": 3
+    },
+    {
+      "text": "2010 (1) KHC 342",
+      "kind": "case_citation",
+      "paragraph": 3
+    },
+    {
+      "text": "2010 (1) KLT 463",
+      "kind": "case_citation",
+      "paragraph": 3
+    },
+    {
+      "text": "2015 (3) KHC 36",
+      "kind": "case_citation",
+      "paragraph": 3
+    },
+    {
+      "text": "AIR 1953 SC 235",
+      "kind": "case_citation",
+      "paragraph": 3
+    },
+    {
+      "text": "AIR 1961 SC 908",
+      "kind": "case_citation",
+      "paragraph": 3
+    },
+    {
+      "text": "AIR 1964 SC 752",
+      "kind": "case_citation",
+      "paragraph": 3
+    },
+    {
+      "text": "AIR 1969 SC 1335",
+      "kind": "case_citation",
+      "paragraph": 3
+    },
+    {
+      "text": "AIR 1970 SC 209",
+      "kind": "case_citation",
+      "paragraph": 3
+    },
+    {
+      "text": "AIR 1977 SC 282",
+      "kind": "case_citation",
+      "paragraph": 3
+    },
+    {
+      "text": "Article 226",
+      "kind": "constitution",
+      "paragraph": 3
+    },
+    {
+      "text": "Section 10 ID Act",
+      "kind": "statute",
+      "paragraph": 3
+    },
+    {
+      "text": "Section 17B",
+      "kind": "statute",
+      "paragraph": 3
+    },
+    {
+      "text": "Section 33C",
+      "kind": "statute",
+      "paragraph": 3
+    },
+    {
+      "text": "Section 33C(2) Industrial Disputes Act, 1947",
+      "kind": "statute",
+      "paragraph": 3
+    },
+    {
+      "text": "Section 34 CPC",
+      "kind": "statute",
+      "paragraph": 3
+    },
+    {
+      "text": "Section 34 Civil Procedure Code",
+      "kind": "statute",
+      "paragraph": 3
+    },
+    {
+      "text": "Section 34(1)",
+      "kind": "statute",
+      "paragraph": 3
+    },
+    {
+      "text": "Section 34(2) CPC",
+      "kind": "statute",
+      "paragraph": 3
+    },
+    {
+      "text": "2007 (99) DRJ 485",
+      "kind": "case_citation",
+      "paragraph": 4
+    },
+    {
+      "text": "2010 SCC OnLine Cal 2562",
+      "kind": "case_citation",
+      "paragraph": 4
+    },
+    {
+      "text": "2011 SCC OnLine MP 1943",
+      "kind": "case_citation",
+      "paragraph": 4
+    },
+    {
+      "text": "2014 (2) Mh.L.J. 904",
+      "kind": "case_citation",
+      "paragraph": 4
+    },
+    {
+      "text": "AIR 1997 SC 410",
+      "kind": "case_citation",
+      "paragraph": 5
+    },
+    {
+      "text": "Section 33C(2) Industrial Disputes Act",
+      "kind": "statute",
+      "paragraph": 5
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "case_id": "SC-2020-0008",
+  "title": "RAVEEN KUMAR  v.  STATE OF HIMACHAL PRADESH",
+  "court": "Supreme Court of India",
+  "bench": [
+    "N.V. RAMANA",
+    "SURYA KANT",
+    "HRISHIKESH ROY"
+  ],
+  "decision_date": "2020-10-26",
+  "case_number": "CRIMINAL APPEAL No. 2187/2011",
+  "neutral_citation": "2020 INSC 606",
+  "case_type": "criminal",
+  "category": "narcotics",
+  "outcome": "dismissed",
+  "statutes": [
+    "Section 161 CrPC"
+  ],
+  "language_original": "pa",
+  "translation_method": "human",
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2020/regional/2020_8_1044_1056_PUN.pdf",
+  "summary": "The appellant, Raveen Kumar, challenged a High Court of Himachal Pradesh judgment that reversed his acquittal under Section 20 of the Narcotics, Drugs and Psychotropic Substances Act, 1985 and sentenced him to two years' rigorous imprisonment with a fine of Rs.50,000. The prosecution said police stopped his van near the HP-J&K border in 1994 and found 1 kg 230 gms of charas under the driver's seat after a consent search. The Special Judge had acquitted him mainly on the basis of an earlier prosecution reply to his bail application, which suggested the police had prior information. The Supreme Court held that an appellate court may re-appreciate the evidence in an appeal against acquittal and may interfere where the trial court relied on irrelevant material. The reply was at best an admission, and the investigating officer had not been confronted with it. It also held that the absence of independent witnesses is not fatal, and that the independent witness, though declared hostile, broadly corroborated the seizure. It noted that the minimum sentence is ten years and that the total weight of the mixture, which exceeds the commercial quantity, is what counts. The sentence was therefore already too charitable and was left undisturbed. The appeals were dismissed and the appellant was ordered into custody to serve the remainder of his sentence.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 20 Narcotics, Drugs and Psychotropic Substances Act, 1985",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 20 Psychotropic Substances Act, 1985",
+      "kind": "statute",
+      "paragraph": 3
+    },
+    {
+      "text": "Section 42 Psychotropic Substances Act, 1985",
+      "kind": "statute",
+      "paragraph": 6
+    },
+    {
+      "text": "Section 161 CrPC",
+      "kind": "statute",
+      "paragraph": 8
+    },
+    {
+      "text": "(1970) 3 SCC 474",
+      "kind": "case_citation",
+      "paragraph": 13
+    },
+    {
+      "text": "(1974) 4 SCC 201",
+      "kind": "case_citation",
+      "paragraph": 13
+    },
+    {
+      "text": "(2009) 4 SCC 271",
+      "kind": "case_citation",
+      "paragraph": 13
+    },
+    {
+      "text": "(2010) 9 SCC 189",
+      "kind": "case_citation",
+      "paragraph": 13
+    },
+    {
+      "text": "Article 136",
+      "kind": "constitution",
+      "paragraph": 13
+    },
+    {
+      "text": "Section 145 Evidence Act",
+      "kind": "statute",
+      "paragraph": 16
+    },
+    {
+      "text": "Section 161 CrPC",
+      "kind": "statute",
+      "paragraph": 16
+    },
+    {
+      "text": "(1977) 2 SCC 49",
+      "kind": "case_citation",
+      "paragraph": 17
+    },
+    {
+      "text": "Section 20(ii) Psychotropic Substances Act, 1985",
+      "kind": "statute",
+      "paragraph": 24
+    },
+    {
+      "text": "2020 SCC OnLine SC 382",
+      "kind": "case_citation",
+      "paragraph": 25
+    },
+    {
+      "text": "Section 20(ii) (C) of the NDPS Act",
+      "kind": "statute",
+      "paragraph": 25
+    },
+    {
+      "text": "Section 7",
+      "kind": "statute",
+      "paragraph": 25
+    }
+  ]
+}

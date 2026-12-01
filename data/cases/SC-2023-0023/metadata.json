@@ -1,0 +1,343 @@
+{
+  "case_id": "SC-2023-0023",
+  "title": "K.L. SWAMY v. THE COMMISSIONER OF INCOME TAX & ANR.",
+  "court": "Supreme Court of India",
+  "bench": [
+    "M.R. SHAH",
+    "C.T. RAVIKUMAR"
+  ],
+  "decision_date": "2023-01-13",
+  "case_number": "CIVIL APPEAL No. 3704/2012",
+  "neutral_citation": "2023 INSC 28",
+  "case_type": "tax",
+  "category": "income tax",
+  "outcome": "partly_allowed",
+  "statutes": [
+    "Section 113 Income Tax Act",
+    "Section 140A Income Tax Act",
+    "Section 158BC Income Tax Act"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2023/english/2023_1_689_718_EN.pdf",
+  "summary": "A group of appeals by assessees in the Khoday Group, with K.L. Swamy, an individual and director partner, as the lead appellant, concerned block assessments after a search under Section 132 of the Income Tax Act. The appellant was served only a notice under Section 158BD, as a person other than the searched person, and filed a return for the block period 01.04.1986 to 13.02.1997 including undisclosed income of Rs.45,00,000. The Assessing Officer levied interest under Section 158BFA(1) for late filing and also levied surcharge under Section 113. The Income Tax Appellate Tribunal had favoured the assessee, but the High Court reversed it. The questions were whether interest under Section 158BFA(1) could be levied without a notice under Section 158BC, and for the period before 01.06.1999, when Section 140A did not cover Section 158BC returns. The second question was whether surcharge under the proviso to Section 113 could be levied. The Revenue conceded the surcharge point on the Constitution Bench decision in Vatika Township. The Supreme Court held that the assessees were not liable for surcharge. It held that Chapter XIV-B is a complete code, that a Section 158BD notice suffices for other persons, and that the 2002 amendment was clarificatory. Interest under Section 158BFA(1) is a stand-alone levy for late filing and is payable even without a Section 158BC notice and for the period before 01.06.1999. The appeals were partly allowed with no order as to costs.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 113 Income Tax Act",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 158BD",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 158BF",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "(2008) 297 ITR 322",
+      "kind": "case_citation",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 113 Income Tax Act",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 132",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 140A",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 158BC",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 158BC(a)",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 158BD",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 158BF",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 234A",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "(1999) 8 SCC 667",
+      "kind": "case_citation",
+      "paragraph": 6
+    },
+    {
+      "text": "(2010) 3 SCC 259",
+      "kind": "case_citation",
+      "paragraph": 6
+    },
+    {
+      "text": "2015 (1) SCC 1",
+      "kind": "case_citation",
+      "paragraph": 6
+    },
+    {
+      "text": "Section 113 Income Tax Act",
+      "kind": "statute",
+      "paragraph": 6
+    },
+    {
+      "text": "Section 140A",
+      "kind": "statute",
+      "paragraph": 6
+    },
+    {
+      "text": "Section 153C",
+      "kind": "statute",
+      "paragraph": 6
+    },
+    {
+      "text": "Section 158BC",
+      "kind": "statute",
+      "paragraph": 6
+    },
+    {
+      "text": "Section 158BD",
+      "kind": "statute",
+      "paragraph": 6
+    },
+    {
+      "text": "Section 158BF",
+      "kind": "statute",
+      "paragraph": 6
+    },
+    {
+      "text": "Section 159BF",
+      "kind": "statute",
+      "paragraph": 6
+    },
+    {
+      "text": "(2005) 279 ITR 213",
+      "kind": "case_citation",
+      "paragraph": 7
+    },
+    {
+      "text": "Section 113 Income Tax Act",
+      "kind": "statute",
+      "paragraph": 7
+    },
+    {
+      "text": "Section 139",
+      "kind": "statute",
+      "paragraph": 7
+    },
+    {
+      "text": "Section 140A Income Tax Act",
+      "kind": "statute",
+      "paragraph": 7
+    },
+    {
+      "text": "Section 140A(1) Income Tax Act",
+      "kind": "statute",
+      "paragraph": 7
+    },
+    {
+      "text": "Section 142",
+      "kind": "statute",
+      "paragraph": 7
+    },
+    {
+      "text": "Section 148",
+      "kind": "statute",
+      "paragraph": 7
+    },
+    {
+      "text": "Section 158BC",
+      "kind": "statute",
+      "paragraph": 7
+    },
+    {
+      "text": "Section 158BD",
+      "kind": "statute",
+      "paragraph": 7
+    },
+    {
+      "text": "Section 158BF",
+      "kind": "statute",
+      "paragraph": 7
+    },
+    {
+      "text": "Section 234A",
+      "kind": "statute",
+      "paragraph": 7
+    },
+    {
+      "text": "Section 113 Income Tax Act",
+      "kind": "statute",
+      "paragraph": 8
+    },
+    {
+      "text": "Section 158BC",
+      "kind": "statute",
+      "paragraph": 8
+    },
+    {
+      "text": "Section 158BF",
+      "kind": "statute",
+      "paragraph": 8
+    },
+    {
+      "text": "(1981) 128 ITR 294",
+      "kind": "case_citation",
+      "paragraph": 9
+    },
+    {
+      "text": "(1981) 2 SCC 460",
+      "kind": "case_citation",
+      "paragraph": 9
+    },
+    {
+      "text": "(1985) 155 ITR 144",
+      "kind": "case_citation",
+      "paragraph": 9
+    },
+    {
+      "text": "(2008) 4 SCC 362",
+      "kind": "case_citation",
+      "paragraph": 9
+    },
+    {
+      "text": "Section 113 Income Tax Act",
+      "kind": "statute",
+      "paragraph": 9
+    },
+    {
+      "text": "Section 132",
+      "kind": "statute",
+      "paragraph": 9
+    },
+    {
+      "text": "Section 158",
+      "kind": "statute",
+      "paragraph": 9
+    },
+    {
+      "text": "Section 2 Finance Act, 2003",
+      "kind": "statute",
+      "paragraph": 9
+    },
+    {
+      "text": "Section 113",
+      "kind": "statute",
+      "paragraph": 10
+    },
+    {
+      "text": "Section 139",
+      "kind": "statute",
+      "paragraph": 10
+    },
+    {
+      "text": "Section 140 Income Tax Act",
+      "kind": "statute",
+      "paragraph": 10
+    },
+    {
+      "text": "Section 140A Income Tax Act",
+      "kind": "statute",
+      "paragraph": 10
+    },
+    {
+      "text": "Section 142",
+      "kind": "statute",
+      "paragraph": 10
+    },
+    {
+      "text": "Section 148",
+      "kind": "statute",
+      "paragraph": 10
+    },
+    {
+      "text": "Section 156",
+      "kind": "statute",
+      "paragraph": 10
+    },
+    {
+      "text": "Section 158",
+      "kind": "statute",
+      "paragraph": 10
+    },
+    {
+      "text": "Section 158BC Income Tax Act",
+      "kind": "statute",
+      "paragraph": 10
+    },
+    {
+      "text": "Section 158BD Income-tax Act",
+      "kind": "statute",
+      "paragraph": 10
+    },
+    {
+      "text": "Section 158BF",
+      "kind": "statute",
+      "paragraph": 10
+    },
+    {
+      "text": "Section 2(34)",
+      "kind": "statute",
+      "paragraph": 10
+    },
+    {
+      "text": "Section 2(45)",
+      "kind": "statute",
+      "paragraph": 10
+    },
+    {
+      "text": "Section 3",
+      "kind": "statute",
+      "paragraph": 10
+    },
+    {
+      "text": "Section 4",
+      "kind": "statute",
+      "paragraph": 10
+    },
+    {
+      "text": "Section 5",
+      "kind": "statute",
+      "paragraph": 10
+    },
+    {
+      "text": "Section 113 Income Tax Act",
+      "kind": "statute",
+      "paragraph": 11
+    },
+    {
+      "text": "Section 158BC Income Tax Act",
+      "kind": "statute",
+      "paragraph": 11
+    },
+    {
+      "text": "Section 158BF A of the Income Tax Act",
+      "kind": "statute",
+      "paragraph": 11
+    }
+  ]
+}

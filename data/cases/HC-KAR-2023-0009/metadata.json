@@ -1,0 +1,60 @@
+{
+  "case_id": "HC-KAR-2023-0009",
+  "title": "M/S TTP TECHNOLOGIES PVT LTD v. ESI CORPORATION",
+  "court": "High Court of Karnataka",
+  "bench": [
+    "H.T. NARENDRA PRASAD"
+  ],
+  "decision_date": "2023-10-31",
+  "case_number": "MFA/6381/2016",
+  "neutral_citation": null,
+  "case_type": "labour",
+  "category": "other labour",
+  "outcome": "dismissed",
+  "statutes": [
+    "Section 82(2) Employees' State Insurance Act, 1948"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-high-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2023/court=29_3/bench=karnataka_bng_old/KAHC010410012016_1_2023-10-31.pdf",
+  "summary": "The appellant was a private limited company that bought a factory at a public auction conducted by the Karnataka State Financial Corporation (KSFC) after the earlier owner, M/s Aldea Electronics Private Limited, defaulted on its dues. The Employees' State Insurance Corporation issued a notice saying the earlier owner owed Rs.6,40,698 in contributions and that, under Section 93-A of the Employees' State Insurance Act, 1948, the transferee was jointly and severally liable. The company applied to the ESI Court under Section 75(g) of the Act, arguing that the dues related to the period before transfer, that the earlier employer was still running its business and should be pursued first, and that the auction notice did not mention arrears. The ESI Court partly allowed the application but directed both the company and the earlier owner to pay the sum in three instalments. On appeal under Section 82(2) of the Act, the High Court noted that the auction notice terms stated statutory dues were to be borne by the purchaser and that Section 93-A makes the employer and the transferee jointly and severally liable for contributions up to the date of transfer. It found no error in the ESI Court's order, declined to interfere and dismissed the appeal.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 75(g)",
+      "kind": "statute",
+      "paragraph": 0
+    },
+    {
+      "text": "Section 82(2) Employees' State Insurance Act, 1948",
+      "kind": "statute",
+      "paragraph": 1
+    },
+    {
+      "text": "Section 75(g)",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 93",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 93",
+      "kind": "statute",
+      "paragraph": 6
+    },
+    {
+      "text": "Section 93",
+      "kind": "statute",
+      "paragraph": 8
+    },
+    {
+      "text": "Section 93",
+      "kind": "statute",
+      "paragraph": 9
+    }
+  ]
+}

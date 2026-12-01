@@ -1,0 +1,131 @@
+{
+  "case_id": "SC-2024-0016",
+  "title": "SARFARAZ ALAM v. UNION OF INDIA & ORS.",
+  "court": "Supreme Court of India",
+  "bench": [
+    "M.M. SUNDRESH",
+    "ARAVIND KUMAR"
+  ],
+  "decision_date": "2024-01-04",
+  "case_number": "CRIMINAL APPEAL No. 45/2024",
+  "neutral_citation": "2024 INSC 18",
+  "case_type": "criminal",
+  "category": "other criminal",
+  "outcome": "dismissed",
+  "statutes": [
+    "Article 22(5)"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2024/english/2024_1_267_280_EN.pdf",
+  "summary": "The appellant, the brother-in-law of a detenue, challenged the Calcutta High Court's refusal to set aside an order of detention passed under Section 3 of the Conservation of Foreign Exchange and Prevention of Smuggling Activities Act, 1974 (COFEPOSA). The detenue was held after gold and foreign currencies were recovered, and the detention order was passed on 05.09.2023 and executed on 19.09.2023. The authorities tried to serve the grounds of detention and documents, translated into Bengali, the next day, but the detenue refused to receive them. A panchnama was prepared, signed by two independent witnesses and by the detenue, who wrote in English that he refused to receive any document, and he was allowed to read the documents. He finally received them on 10.10.2023. The appellant argued that Article 22(5) of the Constitution was breached because the detenue was not informed of his right to make a representation and not all materials, such as telephone conversations, were served. The Supreme Court explained that Article 22(5) requires both service of grounds in a language the detenue understands and informing him of his right to represent. It held that the procedure was followed, the detenue knew English, had read the grounds, and had suppressed facts and approached the Court with unclean hands. The appeal was dismissed.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 3 Conservation of Foreign Exchange and Prevention of Smuggling Activities Act, 1974",
+      "kind": "statute",
+      "paragraph": 3
+    },
+    {
+      "text": "Article 22(5)",
+      "kind": "constitution",
+      "paragraph": 6
+    },
+    {
+      "text": "(1995) 4 SCC 51",
+      "kind": "case_citation",
+      "paragraph": 7
+    },
+    {
+      "text": "(2005) 9 SCC 667",
+      "kind": "case_citation",
+      "paragraph": 7
+    },
+    {
+      "text": "(2009) 11 SCC 438",
+      "kind": "case_citation",
+      "paragraph": 7
+    },
+    {
+      "text": "Article 22(5)",
+      "kind": "constitution",
+      "paragraph": 8
+    },
+    {
+      "text": "Section 3 Smuggling Activities Act, 1974",
+      "kind": "statute",
+      "paragraph": 8
+    },
+    {
+      "text": "Article 22(5)",
+      "kind": "constitution",
+      "paragraph": 10
+    },
+    {
+      "text": "Article 22(5)",
+      "kind": "constitution",
+      "paragraph": 13
+    },
+    {
+      "text": "(1962) 1 Cri LJ 797",
+      "kind": "case_citation",
+      "paragraph": 15
+    },
+    {
+      "text": "(1969) 1 SCR 227",
+      "kind": "case_citation",
+      "paragraph": 15
+    },
+    {
+      "text": "(1981) 2 SCC 427",
+      "kind": "case_citation",
+      "paragraph": 15
+    },
+    {
+      "text": "1969 Cri LJ 274",
+      "kind": "case_citation",
+      "paragraph": 15
+    },
+    {
+      "text": "AIR 1951 SC 157",
+      "kind": "case_citation",
+      "paragraph": 15
+    },
+    {
+      "text": "AIR 1962 SC 911",
+      "kind": "case_citation",
+      "paragraph": 15
+    },
+    {
+      "text": "AIR 1969 SC 43",
+      "kind": "case_citation",
+      "paragraph": 15
+    },
+    {
+      "text": "Article 22(5)",
+      "kind": "constitution",
+      "paragraph": 15
+    },
+    {
+      "text": "Section 3",
+      "kind": "statute",
+      "paragraph": 15
+    },
+    {
+      "text": "AIR 1951 SC 157",
+      "kind": "case_citation",
+      "paragraph": 16
+    },
+    {
+      "text": "AIR 1962 SC 911",
+      "kind": "case_citation",
+      "paragraph": 16
+    },
+    {
+      "text": "Article 22",
+      "kind": "constitution",
+      "paragraph": 16
+    }
+  ]
+}

@@ -1,0 +1,575 @@
+{
+  "case_id": "SC-2019-0006",
+  "title": "BIKRAM CHATTERJI & ORS v. UNION OF INDIA & ORS.",
+  "court": "Supreme Court of India",
+  "bench": [
+    "ARUN MISHRA",
+    "UDAY UMESH LALIT"
+  ],
+  "decision_date": "2019-07-23",
+  "case_number": "WRIT PETITION (CIVIL) No. 940/2017",
+  "neutral_citation": "2019 INSC 799",
+  "case_type": "constitutional",
+  "category": "property",
+  "outcome": "allowed",
+  "statutes": [
+    "Article 21",
+    "Section 13 U.P. Industrial Area Development Act, 1976",
+    "Section 49 Registration Act",
+    "Section 164(2) Companies Act, 2013",
+    "Article 11"
+  ],
+  "language_original": "pa",
+  "translation_method": "human",
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2019/regional/2019_9_289_584_PUN.pdf",
+  "summary": "The petitioners, home buyers, filed writ petitions under Article 32 about projects of the Amrapali Group of companies in Noida and Greater Noida. They said they had paid between 40 and 100 percent of the price for flats that were never delivered within the promised time, while the builders diverted their money. Insolvency proceedings against one group company threatened to leave the buyers as low-ranking creditors. The Supreme Court had earlier passed interim orders and relied on a forensic audit, which it approved, finding large-scale diversion of buyers' funds, bogus billing and violations of foreign exchange rules. It also found that the Noida and Greater Noida Authorities and the banks had failed in their duties and acted in collusion with the builders. The Court held that the Real Estate (Regulation and Development) Act is meant to protect home buyers and ensure completion of buildings, and that buyers could not be made to pay again for dues of the authorities and banks, which must be recovered from other attached properties. Its order cancelled the group's RERA registration and the lease deeds, vested the lessee's rights in a Court Receiver, appointed NBCC to complete the projects, required buyers to deposit outstanding dues, and directed the authorities to issue completion certificates and execute conveyance deeds. It ordered investigations by the Enforcement Directorate, referred the chartered accountant to his institute for disciplinary action and listed the matter for further hearing on 9.8.2019.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 12(1)(c) Consumer Protection Act, 1986",
+      "kind": "statute",
+      "paragraph": 5
+    },
+    {
+      "text": "Article 32",
+      "kind": "constitution",
+      "paragraph": 6
+    },
+    {
+      "text": "Section 7 Insolvency and Bankruptcy Code, 2016",
+      "kind": "statute",
+      "paragraph": 6
+    },
+    {
+      "text": "Article 21",
+      "kind": "constitution",
+      "paragraph": 7
+    },
+    {
+      "text": "Section 53 Insolvency and Bankruptcy Code, 2016",
+      "kind": "statute",
+      "paragraph": 7
+    },
+    {
+      "text": "Article 21",
+      "kind": "constitution",
+      "paragraph": 40
+    },
+    {
+      "text": "Article 39(b)",
+      "kind": "constitution",
+      "paragraph": 40
+    },
+    {
+      "text": "Section 12 Maintenance) Act, 2010",
+      "kind": "statute",
+      "paragraph": 40
+    },
+    {
+      "text": "Section 13 U.P. Industrial Area Development Act, 1976",
+      "kind": "statute",
+      "paragraph": 40
+    },
+    {
+      "text": "Section 14 U.P. Industrial Area Development Act, 1976",
+      "kind": "statute",
+      "paragraph": 40
+    },
+    {
+      "text": "Section 4(5) U.P. Apartments (Promotion of Construction, Ownership, and Maintenance) Act, 2010",
+      "kind": "statute",
+      "paragraph": 40
+    },
+    {
+      "text": "Section 8 Real Estate Regulation and Development Act, 2016",
+      "kind": "statute",
+      "paragraph": 40
+    },
+    {
+      "text": "Section 19(10)",
+      "kind": "statute",
+      "paragraph": 43
+    },
+    {
+      "text": "Section 11(4)(c)",
+      "kind": "statute",
+      "paragraph": 44
+    },
+    {
+      "text": "Section 4(1)(b) Maintenance) Act, 2010",
+      "kind": "statute",
+      "paragraph": 44
+    },
+    {
+      "text": "Section 4(2)(1)(d)",
+      "kind": "statute",
+      "paragraph": 44
+    },
+    {
+      "text": "Section 49 Registration Act",
+      "kind": "statute",
+      "paragraph": 57
+    },
+    {
+      "text": "Section 11(4)",
+      "kind": "statute",
+      "paragraph": 58
+    },
+    {
+      "text": "Section 19",
+      "kind": "statute",
+      "paragraph": 58
+    },
+    {
+      "text": "Section 19(4)(1)",
+      "kind": "statute",
+      "paragraph": 58
+    },
+    {
+      "text": "Section 34(b)",
+      "kind": "statute",
+      "paragraph": 58
+    },
+    {
+      "text": "Section 4(2)(1)",
+      "kind": "statute",
+      "paragraph": 58
+    },
+    {
+      "text": "Section 58 Transfer of Property Act, 1882",
+      "kind": "statute",
+      "paragraph": 58
+    },
+    {
+      "text": "Article 11",
+      "kind": "constitution",
+      "paragraph": 60
+    },
+    {
+      "text": "Section 100",
+      "kind": "statute",
+      "paragraph": 60
+    },
+    {
+      "text": "Section 132(4) Income Tax Act",
+      "kind": "statute",
+      "paragraph": 60
+    },
+    {
+      "text": "Section 139",
+      "kind": "statute",
+      "paragraph": 60
+    },
+    {
+      "text": "Section 164(2) Companies Act, 2013",
+      "kind": "statute",
+      "paragraph": 60
+    },
+    {
+      "text": "Section 174 Companies Act, 2013",
+      "kind": "statute",
+      "paragraph": 60
+    },
+    {
+      "text": "Section 195",
+      "kind": "statute",
+      "paragraph": 60
+    },
+    {
+      "text": "Section 269SS Income Tax Act, 1961",
+      "kind": "statute",
+      "paragraph": 60
+    },
+    {
+      "text": "Section 269T Income Tax Act, 1961",
+      "kind": "statute",
+      "paragraph": 60
+    },
+    {
+      "text": "Section 402",
+      "kind": "statute",
+      "paragraph": 60
+    },
+    {
+      "text": "Section 7",
+      "kind": "statute",
+      "paragraph": 60
+    },
+    {
+      "text": "Section 77 Companies Act, 1956",
+      "kind": "statute",
+      "paragraph": 60
+    },
+    {
+      "text": "Section 77A",
+      "kind": "statute",
+      "paragraph": 60
+    },
+    {
+      "text": "Section 164(2) Companies Act, 2013",
+      "kind": "statute",
+      "paragraph": 63
+    },
+    {
+      "text": "Article 11",
+      "kind": "constitution",
+      "paragraph": 65
+    },
+    {
+      "text": "Section 139 Income Tax Act",
+      "kind": "statute",
+      "paragraph": 65
+    },
+    {
+      "text": "Section 195 Income Tax Act",
+      "kind": "statute",
+      "paragraph": 65
+    },
+    {
+      "text": "(2002) 7 SCC 222",
+      "kind": "case_citation",
+      "paragraph": 73
+    },
+    {
+      "text": "(2011) 6 SCC 508",
+      "kind": "case_citation",
+      "paragraph": 73
+    },
+    {
+      "text": "AIR 1952 SC 16",
+      "kind": "case_citation",
+      "paragraph": 73
+    },
+    {
+      "text": "AIR 1973 SC 855",
+      "kind": "case_citation",
+      "paragraph": 73
+    },
+    {
+      "text": "AIR 1975 SC 266",
+      "kind": "case_citation",
+      "paragraph": 73
+    },
+    {
+      "text": "AIR 1979 SC 1628",
+      "kind": "case_citation",
+      "paragraph": 73
+    },
+    {
+      "text": "AIR 1980 SC 319",
+      "kind": "case_citation",
+      "paragraph": 73
+    },
+    {
+      "text": "AIR 1985 SC 1622",
+      "kind": "case_citation",
+      "paragraph": 73
+    },
+    {
+      "text": "AIR 1988 SC 157",
+      "kind": "case_citation",
+      "paragraph": 73
+    },
+    {
+      "text": "AIR 1991 SC 537",
+      "kind": "case_citation",
+      "paragraph": 73
+    },
+    {
+      "text": "AIR 1999 SC 2468",
+      "kind": "case_citation",
+      "paragraph": 73
+    },
+    {
+      "text": "AIR 2004 SC 867",
+      "kind": "case_citation",
+      "paragraph": 73
+    },
+    {
+      "text": "Article 21",
+      "kind": "constitution",
+      "paragraph": 73
+    },
+    {
+      "text": "(1994) 1 SCC 243",
+      "kind": "case_citation",
+      "paragraph": 74
+    },
+    {
+      "text": "(2012) 10 SCC 1",
+      "kind": "case_citation",
+      "paragraph": 74
+    },
+    {
+      "text": "(2014) 6 SCC 110",
+      "kind": "case_citation",
+      "paragraph": 75
+    },
+    {
+      "text": "Section 13 U.P. Industrial Area Development Act, 1976",
+      "kind": "statute",
+      "paragraph": 95
+    },
+    {
+      "text": "Section 14",
+      "kind": "statute",
+      "paragraph": 95
+    },
+    {
+      "text": "Section 13 Uttar Pradesh Apartment (Promotion of Construction, Ownership, and Maintenance) Act, 2010",
+      "kind": "statute",
+      "paragraph": 100
+    },
+    {
+      "text": "Section 5",
+      "kind": "statute",
+      "paragraph": 100
+    },
+    {
+      "text": "Section 12",
+      "kind": "statute",
+      "paragraph": 104
+    },
+    {
+      "text": "Section 14",
+      "kind": "statute",
+      "paragraph": 104
+    },
+    {
+      "text": "Section 16",
+      "kind": "statute",
+      "paragraph": 104
+    },
+    {
+      "text": "Section 2(e)",
+      "kind": "statute",
+      "paragraph": 106
+    },
+    {
+      "text": "Section 2(k)",
+      "kind": "statute",
+      "paragraph": 106
+    },
+    {
+      "text": "Section 2(n)",
+      "kind": "statute",
+      "paragraph": 106
+    },
+    {
+      "text": "Section 2(q)",
+      "kind": "statute",
+      "paragraph": 106
+    },
+    {
+      "text": "Section 2(zf)",
+      "kind": "statute",
+      "paragraph": 106
+    },
+    {
+      "text": "Section 2(zk)",
+      "kind": "statute",
+      "paragraph": 106
+    },
+    {
+      "text": "Section 3",
+      "kind": "statute",
+      "paragraph": 107
+    },
+    {
+      "text": "Section 4",
+      "kind": "statute",
+      "paragraph": 108
+    },
+    {
+      "text": "Section 4(2)(l)(d)",
+      "kind": "statute",
+      "paragraph": 108
+    },
+    {
+      "text": "Section 70",
+      "kind": "statute",
+      "paragraph": 108
+    },
+    {
+      "text": "Section 4",
+      "kind": "statute",
+      "paragraph": 110
+    },
+    {
+      "text": "Section 5",
+      "kind": "statute",
+      "paragraph": 110
+    },
+    {
+      "text": "Section 6",
+      "kind": "statute",
+      "paragraph": 110
+    },
+    {
+      "text": "Section 7",
+      "kind": "statute",
+      "paragraph": 110
+    },
+    {
+      "text": "Section 7(4)(a)",
+      "kind": "statute",
+      "paragraph": 110
+    },
+    {
+      "text": "Section 7(4)(b)",
+      "kind": "statute",
+      "paragraph": 110
+    },
+    {
+      "text": "Section 8",
+      "kind": "statute",
+      "paragraph": 110
+    },
+    {
+      "text": "Section 8",
+      "kind": "statute",
+      "paragraph": 112
+    },
+    {
+      "text": "Section 11",
+      "kind": "statute",
+      "paragraph": 113
+    },
+    {
+      "text": "Section 11(4)(h)",
+      "kind": "statute",
+      "paragraph": 113
+    },
+    {
+      "text": "Section 14",
+      "kind": "statute",
+      "paragraph": 115
+    },
+    {
+      "text": "Section 15",
+      "kind": "statute",
+      "paragraph": 115
+    },
+    {
+      "text": "Section 16",
+      "kind": "statute",
+      "paragraph": 115
+    },
+    {
+      "text": "Section 17",
+      "kind": "statute",
+      "paragraph": 115
+    },
+    {
+      "text": "Section 17(1)",
+      "kind": "statute",
+      "paragraph": 115
+    },
+    {
+      "text": "Section 18",
+      "kind": "statute",
+      "paragraph": 117
+    },
+    {
+      "text": "Section 13",
+      "kind": "statute",
+      "paragraph": 118
+    },
+    {
+      "text": "Section 17",
+      "kind": "statute",
+      "paragraph": 118
+    },
+    {
+      "text": "Section 19",
+      "kind": "statute",
+      "paragraph": 118
+    },
+    {
+      "text": "Section 4",
+      "kind": "statute",
+      "paragraph": 118
+    },
+    {
+      "text": "Section 19",
+      "kind": "statute",
+      "paragraph": 119
+    },
+    {
+      "text": "Section 17",
+      "kind": "statute",
+      "paragraph": 121
+    },
+    {
+      "text": "Section 17 Registration Act",
+      "kind": "statute",
+      "paragraph": 132
+    },
+    {
+      "text": "Section 49 Registration Act",
+      "kind": "statute",
+      "paragraph": 132
+    },
+    {
+      "text": "Section 11(4)(g) RERA Act",
+      "kind": "statute",
+      "paragraph": 133
+    },
+    {
+      "text": "Section 11(4)(h)",
+      "kind": "statute",
+      "paragraph": 134
+    },
+    {
+      "text": "Section 4(2)(1)",
+      "kind": "statute",
+      "paragraph": 135
+    },
+    {
+      "text": "Section 4(2)(l)(a)",
+      "kind": "statute",
+      "paragraph": 135
+    },
+    {
+      "text": "Section 19(4)",
+      "kind": "statute",
+      "paragraph": 136
+    },
+    {
+      "text": "Section 8",
+      "kind": "statute",
+      "paragraph": 136
+    },
+    {
+      "text": "Section 13 Maintenance) Act, 2010",
+      "kind": "statute",
+      "paragraph": 138
+    },
+    {
+      "text": "Section 17(1)(b) Registration Act",
+      "kind": "statute",
+      "paragraph": 138
+    },
+    {
+      "text": "Section 8",
+      "kind": "statute",
+      "paragraph": 139
+    },
+    {
+      "text": "Section 14",
+      "kind": "statute",
+      "paragraph": 140
+    },
+    {
+      "text": "Section 8",
+      "kind": "statute",
+      "paragraph": 140
+    },
+    {
+      "text": "(2015) 7 SCC 21",
+      "kind": "case_citation",
+      "paragraph": 141
+    }
+  ]
+}

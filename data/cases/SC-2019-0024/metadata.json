@@ -1,0 +1,158 @@
+{
+  "case_id": "SC-2019-0024",
+  "title": "HIRANDRA KUMAR v.  HIGH COURT OF JUDICATURE AT ALLAHABAD & ANR.",
+  "court": "Supreme Court of India",
+  "bench": [
+    "D.Y. CHANDRACHUD",
+    "HEMANT GUPTA"
+  ],
+  "decision_date": "2019-01-29",
+  "case_number": "WRIT PETITION (CIVIL) No. 1343/2018",
+  "neutral_citation": "2019 INSC 111",
+  "case_type": "service",
+  "category": "recruitment and appointment",
+  "outcome": "dismissed",
+  "statutes": [
+    "Article 14",
+    "Article 142",
+    "Article 32"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2019/english/2019_2_608_626_EN.pdf",
+  "summary": "Two writ petitions under Article 32 and a special leave petition (appeal) challenged the constitutional validity of Rules 8(1) and 12 of the Uttar Pradesh Higher Judicial Service Rules, 1975. Rule 8(1) requires the High Court to fix the number of recruits not later than three years from the last recruitment, and Rule 12 sets an age range of 35 to 45 years (48 for Scheduled Castes and Scheduled Tribes) counted from the first day of January after the notice inviting applications. The petitioners and the appellant applied under a May 2018 advertisement but were found over age. They argued that recruitment intervals allowed candidates to age out, that the Supreme Court's earlier time schedule for filling judicial vacancies required yearly recruitment, that the age cut-off was arbitrary under Article 14, and that using different cut-off dates for age and for seven years' practice at the Bar was discriminatory. The Court held that the earlier directions did not override the rules or create an enforceable right to age relaxation. Fixing a cut-off date is a matter of policy and is invalid only if wholly unreasonable, and individual hardship does not make it so. It found no discrimination, upheld Rules 8 and 12, and declined to use Article 142 to declare results of candidates who had appeared under interim orders. The writ petitions and the appeal were dismissed with no order as to costs.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Article 136",
+      "kind": "constitution",
+      "paragraph": 2
+    },
+    {
+      "text": "Article 32",
+      "kind": "constitution",
+      "paragraph": 2
+    },
+    {
+      "text": "Article 32",
+      "kind": "constitution",
+      "paragraph": 6
+    },
+    {
+      "text": "Article 14",
+      "kind": "constitution",
+      "paragraph": 8
+    },
+    {
+      "text": "Article 16",
+      "kind": "constitution",
+      "paragraph": 8
+    },
+    {
+      "text": "(2008) 17 SCC 703",
+      "kind": "case_citation",
+      "paragraph": 9
+    },
+    {
+      "text": "Article 14",
+      "kind": "constitution",
+      "paragraph": 10
+    },
+    {
+      "text": "(1997) 6 SCC 614",
+      "kind": "case_citation",
+      "paragraph": 13
+    },
+    {
+      "text": "(2007) 3 UPLBEC 2558",
+      "kind": "case_citation",
+      "paragraph": 13
+    },
+    {
+      "text": "Article 14",
+      "kind": "constitution",
+      "paragraph": 21
+    },
+    {
+      "text": "(1990) 3 SCC 368",
+      "kind": "case_citation",
+      "paragraph": 22
+    },
+    {
+      "text": "(1997) 6 SCC 614",
+      "kind": "case_citation",
+      "paragraph": 22
+    },
+    {
+      "text": "Article 14",
+      "kind": "constitution",
+      "paragraph": 23
+    },
+    {
+      "text": "(1975) 1 SCC 305",
+      "kind": "case_citation",
+      "paragraph": 24
+    },
+    {
+      "text": "(1980) 2 SCC 410",
+      "kind": "case_citation",
+      "paragraph": 24
+    },
+    {
+      "text": "(1990) 3 SCC 368",
+      "kind": "case_citation",
+      "paragraph": 24
+    },
+    {
+      "text": "(1994) 4 SCC 212",
+      "kind": "case_citation",
+      "paragraph": 24
+    },
+    {
+      "text": "(2001) 9 SCC 356",
+      "kind": "case_citation",
+      "paragraph": 24
+    },
+    {
+      "text": "(2009) 3 SCC 35",
+      "kind": "case_citation",
+      "paragraph": 24
+    },
+    {
+      "text": "AIR 1974 SC 2349",
+      "kind": "case_citation",
+      "paragraph": 24
+    },
+    {
+      "text": "AIR 1980 SC 271",
+      "kind": "case_citation",
+      "paragraph": 24
+    },
+    {
+      "text": "Article 309",
+      "kind": "constitution",
+      "paragraph": 25
+    },
+    {
+      "text": "Article 233(2)",
+      "kind": "constitution",
+      "paragraph": 28
+    },
+    {
+      "text": "Article 142",
+      "kind": "constitution",
+      "paragraph": 31
+    },
+    {
+      "text": "Article 142",
+      "kind": "constitution",
+      "paragraph": 32
+    },
+    {
+      "text": "Article 142",
+      "kind": "constitution",
+      "paragraph": 33
+    }
+  ]
+}

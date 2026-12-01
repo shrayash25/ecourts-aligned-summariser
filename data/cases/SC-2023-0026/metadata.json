@@ -1,0 +1,56 @@
+{
+  "case_id": "SC-2023-0026",
+  "title": "AMAN SEMI-CONDUCTORS (PVT.) LTD v. HARYANA STATE INDUSTRIAL DEVELOPMENT CORPORATION LTD. & ANR.",
+  "court": "Supreme Court of India",
+  "bench": [
+    "S. RAVINDRA BHAT",
+    "DIPANKAR DATTA"
+  ],
+  "decision_date": "2023-02-27",
+  "case_number": "CIVIL APPEAL No. 572/2010",
+  "neutral_citation": "2023 INSC 172",
+  "case_type": "consumer",
+  "category": "consumer dispute",
+  "outcome": "dismissed",
+  "statutes": [
+    "Section 11 Transfer of Property Act, 1882"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2023/english/2023_3_130_141_EN.pdf",
+  "summary": "The appellant, a proprietary concern, challenged orders of the National Consumer Disputes Redressal Commission (NCDRC) that allowed a revision petition by the Haryana State Industrial Development Corporation (HSIDC). The appellant had been allotted an industrial plot at Udyog Vihar, Gurgaon, in 1995 for a project making FM radio and audio components, and the agreement required construction and production within two years of possession. It took no concrete step to set up the unit. After show cause notices, HSIDC resumed the plot in September 1998 and sent a refund cheque of Rs 1,66,425, which the appellant returned. The District Forum had directed withdrawal of the resumption and the State Commission dismissed HSIDC's appeal. The appellant argued that it was denied a hearing, that the order was non-speaking, and that infrastructure such as roads and electricity was lacking. The Supreme Court found that the appellant had received three show cause notices and showed no genuine effort or plans, machinery or registrations. It concluded the appellant never intended to set up the unit and may have meant to speculate on the plot. The earlier Supreme Court decision in Indu Kakkad supported enforcing the condition, and Hari Om was distinguishable on its facts. The Court saw no reason to interfere with the NCDRC's order. Because HSIDC had kept the money for years, it directed HSIDC to refund Rs 1,66,425 with 6% interest from 18.09.1998 within six weeks. The appeals were dismissed subject to that direction, with no order on costs.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "1999 (2) SCC 37",
+      "kind": "case_citation",
+      "paragraph": 7
+    },
+    {
+      "text": "2009 (16) SCC 208",
+      "kind": "case_citation",
+      "paragraph": 11
+    },
+    {
+      "text": "Section 11 TP Act",
+      "kind": "statute",
+      "paragraph": 19
+    },
+    {
+      "text": "Section 11 Transfer of Property Act, 1882",
+      "kind": "statute",
+      "paragraph": 19
+    },
+    {
+      "text": "Section 31 TP Act",
+      "kind": "statute",
+      "paragraph": 19
+    },
+    {
+      "text": "Section 32 Transfer of Property Act",
+      "kind": "statute",
+      "paragraph": 19
+    }
+  ]
+}

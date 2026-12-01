@@ -1,0 +1,40 @@
+{
+  "case_id": "HC-GUJ-2023-0009",
+  "title": "FATESINH BHAGWANDAS ALIAS BAHGWANSINH PARMAR v. JITENDRAKUMAR MUNNALAL SAROJ",
+  "court": "High Court of Gujarat",
+  "bench": [
+    "HONOURABLE DR. JUSTICE ASHOKKUMAR C. JOSHI"
+  ],
+  "decision_date": "2023-01-11",
+  "case_number": "FA/2624/2019",
+  "neutral_citation": null,
+  "case_type": "civil",
+  "category": "motor accident",
+  "outcome": "allowed",
+  "statutes": [
+    "Section 173 Motor Vehicles Act, 1988"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-high-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2023/court=24_17/bench=gujarathc/GJHC240190582019_3_2023-01-11.pdf",
+  "summary": "The appellants, the original claimants, appealed to the High Court of Gujarat under Section 173 of the Motor Vehicles Act, 1988 against an award of the Motor Accident Claims Tribunal. The claim, valued at Rs.8 lakh, arose from a fatal accident on 24.08.2015, and the Tribunal had awarded Rs.4,75,000/- with 9% interest. The appeal was on quantum only. The claimants argued that the Tribunal gave Rs.25,000/- for loss of consortium, whereas the Supreme Court's decision in Pranay Sethi required Rs.40,000/- and, with three claimants, Rs.1,20,000/-. The insurance company opposed the appeal and said the award was proper. The High Court referred to the conclusions in Pranay Sethi fixing Rs.40,000/- for loss of consortium and noted later Supreme Court decisions requiring the conventional heads of loss of consortium, loss of estate and funeral expenses to be granted to each claimant. It therefore held the appeal should be allowed to that extent. The appeal was allowed and the award modified, raising loss of consortium to Rs.1,20,000/- and the total to Rs.5,70,000/-, a difference of Rs.95,000/-. The difference was to be deposited within eight weeks, with interest at 6% per annum on the enhanced amount from the date of the petition, and the rest of the award was left undisturbed.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 166 MV Act",
+      "kind": "statute",
+      "paragraph": 1
+    },
+    {
+      "text": "Section 173 Motor Vehicles Act, 1988",
+      "kind": "statute",
+      "paragraph": 1
+    },
+    {
+      "text": "(2020) 9 SCC 644",
+      "kind": "case_citation",
+      "paragraph": 5
+    }
+  ]
+}

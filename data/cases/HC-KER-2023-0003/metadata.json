@@ -1,0 +1,134 @@
+{
+  "case_id": "HC-KER-2023-0003",
+  "title": "REMA BABU v. STATE OF KERALA",
+  "court": "High Court of Kerala",
+  "bench": [
+    "HONOURABLE MR.JUSTICE C.S.DIAS"
+  ],
+  "decision_date": "2023-10-11",
+  "case_number": "Crl.Rev.Pet/467/2011",
+  "neutral_citation": null,
+  "case_type": "criminal",
+  "category": "cheating and fraud",
+  "outcome": "allowed",
+  "statutes": [
+    "Section 406 IPC",
+    "Section 408 IPC",
+    "Section 465 IPC",
+    "Section 468 IPC",
+    "Section 471 IPC"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-high-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2023/court=32_4/bench=highcourtofkerala/KLHC010228592011_1_2023-10-11.pdf",
+  "summary": "The revision petitioner, a woman who had been manager of a private bank run by the complainant (PW1), was convicted by the Magistrate and, on appeal, by the Additional Sessions Court under Sections 406, 408, 465, 468 and 471 of the Indian Penal Code. The prosecution alleged that she forged documents, pledged spurious gold ornaments in the names of fictitious persons and misappropriated Rs.1,66,900. The High Court noted that its revisional power is used sparingly, only for patent errors, manifest illegalities or total misreading of the record. It found the case unsafe: PW1's testimony was inconsistent and the ornaments had always been in her possession; the prosecution never independently traced the alleged fictitious persons; the purity of the gold rested only on the interested evidence of a goldsmith whose testimony contradicted the Investigating Officer's; the loss figure had no supporting material; and, on comparing the handwriting itself, the Court found the pledge documents were written by different persons. It held the prosecution had failed to prove the offences beyond reasonable doubt, found the lower courts' findings perverse, allowed the revision petition, set aside the conviction and sentence, held the accused not guilty and cancelled her bail bonds.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 406 IPC",
+      "kind": "statute",
+      "paragraph": 1
+    },
+    {
+      "text": "Section 408 IPC",
+      "kind": "statute",
+      "paragraph": 1
+    },
+    {
+      "text": "Section 465 IPC",
+      "kind": "statute",
+      "paragraph": 1
+    },
+    {
+      "text": "Section 468 IPC",
+      "kind": "statute",
+      "paragraph": 1
+    },
+    {
+      "text": "Section 471 IPC",
+      "kind": "statute",
+      "paragraph": 1
+    },
+    {
+      "text": "Section 313 CrPC",
+      "kind": "statute",
+      "paragraph": 3
+    },
+    {
+      "text": "Section 406 IPC",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 408 IPC",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 465 IPC",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 468 IPC",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 471 IPC",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 406",
+      "kind": "statute",
+      "paragraph": 18
+    },
+    {
+      "text": "Section 408",
+      "kind": "statute",
+      "paragraph": 18
+    },
+    {
+      "text": "Section 73 Evidence Act",
+      "kind": "statute",
+      "paragraph": 20
+    },
+    {
+      "text": "Section 405 IPC",
+      "kind": "statute",
+      "paragraph": 21
+    },
+    {
+      "text": "Section 406 IPC",
+      "kind": "statute",
+      "paragraph": 21
+    },
+    {
+      "text": "Section 408 IPC",
+      "kind": "statute",
+      "paragraph": 21
+    },
+    {
+      "text": "Section 463 IPC",
+      "kind": "statute",
+      "paragraph": 21
+    },
+    {
+      "text": "Section 465 IPC",
+      "kind": "statute",
+      "paragraph": 21
+    },
+    {
+      "text": "Section 468 IPC",
+      "kind": "statute",
+      "paragraph": 21
+    },
+    {
+      "text": "Section 471 IPC",
+      "kind": "statute",
+      "paragraph": 21
+    }
+  ]
+}

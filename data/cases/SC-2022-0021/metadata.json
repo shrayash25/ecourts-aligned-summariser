@@ -1,0 +1,61 @@
+{
+  "case_id": "SC-2022-0021",
+  "title": "THE STATE OF MADHYA PRADESH v. M/S SEW CONSTRUCTION LIMITED & ORS.",
+  "court": "Supreme Court of India",
+  "bench": [
+    "A.S. BOPANNA",
+    "PAMIDIGHANTAM SRI NARASIMHA"
+  ],
+  "decision_date": "2022-11-18",
+  "case_number": "CIVIL APPEAL No. 8571/2022",
+  "neutral_citation": "2022 INSC 1217",
+  "case_type": "civil",
+  "category": "arbitration",
+  "outcome": "dismissed",
+  "statutes": [
+    "Section 115 CPC"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2022/english/2022_9_731_742_EN.pdf",
+  "summary": "The State of Madhya Pradesh appealed against a Madhya Pradesh High Court decision upholding, in a revision under Section 19 of the Madhya Pradesh Madhyastham Adhikaran Adhiniyam, 1983, an arbitral award for the contractor, SEW Construction Limited. The contractor had won a tender to build a masonry dam. The original sand quarry ran out, and the Superintending Engineer allowed sand from another quarry under Clause 3.11(A) of the contract, while the Executive Engineer added a condition of no extra payment. The contractor later claimed Rs. 5,51,03,040 as escalation for the extra transport cost, and the arbitrator awarded that sum with 9% interest. The State argued the claim was barred by res judicata because of an earlier arbitral award, and that the contractor had accepted the condition. The Supreme Court held that Clause 3.11(A)'s two conditions were met, since the depletion was beyond the contractor's control and the Superintending Engineer had given written permission. It held the earlier award did not bar the claim because the facts differed. It also held the Executive Engineer had no discretion to add conditions, and found no ground for interference under Section 19. The appeal was dismissed, with each side bearing its own costs.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 19",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 7",
+      "kind": "statute",
+      "paragraph": 11
+    },
+    {
+      "text": "Section 19",
+      "kind": "statute",
+      "paragraph": 12
+    },
+    {
+      "text": "Section 115 CPC",
+      "kind": "statute",
+      "paragraph": 26
+    },
+    {
+      "text": "Section 19",
+      "kind": "statute",
+      "paragraph": 26
+    },
+    {
+      "text": "Section 19(2)",
+      "kind": "statute",
+      "paragraph": 26
+    },
+    {
+      "text": "Section 19(2)",
+      "kind": "statute",
+      "paragraph": 27
+    }
+  ]
+}

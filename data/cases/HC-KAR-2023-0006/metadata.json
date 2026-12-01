@@ -1,0 +1,45 @@
+{
+  "case_id": "HC-KAR-2023-0006",
+  "title": "SRI. SATHYANARAYANA v. STATE OF KARNATAKA",
+  "court": "High Court of Karnataka",
+  "bench": [
+    "M G UMA"
+  ],
+  "decision_date": "2023-01-03",
+  "case_number": "CRL.P/11947/2022",
+  "neutral_citation": null,
+  "case_type": "criminal",
+  "category": "anticipatory bail",
+  "outcome": "dismissed",
+  "statutes": [
+    "Section 380 IPC"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-high-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2023/court=29_3/bench=karnataka_bng_old/KAHC010568742022_1_2023-01-03.pdf",
+  "summary": "The petitioner, accused No.5 in a case registered under Sections 380, 411 and 454 of the Indian Penal Code, sought anticipatory bail under Section 438 of the Code of Criminal Procedure. The allegation was that he received stolen gold jewellery and tried to sell it. His counsel argued that he was falsely implicated, was not needed for custodial interrogation, and deserved bail on parity with accused No.2, who had already been enlarged on bail. The State opposed, saying he had been absconding since the case was registered despite the charge sheet being filed, had two other similar cases against him, and was needed for custodial interrogation to recover the stolen gold jewellery and other articles. The Court considered whether the petitioner was entitled to anticipatory bail and answered in the negative. It noted the specific allegations, the charge sheet, the two similar cases, the need for recovery and the need for custodial interrogation. The petition was dismissed.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 380 IPC",
+      "kind": "statute",
+      "paragraph": 1
+    },
+    {
+      "text": "Section 411 IPC",
+      "kind": "statute",
+      "paragraph": 1
+    },
+    {
+      "text": "Section 454 IPC",
+      "kind": "statute",
+      "paragraph": 1
+    },
+    {
+      "text": "Section 438 CrPC",
+      "kind": "statute",
+      "paragraph": 5
+    }
+  ]
+}

@@ -1,0 +1,339 @@
+{
+  "case_id": "HC-GUJ-2023-0004",
+  "title": "HASMUKHBHAI BHAGWANBHAI PATEL v. HUSENALI ANWARALI CHARANIYA",
+  "court": "High Court of Gujarat",
+  "bench": [
+    "HONOURABLE MR. JUSTICE J. C. DOSHI"
+  ],
+  "decision_date": "2023-09-25",
+  "case_number": "FA/2172/2023",
+  "neutral_citation": null,
+  "case_type": "civil",
+  "category": "intellectual property",
+  "outcome": "dismissed",
+  "statutes": [
+    "Section 20 CPC",
+    "Section 62 Copyright Act",
+    "Section 134 Trademarks Act, 1999",
+    "Order 7 Rule 11 CPC",
+    "Section 34 Trademarks Act, 1999"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-high-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2023/court=24_17/bench=gujarathc/GJHC240303352023_7_2023-09-25.pdf",
+  "summary": "The appellant, a sole proprietor dealing in betel nut under the mark Kanti Kaka, filed a first appeal under Section 96 of the Code of Civil Procedure in the High Court of Gujarat. He challenged the order of the 3rd Additional District Judge, Dahod, which rejected his plaint under Order 7 Rule 11 for lack of territorial jurisdiction. His suit, under the Trademarks Act, 1999 and the Copyright Act, 1957, sought an injunction, accounts and damages against the respondent, who used the mark Kranti Kaka. The plaintiff lived and worked at Surat and the defendant lived at Wadhwan and did business at Moraiya and Ahmedabad; neither lived or carried on business at Dahod. The plaintiff relied on the defendant's sale invoices, taken from the Trade Marks Registry website, as showing sales in Dahod. The High Court held that Section 134 of the Trademarks Act and Section 62 of the Copyright Act give an additional forum where the plaintiff resides or carries on business, over and above Section 20 of the Code of Civil Procedure. Following the Supreme Court's decision in Indian Performing Rights Society, it held that suing at a far-flung place with no link to either party would be an abuse of those provisions. The plaintiff could have sued at Surat or at Surendranagar. It found no error in the District Court's order, dismissed the appeal, confirmed the order and made no order as to costs.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 96 CPC",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "2006(3) SCC 100",
+      "kind": "case_citation",
+      "paragraph": 10
+    },
+    {
+      "text": "Section 134 Trademarks Act, 1999",
+      "kind": "statute",
+      "paragraph": 10
+    },
+    {
+      "text": "Section 20 CPC",
+      "kind": "statute",
+      "paragraph": 10
+    },
+    {
+      "text": "Section 62 Copyright Act",
+      "kind": "statute",
+      "paragraph": 10
+    },
+    {
+      "text": "Section 134 Trademarks Act, 1999",
+      "kind": "statute",
+      "paragraph": 12
+    },
+    {
+      "text": "Section 20 CPC",
+      "kind": "statute",
+      "paragraph": 12
+    },
+    {
+      "text": "Section 62 Copyright Act",
+      "kind": "statute",
+      "paragraph": 12
+    },
+    {
+      "text": "2012 (8) SCC 701",
+      "kind": "case_citation",
+      "paragraph": 13
+    },
+    {
+      "text": "2022 SCC Online Del 4142",
+      "kind": "case_citation",
+      "paragraph": 13
+    },
+    {
+      "text": "2015(10) SCC 161",
+      "kind": "case_citation",
+      "paragraph": 15
+    },
+    {
+      "text": "Section 134 Trademarks Act, 1999",
+      "kind": "statute",
+      "paragraph": 15
+    },
+    {
+      "text": "Section 20 CPC",
+      "kind": "statute",
+      "paragraph": 15
+    },
+    {
+      "text": "Section 34 Trademarks Act, 1999",
+      "kind": "statute",
+      "paragraph": 15
+    },
+    {
+      "text": "Section 62 Copyright Act",
+      "kind": "statute",
+      "paragraph": 15
+    },
+    {
+      "text": "(2003) 1 SCC 557",
+      "kind": "case_citation",
+      "paragraph": 17
+    },
+    {
+      "text": "(2004) 3 SCC 137",
+      "kind": "case_citation",
+      "paragraph": 17
+    },
+    {
+      "text": "(2006) 3 SCC 100",
+      "kind": "case_citation",
+      "paragraph": 17
+    },
+    {
+      "text": "(2007) 10 SCC 59",
+      "kind": "case_citation",
+      "paragraph": 17
+    },
+    {
+      "text": "(2007) 14 SCC 183",
+      "kind": "case_citation",
+      "paragraph": 17
+    },
+    {
+      "text": "(2007) 5 SCC 614",
+      "kind": "case_citation",
+      "paragraph": 17
+    },
+    {
+      "text": "2012 (6) JT 149",
+      "kind": "case_citation",
+      "paragraph": 17
+    },
+    {
+      "text": "Order VII Rule 11 CPC",
+      "kind": "statute",
+      "paragraph": 17
+    },
+    {
+      "text": "Section 134 Trade Marks Act, 1999",
+      "kind": "statute",
+      "paragraph": 19
+    },
+    {
+      "text": "Section 20 CPC",
+      "kind": "statute",
+      "paragraph": 19
+    },
+    {
+      "text": "Section 55 Copyright Act, 1957",
+      "kind": "statute",
+      "paragraph": 19
+    },
+    {
+      "text": "Section 62 Copyright Act, 1957",
+      "kind": "statute",
+      "paragraph": 19
+    },
+    {
+      "text": "Section 134 Trademark Act",
+      "kind": "statute",
+      "paragraph": 22
+    },
+    {
+      "text": "Section 20 CPC",
+      "kind": "statute",
+      "paragraph": 22
+    },
+    {
+      "text": "Section 62 Copyright Act",
+      "kind": "statute",
+      "paragraph": 22
+    },
+    {
+      "text": "Section 134 Trademark Act",
+      "kind": "statute",
+      "paragraph": 23
+    },
+    {
+      "text": "Section 34 Trademarks Act, 1999",
+      "kind": "statute",
+      "paragraph": 24
+    },
+    {
+      "text": "Section 62 Copyright Act",
+      "kind": "statute",
+      "paragraph": 24
+    },
+    {
+      "text": "Section 20 CPC",
+      "kind": "statute",
+      "paragraph": 25
+    },
+    {
+      "text": "Section 134 Trademarks Act, 1999",
+      "kind": "statute",
+      "paragraph": 26
+    },
+    {
+      "text": "Section 20 CPC",
+      "kind": "statute",
+      "paragraph": 26
+    },
+    {
+      "text": "Section 62 Copyright Act",
+      "kind": "statute",
+      "paragraph": 26
+    },
+    {
+      "text": "Section 134 Trademarks Act, 1999",
+      "kind": "statute",
+      "paragraph": 27
+    },
+    {
+      "text": "Section 20 CPC",
+      "kind": "statute",
+      "paragraph": 27
+    },
+    {
+      "text": "Section 62 Copyright Act",
+      "kind": "statute",
+      "paragraph": 27
+    },
+    {
+      "text": "1973 (1) SCC 216",
+      "kind": "case_citation",
+      "paragraph": 28
+    },
+    {
+      "text": "1991 (4) SCC 270",
+      "kind": "case_citation",
+      "paragraph": 28
+    },
+    {
+      "text": "2002 (4) SCC 297",
+      "kind": "case_citation",
+      "paragraph": 28
+    },
+    {
+      "text": "2004 (4) SCC 677",
+      "kind": "case_citation",
+      "paragraph": 28
+    },
+    {
+      "text": "AIR 1952 Page 13",
+      "kind": "case_citation",
+      "paragraph": 28
+    },
+    {
+      "text": "AIR 1955 SC 661",
+      "kind": "case_citation",
+      "paragraph": 28
+    },
+    {
+      "text": "AIR 1957 SC 907",
+      "kind": "case_citation",
+      "paragraph": 28
+    },
+    {
+      "text": "AIR 2001 SC 416",
+      "kind": "case_citation",
+      "paragraph": 28
+    },
+    {
+      "text": "AIR 2002 SC 1334",
+      "kind": "case_citation",
+      "paragraph": 28
+    },
+    {
+      "text": "Section 134 Trade Marks Act",
+      "kind": "statute",
+      "paragraph": 28
+    },
+    {
+      "text": "Section 134(1) Trade Marks Act",
+      "kind": "statute",
+      "paragraph": 28
+    },
+    {
+      "text": "Section 134(1)(c)",
+      "kind": "statute",
+      "paragraph": 28
+    },
+    {
+      "text": "Section 134(2) Trade Marks Act",
+      "kind": "statute",
+      "paragraph": 28
+    },
+    {
+      "text": "Section 20 CPC",
+      "kind": "statute",
+      "paragraph": 28
+    },
+    {
+      "text": "Section 20(a)",
+      "kind": "statute",
+      "paragraph": 28
+    },
+    {
+      "text": "Section 20(b)",
+      "kind": "statute",
+      "paragraph": 28
+    },
+    {
+      "text": "Section 20(c) CPC",
+      "kind": "statute",
+      "paragraph": 28
+    },
+    {
+      "text": "Section 62 Copyright Act",
+      "kind": "statute",
+      "paragraph": 28
+    },
+    {
+      "text": "Section 62(2) Copyright Act",
+      "kind": "statute",
+      "paragraph": 28
+    },
+    {
+      "text": "Section 134 Trademarks Act, 1999",
+      "kind": "statute",
+      "paragraph": 30
+    },
+    {
+      "text": "Section 20 CPC",
+      "kind": "statute",
+      "paragraph": 30
+    },
+    {
+      "text": "Section 62 Copyright Act",
+      "kind": "statute",
+      "paragraph": 30
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "case_id": "HC-DEL-2023-0008",
+  "title": "STANDARD CHARTERED GRINDLAYS BANK LTD v. ASSISTANT COMMISSIONER OF INCOME TAX INTERNATIONAL TAXATION CIRCLE-3(1) (2) & ORS.",
+  "court": "High Court of Delhi",
+  "bench": [
+    "RAJIV SHAKDHER",
+    "MR. GIRISH KATHPALIA"
+  ],
+  "decision_date": "2023-07-20",
+  "case_number": "ITA/536/2022",
+  "neutral_citation": null,
+  "case_type": "tax",
+  "category": "income tax",
+  "outcome": "allowed",
+  "statutes": [
+    "Section 36(1)(vii) Income Tax Act, 1961"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-high-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2023/court=7_26/bench=dhcdb/DLHC010473562022_1_2023-07-20.pdf",
+  "summary": "The appellant, Standard Chartered Grindlays Bank Ltd., a bank incorporated under the laws of the UK, appealed under Section 260A of the Income Tax Act, 1961 against the Income Tax Appellate Tribunal's order for Assessment Year 2003-04. The Assessing Officer had disallowed a bad debt deduction of Rs.10,78,12,469 out of Rs.12,67,00,000 claimed, and the Commissioner of Income Tax (Appeals) and the Tribunal upheld this. The question was whether the deduction under Section 36(1)(vii) was wrongly disallowed. The Tribunal had worked out a notional provision for bad debts at 5% of the profit it attributed to the earlier year, and it had misstated that year's profit. The Revenue's counsel accepted that the Tribunal had made patent errors of fact and suggested a remand. The High Court did not remand. It held that Sections 36(1)(vii) and 36(1)(viia) are distinct and independent provisions. No provision for bad and doubtful debts had been made, so the first proviso to Section 36(1)(vii) did not apply, and the Section 36(2) conditions were met. The assessee could therefore claim the irrecoverable bad debts directly, the Tribunal's approach was flawed in fact and law, and the question was answered for the assessee. The appeal was allowed.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 36(1)(vii) Income Tax Act, 1961",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 143(3)",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 35DD A of the Act",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 260A",
+      "kind": "statute",
+      "paragraph": 6
+    },
+    {
+      "text": "Section 36(1)(vii)",
+      "kind": "statute",
+      "paragraph": 9
+    },
+    {
+      "text": "Section 36(1)(viia)",
+      "kind": "statute",
+      "paragraph": 9
+    },
+    {
+      "text": "Section 36(2)",
+      "kind": "statute",
+      "paragraph": 9
+    },
+    {
+      "text": "[2010] 320 ITR 577",
+      "kind": "case_citation",
+      "paragraph": 10
+    },
+    {
+      "text": "[2012] 343 ITR 270",
+      "kind": "case_citation",
+      "paragraph": 10
+    },
+    {
+      "text": "[2022] 447 ITR 167",
+      "kind": "case_citation",
+      "paragraph": 10
+    },
+    {
+      "text": "Section 2(v)",
+      "kind": "statute",
+      "paragraph": 15
+    },
+    {
+      "text": "Section 36",
+      "kind": "statute",
+      "paragraph": 15
+    },
+    {
+      "text": "Section 36(1)",
+      "kind": "statute",
+      "paragraph": 15
+    },
+    {
+      "text": "Section 36(1)(vii)",
+      "kind": "statute",
+      "paragraph": 15
+    },
+    {
+      "text": "Section 36(1)(viia)",
+      "kind": "statute",
+      "paragraph": 15
+    },
+    {
+      "text": "Section 36(2)",
+      "kind": "statute",
+      "paragraph": 15
+    }
+  ]
+}

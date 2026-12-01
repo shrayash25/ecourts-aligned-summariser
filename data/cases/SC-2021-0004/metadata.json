@@ -1,0 +1,143 @@
+{
+  "case_id": "SC-2021-0004",
+  "title": "SUMAN DEVI & ORS. v. STATE OF UTTARAKHAND AND ORS.",
+  "court": "Supreme Court of India",
+  "bench": [
+    "L. NAGESWARA RAO",
+    "S. RAVINDRA BHAT"
+  ],
+  "decision_date": "2021-03-25",
+  "case_number": "CIVIL APPEAL No. 000554/2021",
+  "neutral_citation": "2021 INSC 212",
+  "case_type": "service",
+  "category": "recruitment and appointment",
+  "outcome": "dismissed",
+  "statutes": [
+    "Section 16 Indian Nursing Council Act, 1947",
+    "Article 309",
+    "Section 87 Reorganization Act"
+  ],
+  "language_original": "pa",
+  "translation_method": "human",
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2021/regional/2021_3_297_316_PUN.pdf",
+  "summary": "The appellants were registered Auxiliary Nurse Midwives who challenged a ruling of the Uttarakhand High Court that they were ineligible for appointment as Family Health Worker and ANM. In 2016 the State of Uttarakhand had advertised 440 vacancies. The advertisement required qualifications prescribed by the Indian Nursing Council and registration with the state council. A single judge allowed writ petitions holding the advertisement contrary to the recruitment rules, and the Division Bench affirmed. The appellants held Intermediate in Arts, not Science. They argued that the State was bound by the advertisement, that the Indian Nursing Council Act, 1947 required only uniform standards, and that insisting on science was discriminatory. They also relied on batch-wise seniority. The Supreme Court held that the 1997 Rules, as amended in 1998, made Intermediate with the science stream essential and continued in Uttarakhand after its creation despite the adaptation order not mentioning them. The advertisement said selection would follow the departmental regulations, and no estoppel can compel the State to act contrary to statutory rules. The State's power under the proviso to Article 309 to prescribe qualifications does not conflict with the Nursing Council Act. The Court also held that batch-wise seniority guarantees no automatic appointment and that none of the appellants disputed that they were ineligible under the old rules. The appeals were dismissed without costs.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 10",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 11",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 11(1)(b)",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 14",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 15",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 16 Indian Nursing Council Act, 1947",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "Article 309",
+      "kind": "constitution",
+      "paragraph": 5
+    },
+    {
+      "text": "Section 16 Indian Nursing Council Act, 1947",
+      "kind": "statute",
+      "paragraph": 7
+    },
+    {
+      "text": "Section 16",
+      "kind": "statute",
+      "paragraph": 14
+    },
+    {
+      "text": "Article 15(2)",
+      "kind": "constitution",
+      "paragraph": 15
+    },
+    {
+      "text": "Article 16(2)",
+      "kind": "constitution",
+      "paragraph": 15
+    },
+    {
+      "text": "(1979) 4 SCC 565",
+      "kind": "case_citation",
+      "paragraph": 17
+    },
+    {
+      "text": "(1990) 3 SCC 157",
+      "kind": "case_citation",
+      "paragraph": 17
+    },
+    {
+      "text": "Section 87 U.P. Reorganisation Act, 2000",
+      "kind": "statute",
+      "paragraph": 19
+    },
+    {
+      "text": "Section 87 Reorganization Act",
+      "kind": "statute",
+      "paragraph": 21
+    },
+    {
+      "text": "Section 16",
+      "kind": "statute",
+      "paragraph": 22
+    },
+    {
+      "text": "Section 87 Reorganization Act",
+      "kind": "statute",
+      "paragraph": 26
+    },
+    {
+      "text": "Section 88 Reorganization Act",
+      "kind": "statute",
+      "paragraph": 26
+    },
+    {
+      "text": "Section 28",
+      "kind": "statute",
+      "paragraph": 27
+    },
+    {
+      "text": "Section 87",
+      "kind": "statute",
+      "paragraph": 28
+    },
+    {
+      "text": "(1997) 4 SCC 18",
+      "kind": "case_citation",
+      "paragraph": 30
+    },
+    {
+      "text": "(2006) 8 SCC 42",
+      "kind": "case_citation",
+      "paragraph": 30
+    },
+    {
+      "text": "Article 309",
+      "kind": "constitution",
+      "paragraph": 30
+    }
+  ]
+}

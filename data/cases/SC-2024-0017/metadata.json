@@ -1,0 +1,201 @@
+{
+  "case_id": "SC-2024-0017",
+  "title": "RAVISHANKAR TANDON v. STATE OF CHHATTISGARH",
+  "court": "Supreme Court of India",
+  "bench": [
+    "BHUSHAN RAMKRISHNA GAVAI",
+    "SANDEEP MEHTA"
+  ],
+  "decision_date": "2024-04-10",
+  "case_number": "CRIMINAL APPEAL No. 3869/2023",
+  "neutral_citation": "2024 INSC 299",
+  "case_type": "criminal",
+  "category": "murder",
+  "outcome": "allowed",
+  "statutes": [
+    "Section 27 Evidence Act"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2024/english/2024_4_558_575_EN.pdf",
+  "summary": "The four appellants, Ravishankar Tandon, Umend Prasad Dhrutlahre, Dinesh Chandrakar and Satyendra Kumar Patre, had been convicted of the murder of Dharmendra Satnami by the Additional Sessions Judge, Mungeli. They were sentenced to life imprisonment under Sections 302 read with 34 and 120B of the Indian Penal Code, and in three cases Section 201 as well. The Chhattisgarh High Court dismissed their appeals. The prosecution said that Dinesh Chandrakar had hired the others for Rs.90,000, that the deceased was strangled and that the body was thrown into a pond at Bhatgaon. The case rested on circumstantial evidence, mainly the accused's memorandum statements under Section 27 of the Indian Evidence Act, 1872 and the recovery of the body. The Supreme Court restated the tests for circumstantial evidence and for discovery under Section 27. It found the prosecution had not proved that the body was found only because of the accused's information. The evidence of the deceased's relatives showed that the police and witnesses already knew of the death and the body before the statements were recorded. One witness signed papers without reading them on police instructions. The investigating officer did not state what information led to the discovery, and the third accused's statement did not relate to the discovery at all. No incriminating circumstance was proved and the chain was incomplete. The appeals were allowed, the convictions were set aside and the appellants were ordered acquitted and released forthwith unless required in another case.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 120B IPC",
+      "kind": "statute",
+      "paragraph": 3
+    },
+    {
+      "text": "Section 201 IPC",
+      "kind": "statute",
+      "paragraph": 3
+    },
+    {
+      "text": "Section 302 IPC",
+      "kind": "statute",
+      "paragraph": 3
+    },
+    {
+      "text": "(1952) 2 SCC 71",
+      "kind": "case_citation",
+      "paragraph": 8
+    },
+    {
+      "text": "(1969) 3 SCC 198",
+      "kind": "case_citation",
+      "paragraph": 8
+    },
+    {
+      "text": "(1972) 4 SCC 625",
+      "kind": "case_citation",
+      "paragraph": 8
+    },
+    {
+      "text": "(1973) 2 SCC 793",
+      "kind": "case_citation",
+      "paragraph": 8
+    },
+    {
+      "text": "(1984) 4 SCC 116",
+      "kind": "case_citation",
+      "paragraph": 8
+    },
+    {
+      "text": "1953 Cri LJ 129",
+      "kind": "case_citation",
+      "paragraph": 8
+    },
+    {
+      "text": "1973 Crl LJ 1783",
+      "kind": "case_citation",
+      "paragraph": 8
+    },
+    {
+      "text": "1984 INSC 121",
+      "kind": "case_citation",
+      "paragraph": 8
+    },
+    {
+      "text": "AIR 1952 SC 343",
+      "kind": "case_citation",
+      "paragraph": 8
+    },
+    {
+      "text": "AIR 1972 SC 656",
+      "kind": "case_citation",
+      "paragraph": 8
+    },
+    {
+      "text": "[1985] 1 SCR 88",
+      "kind": "case_citation",
+      "paragraph": 8
+    },
+    {
+      "text": "(1962) 2 Cri LJ 251",
+      "kind": "case_citation",
+      "paragraph": 12
+    },
+    {
+      "text": "(2005) 11 SCC 600",
+      "kind": "case_citation",
+      "paragraph": 12
+    },
+    {
+      "text": "2005 INSC 333",
+      "kind": "case_citation",
+      "paragraph": 12
+    },
+    {
+      "text": "AIR 1947 PC 67",
+      "kind": "case_citation",
+      "paragraph": 12
+    },
+    {
+      "text": "AIR 1962 SC 1116",
+      "kind": "case_citation",
+      "paragraph": 12
+    },
+    {
+      "text": "Section 27 Evidence Act",
+      "kind": "statute",
+      "paragraph": 12
+    },
+    {
+      "text": "Section 27 Evidence Act",
+      "kind": "statute",
+      "paragraph": 13
+    },
+    {
+      "text": "Section 27 Evidence Act",
+      "kind": "statute",
+      "paragraph": 14
+    },
+    {
+      "text": "Section 27 Evidence Act",
+      "kind": "statute",
+      "paragraph": 15
+    },
+    {
+      "text": "Section 27 Evidence Act",
+      "kind": "statute",
+      "paragraph": 18
+    },
+    {
+      "text": "Section 27 Evidence Act",
+      "kind": "statute",
+      "paragraph": 21
+    },
+    {
+      "text": "Section 27 Evidence Act",
+      "kind": "statute",
+      "paragraph": 22
+    },
+    {
+      "text": "Section 27 Evidence Act",
+      "kind": "statute",
+      "paragraph": 23
+    },
+    {
+      "text": "Section 27 Evidence Act",
+      "kind": "statute",
+      "paragraph": 24
+    },
+    {
+      "text": "Section 27 Evidence Act",
+      "kind": "statute",
+      "paragraph": 25
+    },
+    {
+      "text": "(2019) 12 SCC 253",
+      "kind": "case_citation",
+      "paragraph": 27
+    },
+    {
+      "text": "2018 INSC 985",
+      "kind": "case_citation",
+      "paragraph": 27
+    },
+    {
+      "text": "2023 INSC 23",
+      "kind": "case_citation",
+      "paragraph": 27
+    },
+    {
+      "text": "2023 SCC OnLine SC 50",
+      "kind": "case_citation",
+      "paragraph": 27
+    },
+    {
+      "text": "[2018] 13 SCR 248",
+      "kind": "case_citation",
+      "paragraph": 27
+    },
+    {
+      "text": "[2023] 1 SCR 335",
+      "kind": "case_citation",
+      "paragraph": 27
+    }
+  ]
+}

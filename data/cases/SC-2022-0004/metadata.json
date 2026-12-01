@@ -1,0 +1,315 @@
+{
+  "case_id": "SC-2022-0004",
+  "title": "SARANPAL KAUR ANAND v. PRADUMAN SINGH CHANDHOK AND OTHERS",
+  "court": "Supreme Court of India",
+  "bench": [
+    "SANJIV KHANNA",
+    "BELA M. TRIVEDI"
+  ],
+  "decision_date": "2022-03-28",
+  "case_number": "CIVIL APPEAL No. 2573/2022",
+  "neutral_citation": "2022 INSC 347",
+  "case_type": "civil",
+  "category": "property",
+  "outcome": "other",
+  "statutes": [
+    "Order VII Rule 11 CPC",
+    "Order VI Rule 17 CPC",
+    "Order XIV Rule 2(2) CPC",
+    "Order XIV Rule 2 CPC",
+    "Section 17(1) Limitation Act"
+  ],
+  "language_original": "hi",
+  "translation_method": "human",
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2022/regional/2022_19_100_148_HIN.pdf",
+  "summary": "The appellant, Saranpal Kaur Anand, filed a civil suit in the Delhi High Court seeking declarations that a Delhi property was joint family property of the family of Harnam Singh Anand and Harbans Kaur, and that a 1969 sale deed by Harbans Kaur through an attorney in favour of Tej Kaur, and a 1995 sale deed by Tej Kaur to the respondent Pervinder Singh Chandhok, were sham and void, along with an injunction and mesne profits. The defendants sought rejection of the plaint as time-barred. The Single Judge rejected the plaint under Order VII Rule 11(d) of the Code of Civil Procedure and dismissed her amendment applications, and the Division Bench upheld this. The plaintiff relied on Section 17 of the Limitation Act, saying she learned of the fraud only recently. The two Judges wrote separate judgments. Sanjiv Khanna J. held that, on the plaint and the plaintiff's own legal notices of 2008, she knew of the 1969 sale deed earlier, the suit was barred, and the appeal should be dismissed. Bela M. Trivedi J. held that limitation was a mixed question that could not be a preliminary issue, that no clear admission existed, and that the orders disregarded the Code, so the appeal was allowed and the suit restored. Because of this difference, the matter was referred to the Chief Justice of India.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "(2006) 5 SCC 638",
+      "kind": "case_citation",
+      "paragraph": 8
+    },
+    {
+      "text": "Section 3 Limitation Act",
+      "kind": "statute",
+      "paragraph": 8
+    },
+    {
+      "text": "Section 4",
+      "kind": "statute",
+      "paragraph": 8
+    },
+    {
+      "text": "(2020) 6 SCC 557",
+      "kind": "case_citation",
+      "paragraph": 9
+    },
+    {
+      "text": "Article 567",
+      "kind": "constitution",
+      "paragraph": 10
+    },
+    {
+      "text": "Article 578",
+      "kind": "constitution",
+      "paragraph": 10
+    },
+    {
+      "text": "Article 58",
+      "kind": "constitution",
+      "paragraph": 10
+    },
+    {
+      "text": "Article 586",
+      "kind": "constitution",
+      "paragraph": 10
+    },
+    {
+      "text": "Section 17 Limitation Act",
+      "kind": "statute",
+      "paragraph": 10
+    },
+    {
+      "text": "Section 17(1) Limitation Act",
+      "kind": "statute",
+      "paragraph": 10
+    },
+    {
+      "text": "Section 17(1)(b)",
+      "kind": "statute",
+      "paragraph": 10
+    },
+    {
+      "text": "Section 17 Limitation Act",
+      "kind": "statute",
+      "paragraph": 11
+    },
+    {
+      "text": "(2001) 7 SCC 549",
+      "kind": "case_citation",
+      "paragraph": 12
+    },
+    {
+      "text": "(2008) 5 SCC 117",
+      "kind": "case_citation",
+      "paragraph": 12
+    },
+    {
+      "text": "(2019) 13 SCC 445",
+      "kind": "case_citation",
+      "paragraph": 12
+    },
+    {
+      "text": "Section 17(1) Limitation Act",
+      "kind": "statute",
+      "paragraph": 12
+    },
+    {
+      "text": "Section 17(1)(b) Limitation Act",
+      "kind": "statute",
+      "paragraph": 13
+    },
+    {
+      "text": "Article 227",
+      "kind": "constitution",
+      "paragraph": 15
+    },
+    {
+      "text": "Section 151 CPC",
+      "kind": "statute",
+      "paragraph": 15
+    },
+    {
+      "text": "Section 90 Evidence Act",
+      "kind": "statute",
+      "paragraph": 16
+    },
+    {
+      "text": "(1977) 2 SCC 467",
+      "kind": "case_citation",
+      "paragraph": 20
+    },
+    {
+      "text": "(2017) 13 SCC 174",
+      "kind": "case_citation",
+      "paragraph": 20
+    },
+    {
+      "text": "Section 17(1) Limitation Act",
+      "kind": "statute",
+      "paragraph": 23
+    },
+    {
+      "text": "(1964) 4 SCR 409",
+      "kind": "case_citation",
+      "paragraph": 26
+    },
+    {
+      "text": "(1977) 4 SCC 467",
+      "kind": "case_citation",
+      "paragraph": 26
+    },
+    {
+      "text": "(1998) 7 SCC 184",
+      "kind": "case_citation",
+      "paragraph": 26
+    },
+    {
+      "text": "(2003) 1 SCC 557",
+      "kind": "case_citation",
+      "paragraph": 26
+    },
+    {
+      "text": "(2005) 11 SCC 279",
+      "kind": "case_citation",
+      "paragraph": 26
+    },
+    {
+      "text": "(2006) 3 SCC 100",
+      "kind": "case_citation",
+      "paragraph": 26
+    },
+    {
+      "text": "(2006) 5 SCC 638",
+      "kind": "case_citation",
+      "paragraph": 26
+    },
+    {
+      "text": "(2008) 12 SCC 661",
+      "kind": "case_citation",
+      "paragraph": 26
+    },
+    {
+      "text": "(2010) 4 SCC 753",
+      "kind": "case_citation",
+      "paragraph": 26
+    },
+    {
+      "text": "(2011) 9 SCC 126",
+      "kind": "case_citation",
+      "paragraph": 26
+    },
+    {
+      "text": "(2015) 5 SCC 574",
+      "kind": "case_citation",
+      "paragraph": 26
+    },
+    {
+      "text": "(2018) 5 SCC 644",
+      "kind": "case_citation",
+      "paragraph": 26
+    },
+    {
+      "text": "(2020) 6 SCC 557",
+      "kind": "case_citation",
+      "paragraph": 26
+    },
+    {
+      "text": "(2021) 9 SCC 99",
+      "kind": "case_citation",
+      "paragraph": 26
+    },
+    {
+      "text": "2000 (7) SCC 120",
+      "kind": "case_citation",
+      "paragraph": 26
+    },
+    {
+      "text": "2010 (4) SCC 753",
+      "kind": "case_citation",
+      "paragraph": 26
+    },
+    {
+      "text": "2010 (6) SCC 601",
+      "kind": "case_citation",
+      "paragraph": 26
+    },
+    {
+      "text": "2020 SCC Online SC 482",
+      "kind": "case_citation",
+      "paragraph": 26
+    },
+    {
+      "text": "AIR 1964 SC 497",
+      "kind": "case_citation",
+      "paragraph": 26
+    },
+    {
+      "text": "Article 65",
+      "kind": "constitution",
+      "paragraph": 26
+    },
+    {
+      "text": "Article 92to96",
+      "kind": "constitution",
+      "paragraph": 26
+    },
+    {
+      "text": "Order 14 Rule 2 CPC",
+      "kind": "statute",
+      "paragraph": 26
+    },
+    {
+      "text": "Order VI Rule 17 CPC",
+      "kind": "statute",
+      "paragraph": 26
+    },
+    {
+      "text": "Order XII Rule 6 CPC",
+      "kind": "statute",
+      "paragraph": 26
+    },
+    {
+      "text": "Section 10 Limitation Act",
+      "kind": "statute",
+      "paragraph": 26
+    },
+    {
+      "text": "Section 151 CPC",
+      "kind": "statute",
+      "paragraph": 26
+    },
+    {
+      "text": "Section 24 Limitation Act",
+      "kind": "statute",
+      "paragraph": 26
+    },
+    {
+      "text": "Section 3 Limitation Act",
+      "kind": "statute",
+      "paragraph": 26
+    },
+    {
+      "text": "Section 4 Limitation Act",
+      "kind": "statute",
+      "paragraph": 26
+    },
+    {
+      "text": "Section 4to24 Limitation Act, 1963",
+      "kind": "statute",
+      "paragraph": 26
+    },
+    {
+      "text": "Section 9",
+      "kind": "statute",
+      "paragraph": 26
+    },
+    {
+      "text": "Section 96 CPC",
+      "kind": "statute",
+      "paragraph": 26
+    },
+    {
+      "text": "(1977) 4 SCC 467",
+      "kind": "case_citation",
+      "paragraph": 27
+    },
+    {
+      "text": "AIR 1964 SC 993",
+      "kind": "case_citation",
+      "paragraph": 27
+    }
+  ]
+}

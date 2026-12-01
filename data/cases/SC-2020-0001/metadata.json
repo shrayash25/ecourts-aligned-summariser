@@ -1,0 +1,47 @@
+{
+  "case_id": "SC-2020-0001",
+  "title": "IN RE: PROPER TREATMENT OF COVID 19 PATIENTS AND DIGNIFIED HANDLING OF DEAD BODIES IN THE HOSPITALS ETC. v. .",
+  "court": "Supreme Court of India",
+  "bench": [
+    "ASHOK BHUSHAN",
+    "M.R. SHAH",
+    "R. SUBHASH REDDY"
+  ],
+  "decision_date": "2020-12-18",
+  "case_number": "SUO MOTO WRIT PETITION (CIVIL) No. 07/2020",
+  "neutral_citation": "2020 INSC 716",
+  "case_type": "constitutional",
+  "category": "fundamental rights",
+  "outcome": "other",
+  "statutes": [
+    "Article 21"
+  ],
+  "language_original": "hi",
+  "translation_method": "human",
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2020/regional/2020_13_762_769_HIN.pdf",
+  "summary": "In a suo motu writ petition on the proper treatment of Covid-19 patients and dignified handling of dead bodies in hospitals, the Supreme Court took cognizance of a fire on 26.11.2020 in a Covid hospital in Rajkot, Gujarat, which killed patients, and of earlier fires in Covid hospitals. The Union of India filed affidavits recording a Ministry of Home Affairs advisory to the States on preventing fires and compiling their status reports, and the State of Gujarat reported on inspections, a nodal officer for fire safety and an inquiry by a retired judge. The Court directed all States and Union Territories to appoint a nodal officer for fire safety in each Covid hospital, to constitute district committees to carry out a monthly fire audit, and to ensure that hospitals obtain or renew fire department no objection certificates. It also observed that the right to health under Article 21 includes affordable treatment, and issued directions on enforcing Covid guidelines, such as police deployment, limiting gatherings, more testing, helplines for private hospital grievances, curfews and containment zones. It extended the Election Commission's campaign guidelines to be followed by the States. The States and the Union were given four weeks to file affidavits on these measures, and the matter was listed for further directions.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Article 21",
+      "kind": "constitution",
+      "paragraph": 6
+    },
+    {
+      "text": "Article 21",
+      "kind": "constitution",
+      "paragraph": 9
+    },
+    {
+      "text": "Section 1988 IPC",
+      "kind": "statute",
+      "paragraph": 13
+    },
+    {
+      "text": "Section 51to60 Disaster Management Act, 2005",
+      "kind": "statute",
+      "paragraph": 13
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "case_id": "SC-2022-0008",
+  "title": "TATA MOTORS LIMITED v. CENTRAL SALES TAX APPELLATE AUTHORITY & OTHERS",
+  "court": "Supreme Court of India",
+  "bench": [
+    "M.R. SHAH",
+    "KRISHNA MURARI"
+  ],
+  "decision_date": "2022-09-21",
+  "case_number": "CIVIL APPEAL No. 6450/2012",
+  "neutral_citation": "2022 INSC 992",
+  "case_type": "tax",
+  "category": "other tax",
+  "outcome": "disposed",
+  "statutes": [],
+  "language_original": "gu",
+  "translation_method": "human",
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2022/regional/2022_4_870_873_GUJ.pdf",
+  "summary": "The appellant, Tata Motors Limited, challenged an order of the Central Sales Tax Appellate Authority, New Delhi, dated 29.06.2009. The Authority found that sales of buses made through its Vijayawada office to the Andhra Pradesh State Road Transport Corporation were inter-state sales, but passed no order to adjust the tax already paid on them against the tax due to the State of Jharkhand. The appellant had treated the transactions as stock transfers and paid tax to the State of Andhra Pradesh, which was not entitled to levy it, while the central sales tax was payable to Jharkhand. The Supreme Court noted that Section 22(1B) of the Central Sales Tax Act, 1956, which lets the Authority direct a refund or a transfer to the State entitled to the tax, was inserted by the Finance Act, 2010, after the transactions and the impugned order. The Authority therefore committed no error in not issuing such a direction. The Court still held that Andhra Pradesh could not retain the tax. In line with Section 22(1B), it directed Andhra Pradesh to transfer to Jharkhand the central sales tax the appellant had paid on the transactions, once the appellant produced proof of payment. Jharkhand was to adjust the amount against the appellant's liability, and all this was to be done within three months. The appeal was disposed of in these terms.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 22(1b)",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 22(1b)",
+      "kind": "statute",
+      "paragraph": 5
+    }
+  ]
+}

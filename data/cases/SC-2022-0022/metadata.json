@@ -1,0 +1,266 @@
+{
+  "case_id": "SC-2022-0022",
+  "title": "HORTICULTURE EXPERIMENT STATION GONIKOPPAL, COORG v. THE REGIONAL PROVIDENT FUND ORGANIZATION",
+  "court": "Supreme Court of India",
+  "bench": [
+    "AJAY RASTOGI",
+    "ABHAY S. OKA"
+  ],
+  "decision_date": "2022-02-23",
+  "case_number": "CIVIL APPEAL No. 2136/2012",
+  "neutral_citation": "2022 INSC 223",
+  "case_type": "labour",
+  "category": "other labour",
+  "outcome": "dismissed",
+  "statutes": [
+    "Section 85B Employees State Insurance Act, 1948"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2022/english/2022_16_485_497_EN.pdf",
+  "summary": "The appellants, an establishment covered by the Employees Provident Fund and Miscellaneous Provisions Act, 1952, challenged a Karnataka High Court Division Bench judgment upholding recovery of damages under Section 14B of that Act. The establishment had not complied with the Act from 1 January 1975 to 31 October 1988. Proceedings under Section 7A assessed contributions of Rs.74,288/-, which were paid. A notice under Section 14B then called for damages of Rs.85,548/- for delayed payment. The Division Bench set aside a Single Judge's judgment, holding that once default was admitted, damages were a consequence. The appellants argued that the authority had not considered their justification for the default and that mens rea or actus reus is essential before damages are imposed. The respondent organisation argued that these are not required for civil liabilities. The Supreme Court noted that Section 14B had been upheld in an earlier decision and relied on its decisions in SEBI v. Shriram Mutual Fund and a three-Judge Bench decision in Union of India v. Dharmendra Textile Processors. These held that mens rea is not an essential element for penalty for breach of civil obligations. The Court said the earlier decision under the Employees State Insurance Act, which had relied on an overruled decision, was not binding. It held that default or delay in paying contribution is enough for damages under Section 14B. The appeals were dismissed.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 14B",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 7A",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 14B",
+      "kind": "statute",
+      "paragraph": 3
+    },
+    {
+      "text": "Section 7A",
+      "kind": "statute",
+      "paragraph": 3
+    },
+    {
+      "text": "Section 85B Employees State Insurance Act, 1948",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 14B",
+      "kind": "statute",
+      "paragraph": 5
+    },
+    {
+      "text": "Section 15",
+      "kind": "statute",
+      "paragraph": 5
+    },
+    {
+      "text": "Section 17",
+      "kind": "statute",
+      "paragraph": 5
+    },
+    {
+      "text": "Section 4 Sick Industrial Companies (Special Provisions) Act, 1985",
+      "kind": "statute",
+      "paragraph": 5
+    },
+    {
+      "text": "Section 85B",
+      "kind": "statute",
+      "paragraph": 5
+    },
+    {
+      "text": "(1979) 4 SCC 573",
+      "kind": "case_citation",
+      "paragraph": 6
+    },
+    {
+      "text": "Section 14B",
+      "kind": "statute",
+      "paragraph": 6
+    },
+    {
+      "text": "Section 14B",
+      "kind": "statute",
+      "paragraph": 7
+    },
+    {
+      "text": "Section 14B",
+      "kind": "statute",
+      "paragraph": 8
+    },
+    {
+      "text": "(2006) 5 SCC 361",
+      "kind": "case_citation",
+      "paragraph": 9
+    },
+    {
+      "text": "(2008) 13 SCC 369",
+      "kind": "case_citation",
+      "paragraph": 9
+    },
+    {
+      "text": "(2008) 3 SCC 35",
+      "kind": "case_citation",
+      "paragraph": 9
+    },
+    {
+      "text": "(2014) 15 SCC 263",
+      "kind": "case_citation",
+      "paragraph": 9
+    },
+    {
+      "text": "(2017) 3 SCC 110",
+      "kind": "case_citation",
+      "paragraph": 9
+    },
+    {
+      "text": "Section 14B",
+      "kind": "statute",
+      "paragraph": 9
+    },
+    {
+      "text": "Section 14B",
+      "kind": "statute",
+      "paragraph": 10
+    },
+    {
+      "text": "Section 7A",
+      "kind": "statute",
+      "paragraph": 10
+    },
+    {
+      "text": "(1996) 2 SCC 471",
+      "kind": "case_citation",
+      "paragraph": 11
+    },
+    {
+      "text": "Section 10",
+      "kind": "statute",
+      "paragraph": 11
+    },
+    {
+      "text": "Section 15",
+      "kind": "statute",
+      "paragraph": 11
+    },
+    {
+      "text": "Section 23",
+      "kind": "statute",
+      "paragraph": 11
+    },
+    {
+      "text": "Section 23(1)(a)",
+      "kind": "statute",
+      "paragraph": 11
+    },
+    {
+      "text": "(1977) 4 SCC 98",
+      "kind": "case_citation",
+      "paragraph": 13
+    },
+    {
+      "text": "(1989) 3 SCC 52",
+      "kind": "case_citation",
+      "paragraph": 13
+    },
+    {
+      "text": "(1996) 6 SCC 665",
+      "kind": "case_citation",
+      "paragraph": 13
+    },
+    {
+      "text": "(2004) 11 SCC 641",
+      "kind": "case_citation",
+      "paragraph": 13
+    },
+    {
+      "text": "(2005) 123 Comp Cas 841",
+      "kind": "case_citation",
+      "paragraph": 13
+    },
+    {
+      "text": "(2006) 5 SCC 361",
+      "kind": "case_citation",
+      "paragraph": 13
+    },
+    {
+      "text": "(2007) 6 SCC 329",
+      "kind": "case_citation",
+      "paragraph": 13
+    },
+    {
+      "text": "Section 10",
+      "kind": "statute",
+      "paragraph": 13
+    },
+    {
+      "text": "Section 10(1)(a)",
+      "kind": "statute",
+      "paragraph": 13
+    },
+    {
+      "text": "Section 139(1)",
+      "kind": "statute",
+      "paragraph": 13
+    },
+    {
+      "text": "Section 15",
+      "kind": "statute",
+      "paragraph": 13
+    },
+    {
+      "text": "Section 23(1)(a)",
+      "kind": "statute",
+      "paragraph": 13
+    },
+    {
+      "text": "Section 271(1)(a)",
+      "kind": "statute",
+      "paragraph": 13
+    },
+    {
+      "text": "Section 271(1)(c) IT Act",
+      "kind": "statute",
+      "paragraph": 13
+    },
+    {
+      "text": "Section 271(1)(c) Income Tax Act, 1961",
+      "kind": "statute",
+      "paragraph": 13
+    },
+    {
+      "text": "Section 276",
+      "kind": "statute",
+      "paragraph": 13
+    },
+    {
+      "text": "Section 37(1)",
+      "kind": "statute",
+      "paragraph": 13
+    },
+    {
+      "text": "Section 14B",
+      "kind": "statute",
+      "paragraph": 14
+    },
+    {
+      "text": "Section 85B Employees State Insurance Corporation Act, 1948",
+      "kind": "statute",
+      "paragraph": 14
+    },
+    {
+      "text": "Section 14B",
+      "kind": "statute",
+      "paragraph": 16
+    },
+    {
+      "text": "Section 14B",
+      "kind": "statute",
+      "paragraph": 17
+    }
+  ]
+}

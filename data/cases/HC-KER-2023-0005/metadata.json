@@ -1,0 +1,22 @@
+{
+  "case_id": "HC-KER-2023-0005",
+  "title": "SHABULAS v. NAZEERA P.A",
+  "court": "High Court of Kerala",
+  "bench": [
+    "HONOURABLE DR. JUSTICE  KAUSER EDAPPAGATH"
+  ],
+  "decision_date": "2023-03-03",
+  "case_number": "OP(Crl.)/509/2016",
+  "neutral_citation": null,
+  "case_type": "family",
+  "category": "maintenance",
+  "outcome": "dismissed",
+  "statutes": [],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-high-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2023/court=32_4/bench=highcourtofkerala/KLHC010376762016_1_2023-03-03.pdf",
+  "summary": "The petitioner, a husband and father, filed an original petition in the Kerala High Court challenging two orders of the Family Court, Ernakulam, passed in a maintenance case brought against him by his wife and minor son. An earlier ex parte order had directed him to pay monthly maintenance of Rs.5,000 to the wife and Rs.4,000 to the son. When he did not comply, the respondents applied to enforce the order. The Family Court then issued a non-bailable warrant against him and later directed him to make the payments. These two later orders were the ones under challenge. The High Court noted that the ex parte maintenance order had become final because the petitioner did not challenge it in accordance with law. The two impugned orders were merely consequential to that order, and they could not be challenged without challenging the original order. The Court therefore held that the petitioner was not entitled to the relief sought and dismissed the original petition.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": []
+}

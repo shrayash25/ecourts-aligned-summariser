@@ -1,0 +1,133 @@
+{
+  "case_id": "SC-2021-0015",
+  "title": "CITIZENS FOR GREEN DOON & ORS. v. UNION OF INDIA & ORS.",
+  "court": "Supreme Court of India",
+  "bench": [
+    "D.Y. CHANDRACHUD",
+    "SURYA KANT",
+    "VIKRAM NATH"
+  ],
+  "decision_date": "2021-12-14",
+  "case_number": "MISCELLANEOUS APPLICATION No. 1925/2020",
+  "neutral_citation": "2021 INSC 885",
+  "case_type": "other",
+  "category": "environment",
+  "outcome": "disposed",
+  "statutes": [
+    "Article 21",
+    "Article 14"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2021/english/2021_14_503_572_EN.pdf",
+  "summary": "This case arose from the Chardham Mahamarg Vikas Pariyojna, a Ministry of Road Transport and Highways project to widen about 900 km of national highways to the Uttarakhand shrines. After the National Green Tribunal and the Supreme Court proceedings, a High Powered Committee reported in 2020, and on 8 September 2020 the Court applied the 2018 Ministry circular providing an intermediate lane width for hilly terrain. A letter from the Committee's chairperson, converted into MA No 1925 of 2020, and applications by the appellants (Citizens for Green Doon and others) complained of non-compliance, hill-cutting and tree-felling. The Union of India, through the Ministry of Defence, filed MA No 2180 of 2020 to modify the order and allow double-lane paved shoulder roads on the Rishikesh to Mana, Rishikesh to Gangotri and Tanakpur to Pithoragarh highways for the security of the Indo-China border. The Court held that it could not second-guess the Army's infrastructural needs, found the Ministry's applications bona fide and the wider roads proportionate to security concerns, and modified its earlier order for those three highways. It made this conditional on implementing the Committee's unanimous environmental recommendations for the whole project, set up an Oversight Committee headed by a former Judge of the Court, and disposed of MA No 1925 of 2020.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Article 14",
+      "kind": "constitution",
+      "paragraph": 6
+    },
+    {
+      "text": "Article 21",
+      "kind": "constitution",
+      "paragraph": 6
+    },
+    {
+      "text": "Article 48A",
+      "kind": "constitution",
+      "paragraph": 6
+    },
+    {
+      "text": "(1996) 5 SCC 281",
+      "kind": "case_citation",
+      "paragraph": 27
+    },
+    {
+      "text": "(2004) 2 SCC 392",
+      "kind": "case_citation",
+      "paragraph": 27
+    },
+    {
+      "text": "(1996) 5 SCC 647",
+      "kind": "case_citation",
+      "paragraph": 28
+    },
+    {
+      "text": "(2002) 4 SCC 356",
+      "kind": "case_citation",
+      "paragraph": 28
+    },
+    {
+      "text": "(2004) 9 SCC 362",
+      "kind": "case_citation",
+      "paragraph": 28
+    },
+    {
+      "text": "Article 21",
+      "kind": "constitution",
+      "paragraph": 28
+    },
+    {
+      "text": "2021 SCC OnLine SC 7",
+      "kind": "case_citation",
+      "paragraph": 29
+    },
+    {
+      "text": "Article 1",
+      "kind": "constitution",
+      "paragraph": 29
+    },
+    {
+      "text": "2021 SCC OnLine SC 897",
+      "kind": "case_citation",
+      "paragraph": 30
+    },
+    {
+      "text": "(2019) 15 SCC 401",
+      "kind": "case_citation",
+      "paragraph": 34
+    },
+    {
+      "text": "(2020) 15 SCC 63",
+      "kind": "case_citation",
+      "paragraph": 35
+    },
+    {
+      "text": "Article 14",
+      "kind": "constitution",
+      "paragraph": 35
+    },
+    {
+      "text": "Article 21",
+      "kind": "constitution",
+      "paragraph": 35
+    },
+    {
+      "text": "(2021) 4 SCC 309",
+      "kind": "case_citation",
+      "paragraph": 36
+    },
+    {
+      "text": "Article 246",
+      "kind": "constitution",
+      "paragraph": 38
+    },
+    {
+      "text": "Section 2(2)",
+      "kind": "statute",
+      "paragraph": 38
+    },
+    {
+      "text": "(2021) 3 SCC 572",
+      "kind": "case_citation",
+      "paragraph": 39
+    },
+    {
+      "text": "Section 13",
+      "kind": "statute",
+      "paragraph": 40
+    }
+  ]
+}

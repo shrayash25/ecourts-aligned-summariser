@@ -1,0 +1,259 @@
+{
+  "case_id": "SC-2022-0014",
+  "title": "SANSERA ENGINEERING LIMITED v. DEPUTY COMMISSIONER, LARGE TAX PAYER UNIT, BENGALURU",
+  "court": "Supreme Court of India",
+  "bench": [
+    "M.R. SHAH",
+    "M.M. SUNDRESH"
+  ],
+  "decision_date": "2022-11-29",
+  "case_number": "CIVIL APPEAL No. 8717/2022",
+  "neutral_citation": "2022 INSC 1234",
+  "case_type": "tax",
+  "category": "customs and excise",
+  "outcome": "dismissed",
+  "statutes": [
+    "Section 11B Central Excise Act, 1944",
+    "Section 37 Central Excise Act, 1944",
+    "Section 11A Central Excise Act, 1944",
+    "Section 11B(1) Central Excise Act, 1944"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2022/english/2022_9_709_730_EN.pdf",
+  "summary": "The appellant, Sansera Engineering Limited, a manufacturer of excisable goods, exported goods on payment of excise duty between August and October 2015. It claimed rebate under Rule 18 of the Central Excise Rules, 2002 on 10.02.2017 and 14.02.2017. The adjudicating authority rejected the claims as time barred under Section 11B of the Central Excise Act, 1944. The Karnataka High Court's Single Judge and Division Bench upheld that, finding the claims were made beyond one year. The appellant argued that rebate under Rule 18 is distinct from refund under Section 11B, that neither Rule 18 nor the notification of 6.9.2004 mentions Section 11B, and that the 2016 amendment adding a reference to it showed the limit did not apply earlier. The Revenue said the Explanation to Section 11B treats refund as including rebate of duty. The question was whether the one-year limit in Section 11B applies to rebate claims under Rule 18. The Supreme Court held that it does, because refund includes rebate of duty and a rule or notification cannot override the parent statute. It said the issue was covered by its decisions on Mafatlal Industries and Uttam Steel and that the earlier Raghuvar decision, about Section 11A and Modvat credit, did not apply. The claims were out of time, so the appeal was dismissed with no order as to costs.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 11B Central Excise Act, 1944",
+      "kind": "statute",
+      "paragraph": 1
+    },
+    {
+      "text": "Section 11B Central Excise Act, 1944",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "(2000) 5 SCC 299",
+      "kind": "case_citation",
+      "paragraph": 3
+    },
+    {
+      "text": "2000 (118) ELT 311",
+      "kind": "case_citation",
+      "paragraph": 3
+    },
+    {
+      "text": "2015 (321) ELT 45",
+      "kind": "case_citation",
+      "paragraph": 3
+    },
+    {
+      "text": "2015 (326) ELT 265",
+      "kind": "case_citation",
+      "paragraph": 3
+    },
+    {
+      "text": "2015 SCC OnLine Mad 8492",
+      "kind": "case_citation",
+      "paragraph": 3
+    },
+    {
+      "text": "2015 SCC OnLine P&H 13023",
+      "kind": "case_citation",
+      "paragraph": 3
+    },
+    {
+      "text": "2019 (368) ELT 865",
+      "kind": "case_citation",
+      "paragraph": 3
+    },
+    {
+      "text": "2019 SCC OnLine All 4705",
+      "kind": "case_citation",
+      "paragraph": 3
+    },
+    {
+      "text": "Section 11B Central Excise Act, 1944",
+      "kind": "statute",
+      "paragraph": 3
+    },
+    {
+      "text": "Section 37 Central Excise Act, 1944",
+      "kind": "statute",
+      "paragraph": 3
+    },
+    {
+      "text": "(1997) 5 SCC 536",
+      "kind": "case_citation",
+      "paragraph": 4
+    },
+    {
+      "text": "(2015) 13 SCC 209",
+      "kind": "case_citation",
+      "paragraph": 4
+    },
+    {
+      "text": "1997 (89) ELT 247",
+      "kind": "case_citation",
+      "paragraph": 4
+    },
+    {
+      "text": "2009 (233) ELT 46",
+      "kind": "case_citation",
+      "paragraph": 4
+    },
+    {
+      "text": "2012 (282) ELT 481",
+      "kind": "case_citation",
+      "paragraph": 4
+    },
+    {
+      "text": "2015 (319) ELT 598",
+      "kind": "case_citation",
+      "paragraph": 4
+    },
+    {
+      "text": "2016 (334) ELT 321",
+      "kind": "case_citation",
+      "paragraph": 4
+    },
+    {
+      "text": "2017 (355) ELT 342",
+      "kind": "case_citation",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 11A Central Excise Act, 1944",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 11B Central Excise Act, 1944",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 11B(1) Central Excise Act, 1944",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 37 Central Excise Act, 1944",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 11B Central Excise Act, 1944",
+      "kind": "statute",
+      "paragraph": 5
+    },
+    {
+      "text": "Section 11B Central Excise Act, 1994",
+      "kind": "statute",
+      "paragraph": 6
+    },
+    {
+      "text": "Section 11B Central Excise Act, 1944",
+      "kind": "statute",
+      "paragraph": 7
+    },
+    {
+      "text": "Section 11B Central Excise Act, 1944",
+      "kind": "statute",
+      "paragraph": 8
+    },
+    {
+      "text": "Section 5",
+      "kind": "statute",
+      "paragraph": 8
+    },
+    {
+      "text": "Section 11B Central Excise Act, 1944",
+      "kind": "statute",
+      "paragraph": 9
+    },
+    {
+      "text": "Section 11B(1) Central Excise Act, 1944",
+      "kind": "statute",
+      "paragraph": 9
+    },
+    {
+      "text": "Section 11B Central Excise Act, 1944",
+      "kind": "statute",
+      "paragraph": 10
+    },
+    {
+      "text": "Section 11B Central Excise Act, 1944",
+      "kind": "statute",
+      "paragraph": 11
+    },
+    {
+      "text": "Section 37",
+      "kind": "statute",
+      "paragraph": 11
+    },
+    {
+      "text": "Section 37(xvi) Central Excise Act, 1944",
+      "kind": "statute",
+      "paragraph": 11
+    },
+    {
+      "text": "Section 11B Central Excise Act, 1944",
+      "kind": "statute",
+      "paragraph": 12
+    },
+    {
+      "text": "Section 11A Central Excise Act, 1944",
+      "kind": "statute",
+      "paragraph": 13
+    },
+    {
+      "text": "Section 11B Central Excise Act, 1944",
+      "kind": "statute",
+      "paragraph": 13
+    },
+    {
+      "text": "(2000) 5 SCC 299",
+      "kind": "case_citation",
+      "paragraph": 14
+    },
+    {
+      "text": "2012 (281) E.L.T. 227",
+      "kind": "case_citation",
+      "paragraph": 14
+    },
+    {
+      "text": "Section 11",
+      "kind": "statute",
+      "paragraph": 14
+    },
+    {
+      "text": "Section 11A",
+      "kind": "statute",
+      "paragraph": 14
+    },
+    {
+      "text": "Section 11B Central Excise Act",
+      "kind": "statute",
+      "paragraph": 14
+    },
+    {
+      "text": "Section 11B Central Excise Act, 1944",
+      "kind": "statute",
+      "paragraph": 14
+    },
+    {
+      "text": "Section 11BB Central Excise Act, 1944",
+      "kind": "statute",
+      "paragraph": 14
+    },
+    {
+      "text": "Section 11B Central Excise Act, 1944",
+      "kind": "statute",
+      "paragraph": 15
+    }
+  ]
+}

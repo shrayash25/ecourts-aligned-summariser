@@ -1,0 +1,188 @@
+{
+  "case_id": "SC-2023-0008",
+  "title": "ASHOK GULABRAO BONDRE v. VILAS MADHUKARRAO DESHMUKH AND OTHERS",
+  "court": "Supreme Court of India",
+  "bench": [
+    "SANJAY KISHAN KAUL",
+    "BHUSHAN RAMKRISHNA GAVAI"
+  ],
+  "decision_date": "2023-04-12",
+  "case_number": "CRIMINAL APPEAL No. 1931/2011",
+  "neutral_citation": "2023 INSC 724",
+  "case_type": "criminal",
+  "category": "other criminal",
+  "outcome": "remanded",
+  "statutes": [
+    "Section 195 CrPC",
+    "Section 340 CrPC",
+    "Section 195(1)(b)(ii) CrPC"
+  ],
+  "language_original": "mr",
+  "translation_method": "human",
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2023/regional/2023_3_820_825_MAR.pdf",
+  "summary": "The appellant filed a complaint alleging that the respondents committed offences under Sections 191, 192, 196, 463, 464, 465, 467, 470 and 471 read with Section 34 of the Indian Penal Code. His allegation was that the second respondent forged a personal recognizance bond and surety bond, with the others conspiring, and that these were filed in a criminal case pending against the appellant before the Judicial Magistrate First Class, Ramtek. The Magistrate dismissed the complaint, and in revision the Additional Sessions Judge, Nagpur held that such a complaint could not be filed except in writing by the court concerned, although he allowed a possible application under Section 340 of the Code of Criminal Procedure. The High Court rejected the appellant's application under Section 482. The Supreme Court considered whether the bar in Section 195 of the Code applies when the documents were allegedly forged before being filed in court. Relying on the Constitution Bench decision in Iqbal Singh Marwah, which approved Sachida Nand Singh, it held that Section 195(1)(b)(ii) applies only to offences committed after a document is produced in court. It therefore held the revisional court's and High Court's view unsustainable, quashed their orders and remitted the matter to the Magistrate to consider the complaint on merits, preferably within one year, without expressing any view on merits. The appeal was disposed of on these terms.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 191",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 192",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 196",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 34 IPC",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 463",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 464",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 465",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 467",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 470",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 471",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 340 CrPC",
+      "kind": "statute",
+      "paragraph": 7
+    },
+    {
+      "text": "Section 482 CrPC",
+      "kind": "statute",
+      "paragraph": 8
+    },
+    {
+      "text": "Section 195 CrPC",
+      "kind": "statute",
+      "paragraph": 10
+    },
+    {
+      "text": "Section 340 CrPC",
+      "kind": "statute",
+      "paragraph": 13
+    },
+    {
+      "text": "(2005) 4 SCC 370",
+      "kind": "case_citation",
+      "paragraph": 15
+    },
+    {
+      "text": "Section 195 CrPC",
+      "kind": "statute",
+      "paragraph": 15
+    },
+    {
+      "text": "Section 195",
+      "kind": "statute",
+      "paragraph": 16
+    },
+    {
+      "text": "Section 195(1)(b)(ii)",
+      "kind": "statute",
+      "paragraph": 16
+    },
+    {
+      "text": "Section 340",
+      "kind": "statute",
+      "paragraph": 16
+    },
+    {
+      "text": "(1996) 3 SCC 533",
+      "kind": "case_citation",
+      "paragraph": 17
+    },
+    {
+      "text": "(1998) 2 SCC 493",
+      "kind": "case_citation",
+      "paragraph": 17
+    },
+    {
+      "text": "Section 195(1)(b)(ii)",
+      "kind": "statute",
+      "paragraph": 17
+    },
+    {
+      "text": "Section 340(1)",
+      "kind": "statute",
+      "paragraph": 17
+    },
+    {
+      "text": "Section 195 CrPC",
+      "kind": "statute",
+      "paragraph": 18
+    },
+    {
+      "text": "Section 463",
+      "kind": "statute",
+      "paragraph": 18
+    },
+    {
+      "text": "Section 471",
+      "kind": "statute",
+      "paragraph": 18
+    },
+    {
+      "text": "Section 475",
+      "kind": "statute",
+      "paragraph": 18
+    },
+    {
+      "text": "Section 476 IPC",
+      "kind": "statute",
+      "paragraph": 18
+    },
+    {
+      "text": "Section 195 CrPC",
+      "kind": "statute",
+      "paragraph": 19
+    },
+    {
+      "text": "Section 195(1)(b)(ii) CrPC",
+      "kind": "statute",
+      "paragraph": 19
+    },
+    {
+      "text": "Section 340 CrPC",
+      "kind": "statute",
+      "paragraph": 19
+    },
+    {
+      "text": "Section 195(1)(b)(ii) CrPC",
+      "kind": "statute",
+      "paragraph": 20
+    }
+  ]
+}

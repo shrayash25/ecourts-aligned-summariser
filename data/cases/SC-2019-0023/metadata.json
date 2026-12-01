@@ -1,0 +1,116 @@
+{
+  "case_id": "SC-2019-0023",
+  "title": "R. SRINIVAS KUMAR v. R. SHAMETHA",
+  "court": "Supreme Court of India",
+  "bench": [
+    "SANJAY KISHAN KAUL",
+    "M.R. SHAH"
+  ],
+  "decision_date": "2019-10-04",
+  "case_number": "CIVIL APPEAL No. 4696/2013",
+  "neutral_citation": "2019 INSC 1128",
+  "case_type": "family",
+  "category": "divorce",
+  "outcome": "allowed",
+  "statutes": [
+    "Article 142"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2019/english/2019_12_873_880_EN.pdf",
+  "summary": "The appellant-husband appealed against the Andhra Pradesh High Court's dismissal of his appeal. The Family Court at Hyderabad had refused his petition for divorce under Section 13(1)(ia) and (ib) of the Hindu Marriage Act, 1955, holding that cruelty by the wife was not proved, and had also refused divorce on the ground of irretrievable breakdown of marriage. The marriage had taken place in 1993 and there was a son born in 1995. The husband mainly argued, in the alternative, that the parties had lived apart for 22 years and the marriage had broken down beyond repair, so it should be dissolved under Article 142 of the Constitution, and he offered to pay reasonable permanent alimony. The wife argued that divorce on this ground could not be granted unless both parties consented. The Court held that the consent argument had no substance, because where one party does not agree, Article 142 is invoked to do substantial justice. It found that the parties had lived separately for 22 years, that all efforts to continue the marriage had failed, and that the marriage had irretrievably broken down. Protecting the wife's financial interest, it dissolved the marriage on condition that the husband pay Rs.20,00,000 as lump sum permanent alimony within eight weeks and continue paying maintenance until then. The appeal was allowed with no order as to costs.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 13(1)(ia)",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "(2005) 7 SCC 353",
+      "kind": "case_citation",
+      "paragraph": 3
+    },
+    {
+      "text": "(2006) 4 SCC 558",
+      "kind": "case_citation",
+      "paragraph": 3
+    },
+    {
+      "text": "(2007) 2 SCC 220",
+      "kind": "case_citation",
+      "paragraph": 3
+    },
+    {
+      "text": "(2007) 4 SCC 511",
+      "kind": "case_citation",
+      "paragraph": 3
+    },
+    {
+      "text": "(2013) 5 SCC 226",
+      "kind": "case_citation",
+      "paragraph": 3
+    },
+    {
+      "text": "(2017) 9 SCC 632",
+      "kind": "case_citation",
+      "paragraph": 3
+    },
+    {
+      "text": "Article 142",
+      "kind": "constitution",
+      "paragraph": 3
+    },
+    {
+      "text": "(2001 4 SCC 250",
+      "kind": "case_citation",
+      "paragraph": 4
+    },
+    {
+      "text": "(2009) 6 SCC 379",
+      "kind": "case_citation",
+      "paragraph": 4
+    },
+    {
+      "text": "(2010) 4 SCC 393",
+      "kind": "case_citation",
+      "paragraph": 4
+    },
+    {
+      "text": "(2011) 5 SCC 234",
+      "kind": "case_citation",
+      "paragraph": 4
+    },
+    {
+      "text": "(2013) 9 SCC 1",
+      "kind": "case_citation",
+      "paragraph": 4
+    },
+    {
+      "text": "Article 142",
+      "kind": "constitution",
+      "paragraph": 4
+    },
+    {
+      "text": "Article 142",
+      "kind": "constitution",
+      "paragraph": 5
+    },
+    {
+      "text": "Article 142",
+      "kind": "constitution",
+      "paragraph": 6
+    },
+    {
+      "text": "Article 142",
+      "kind": "constitution",
+      "paragraph": 7
+    },
+    {
+      "text": "Article 142",
+      "kind": "constitution",
+      "paragraph": 8
+    }
+  ]
+}

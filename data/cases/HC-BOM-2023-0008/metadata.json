@@ -1,0 +1,40 @@
+{
+  "case_id": "HC-BOM-2023-0008",
+  "title": "MAHADEV RAVBA ITHAPE AND ORS v. SATARA DIST. AGRICULTURAL RURAL AND MULTIPURPOSE DEV CO OP BANK LTD. AND ORS",
+  "court": "High Court of Bombay",
+  "bench": [
+    "SHRI JUSTICE SANDEEP V. MARNE"
+  ],
+  "decision_date": "2023-10-16",
+  "case_number": "WP/12187/2023",
+  "neutral_citation": "2023:BHC-AS:30961",
+  "case_type": "labour",
+  "category": "industrial dispute",
+  "outcome": "partly_allowed",
+  "statutes": [
+    "Section 2(p) Industrial Disputes Act, 1947"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-high-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2023/court=27_1/bench=newas/HCBM010075112022_1_2023-10-16.pdf",
+  "summary": "The petitioners were retired employees of a district co-operative bank, now in liquidation. Under a settlement dated 27/10/1996 with the recognised trade union, the bank had to pay wage raise benefits, which it did not do. The Industrial Court, Satara allowed the union's complaint on 25/03/2009, the petitioners having given up interest up to that date. When the bank still did not pay, the petitioners obtained recovery certificates, but by an order dated 04/04/2012 the Industrial Court directed them only for the principal amounts, ignoring their prayer for 18 percent interest. The principal was finally paid in August 2019. The petitioners' review applications seeking interest were rejected as not maintainable under Regulation 44(6) of the Industrial Court Regulations, 1975, and they approached the High Court. The High Court agreed that non-award of interest was not a clerical or arithmetical mistake, so the review applications were not maintainable. However, it entertained the challenge to the 04/04/2012 order, rejecting the bank's objection of delay and laches because the petitioners had been pursuing their claim, were elderly or deceased, and the bank had kept money due to them. Holding that delay in honouring the order must carry interest, the Court disposed of the petitions directing the bank to pay interest at 6 percent a year on the amounts in the recovery certificates from 25/03/2009 until payment, within four months, with no order as to costs.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 2(p) Industrial Disputes Act, 1947",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 44(6) Industrial Court Regulations",
+      "kind": "statute",
+      "paragraph": 6
+    },
+    {
+      "text": "Section 33 Maharashtra Recognition of Trade Unions and Prevention of Unfair Labour Practices Act, 1971",
+      "kind": "statute",
+      "paragraph": 13
+    }
+  ]
+}

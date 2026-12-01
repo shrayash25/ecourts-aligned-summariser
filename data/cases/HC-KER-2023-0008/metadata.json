@@ -1,0 +1,33 @@
+{
+  "case_id": "HC-KER-2023-0008",
+  "title": "ASWATHY MOHAN v. ANANTHAKISHORE",
+  "court": "High Court of Kerala",
+  "bench": [
+    "HONOURABLE MR. JUSTICE DEVAN RAMACHANDRAN"
+  ],
+  "decision_date": "2023-09-27",
+  "case_number": "Tr.P(C)/499/2023",
+  "neutral_citation": null,
+  "case_type": "family",
+  "category": "other family",
+  "outcome": "allowed",
+  "statutes": [],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-high-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2023/court=32_4/bench=highcourtofkerala/KLHC010562512023_1_2023-09-27.pdf",
+  "summary": "The petitioner, a wife, sought transfer of a matrimonial original petition pending against her before the Family Court, Alappuzha to the Family Court, Ernakulam. She explained that after disputes with her husband she had moved to her paternal home in Kottayam, and that her widowed mother had since obtained employment in a Government Veterinary Dispensary in Ernakulam and rented a house near Poothotta, where she now lived with her child. She said travelling more than 50 km to Alappuzha was extremely difficult because she had to care for the child. The respondent husband argued that none of these assertions had been proved, that she should be put to strict proof, and that the petition was meant only to inconvenience him. The High Court rejected this, saying there was no reason to view her statements with suspicion absent compelling reasons, and that the respondent did not actually allege that she was untruthful. Relying on Supreme Court decisions, it held that unless there are other valid reasons, a wife's request to relieve her difficulty, particularly when she has charge of minor children or aged parents, must be granted. The Court allowed the transfer petition and ordered the case transferred to the Family Court, Ernakulam, to be renumbered with the parties notified.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "(2001) 10 SCC 41",
+      "kind": "case_citation",
+      "paragraph": 5
+    },
+    {
+      "text": "(2005) 12 SCC 237",
+      "kind": "case_citation",
+      "paragraph": 5
+    }
+  ]
+}

@@ -1,0 +1,232 @@
+{
+  "case_id": "HC-BOM-2023-0007",
+  "title": "APPASAHEB PANDURANG YADAV (DECD) THRU LHRS AND ANR v. APPASAHEB VIRUPAKSH TANDALE AND ORS",
+  "court": "High Court of Bombay",
+  "bench": [
+    "SHRI JUSTICE SANDEEP V. MARNE"
+  ],
+  "decision_date": "2023-10-23",
+  "case_number": "WP/4142/2022",
+  "neutral_citation": "2023:BHC-AS:32305",
+  "case_type": "civil",
+  "category": "eviction",
+  "outcome": "dismissed",
+  "statutes": [
+    "Section 14 Agricultural Lands Act, 1948",
+    "Section 25(1) Agricultural Lands Act, 1948",
+    "Section 25 Agricultural Lands Act, 1948"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-high-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2023/court=27_1/bench=newas/HCBM010029452022_1_2023-10-23.pdf",
+  "summary": "The petitioners, agricultural tenants (some through legal heirs), challenged an order of the Maharashtra Revenue Tribunal that set aside the Sub-Divisional Officer's condonation of a delay of 1 year 6 months and 2 days in appealing against a 2018 order of the Agricultural Lands Tribunal-cum-Tehsildar. That order had found rent arrears of Rs.3,15,250 under the Maharashtra Tenancy and Agricultural Lands Act, 1948 and directed payment within three months, failing which the tenants would be removed from the land of the landlord, respondent No.1. The tenants neither paid nor appealed, and later pursued challenges to the execution orders. The High Court examined the merits to see whether the tenants had an arguable case. It held that the landlord could give a termination notice under Section 14 and proceed under Section 25(1), and need not give three notices under Section 25(2). The tenancy was deemed terminated when the rent was not paid within three months. The only ground for delay, old age, was unconvincing because the petitioners were litigating other orders during that period. Noting ten rounds of litigation, the Court dismissed the writ petition and discharged the Rule.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 43B Maharashtra Tenancy and Agricultural Lands Act, 1948",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 25(1) Agricultural Lands Act, 1948",
+      "kind": "statute",
+      "paragraph": 5
+    },
+    {
+      "text": "Section 14 Agricultural Lands Act, 1948",
+      "kind": "statute",
+      "paragraph": 7
+    },
+    {
+      "text": "Section 14(1)(b)",
+      "kind": "statute",
+      "paragraph": 7
+    },
+    {
+      "text": "Section 25",
+      "kind": "statute",
+      "paragraph": 7
+    },
+    {
+      "text": "Section 25(1) Agricultural Lands Act, 1948",
+      "kind": "statute",
+      "paragraph": 7
+    },
+    {
+      "text": "1958 SCC OnLine Bom 172",
+      "kind": "case_citation",
+      "paragraph": 9
+    },
+    {
+      "text": "Section 25",
+      "kind": "statute",
+      "paragraph": 10
+    },
+    {
+      "text": "Section 25(2) Agricultural Lands Act, 1948",
+      "kind": "statute",
+      "paragraph": 10
+    },
+    {
+      "text": "2009 (2) Mh.L.J. 708",
+      "kind": "case_citation",
+      "paragraph": 12
+    },
+    {
+      "text": "AIR 1962 SC 753",
+      "kind": "case_citation",
+      "paragraph": 12
+    },
+    {
+      "text": "Section 14 Agricultural Lands Act, 1948",
+      "kind": "statute",
+      "paragraph": 12
+    },
+    {
+      "text": "Section 25 Agricultural Lands Act, 1948",
+      "kind": "statute",
+      "paragraph": 12
+    },
+    {
+      "text": "Section 14 Agricultural Lands Act, 1948",
+      "kind": "statute",
+      "paragraph": 13
+    },
+    {
+      "text": "Section 27",
+      "kind": "statute",
+      "paragraph": 13
+    },
+    {
+      "text": "Section 25 Agricultural Lands Act, 1948",
+      "kind": "statute",
+      "paragraph": 14
+    },
+    {
+      "text": "Section 25",
+      "kind": "statute",
+      "paragraph": 15
+    },
+    {
+      "text": "Section 25",
+      "kind": "statute",
+      "paragraph": 16
+    },
+    {
+      "text": "Section 25(2)",
+      "kind": "statute",
+      "paragraph": 16
+    },
+    {
+      "text": "Section 25",
+      "kind": "statute",
+      "paragraph": 17
+    },
+    {
+      "text": "Section 25(2)",
+      "kind": "statute",
+      "paragraph": 17
+    },
+    {
+      "text": "Section 14 Agricultural Lands Act, 1948",
+      "kind": "statute",
+      "paragraph": 18
+    },
+    {
+      "text": "Section 14(1)(a)(i)",
+      "kind": "statute",
+      "paragraph": 18
+    },
+    {
+      "text": "Section 14(1)(b)",
+      "kind": "statute",
+      "paragraph": 18
+    },
+    {
+      "text": "Section 25",
+      "kind": "statute",
+      "paragraph": 18
+    },
+    {
+      "text": "Section 25(1)",
+      "kind": "statute",
+      "paragraph": 18
+    },
+    {
+      "text": "Section 14(1)(b)",
+      "kind": "statute",
+      "paragraph": 19
+    },
+    {
+      "text": "Section 25(1)",
+      "kind": "statute",
+      "paragraph": 19
+    },
+    {
+      "text": "Section 14",
+      "kind": "statute",
+      "paragraph": 20
+    },
+    {
+      "text": "Section 25",
+      "kind": "statute",
+      "paragraph": 20
+    },
+    {
+      "text": "Section 25(1)",
+      "kind": "statute",
+      "paragraph": 21
+    },
+    {
+      "text": "Section 14",
+      "kind": "statute",
+      "paragraph": 22
+    },
+    {
+      "text": "Section 25",
+      "kind": "statute",
+      "paragraph": 22
+    },
+    {
+      "text": "Section 25(1)",
+      "kind": "statute",
+      "paragraph": 22
+    },
+    {
+      "text": "Section 29(2)",
+      "kind": "statute",
+      "paragraph": 22
+    },
+    {
+      "text": "Section 29(3) Agricultural Lands Act, 1948",
+      "kind": "statute",
+      "paragraph": 22
+    },
+    {
+      "text": "Section 25(1)",
+      "kind": "statute",
+      "paragraph": 23
+    },
+    {
+      "text": "Section 25(2)",
+      "kind": "statute",
+      "paragraph": 23
+    },
+    {
+      "text": "Section 25",
+      "kind": "statute",
+      "paragraph": 24
+    },
+    {
+      "text": "Section 25(1)",
+      "kind": "statute",
+      "paragraph": 29
+    },
+    {
+      "text": "Section 25(1)(iii)",
+      "kind": "statute",
+      "paragraph": 29
+    }
+  ]
+}

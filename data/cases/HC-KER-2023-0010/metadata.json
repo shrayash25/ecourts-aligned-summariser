@@ -1,0 +1,29 @@
+{
+  "case_id": "HC-KER-2023-0010",
+  "title": "SUMITHRA v. SABU S",
+  "court": "High Court of Kerala",
+  "bench": [
+    "HONOURABLE MR. JUSTICE A.MUHAMED MUSTAQUE",
+    "HONOURABLE MRS. JUSTICE SOPHY THOMAS"
+  ],
+  "decision_date": "2023-07-10",
+  "case_number": "OP (FC)/384/2023",
+  "neutral_citation": null,
+  "case_type": "family",
+  "category": "child custody",
+  "outcome": "disposed",
+  "statutes": [],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-high-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2023/court=32_4/bench=highcourtofkerala/KLHC010459782023_1_2023-07-10.pdf",
+  "summary": "The petitioner, a woman whose late husband is named in the title, was the second respondent before the Family Court, Kollam, in a guardianship matter brought by the respondent, who is the father of the children. She filed an original petition in the Kerala High Court challenging certain orders of the Family Court. The exhibits show related matrimonial and guardianship proceedings before that court, a verdict of a court in Qatar, and proceedings before a Child Welfare Committee. Both parties were present before the High Court and the Bench spoke with them. Because the certified copies of the Family Court's orders had not been produced, the Court said it could not go through them. It nevertheless held that an arrangement could be made. It allowed the father to interact with the children at the Family Court premises from 10.00 a.m. to 12 noon every Saturday for as long as he was available in India. It left the Family Court free to pass orders on the interim custody application after hearing both sides later, and said the interim arrangement would continue until further orders from that court. The original petition was disposed of on those terms.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 7",
+      "kind": "statute",
+      "paragraph": 2
+    }
+  ]
+}

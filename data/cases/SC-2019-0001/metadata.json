@@ -1,0 +1,46 @@
+{
+  "case_id": "SC-2019-0001",
+  "title": "M/S ANJANEYA JEWELLERY v. NEW INDIA ASSURANCE CO.LTD. & ORS.",
+  "court": "Supreme Court of India",
+  "bench": [
+    "ABHAY MANOHAR SAPRE",
+    "DINESH MAHESHWARI"
+  ],
+  "decision_date": "2019-03-07",
+  "case_number": "CIVIL APPEAL No. 6878/2018",
+  "neutral_citation": "2019 INSC 333",
+  "case_type": "consumer",
+  "category": "consumer dispute",
+  "outcome": "remanded",
+  "statutes": [
+    "Section 13 Consumer Protection Act, 1986"
+  ],
+  "language_original": "hi",
+  "translation_method": "human",
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2019/regional/2019_2_975_977_HIN.pdf",
+  "summary": "The appellant, Anjaneya Jewellery, appealed under Section 23 of the Consumer Protection Act, 1986 against an order of a Presiding Member of the National Consumer Disputes Redressal Commission that dismissed its complaint against New India Assurance Co. Ltd. and others at the threshold, without notice to the respondents. The short question was whether the Commission was justified in dismissing the complaint in limine. The respondents argued that the order gave reasons and that, since Section 13 was amended in 2003 to refer to admission of a complaint, the Commission may dismiss a complaint without notice. The Supreme Court accepted that the Commission has such jurisdiction, but held it must be used in appropriate cases having regard to the facts of each case. On the nature of the dispute, the complaint needed a reply from the respondents and disposal on merits. The Court allowed the appeal, set aside the order, admitted the complaint under Section 13 and gave the respondents one month to file their reply, so that the Commission could decide the complaint on its merits without being influenced by observations in the earlier order or its own.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 23 Consumer Protection Act, 1986",
+      "kind": "statute",
+      "paragraph": 3
+    },
+    {
+      "text": "Section 13 Consumer Protection Act, 1986",
+      "kind": "statute",
+      "paragraph": 9
+    },
+    {
+      "text": "Section 13 Consumer Protection Act, 1986",
+      "kind": "statute",
+      "paragraph": 11
+    },
+    {
+      "text": "Section 13 Consumer Protection Act, 1986",
+      "kind": "statute",
+      "paragraph": 14
+    }
+  ]
+}

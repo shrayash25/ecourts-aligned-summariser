@@ -1,0 +1,323 @@
+{
+  "case_id": "SC-2020-0005",
+  "title": "M.C. MEHTA v. UNION OF INDIA & ORS.",
+  "court": "Supreme Court of India",
+  "bench": [
+    "ARUN MISHRA",
+    "BHUSHAN RAMKRISHNA GAVAI",
+    "KRISHNA MURARI"
+  ],
+  "decision_date": "2020-08-14",
+  "case_number": "WRIT PETITION (CIVIL) No. 4677/1985",
+  "neutral_citation": "2020 INSC 492",
+  "case_type": "constitutional",
+  "category": "other constitutional",
+  "outcome": "allowed",
+  "statutes": [
+    "Section 343 Delhi Municipal Corporation Act, 1957",
+    "Article 300"
+  ],
+  "language_original": "pa",
+  "translation_method": "human",
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2020/regional/2020_10_718_790_PUN.pdf",
+  "summary": "In the long-running M.C. Mehta environment writ petition about Delhi, the Supreme Court examined whether the Court-appointed Monitoring Committee had authority to seal residential premises on private land that were not being used for commercial purposes. The Committee's Report No.149 concerned alleged unauthorized constructions in the Vasant Kunj and Rajokari area, and the residents said their premises were residential, in line with the Master Plan, and in some cases already compounded. The Amicus Curiae, the Delhi government, resident federations and individual owners presented submissions on the Committee's powers. The Court reviewed its earlier orders and the Committee's reports and held that the Committee had been appointed only to check misuse of residential property for commercial purposes and, later, encroachments and unauthorized colonies on public land. It had never been authorized to act against purely residential premises on private land. Sealing carries civil consequences, and the Delhi Municipal Corporation Act provides the procedure, including appeals. Under Article 300A of the Constitution, a person cannot be deprived of property except by authority of law. The Court did not decide whether the buildings were authorized or could be regularized. It quashed Report No.149, the related reports, the sealing and the demolition notices, and ordered the premises de-sealed and possession restored within three days.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 5(3) Delhi Development Act, 1957",
+      "kind": "statute",
+      "paragraph": 9
+    },
+    {
+      "text": "(1988) 2 SCC 602",
+      "kind": "case_citation",
+      "paragraph": 10
+    },
+    {
+      "text": "(1995) 6 SCC 447",
+      "kind": "case_citation",
+      "paragraph": 10
+    },
+    {
+      "text": "(1998) 4 SCC 409",
+      "kind": "case_citation",
+      "paragraph": 10
+    },
+    {
+      "text": "AIR 1963 SC 996",
+      "kind": "case_citation",
+      "paragraph": 10
+    },
+    {
+      "text": "Article 142",
+      "kind": "constitution",
+      "paragraph": 10
+    },
+    {
+      "text": "Section 334 Delhi Municipal Corporation Act, 1957",
+      "kind": "statute",
+      "paragraph": 10
+    },
+    {
+      "text": "Section 335 Delhi Municipal Corporation Act, 1957",
+      "kind": "statute",
+      "paragraph": 10
+    },
+    {
+      "text": "Section 347(a)",
+      "kind": "statute",
+      "paragraph": 10
+    },
+    {
+      "text": "Section 347(b)",
+      "kind": "statute",
+      "paragraph": 10
+    },
+    {
+      "text": "Section 490",
+      "kind": "statute",
+      "paragraph": 10
+    },
+    {
+      "text": "Article 300",
+      "kind": "constitution",
+      "paragraph": 16
+    },
+    {
+      "text": "Section 343 Delhi Municipal Corporation Act, 1957",
+      "kind": "statute",
+      "paragraph": 16
+    },
+    {
+      "text": "Section 345",
+      "kind": "statute",
+      "paragraph": 16
+    },
+    {
+      "text": "Section 347A Delhi Municipal Corporation Act, 1957",
+      "kind": "statute",
+      "paragraph": 16
+    },
+    {
+      "text": "Section 347B Delhi Municipal Corporation Act, 1957",
+      "kind": "statute",
+      "paragraph": 16
+    },
+    {
+      "text": "Section 347E",
+      "kind": "statute",
+      "paragraph": 16
+    },
+    {
+      "text": "(2006) 3 SCC 399",
+      "kind": "case_citation",
+      "paragraph": 19
+    },
+    {
+      "text": "Section 331 Delhi Municipal Corporation Act, 1957",
+      "kind": "statute",
+      "paragraph": 19
+    },
+    {
+      "text": "Section 343 Delhi Municipal Corporation Act, 1957",
+      "kind": "statute",
+      "paragraph": 19
+    },
+    {
+      "text": "Section 344 Delhi Municipal Corporation Act, 1957",
+      "kind": "statute",
+      "paragraph": 19
+    },
+    {
+      "text": "Section 345",
+      "kind": "statute",
+      "paragraph": 19
+    },
+    {
+      "text": "Section 347 Delhi Municipal Corporation Act, 1957",
+      "kind": "statute",
+      "paragraph": 19
+    },
+    {
+      "text": "(2006) 3 SCC 429",
+      "kind": "case_citation",
+      "paragraph": 20
+    },
+    {
+      "text": "(2006) 3 SCC 399",
+      "kind": "case_citation",
+      "paragraph": 28
+    },
+    {
+      "text": "Section 345 A of the MCD Act",
+      "kind": "statute",
+      "paragraph": 28
+    },
+    {
+      "text": "(2004) 6 SCC 588",
+      "kind": "case_citation",
+      "paragraph": 29
+    },
+    {
+      "text": "(2012) 11 SCC 759",
+      "kind": "case_citation",
+      "paragraph": 29
+    },
+    {
+      "text": "(2013) 16 SCC 336",
+      "kind": "case_citation",
+      "paragraph": 29
+    },
+    {
+      "text": "(2004) 6 SCC 588",
+      "kind": "case_citation",
+      "paragraph": 41
+    },
+    {
+      "text": "(2013) 16 SCC 336",
+      "kind": "case_citation",
+      "paragraph": 42
+    },
+    {
+      "text": "Section 343",
+      "kind": "statute",
+      "paragraph": 86
+    },
+    {
+      "text": "Section 345",
+      "kind": "statute",
+      "paragraph": 86
+    },
+    {
+      "text": "Section 347(a)",
+      "kind": "statute",
+      "paragraph": 86
+    },
+    {
+      "text": "Section 347(b)",
+      "kind": "statute",
+      "paragraph": 86
+    },
+    {
+      "text": "(1969) 1 SCC 509",
+      "kind": "case_citation",
+      "paragraph": 87
+    },
+    {
+      "text": "(2002) 4 SCC 134",
+      "kind": "case_citation",
+      "paragraph": 87
+    },
+    {
+      "text": "(2003) 2 SCC 111",
+      "kind": "case_citation",
+      "paragraph": 87
+    },
+    {
+      "text": "(2003) 7 SCC 628",
+      "kind": "case_citation",
+      "paragraph": 87
+    },
+    {
+      "text": "(2004) 1 SCC 391",
+      "kind": "case_citation",
+      "paragraph": 87
+    },
+    {
+      "text": "(2004) 2 SCC 747",
+      "kind": "case_citation",
+      "paragraph": 87
+    },
+    {
+      "text": "(2005) 12 SCC 77",
+      "kind": "case_citation",
+      "paragraph": 87
+    },
+    {
+      "text": "(2005) 2 SCC 126",
+      "kind": "case_citation",
+      "paragraph": 87
+    },
+    {
+      "text": "(2005) 7 SCC 627",
+      "kind": "case_citation",
+      "paragraph": 87
+    },
+    {
+      "text": "(2006) 8 SCC 502",
+      "kind": "case_citation",
+      "paragraph": 87
+    },
+    {
+      "text": "(2007) 8 SCC 705",
+      "kind": "case_citation",
+      "paragraph": 87
+    },
+    {
+      "text": "(2008) 1 SCC 728",
+      "kind": "case_citation",
+      "paragraph": 87
+    },
+    {
+      "text": "(2011) 9 SCC 1",
+      "kind": "case_citation",
+      "paragraph": 87
+    },
+    {
+      "text": "(2011) 9 SCC 354",
+      "kind": "case_citation",
+      "paragraph": 87
+    },
+    {
+      "text": "(2013) 5 SCC 627",
+      "kind": "case_citation",
+      "paragraph": 87
+    },
+    {
+      "text": "(2017) 1 SCC 667",
+      "kind": "case_citation",
+      "paragraph": 87
+    },
+    {
+      "text": "Article 14",
+      "kind": "constitution",
+      "paragraph": 87
+    },
+    {
+      "text": "Article 19(1)(f)",
+      "kind": "constitution",
+      "paragraph": 87
+    },
+    {
+      "text": "Article 21",
+      "kind": "constitution",
+      "paragraph": 87
+    },
+    {
+      "text": "Article 300",
+      "kind": "constitution",
+      "paragraph": 87
+    },
+    {
+      "text": "Article 300A",
+      "kind": "constitution",
+      "paragraph": 87
+    },
+    {
+      "text": "Section 126",
+      "kind": "statute",
+      "paragraph": 87
+    },
+    {
+      "text": "Section 127",
+      "kind": "statute",
+      "paragraph": 87
+    },
+    {
+      "text": "Section 31(5)",
+      "kind": "statute",
+      "paragraph": 87
+    }
+  ]
+}
