@@ -1,0 +1,44 @@
+{
+  "case_id": "SC-2024-0009",
+  "title": "DELHI TRANSPORT CORPORATION  v. ASHOK KUMAR SHARMA",
+  "court": "Supreme Court of India",
+  "bench": [
+    "SANDEEP MEHTA",
+    "R MAHADEVAN"
+  ],
+  "decision_date": "2024-07-18",
+  "case_number": "CIVIL APPEAL No. 290/2014",
+  "neutral_citation": "2024 INSC 564",
+  "case_type": "service",
+  "category": "disciplinary proceedings",
+  "outcome": "dismissed",
+  "statutes": [],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2024/english/2024_7_1175_1182_EN.pdf",
+  "summary": "The Delhi Transport Corporation appealed against a Delhi High Court judgment that upheld a Central Administrative Tribunal order setting aside the dismissal of its officer, the respondent charged officer, who was due to retire on 30 April 2009. A memorandum of charge had been issued in 2006, and the enquiry officer found seven of eight charges proved. The Chairman-cum-Managing Director issued a show cause notice proposing dismissal. Because of the impending retirement, the Board of Directors then approved that notice after the event and recommended dismissal in a resolution of 29 April 2009, and the CMD passed the dismissal order the same day. The Corporation argued that the Board had considered the full material. The Supreme Court held that the dismissal was passed with non-application of mind and was non-speaking. The Board had neither shown independent application of mind to the enquiry report nor given the officer a hearing before imposing a major penalty, and its resolution merely gave blind approval. The Court also found a fatal flaw in the enquiry, because the prosecution had examined no witness and the enquiry report was therefore based on no evidence. It held that the Tribunal had committed no error and that the High Court rightly refused to interfere. The appeal was dismissed with no order as to costs.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "(1984) 3 SCC 316",
+      "kind": "case_citation",
+      "paragraph": 17
+    },
+    {
+      "text": "[1984] 3 SCR 646",
+      "kind": "case_citation",
+      "paragraph": 17
+    },
+    {
+      "text": "(2009) 2 SCC 570",
+      "kind": "case_citation",
+      "paragraph": 21
+    },
+    {
+      "text": "[2008] 17 SCR 1476",
+      "kind": "case_citation",
+      "paragraph": 21
+    }
+  ]
+}

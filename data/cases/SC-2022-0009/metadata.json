@@ -1,0 +1,192 @@
+{
+  "case_id": "SC-2022-0009",
+  "title": "RAVI SHARMA v. STATE (GOVERNMENT OF NCT OF DELHI) AND ANR.",
+  "court": "Supreme Court of India",
+  "bench": [
+    "ABHAY S. OKA",
+    "M.M. SUNDRESH"
+  ],
+  "decision_date": "2022-07-11",
+  "case_number": "CRIMINAL APPEAL No. 410/2015",
+  "neutral_citation": "2022 INSC 699",
+  "case_type": "criminal",
+  "category": "murder",
+  "outcome": "allowed",
+  "statutes": [
+    "Section 27 Evidence Act",
+    "Section 378 CrPC"
+  ],
+  "language_original": "ml",
+  "translation_method": "human",
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2022/regional/2022_12_257_274_MAL.pdf",
+  "summary": "The appellant, Ravi Sharma, was a friend of a man found dead on 30.05.2011. The District and Sessions Judge acquitted him, but a Division Bench of the Delhi High Court reversed that and convicted him. It relied on motive, shown by PW2's evidence of a money dispute, and on recoveries including a firearm and a wooden piece of a gun butt, which it held belonged to the appellant. The Supreme Court restated that in an appeal against acquittal the High Court must ask whether the trial court's view is a possible one, because the acquittal adds to the presumption of innocence. It found that the High Court had accepted the trial court's rejection of the last seen theory, so a conviction needed much firmer evidence. PW1, the deceased's father, had said there was no animosity, and the trial court had reasons for rejecting PW2 on motive, which matters more in a circumstantial case. The recoveries were doubtful, because no independent witness signed although many people were present and the police witnesses contradicted one another. The ballistic report was inconclusive. Strong suspicion cannot replace evidence, and the chain of circumstances was incomplete. The Court set aside the High Court's conviction, restored the trial court's acquittal and allowed the appeals.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 27 Evidence Act",
+      "kind": "statute",
+      "paragraph": 1
+    },
+    {
+      "text": "Section 27 Evidence Act",
+      "kind": "statute",
+      "paragraph": 3
+    },
+    {
+      "text": "2022 SCC Online SC 495",
+      "kind": "case_citation",
+      "paragraph": 8
+    },
+    {
+      "text": "Section 378 CrPC",
+      "kind": "statute",
+      "paragraph": 8
+    },
+    {
+      "text": "(1978) 1 SCC 228",
+      "kind": "case_citation",
+      "paragraph": 9
+    },
+    {
+      "text": "(1979) 1 SCC 355",
+      "kind": "case_citation",
+      "paragraph": 9
+    },
+    {
+      "text": "(1984) 4 SCC 635",
+      "kind": "case_citation",
+      "paragraph": 9
+    },
+    {
+      "text": "(1996) 9 SCC 225",
+      "kind": "case_citation",
+      "paragraph": 9
+    },
+    {
+      "text": "(1998) 5 SCC 412",
+      "kind": "case_citation",
+      "paragraph": 9
+    },
+    {
+      "text": "(1999) 2 SCC 10",
+      "kind": "case_citation",
+      "paragraph": 9
+    },
+    {
+      "text": "(1999) 3 SCC 309",
+      "kind": "case_citation",
+      "paragraph": 9
+    },
+    {
+      "text": "(2001) 1 SCC 501",
+      "kind": "case_citation",
+      "paragraph": 9
+    },
+    {
+      "text": "(2007) 4 SCC 415",
+      "kind": "case_citation",
+      "paragraph": 9
+    },
+    {
+      "text": "(2009) 10 SCC 206",
+      "kind": "case_citation",
+      "paragraph": 9
+    },
+    {
+      "text": "(2009) 10 SCC 636",
+      "kind": "case_citation",
+      "paragraph": 9
+    },
+    {
+      "text": "(2010) 9 SCC 189",
+      "kind": "case_citation",
+      "paragraph": 9
+    },
+    {
+      "text": "(2012) 10 SCC 383",
+      "kind": "case_citation",
+      "paragraph": 9
+    },
+    {
+      "text": "(2017) 5 SCC 719",
+      "kind": "case_citation",
+      "paragraph": 9
+    },
+    {
+      "text": "(2019) 5 SCC 436",
+      "kind": "case_citation",
+      "paragraph": 9
+    },
+    {
+      "text": "(2020) 10 SCC 166",
+      "kind": "case_citation",
+      "paragraph": 9
+    },
+    {
+      "text": "(2021) 3 SCC 687",
+      "kind": "case_citation",
+      "paragraph": 9
+    },
+    {
+      "text": "2013 SCC OnLine Kar 10732",
+      "kind": "case_citation",
+      "paragraph": 9
+    },
+    {
+      "text": "2021 SCC OnLine SC 1233",
+      "kind": "case_citation",
+      "paragraph": 9
+    },
+    {
+      "text": "AIR 1955 SC 807",
+      "kind": "case_citation",
+      "paragraph": 9
+    },
+    {
+      "text": "Article 21",
+      "kind": "constitution",
+      "paragraph": 9
+    },
+    {
+      "text": "Section 149 Penal Code",
+      "kind": "statute",
+      "paragraph": 9
+    },
+    {
+      "text": "Section 302",
+      "kind": "statute",
+      "paragraph": 9
+    },
+    {
+      "text": "Section 378 CrPC",
+      "kind": "statute",
+      "paragraph": 9
+    },
+    {
+      "text": "Section 384 CrPC",
+      "kind": "statute",
+      "paragraph": 9
+    },
+    {
+      "text": "Section 417 CrPC",
+      "kind": "statute",
+      "paragraph": 9
+    },
+    {
+      "text": "(1982) 2 SCC 351",
+      "kind": "case_citation",
+      "paragraph": 14
+    },
+    {
+      "text": "(1975) 3 SCC 16",
+      "kind": "case_citation",
+      "paragraph": 15
+    },
+    {
+      "text": "Section 27 Evidence Act",
+      "kind": "statute",
+      "paragraph": 17
+    }
+  ]
+}

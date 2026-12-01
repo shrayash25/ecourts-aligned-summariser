@@ -1,0 +1,141 @@
+{
+  "case_id": "SC-2022-0024",
+  "title": "THE STATE OF KARNATAKA & ANR v. UMESH",
+  "court": "Supreme Court of India",
+  "bench": [
+    "D.Y. CHANDRACHUD",
+    "SURYA KANT"
+  ],
+  "decision_date": "2022-03-22",
+  "case_number": "CIVIL APPEAL No. 1763/2022",
+  "neutral_citation": "2022 INSC 322",
+  "case_type": "service",
+  "category": "disciplinary proceedings",
+  "outcome": "allowed",
+  "statutes": [
+    "Article 226"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2022/english/2022_2_574_590_EN.pdf",
+  "summary": "The State of Karnataka appealed against a High Court of Karnataka Division Bench judgment that set aside the compulsory retirement of the respondent, a Village Accountant. The respondent was charged with demanding and accepting a bribe of Rs 5000 for deleting a name from a land record. A Special Judge acquitted him in a Prevention of Corruption Act case, giving him the benefit of doubt, after the complainant turned hostile. A disciplinary enquiry under the Karnataka Lokayukta Act, 1984 found the charge proved on the evidence of the shadow witness and the investigating officer, and the disciplinary authority imposed compulsory retirement. The Karnataka Administrative Tribunal upheld this, but the High Court set it aside because of the acquittal and the lack of corroboration. The Supreme Court held that disciplinary proceedings differ from criminal trials, since misconduct is proved on a preponderance of probabilities, strict rules of evidence do not apply, and an acquittal does not bar departmental action. It held that in judicial review a court does not re-appreciate evidence but checks natural justice, some evidence, observance of the rules, perversity and proportionality. The enquiry followed natural justice and the findings rested on evidence, so the High Court exceeded its jurisdiction under Article 226. The appeals were allowed, the High Court's judgment set aside, the respondent's petition dismissed and the finding of misconduct and compulsory retirement restored, with no order as to costs.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 13(1)(d)",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 13(2) Prevention of Corruption Act, 1988",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 7",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 12(3) Karnataka Lokayukta Act, 1984",
+      "kind": "statute",
+      "paragraph": 3
+    },
+    {
+      "text": "Section 7(2) Karnataka Lokayukta Act, 1984",
+      "kind": "statute",
+      "paragraph": 3
+    },
+    {
+      "text": "AIR 2006 SC 1800",
+      "kind": "case_citation",
+      "paragraph": 5
+    },
+    {
+      "text": "Article 226",
+      "kind": "constitution",
+      "paragraph": 6
+    },
+    {
+      "text": "1977 (1) SCR 750",
+      "kind": "case_citation",
+      "paragraph": 7
+    },
+    {
+      "text": "(2013) 14 SCC 153",
+      "kind": "case_citation",
+      "paragraph": 11
+    },
+    {
+      "text": "(1977) 2 SCC 491",
+      "kind": "case_citation",
+      "paragraph": 14
+    },
+    {
+      "text": "(1966) 6 SCC 417",
+      "kind": "case_citation",
+      "paragraph": 15
+    },
+    {
+      "text": "(2004) 8 SCC 200",
+      "kind": "case_citation",
+      "paragraph": 15
+    },
+    {
+      "text": "(2005) 7 SCC 764",
+      "kind": "case_citation",
+      "paragraph": 15
+    },
+    {
+      "text": "(2009) 12 SCC 78",
+      "kind": "case_citation",
+      "paragraph": 15
+    },
+    {
+      "text": "(2017) 4 SCC 507",
+      "kind": "case_citation",
+      "paragraph": 15
+    },
+    {
+      "text": "Article 226",
+      "kind": "constitution",
+      "paragraph": 15
+    },
+    {
+      "text": "Article 226",
+      "kind": "constitution",
+      "paragraph": 17
+    },
+    {
+      "text": "Article 226",
+      "kind": "constitution",
+      "paragraph": 18
+    },
+    {
+      "text": "(1995) 6 SCC 749",
+      "kind": "case_citation",
+      "paragraph": 20
+    },
+    {
+      "text": "(1997) 7 SCC 463",
+      "kind": "case_citation",
+      "paragraph": 20
+    },
+    {
+      "text": "(1999) 8 SCC 90",
+      "kind": "case_citation",
+      "paragraph": 20
+    },
+    {
+      "text": "(2017) 4 SCC 507",
+      "kind": "case_citation",
+      "paragraph": 20
+    },
+    {
+      "text": "(2020) 3 SCC 423",
+      "kind": "case_citation",
+      "paragraph": 20
+    }
+  ]
+}

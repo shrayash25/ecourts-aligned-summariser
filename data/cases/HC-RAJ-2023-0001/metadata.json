@@ -1,0 +1,35 @@
+{
+  "case_id": "HC-RAJ-2023-0001",
+  "title": "SHRI NARAYAN v. SHRI KESHAR SINGH",
+  "court": "High Court of Rajasthan",
+  "bench": [
+    "MADAN GOPAL VYAS"
+  ],
+  "decision_date": "2023-10-17",
+  "case_number": "CMA/650/2002",
+  "neutral_citation": "2023:RJ-JD:35582",
+  "case_type": "civil",
+  "category": "motor accident",
+  "outcome": "allowed",
+  "statutes": [
+    "Section 166 Motor Vehicles Act"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-high-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2023/court=8_9/bench=rhcjodh240618/RJHC010137442002_1_2023-10-17.pdf",
+  "summary": "The appellant, a claimant, appealed under Section 173 of the Motor Vehicles Act against the judgment and award of the Motor Accident Claims Tribunal, Banswara, in a claim under Section 166. The claim arose from the death of Raoji, a labourer employed on a truck, who fell and was crushed under its tyre on 15.04.1998 when the driver suddenly started the truck while he was filling water in the radiator. The Tribunal partly allowed the claim and awarded Rs.1,25,000 with 9% interest per annum. The claimant argued that the compensation was meagre and that the deceased's income should be taken at the minimum wage of Rs.1144 for an unskilled labourer. The insurance company argued that the award was well reasoned. The High Court found that the Tribunal had assessed loss of dependency at Rs.600 per month, had wrongly assessed the minimum wage, and had awarded Rs.10,000 for loss of love and affection but nothing for loss of consortium. It recalculated the compensation at Rs.1,93,600, including Rs.40,000 for loss of consortium. The appeal was allowed and the award modified, with the claimants entitled to a further Rs.68,600 with 6% simple interest from the date of the claim petition. There was no order as to costs.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 166 Motor Vehicles Act",
+      "kind": "statute",
+      "paragraph": 1
+    },
+    {
+      "text": "Section 173",
+      "kind": "statute",
+      "paragraph": 1
+    }
+  ]
+}

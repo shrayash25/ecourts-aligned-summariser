@@ -1,0 +1,321 @@
+{
+  "case_id": "SC-2021-0001",
+  "title": "K.V. ANIL MITHRA & ANR. v. SREE SANKARACHARYA UNIVERSITY OF SANSKRIT & ANR.",
+  "court": "Supreme Court of India",
+  "bench": [
+    "AJAY RASTOGI",
+    "ABHAY S. OKA"
+  ],
+  "decision_date": "2021-10-27",
+  "case_number": "CIVIL APPEAL No. 9067/2014",
+  "neutral_citation": "2021 INSC 679",
+  "case_type": "labour",
+  "category": "industrial dispute",
+  "outcome": "partly_allowed",
+  "statutes": [
+    "Section 25F Industrial Disputes Act, 1947"
+  ],
+  "language_original": "hi",
+  "translation_method": "human",
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2021/regional/2021_11_297_320_HIN.pdf",
+  "summary": "The appellants were non-teaching workmen (watchmen, peons, sweepers, drivers and similar) engaged on daily wages by Sree Sankaracharya University of Sanskrit between 1993 and 1995. Their services were regularised in 1996 but de-regularised and terminated in 1997 because they had been appointed without the selection process prescribed by the University Ordinance. The Industrial Tribunal held the terminations void for breach of Section 25F of the Industrial Disputes Act, 1947, and treated the workmen as deemed in service with 50 percent back wages. A single judge and a Division Bench of the Kerala High Court set the award aside, reasoning that Section 25F does not protect irregularly appointed employees. The Supreme Court held that retrenchment under Section 2(oo) covers termination for any reason whatsoever, regardless of the nature of employment or the manner of entry into service. It found that the workmen had completed more than 240 days of continuous service and that the University had not complied with Section 25F, so the High Court's view was unsustainable. The University's reliance on fraud and deceit was rejected. Since the workmen were daily wagers who served for a short period, reinstatement with back wages was not automatic. The Court set aside the High Court judgment and modified the award to a lump sum of Rs.2,50,000 for each workman, payable within three months. The appeals were partly allowed.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 25F Industrial Disputes Act, 1947",
+      "kind": "statute",
+      "paragraph": 1
+    },
+    {
+      "text": "AIR 1954 SC 1200",
+      "kind": "case_citation",
+      "paragraph": 4
+    },
+    {
+      "text": "Article 226",
+      "kind": "constitution",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 25F",
+      "kind": "statute",
+      "paragraph": 8
+    },
+    {
+      "text": "Section 17B Industrial Disputes Act",
+      "kind": "statute",
+      "paragraph": 9
+    },
+    {
+      "text": "Section 25",
+      "kind": "statute",
+      "paragraph": 9
+    },
+    {
+      "text": "Section 25F",
+      "kind": "statute",
+      "paragraph": 9
+    },
+    {
+      "text": "Section 25F",
+      "kind": "statute",
+      "paragraph": 12
+    },
+    {
+      "text": "Section 2(oo)",
+      "kind": "statute",
+      "paragraph": 13
+    },
+    {
+      "text": "Section 2(s)",
+      "kind": "statute",
+      "paragraph": 13
+    },
+    {
+      "text": "Section 25B",
+      "kind": "statute",
+      "paragraph": 13
+    },
+    {
+      "text": "Section 25F",
+      "kind": "statute",
+      "paragraph": 13
+    },
+    {
+      "text": "Section 25F",
+      "kind": "statute",
+      "paragraph": 15
+    },
+    {
+      "text": "1976(1) SCC 822",
+      "kind": "case_citation",
+      "paragraph": 16
+    },
+    {
+      "text": "1982(1) SCC 645",
+      "kind": "case_citation",
+      "paragraph": 16
+    },
+    {
+      "text": "1990(3) SCC 682",
+      "kind": "case_citation",
+      "paragraph": 16
+    },
+    {
+      "text": "2006(5) SCC 127",
+      "kind": "case_citation",
+      "paragraph": 16
+    },
+    {
+      "text": "Section 2(oo)",
+      "kind": "statute",
+      "paragraph": 16
+    },
+    {
+      "text": "Section 17B",
+      "kind": "statute",
+      "paragraph": 18
+    },
+    {
+      "text": "Section 25F",
+      "kind": "statute",
+      "paragraph": 18
+    },
+    {
+      "text": "2004(2) SCC 105",
+      "kind": "case_citation",
+      "paragraph": 20
+    },
+    {
+      "text": "2006(6) SCC 275",
+      "kind": "case_citation",
+      "paragraph": 20
+    },
+    {
+      "text": "2019(14) SCC 449",
+      "kind": "case_citation",
+      "paragraph": 20
+    },
+    {
+      "text": "2019(16) SCC 782",
+      "kind": "case_citation",
+      "paragraph": 20
+    },
+    {
+      "text": "Section 2(g)",
+      "kind": "statute",
+      "paragraph": 20
+    },
+    {
+      "text": "Section 2(k)",
+      "kind": "statute",
+      "paragraph": 20
+    },
+    {
+      "text": "Section 2(oo)",
+      "kind": "statute",
+      "paragraph": 20
+    },
+    {
+      "text": "Section 2(s)",
+      "kind": "statute",
+      "paragraph": 20
+    },
+    {
+      "text": "Section 2(oo)",
+      "kind": "statute",
+      "paragraph": 21
+    },
+    {
+      "text": "Section 25B",
+      "kind": "statute",
+      "paragraph": 22
+    },
+    {
+      "text": "Section 25F",
+      "kind": "statute",
+      "paragraph": 22
+    },
+    {
+      "text": "Section 25F",
+      "kind": "statute",
+      "paragraph": 23
+    },
+    {
+      "text": "Section 2(j)",
+      "kind": "statute",
+      "paragraph": 24
+    },
+    {
+      "text": "Section 2(s)",
+      "kind": "statute",
+      "paragraph": 24
+    },
+    {
+      "text": "Section 25F",
+      "kind": "statute",
+      "paragraph": 24
+    },
+    {
+      "text": "Section 2(oo)",
+      "kind": "statute",
+      "paragraph": 25
+    },
+    {
+      "text": "Section 25B",
+      "kind": "statute",
+      "paragraph": 25
+    },
+    {
+      "text": "Section 25F",
+      "kind": "statute",
+      "paragraph": 25
+    },
+    {
+      "text": "Section 2(oo)",
+      "kind": "statute",
+      "paragraph": 26
+    },
+    {
+      "text": "Section 25",
+      "kind": "statute",
+      "paragraph": 26
+    },
+    {
+      "text": "Section 2(s)",
+      "kind": "statute",
+      "paragraph": 27
+    },
+    {
+      "text": "Section 25",
+      "kind": "statute",
+      "paragraph": 27
+    },
+    {
+      "text": "Section 2(oo)",
+      "kind": "statute",
+      "paragraph": 28
+    },
+    {
+      "text": "Section 2(oo)",
+      "kind": "statute",
+      "paragraph": 29
+    },
+    {
+      "text": "Section 2(oo)",
+      "kind": "statute",
+      "paragraph": 30
+    },
+    {
+      "text": "Section 25B",
+      "kind": "statute",
+      "paragraph": 30
+    },
+    {
+      "text": "Section 25F",
+      "kind": "statute",
+      "paragraph": 30
+    },
+    {
+      "text": "Section 25F",
+      "kind": "statute",
+      "paragraph": 31
+    },
+    {
+      "text": "Section 25F",
+      "kind": "statute",
+      "paragraph": 32
+    },
+    {
+      "text": "2014(7) SCC 177",
+      "kind": "case_citation",
+      "paragraph": 33
+    },
+    {
+      "text": "Section 9201",
+      "kind": "statute",
+      "paragraph": 33
+    },
+    {
+      "text": "(2006) 4 SCC 1",
+      "kind": "case_citation",
+      "paragraph": 34
+    },
+    {
+      "text": "Section 25",
+      "kind": "statute",
+      "paragraph": 34
+    },
+    {
+      "text": "Section 25F",
+      "kind": "statute",
+      "paragraph": 35
+    },
+    {
+      "text": "Section 25F",
+      "kind": "statute",
+      "paragraph": 36
+    },
+    {
+      "text": "2018(12) SCC 298",
+      "kind": "case_citation",
+      "paragraph": 37
+    },
+    {
+      "text": "Section 25F",
+      "kind": "statute",
+      "paragraph": 37
+    },
+    {
+      "text": "Section 25F",
+      "kind": "statute",
+      "paragraph": 39
+    },
+    {
+      "text": "Section 25F",
+      "kind": "statute",
+      "paragraph": 42
+    }
+  ]
+}

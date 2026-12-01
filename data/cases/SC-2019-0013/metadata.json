@@ -1,0 +1,436 @@
+{
+  "case_id": "SC-2019-0013",
+  "title": "DR. ASHWANI KUMAR v. UNION OF INDIA AND ANOTHER",
+  "court": "Supreme Court of India",
+  "bench": [
+    "RANJAN GOGOI",
+    "DINESH MAHESHWARI",
+    "SANJIV KHANNA"
+  ],
+  "decision_date": "2019-09-05",
+  "case_number": "WRIT PETITION (CIVIL) No. 738/2016",
+  "neutral_citation": "2019 INSC 1007",
+  "case_type": "constitutional",
+  "category": "fundamental rights",
+  "outcome": "dismissed",
+  "statutes": [
+    "Article 21",
+    "Article 14",
+    "Article 32",
+    "Article 245",
+    "Article 141"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2019/english/2019_12_30_69_EN.pdf",
+  "summary": "Dr. Ashwani Kumar, a senior advocate and former Law Minister, appearing in person, filed a miscellaneous application in his earlier writ petition under Article 32 of the Constitution, which had been disposed of in 2017 after the Attorney General said the Law Commission's recommendations were being seriously considered. He asked the Supreme Court to direct the Central Government to enact a stand-alone, comprehensive law against custodial torture based on the UN Convention against Torture, which India had signed but not ratified. He argued that custodial torture violates Article 21 and that the Government had delayed. The Union said a draft law was under active consideration and consulted States, and that directing Parliament would violate separation of powers. The Court held that separation of powers is part of the basic structure, that courts may interpret law and fill gaps but cannot direct the legislature to enact a particular law, especially when the matter is under consideration, and that it could not direct the executive to ratify the convention either. It said it could still issue guidelines in appropriate cases and that courts remain free to deal with individual cases of custodial torture. The prayer was rejected and the application disposed of.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Article 21",
+      "kind": "constitution",
+      "paragraph": 1
+    },
+    {
+      "text": "Article 32",
+      "kind": "constitution",
+      "paragraph": 2
+    },
+    {
+      "text": "(1978) 4 SCC 494",
+      "kind": "case_citation",
+      "paragraph": 4
+    },
+    {
+      "text": "(1981) 1 SCC 608",
+      "kind": "case_citation",
+      "paragraph": 4
+    },
+    {
+      "text": "(1984) 2 SCC 244",
+      "kind": "case_citation",
+      "paragraph": 4
+    },
+    {
+      "text": "(1985) 1 SCC 317",
+      "kind": "case_citation",
+      "paragraph": 4
+    },
+    {
+      "text": "(1997) 1 SCC 416",
+      "kind": "case_citation",
+      "paragraph": 4
+    },
+    {
+      "text": "(1997) 6 SCC 241",
+      "kind": "case_citation",
+      "paragraph": 4
+    },
+    {
+      "text": "(1998) 1 SCC 226",
+      "kind": "case_citation",
+      "paragraph": 4
+    },
+    {
+      "text": "(2009) 5 SCC 212",
+      "kind": "case_citation",
+      "paragraph": 4
+    },
+    {
+      "text": "(2017) 10 SCC 1",
+      "kind": "case_citation",
+      "paragraph": 4
+    },
+    {
+      "text": "(2018) 10 SCC 753",
+      "kind": "case_citation",
+      "paragraph": 4
+    },
+    {
+      "text": "(2018) 9 SCC 501",
+      "kind": "case_citation",
+      "paragraph": 4
+    },
+    {
+      "text": "Article 14",
+      "kind": "constitution",
+      "paragraph": 4
+    },
+    {
+      "text": "Article 141",
+      "kind": "constitution",
+      "paragraph": 4
+    },
+    {
+      "text": "Article 142",
+      "kind": "constitution",
+      "paragraph": 4
+    },
+    {
+      "text": "Article 21",
+      "kind": "constitution",
+      "paragraph": 4
+    },
+    {
+      "text": "Article 253",
+      "kind": "constitution",
+      "paragraph": 4
+    },
+    {
+      "text": "Article 5",
+      "kind": "constitution",
+      "paragraph": 4
+    },
+    {
+      "text": "Article 51(c)",
+      "kind": "constitution",
+      "paragraph": 4
+    },
+    {
+      "text": "Article 7",
+      "kind": "constitution",
+      "paragraph": 4
+    },
+    {
+      "text": "(1991) 3 SCC 655",
+      "kind": "case_citation",
+      "paragraph": 6
+    },
+    {
+      "text": "(1991) 4 SCC 406",
+      "kind": "case_citation",
+      "paragraph": 6
+    },
+    {
+      "text": "Article 245",
+      "kind": "constitution",
+      "paragraph": 11
+    },
+    {
+      "text": "Article 102",
+      "kind": "constitution",
+      "paragraph": 12
+    },
+    {
+      "text": "Article 162",
+      "kind": "constitution",
+      "paragraph": 12
+    },
+    {
+      "text": "Article 191",
+      "kind": "constitution",
+      "paragraph": 12
+    },
+    {
+      "text": "Article 73",
+      "kind": "constitution",
+      "paragraph": 12
+    },
+    {
+      "text": "(1973) 4 SCC 225",
+      "kind": "case_citation",
+      "paragraph": 14
+    },
+    {
+      "text": "(1977) 3 SCC 592",
+      "kind": "case_citation",
+      "paragraph": 14
+    },
+    {
+      "text": "(2007) 2 SCC 1",
+      "kind": "case_citation",
+      "paragraph": 14
+    },
+    {
+      "text": "(1969) 2 SCC 283",
+      "kind": "case_citation",
+      "paragraph": 16
+    },
+    {
+      "text": "(2014) 12 SCC 696",
+      "kind": "case_citation",
+      "paragraph": 16
+    },
+    {
+      "text": "(2017) 7 SCC 59",
+      "kind": "case_citation",
+      "paragraph": 16
+    },
+    {
+      "text": "(2018) 7 SCC 1",
+      "kind": "case_citation",
+      "paragraph": 16
+    },
+    {
+      "text": "Article 14",
+      "kind": "constitution",
+      "paragraph": 21
+    },
+    {
+      "text": "Article 19",
+      "kind": "constitution",
+      "paragraph": 21
+    },
+    {
+      "text": "Article 21",
+      "kind": "constitution",
+      "paragraph": 21
+    },
+    {
+      "text": "Section 302 IPC",
+      "kind": "statute",
+      "paragraph": 21
+    },
+    {
+      "text": "(2002) 4 SCC 578",
+      "kind": "case_citation",
+      "paragraph": 22
+    },
+    {
+      "text": "(2016) 7 SCC 1",
+      "kind": "case_citation",
+      "paragraph": 22
+    },
+    {
+      "text": "Article 141",
+      "kind": "constitution",
+      "paragraph": 22
+    },
+    {
+      "text": "Article 142",
+      "kind": "constitution",
+      "paragraph": 22
+    },
+    {
+      "text": "Article 21",
+      "kind": "constitution",
+      "paragraph": 22
+    },
+    {
+      "text": "Article 32",
+      "kind": "constitution",
+      "paragraph": 22
+    },
+    {
+      "text": "(2010) 5 SCC 538",
+      "kind": "case_citation",
+      "paragraph": 24
+    },
+    {
+      "text": "Article 14",
+      "kind": "constitution",
+      "paragraph": 27
+    },
+    {
+      "text": "(1989) 4 SCC 187",
+      "kind": "case_citation",
+      "paragraph": 28
+    },
+    {
+      "text": "Article 14",
+      "kind": "constitution",
+      "paragraph": 28
+    },
+    {
+      "text": "(2010) 10 SCC 715",
+      "kind": "case_citation",
+      "paragraph": 30
+    },
+    {
+      "text": "(2012) 2 SCC 542",
+      "kind": "case_citation",
+      "paragraph": 30
+    },
+    {
+      "text": "(2014) 9 SCC 1",
+      "kind": "case_citation",
+      "paragraph": 30
+    },
+    {
+      "text": "(2017) 11 SCC 42",
+      "kind": "case_citation",
+      "paragraph": 30
+    },
+    {
+      "text": "Article 226",
+      "kind": "constitution",
+      "paragraph": 30
+    },
+    {
+      "text": "Article 245",
+      "kind": "constitution",
+      "paragraph": 30
+    },
+    {
+      "text": "Article 246",
+      "kind": "constitution",
+      "paragraph": 30
+    },
+    {
+      "text": "Article 32",
+      "kind": "constitution",
+      "paragraph": 30
+    },
+    {
+      "text": "Section 8 Representation of the People Act, 1951",
+      "kind": "statute",
+      "paragraph": 30
+    },
+    {
+      "text": "(2017) 7 SCC 158",
+      "kind": "case_citation",
+      "paragraph": 31
+    },
+    {
+      "text": "Article 20",
+      "kind": "constitution",
+      "paragraph": 34
+    },
+    {
+      "text": "Article 245",
+      "kind": "constitution",
+      "paragraph": 34
+    },
+    {
+      "text": "Article 246",
+      "kind": "constitution",
+      "paragraph": 34
+    },
+    {
+      "text": "Article 253",
+      "kind": "constitution",
+      "paragraph": 34
+    },
+    {
+      "text": "Article 73",
+      "kind": "constitution",
+      "paragraph": 34
+    },
+    {
+      "text": "(1983) 2 SCC 96",
+      "kind": "case_citation",
+      "paragraph": 35
+    },
+    {
+      "text": "(1994) 2 SCC 80",
+      "kind": "case_citation",
+      "paragraph": 35
+    },
+    {
+      "text": "(2004) 10 SCC 1",
+      "kind": "case_citation",
+      "paragraph": 35
+    },
+    {
+      "text": "(2004) 5 SCC 518",
+      "kind": "case_citation",
+      "paragraph": 35
+    },
+    {
+      "text": "AIR 1994 Bom 323",
+      "kind": "case_citation",
+      "paragraph": 35
+    },
+    {
+      "text": "Article 14",
+      "kind": "constitution",
+      "paragraph": 35
+    },
+    {
+      "text": "Article 21",
+      "kind": "constitution",
+      "paragraph": 35
+    },
+    {
+      "text": "Article 21",
+      "kind": "constitution",
+      "paragraph": 36
+    },
+    {
+      "text": "(1993) 2 SCC 746",
+      "kind": "case_citation",
+      "paragraph": 37
+    },
+    {
+      "text": "(1995) 4 SCC 262",
+      "kind": "case_citation",
+      "paragraph": 37
+    },
+    {
+      "text": "Section 330 IPC",
+      "kind": "statute",
+      "paragraph": 38
+    },
+    {
+      "text": "Section 331 IPC",
+      "kind": "statute",
+      "paragraph": 38
+    },
+    {
+      "text": "(2018) 10 SCC 804",
+      "kind": "case_citation",
+      "paragraph": 39
+    },
+    {
+      "text": "Article 21",
+      "kind": "constitution",
+      "paragraph": 39
+    },
+    {
+      "text": "Article 226",
+      "kind": "constitution",
+      "paragraph": 39
+    },
+    {
+      "text": "Article 32",
+      "kind": "constitution",
+      "paragraph": 39
+    },
+    {
+      "text": "(2012) 1 SCC 10",
+      "kind": "case_citation",
+      "paragraph": 41
+    }
+  ]
+}

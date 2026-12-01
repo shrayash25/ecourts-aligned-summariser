@@ -1,0 +1,23 @@
+{
+  "case_id": "SC-2019-0016",
+  "title": "VIBHA BAKSHI GOKHALE & ANR. v. M/S. GRUHASHILP CONSTRUCTIONS & ORS.",
+  "court": "Supreme Court of India",
+  "bench": [
+    "D.Y. CHANDRACHUD",
+    "HEMANT GUPTA"
+  ],
+  "decision_date": "2019-05-10",
+  "case_number": "CIVIL APPEAL No. 4767/2019",
+  "neutral_citation": "2019 INSC 676",
+  "case_type": "consumer",
+  "category": "consumer dispute",
+  "outcome": "remanded",
+  "statutes": [],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2019/english/2019_8_709_712_EN.pdf",
+  "summary": "The appellants filed a consumer complaint before the National Consumer Disputes Redressal Commission alleging deficiency of service by the respondents over a residential flat they said they had booked. The Commission had earlier given them a last opportunity of four weeks to file a rejoinder and evidence, failing which the complaint would stand dismissed. When they did not file in time, it refused further time on 15 February 2019, said the delay suggested the complaint lacked merit, and consigned the file to the record room. The Supreme Court held that the ground was technical and disregarded substantial justice, and that the inference about lack of merit was unwarranted. It observed that such dismissals defeat the purpose for which the Commission was set up under the Consumer Protection Act 1986. It also noted that marginal delays should not be penalised harshly, since complaints cannot always be decided within the statutory period for want of resources. Without issuing notice to the respondents, the Court set aside the Commission's order and restored the consumer complaint to its file. The appellants' counsel said the rejoinder and affidavit of evidence were ready, and the Court directed that they be taken on record. The appeal was disposed of in those terms.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": []
+}

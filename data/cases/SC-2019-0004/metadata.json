@@ -1,0 +1,117 @@
+{
+  "case_id": "SC-2019-0004",
+  "title": "JAYESH H. PANDYA & ANR. v. SUBHTEX INDIA LTD. & ORS.",
+  "court": "Supreme Court of India",
+  "bench": [
+    "N.V. RAMANA",
+    "MOHAN M. SHANTANAGOUDAR",
+    "AJAY RASTOGI"
+  ],
+  "decision_date": "2019-08-27",
+  "case_number": "CIVIL APPEAL No. 6300/2009",
+  "neutral_citation": "2019 INSC 958",
+  "case_type": "civil",
+  "category": "arbitration",
+  "outcome": "allowed",
+  "statutes": [
+    "Section 11 Arbitration and Conciliation Act, 1996"
+  ],
+  "language_original": "hi",
+  "translation_method": "human",
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2019/regional/2019_11_765_779_HIN.pdf",
+  "summary": "The appellants were partners in a construction firm. The first respondent, a company, started arbitration under an agreement dated 28 April 2000 which the appellants said was collusive and forged. The agreement required the arbitrator to make the award within four months of service of the agreement, extendable only with the consent of both parties. After the original arbitrator died, a former Supreme Court judge was appointed in his place and held the first preliminary meeting on 4 May 2007, so the four months expired on 4 September 2007. The appellants refused to consent to an extension, and no application for extension or clarification was made. The arbitrator rejected their objection that his mandate had ended. They then applied to the High Court of Bombay under Section 14 of the Arbitration and Conciliation Act, 1996, which dismissed the petition, holding that they had waived the time limit by their conduct. The Supreme Court held that waiver needs a voluntary and intentional giving up of a right, and that parties are bound by the agreed time limit. Relying on its earlier decision in NBCC Limited, it held that the arbitrator could not extend time without both parties' consent and that his mandate had terminated. The appeal was allowed, the High Court's judgment set aside, and the respondents were left at liberty to pursue their grievance as the law permits.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Article 226",
+      "kind": "constitution",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 11 Arbitration and Conciliation Act, 1996",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 16",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "Article 136",
+      "kind": "constitution",
+      "paragraph": 3
+    },
+    {
+      "text": "Section 14",
+      "kind": "statute",
+      "paragraph": 8
+    },
+    {
+      "text": "2010(2) SCC 385",
+      "kind": "case_citation",
+      "paragraph": 9
+    },
+    {
+      "text": "Section 14",
+      "kind": "statute",
+      "paragraph": 12
+    },
+    {
+      "text": "Section 14",
+      "kind": "statute",
+      "paragraph": 14
+    },
+    {
+      "text": "Section 12",
+      "kind": "statute",
+      "paragraph": 15
+    },
+    {
+      "text": "Section 13",
+      "kind": "statute",
+      "paragraph": 15
+    },
+    {
+      "text": "Section 14",
+      "kind": "statute",
+      "paragraph": 15
+    },
+    {
+      "text": "Section 15",
+      "kind": "statute",
+      "paragraph": 15
+    },
+    {
+      "text": "Section 1(a)",
+      "kind": "statute",
+      "paragraph": 16
+    },
+    {
+      "text": "Section 14",
+      "kind": "statute",
+      "paragraph": 16
+    },
+    {
+      "text": "Section 14",
+      "kind": "statute",
+      "paragraph": 17
+    },
+    {
+      "text": "Section 28",
+      "kind": "statute",
+      "paragraph": 18
+    },
+    {
+      "text": "Section 14",
+      "kind": "statute",
+      "paragraph": 23
+    },
+    {
+      "text": "Section 15",
+      "kind": "statute",
+      "paragraph": 23
+    }
+  ]
+}

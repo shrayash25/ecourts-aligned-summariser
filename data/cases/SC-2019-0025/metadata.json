@@ -1,0 +1,107 @@
+{
+  "case_id": "SC-2019-0025",
+  "title": "M/S D.J. MALPANI v. COMMISSIONER OF CENTRAL EXCISE, NASHIK",
+  "court": "Supreme Court of India",
+  "bench": [
+    "S.A. BOBDE",
+    "DEEPAK GUPTA",
+    "VINEET SARAN"
+  ],
+  "decision_date": "2019-04-09",
+  "case_number": "CIVIL APPEAL No. 5282/2005",
+  "neutral_citation": "2019 INSC 478",
+  "case_type": "tax",
+  "category": "customs and excise",
+  "outcome": "allowed",
+  "statutes": [
+    "Section 4 Central Excise Act, 1944"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2019/english/2019_6_925_937_EN.pdf",
+  "summary": "The appellant was a manufacturer of chewing tobacco falling under Chapter 24 of the Central Excise Act, 1944. Its invoices charged customers the price of the goods plus Dharmada, a charitable donation that the appellant said was paid voluntarily and credited to charity. Central Excise authorities issued show cause notices claiming the Dharmada was part of the price and should be included in the assessable value for excise duty. The Adjudicating Authority and Deputy Commissioner held it was not part of the value, but the Commissioner (Appeals) held it was includible, and the Tribunal (CESTAT), following an earlier Supreme Court decision in Panchmukhi Engineering Works, upheld inclusion while ordering the duty recalculated. A Division Bench referred to a larger bench the question whether an optional Dharmada payment is part of the transaction value. The Supreme Court held that transaction value under Section 4 of the Act is the price paid as consideration for the goods, and that Dharmada is a gift for charity, not consideration, even if paid compulsorily, since the purchase is only the occasion for it. It found Panchmukhi had little precedential value because it was decided without argument, and that Tata Iron & Steel, on a compulsory surcharge forming part of price, did not apply. The Court answered that Dharmada cannot be part of the transaction value, set aside the CESTAT judgment and allowed the appeal.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 11AA",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 173Q",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 4 Central Excise Act, 1944",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "2002 (146) ELT 3",
+      "kind": "case_citation",
+      "paragraph": 6
+    },
+    {
+      "text": "2003 (158) ELT 550",
+      "kind": "case_citation",
+      "paragraph": 6
+    },
+    {
+      "text": "(1979) 1 SCC 496",
+      "kind": "case_citation",
+      "paragraph": 11
+    },
+    {
+      "text": "Section 2(h)",
+      "kind": "statute",
+      "paragraph": 11
+    },
+    {
+      "text": "Section 4",
+      "kind": "statute",
+      "paragraph": 11
+    },
+    {
+      "text": "Section 4 Central Excise Act, 1944",
+      "kind": "statute",
+      "paragraph": 13
+    },
+    {
+      "text": "Section 4 Sale of Goods Act, 1930",
+      "kind": "statute",
+      "paragraph": 13
+    },
+    {
+      "text": "Section 4(3)(d) Central Excise Act, 1944",
+      "kind": "statute",
+      "paragraph": 13
+    },
+    {
+      "text": "Section 4 Central Excise Act, 1944",
+      "kind": "statute",
+      "paragraph": 14
+    },
+    {
+      "text": "Section 4(3)(d)",
+      "kind": "statute",
+      "paragraph": 14
+    },
+    {
+      "text": "(1977) 107 ITR 776",
+      "kind": "case_citation",
+      "paragraph": 17
+    },
+    {
+      "text": "(1977) 2 SCC 790",
+      "kind": "case_citation",
+      "paragraph": 17
+    },
+    {
+      "text": "Section 4(ii)",
+      "kind": "statute",
+      "paragraph": 21
+    }
+  ]
+}

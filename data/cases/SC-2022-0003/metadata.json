@@ -1,0 +1,370 @@
+{
+  "case_id": "SC-2022-0003",
+  "title": "UNION OF INDIA & ORS v. M/S. WILLOWOOD CHEMICALS PVT. LTD. & ANR.",
+  "court": "Supreme Court of India",
+  "bench": [
+    "UDAY UMESH LALIT",
+    "S. RAVINDRA BHAT"
+  ],
+  "decision_date": "2022-04-19",
+  "case_number": "CIVIL APPEAL No. 2995/2022",
+  "neutral_citation": "2022 INSC 430",
+  "case_type": "tax",
+  "category": "gst",
+  "outcome": "allowed",
+  "statutes": [
+    "Section 56 CGST Act",
+    "Section 20 IGST Act",
+    "Section 16 IGST Act",
+    "Section 54 CGST Act",
+    "Article 226"
+  ],
+  "language_original": "hi",
+  "translation_method": "human",
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2022/regional/2022_14_1138_1166_HIN.pdf",
+  "summary": "The appeals were brought by the Union and tax authorities against two exporters, Saraf Natural Stone and Willowood Chemicals, who had filed writ petitions in the Gujarat High Court for compensation and interest on delayed refunds of integrated tax paid on exports under Section 16 of the IGST Act. Their refunds had been delayed by between 94 and 290 days. The High Court awarded simple interest at 9 percent a year, and dismissed the review petitions. The appellants did not dispute that interest was payable, but argued that under Section 56 of the CGST Act, applied through Section 20 of the IGST Act, the rate could not exceed 6 percent. At the interim stage the Supreme Court had directed payment at 6 percent, which was made. The Supreme Court held that the writ petitions were maintainable, relying on Godavari Sugar Mills. On the merits, it held that where a statute specifies the interest rate, interest is payable as the statute provides. The claims did not arise from an order of a court or authority, so they fell under the main part of Section 56, not the proviso allowing up to 9 percent. The delay was not as inordinate as the 12 to 17 years in Sandvik Asia. The High Court erred in awarding more than 6 percent. The appeals were allowed, interest was fixed at 6 percent a year and, since it had been paid, nothing further was required.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 16",
+      "kind": "statute",
+      "paragraph": 3
+    },
+    {
+      "text": "Section 16(3) IGST Act",
+      "kind": "statute",
+      "paragraph": 3
+    },
+    {
+      "text": "Section 20 IGST Act",
+      "kind": "statute",
+      "paragraph": 3
+    },
+    {
+      "text": "Section 20 Integrated Goods and Services Tax Act, 2017",
+      "kind": "statute",
+      "paragraph": 3
+    },
+    {
+      "text": "Section 54",
+      "kind": "statute",
+      "paragraph": 3
+    },
+    {
+      "text": "Section 56 CGST Act, 2017",
+      "kind": "statute",
+      "paragraph": 3
+    },
+    {
+      "text": "Section 16 IGST Act",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 54 CGST Act",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "(2006) 2 SCC 508",
+      "kind": "case_citation",
+      "paragraph": 6
+    },
+    {
+      "text": "(2011) 9 SCC 1",
+      "kind": "case_citation",
+      "paragraph": 6
+    },
+    {
+      "text": "(2014) 1 SCC 126",
+      "kind": "case_citation",
+      "paragraph": 6
+    },
+    {
+      "text": "Section 56",
+      "kind": "statute",
+      "paragraph": 8
+    },
+    {
+      "text": "Section 16 IGST Act",
+      "kind": "statute",
+      "paragraph": 11
+    },
+    {
+      "text": "Section 17 Central Goods and Services Tax Act",
+      "kind": "statute",
+      "paragraph": 11
+    },
+    {
+      "text": "Section 20 IGST Act",
+      "kind": "statute",
+      "paragraph": 11
+    },
+    {
+      "text": "Section 27",
+      "kind": "statute",
+      "paragraph": 11
+    },
+    {
+      "text": "Section 33",
+      "kind": "statute",
+      "paragraph": 11
+    },
+    {
+      "text": "Section 39",
+      "kind": "statute",
+      "paragraph": 11
+    },
+    {
+      "text": "Section 49",
+      "kind": "statute",
+      "paragraph": 11
+    },
+    {
+      "text": "Section 54 CGST Act",
+      "kind": "statute",
+      "paragraph": 11
+    },
+    {
+      "text": "Section 55",
+      "kind": "statute",
+      "paragraph": 11
+    },
+    {
+      "text": "Section 56 CGST Act",
+      "kind": "statute",
+      "paragraph": 11
+    },
+    {
+      "text": "Section 57",
+      "kind": "statute",
+      "paragraph": 11
+    },
+    {
+      "text": "Section 77",
+      "kind": "statute",
+      "paragraph": 11
+    },
+    {
+      "text": "Section 16 IGST Act",
+      "kind": "statute",
+      "paragraph": 12
+    },
+    {
+      "text": "Section 20 IGST Act",
+      "kind": "statute",
+      "paragraph": 12
+    },
+    {
+      "text": "Section 54 CGST Act",
+      "kind": "statute",
+      "paragraph": 12
+    },
+    {
+      "text": "Section 54(5)",
+      "kind": "statute",
+      "paragraph": 12
+    },
+    {
+      "text": "Section 56 CGST Act",
+      "kind": "statute",
+      "paragraph": 12
+    },
+    {
+      "text": "Section 56",
+      "kind": "statute",
+      "paragraph": 13
+    },
+    {
+      "text": "(1998) 3 SCC 501",
+      "kind": "case_citation",
+      "paragraph": 14
+    },
+    {
+      "text": "AIR 1965 SC 1740",
+      "kind": "case_citation",
+      "paragraph": 14
+    },
+    {
+      "text": "Article 226",
+      "kind": "constitution",
+      "paragraph": 14
+    },
+    {
+      "text": "Section 27",
+      "kind": "statute",
+      "paragraph": 14
+    },
+    {
+      "text": "Section 28",
+      "kind": "statute",
+      "paragraph": 14
+    },
+    {
+      "text": "(1988) 1 SCC 401",
+      "kind": "case_citation",
+      "paragraph": 15
+    },
+    {
+      "text": "(2001) 2 SCC 549",
+      "kind": "case_citation",
+      "paragraph": 15
+    },
+    {
+      "text": "(2004) 3 SCC 553",
+      "kind": "case_citation",
+      "paragraph": 15
+    },
+    {
+      "text": "(2005) 8 SCC 242",
+      "kind": "case_citation",
+      "paragraph": 15
+    },
+    {
+      "text": "AIR 1962 SC 1320",
+      "kind": "case_citation",
+      "paragraph": 15
+    },
+    {
+      "text": "AIR 1964 SC 1006",
+      "kind": "case_citation",
+      "paragraph": 15
+    },
+    {
+      "text": "AIR 1965 SC 1740",
+      "kind": "case_citation",
+      "paragraph": 15
+    },
+    {
+      "text": "Article 226",
+      "kind": "constitution",
+      "paragraph": 15
+    },
+    {
+      "text": "(1995) 6 SCC 396",
+      "kind": "case_citation",
+      "paragraph": 16
+    },
+    {
+      "text": "(2006) 2 SCC 508",
+      "kind": "case_citation",
+      "paragraph": 16
+    },
+    {
+      "text": "(2009) 1 SCC 618",
+      "kind": "case_citation",
+      "paragraph": 16
+    },
+    {
+      "text": "Section 143",
+      "kind": "statute",
+      "paragraph": 16
+    },
+    {
+      "text": "Section 21(4)",
+      "kind": "statute",
+      "paragraph": 16
+    },
+    {
+      "text": "Section 214 Income Tax Act, 1961",
+      "kind": "statute",
+      "paragraph": 16
+    },
+    {
+      "text": "Section 24",
+      "kind": "statute",
+      "paragraph": 16
+    },
+    {
+      "text": "Section 243",
+      "kind": "statute",
+      "paragraph": 16
+    },
+    {
+      "text": "Section 244",
+      "kind": "statute",
+      "paragraph": 16
+    },
+    {
+      "text": "Section 244(1a)",
+      "kind": "statute",
+      "paragraph": 16
+    },
+    {
+      "text": "Section 25",
+      "kind": "statute",
+      "paragraph": 16
+    },
+    {
+      "text": "Section 26",
+      "kind": "statute",
+      "paragraph": 16
+    },
+    {
+      "text": "Section 6 Maharashtra Agriculture Lands (Ceiling of Holdings) Act, 1961",
+      "kind": "statute",
+      "paragraph": 16
+    },
+    {
+      "text": "Article 14",
+      "kind": "constitution",
+      "paragraph": 17
+    },
+    {
+      "text": "Article 19",
+      "kind": "constitution",
+      "paragraph": 17
+    },
+    {
+      "text": "Article 254(2)",
+      "kind": "constitution",
+      "paragraph": 17
+    },
+    {
+      "text": "Article 300",
+      "kind": "constitution",
+      "paragraph": 17
+    },
+    {
+      "text": "Article 300(a)",
+      "kind": "constitution",
+      "paragraph": 17
+    },
+    {
+      "text": "Article 31",
+      "kind": "constitution",
+      "paragraph": 17
+    },
+    {
+      "text": "Article 31(a)",
+      "kind": "constitution",
+      "paragraph": 17
+    },
+    {
+      "text": "Section 110 Karnataka Lands Reforms Act, 1996",
+      "kind": "statute",
+      "paragraph": 17
+    },
+    {
+      "text": "Section 110 Land Reforms Act",
+      "kind": "statute",
+      "paragraph": 17
+    },
+    {
+      "text": "Section 140 Land Reforms Act",
+      "kind": "statute",
+      "paragraph": 17
+    },
+    {
+      "text": "Section 56 CGST Act",
+      "kind": "statute",
+      "paragraph": 18
+    },
+    {
+      "text": "Section 56 CGST Act",
+      "kind": "statute",
+      "paragraph": 19
+    }
+  ]
+}

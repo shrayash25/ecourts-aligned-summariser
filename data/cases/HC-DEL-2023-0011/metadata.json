@@ -1,0 +1,81 @@
+{
+  "case_id": "HC-DEL-2023-0011",
+  "title": "DATA RAM SONS PVT LTD v. ASSISTANT COMMISSIONER OF INCOME TAX & ORS.",
+  "court": "High Court of Delhi",
+  "bench": [
+    "RAJIV SHAKDHER",
+    "MR. GIRISH KATHPALIA"
+  ],
+  "decision_date": "2023-05-15",
+  "case_number": "W.P.(C)/6263/2023",
+  "neutral_citation": null,
+  "case_type": "tax",
+  "category": "income tax",
+  "outcome": "disposed",
+  "statutes": [
+    "Section 148A(d) Income Tax Act, 1961"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-high-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2023/court=7_26/bench=dhcdb/DLHC010179922023_1_2023-05-15.pdf",
+  "summary": "The petitioner, a private company, filed a writ petition challenging an order under Section 148A(d) of the Income Tax Act, 1961 and the consequential notice under Section 148 for Assessment Year 2019-20, along with earlier notices. It argued that the notice under Section 148A(b) was unsustainable because it referred to a Supreme Court decision, and that the reassessment stemmed from a survey for which proceedings on the same reasons had been dropped for earlier years and not considered by the Assessing Officer. The revenue said limitation had not expired and the Assessing Officer could consider the earlier record since no assessment order had been passed. The Court agreed with the revenue that the Section 148A(b) notice could not be held untenable, since limitation would have expired only on 31.03.2023 and the notice was issued under the new regime. However, it accepted that the second argument carried weight, noting that although res judicata does not apply to each assessment year, consistency should be applied where reasons for reopening are the same. It directed the Assessing Officer to consider the record of the earlier years, give the petitioner a personal hearing and pass a speaking assessment order. The writ petition was disposed of on those terms.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 148",
+      "kind": "statute",
+      "paragraph": 6
+    },
+    {
+      "text": "Section 148A(b)",
+      "kind": "statute",
+      "paragraph": 6
+    },
+    {
+      "text": "Section 148A(d) Income Tax Act, 1961",
+      "kind": "statute",
+      "paragraph": 6
+    },
+    {
+      "text": "(2022) 444 ITR 1",
+      "kind": "case_citation",
+      "paragraph": 7
+    },
+    {
+      "text": "Section 148A(b)",
+      "kind": "statute",
+      "paragraph": 7
+    },
+    {
+      "text": "Section 147",
+      "kind": "statute",
+      "paragraph": 8
+    },
+    {
+      "text": "Section 148A(d)",
+      "kind": "statute",
+      "paragraph": 10
+    },
+    {
+      "text": "Section 148A(b)",
+      "kind": "statute",
+      "paragraph": 11
+    },
+    {
+      "text": "Section 148A(b)",
+      "kind": "statute",
+      "paragraph": 13
+    },
+    {
+      "text": "Section 148A(b)",
+      "kind": "statute",
+      "paragraph": 15
+    },
+    {
+      "text": "(1992) 193 ITR 321",
+      "kind": "case_citation",
+      "paragraph": 18
+    }
+  ]
+}

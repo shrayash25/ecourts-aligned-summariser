@@ -1,0 +1,45 @@
+{
+  "case_id": "HC-MAD-2023-0002",
+  "title": "THE JOINT DIRECTOR v. SUNDARAM TEXTILES LIMITED",
+  "court": "Madras High Court",
+  "bench": [
+    "HONOURABLE MR JUSTICE R.VIJAYAKUMAR"
+  ],
+  "decision_date": "2023-03-31",
+  "case_number": "CMA(MD)/884/2016",
+  "neutral_citation": null,
+  "case_type": "labour",
+  "category": "other labour",
+  "outcome": "partly_allowed",
+  "statutes": [
+    "Section 82(2) ESI Act, 1948"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-high-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2023/court=33_10/bench=mdubench/HCMD010847192016_1_2023-03-31.pdf",
+  "summary": "The Employees' State Insurance Corporation appealed against an order of the E.S.I. Court, Tirunelveli, which had partly allowed a challenge by a mill covered by the E.S.I. Act to an order under Section 45-A of the Act. Following an inspection, the Corporation had demanded contribution of Rs 1,35,759 under various heads; the E.S.I. Court reduced the liability to Rs 81,952. The Corporation argued that the mill had admitted part of the building repair charges and that the E.S.I. Court wrongly set aside contributions on newspaper, entertainment and educational allowances, loading and unloading charges, garden maintenance and other repair charges. The mill did not appear. The High Court held that the E.S.I. Court had ignored the mill's own admission of Rs 15,950 of the building repair charges, so that head should have been accepted. It upheld the other findings. Loadmen were a fluctuating group not shown to be supervised by the mill, the allowances were not wages, the garden expenses related to gardens elsewhere with no branch unit shown, and the septic tank cleaning was occasional. The appeal was partly allowed on the building repair contribution only, and the rest of the E.S.I. Court's order was confirmed.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 82(2) ESI Act, 1948",
+      "kind": "statute",
+      "paragraph": 0
+    },
+    {
+      "text": "Section 45",
+      "kind": "statute",
+      "paragraph": 1
+    },
+    {
+      "text": "Section 45",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 45",
+      "kind": "statute",
+      "paragraph": 3
+    }
+  ]
+}

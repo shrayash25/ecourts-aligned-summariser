@@ -1,0 +1,35 @@
+{
+  "case_id": "HC-KER-2023-0007",
+  "title": "SAGAR RESTAURANT v. LABOUR COURT, KOZHIKODE",
+  "court": "High Court of Kerala",
+  "bench": [
+    "HONOURABLE MR. JUSTICE AMIT RAWAL"
+  ],
+  "decision_date": "2023-05-25",
+  "case_number": "WP(C)/17055/2011",
+  "neutral_citation": null,
+  "case_type": "labour",
+  "category": "industrial dispute",
+  "outcome": "partly_allowed",
+  "statutes": [
+    "Section 101 Evidence Act"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-high-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2023/court=32_4/bench=highcourtofkerala/KLHC010598972011_1_2023-05-25.pdf",
+  "summary": "The petitioner, a restaurant management (a partnership whose managing partner had died and was represented by a legal heir), filed a writ petition in the High Court of Kerala against an award of the Labour Court, Kozhikode. The Labour Court had directed reinstatement of the respondent workman, a cook, with 50% back wages. The workman said he was denied employment from 15.1.2006 after being manhandled. The management said he had taken an advance of Rs.40,000/-, failed to repay it and stopped coming to work, and that he had taken a job elsewhere. The Labour Court had not accepted the management's documents on the loan because they were loose sheets and the Income Tax Department's reply showed no such advance. It held that, if the workman had abandoned the job, an enquiry should have been held, and that in its absence this was retrenchment. The High Court agreed that the management had not proved the loan, as the burden lay on it. However, the workman had pleaded nothing on gainful employment and had in fact admitted he was gainfully employed, so the 50% back wages could not stand. The Court quashed that part, and, relying on a Supreme Court decision, replaced reinstatement with compensation of Rs.1,50,000/-, payable within one month, failing which interest at 6% per annum would run. The award was thus modified and the petition partly allowed.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "(2014) 7 SCC 177",
+      "kind": "case_citation",
+      "paragraph": 9
+    },
+    {
+      "text": "Section 101 Evidence Act",
+      "kind": "statute",
+      "paragraph": 9
+    }
+  ]
+}

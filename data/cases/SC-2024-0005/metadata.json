@@ -1,0 +1,23 @@
+{
+  "case_id": "SC-2024-0005",
+  "title": "BHERULAL BHIMAJI OSWAL(D) BY LRS. v. MADHUSUDAN N. KUMBHARE",
+  "court": "Supreme Court of India",
+  "bench": [
+    "VIKRAM NATH",
+    "PRASANNA BHALACHANDRA VARALE"
+  ],
+  "decision_date": "2024-12-18",
+  "case_number": "No. 14816/2024",
+  "neutral_citation": "2024 INSC 1035",
+  "case_type": "consumer",
+  "category": "consumer dispute",
+  "outcome": "allowed",
+  "statutes": [],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2024/english/2024_12_1875_1883_EN.pdf",
+  "summary": "The appellant, a patient from Lonavala who died during the appeal and was represented by his legal heirs, complained of medical negligence against an eye surgeon in Pune. The surgeon had performed a cataract operation on his right eye on 19.01.1999. Over about a week the patient repeatedly complained of severe pain and headache and was reassured each time. Three other doctors then diagnosed infection, and he was found to have endophthalmitis and lost all vision in that eye. The District Consumer Forum dismissed the complaint for want of expert evidence. The State Commission found clear medical negligence in post-operative treatment and awarded Rs. 3,50,000. The National Consumer Disputes Redressal Commission set that aside, holding that the patient himself had changed the dressing, causing traumatic infection. The surgeon did not appear in the Supreme Court. The Court noted that he had produced no case papers before the District Forum, that the prescription of 23.01.1999 recorded no trauma, and that an ophthalmologist's opinion said pus oozing after surgery indicates infection needing aggressive treatment. It held the surgeon negligent in diagnosing and treating the infection. The Court allowed the appeals, set aside the NCDRC order, restored the State Commission's order, and directed payment of Rs. 3,50,000 within two months, failing which interest at 12% would run.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": []
+}

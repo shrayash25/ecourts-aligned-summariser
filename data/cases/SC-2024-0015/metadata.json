@@ -1,0 +1,131 @@
+{
+  "case_id": "SC-2024-0015",
+  "title": "PERIYASAMY v. THE STATE REPRESENTED BY THE INSPECTOR OF POLICE",
+  "court": "Supreme Court of India",
+  "bench": [
+    "HRISHIKESH ROY",
+    "SANJAY KAROL"
+  ],
+  "decision_date": "2024-03-18",
+  "case_number": "CRIMINAL APPEAL No. 270/2019",
+  "neutral_citation": "2024 INSC 212",
+  "case_type": "criminal",
+  "category": "murder",
+  "outcome": "allowed",
+  "statutes": [
+    "Section 161(3) CrPC"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2024/english/2024_3_747_766_EN.pdf",
+  "summary": "The appellants, Periyasamy (A-1) and R. Manoharan (A-2), challenged the Madras High Court's confirmation of their convictions by the Sessions Court, Tiruchirapalli. A-1 was convicted of murder under Section 302 of the Indian Penal Code on two counts and attempt to murder under Section 307, and A-2 of abetting the same, after two men were stabbed outside a wine shop following a quarrel. The conviction rested on the evidence of three prosecution witnesses, two of them injured, and on the investigating officer. The Supreme Court found that the injured witnesses were interested: one was a cousin of a deceased, and the other, a neighbour, had himself been made an accused in a related case. It noted that no independent witness had been examined although the shop was on a crowded main road. The first statement was recorded late despite the witness being conscious, and the second witness was examined only hours later. There were contradictions, interpolations and unexplained gaps, and the doctor who issued the wound certificate was not examined. The investigation was described as casual. The Court held that the prosecution had not proved its case beyond reasonable doubt. It allowed the appeals, set aside the convictions and directed that both appellants be released forthwith if not required in any other case. It did not decide the alternative plea of private defence.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 302",
+      "kind": "statute",
+      "paragraph": 1
+    },
+    {
+      "text": "Section 307",
+      "kind": "statute",
+      "paragraph": 1
+    },
+    {
+      "text": "Section 109",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 302",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 307",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 302",
+      "kind": "statute",
+      "paragraph": 5
+    },
+    {
+      "text": "Section 161(3) CrPC",
+      "kind": "statute",
+      "paragraph": 7
+    },
+    {
+      "text": "(2002) 7 SCC 91",
+      "kind": "case_citation",
+      "paragraph": 10
+    },
+    {
+      "text": "(2004) 2 SCC 203",
+      "kind": "case_citation",
+      "paragraph": 19
+    },
+    {
+      "text": "(2008) 16 SCC 33",
+      "kind": "case_citation",
+      "paragraph": 19
+    },
+    {
+      "text": "[2008] 15 SCR 1108",
+      "kind": "case_citation",
+      "paragraph": 19
+    },
+    {
+      "text": "Section 105 Evidence Act",
+      "kind": "statute",
+      "paragraph": 19
+    },
+    {
+      "text": "(1971) 3 SCC 244",
+      "kind": "case_citation",
+      "paragraph": 20
+    },
+    {
+      "text": "(2010) 2 SCC 333",
+      "kind": "case_citation",
+      "paragraph": 20
+    },
+    {
+      "text": "(2019) 15 SCC 117",
+      "kind": "case_citation",
+      "paragraph": 20
+    },
+    {
+      "text": "(1976) 4 SCC 369",
+      "kind": "case_citation",
+      "paragraph": 21
+    },
+    {
+      "text": "(1981) 2 SCC 752",
+      "kind": "case_citation",
+      "paragraph": 21
+    },
+    {
+      "text": "[1981] 3 SCR 504",
+      "kind": "case_citation",
+      "paragraph": 21
+    },
+    {
+      "text": "2023 SCC OnLine SC 1202",
+      "kind": "case_citation",
+      "paragraph": 22
+    },
+    {
+      "text": "Section 302 IPC",
+      "kind": "statute",
+      "paragraph": 42
+    },
+    {
+      "text": "Section 307 IPC",
+      "kind": "statute",
+      "paragraph": 45
+    }
+  ]
+}

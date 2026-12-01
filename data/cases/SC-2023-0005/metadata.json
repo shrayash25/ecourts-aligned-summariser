@@ -1,0 +1,153 @@
+{
+  "case_id": "SC-2023-0005",
+  "title": "NEW INDIA ASSURANCE CO. LTD. & ORS v. M/S. MUDIT ROADWAYS",
+  "court": "Supreme Court of India",
+  "bench": [
+    "HRISHIKESH ROY",
+    "SANJAY KAROL"
+  ],
+  "decision_date": "2023-11-24",
+  "case_number": "CIVIL APPEAL No. 339/2023",
+  "neutral_citation": "2023 INSC 1022",
+  "case_type": "consumer",
+  "category": "consumer dispute",
+  "outcome": "dismissed",
+  "statutes": [
+    "Section 23 Customs Act, 1962",
+    "Section 22 Customs Act, 1962",
+    "Section 23 Customs Act"
+  ],
+  "language_original": "pa",
+  "translation_method": "human",
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2023/regional/2023_13_1027_1048_PUN.pdf",
+  "summary": "The appellants were New India Assurance Co. Ltd. The respondent was a customs-bonded warehouse operator holding standard fire and customs duty package policies for a warehouse at Survey No. 9/3, Village Veshvi, Raigad. A fire broke out on 14.03.2018 and the respondent claimed about Rs.6.57 crore. The insurer repudiated the claim on two grounds. The first was that the burnt portion was not covered by the policy. The second was that the fire resulted from the insured's negligence during roof welding work, which increased the risk and ended cover under Clause 3 of the policy. The National Consumer Disputes Redressal Commission partly allowed the complaint, ordering payment of the claim with 9 percent interest. The Supreme Court held that the insurer could not rely on grounds beyond those in its repudiation letters. It found that the policy documents and other records showed the burnt area was insured, and that essential roof repairs did not increase the risk. Of nine reports on the cause, seven pointed to a short circuit. The forensic report blaming welding was inconclusive given the gap of over four hours between welding and the fire. Following Canara Bank, the insurer could not escape liability unless the insured caused the fire. The customs duty component was to be paid directly to the Customs Department to avoid unjust enrichment. The Court found wrongful repudiation, dismissed the insurer's appeal and ordered each party to bear its own costs.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "(2009) 7 SCC 787",
+      "kind": "case_citation",
+      "paragraph": 17
+    },
+    {
+      "text": "Section 12 Customs Act, 1962",
+      "kind": "statute",
+      "paragraph": 21
+    },
+    {
+      "text": "Section 23 Customs Act, 1962",
+      "kind": "statute",
+      "paragraph": 21
+    },
+    {
+      "text": "Section 46 Customs Act, 1962",
+      "kind": "statute",
+      "paragraph": 21
+    },
+    {
+      "text": "(2016) 15 SCC 161",
+      "kind": "case_citation",
+      "paragraph": 24
+    },
+    {
+      "text": "Section 22 Customs Act, 1962",
+      "kind": "statute",
+      "paragraph": 28
+    },
+    {
+      "text": "Section 23 Customs Act, 1962",
+      "kind": "statute",
+      "paragraph": 28
+    },
+    {
+      "text": "(2020) 3 SCC 455",
+      "kind": "case_citation",
+      "paragraph": 29
+    },
+    {
+      "text": "(2016) 14 SCC 161",
+      "kind": "case_citation",
+      "paragraph": 32
+    },
+    {
+      "text": "(2017) 2 SCC (Civ) 765",
+      "kind": "case_citation",
+      "paragraph": 32
+    },
+    {
+      "text": "(2019) 19 SCC 70",
+      "kind": "case_citation",
+      "paragraph": 32
+    },
+    {
+      "text": "2021 SCC OnLine SC 818",
+      "kind": "case_citation",
+      "paragraph": 32
+    },
+    {
+      "text": "Section 57 Customs Act, 1962",
+      "kind": "statute",
+      "paragraph": 34
+    },
+    {
+      "text": "Section 161(2)(a)",
+      "kind": "statute",
+      "paragraph": 38
+    },
+    {
+      "text": "Section 21 CrPC",
+      "kind": "statute",
+      "paragraph": 38
+    },
+    {
+      "text": "Section 64(um)(4)",
+      "kind": "statute",
+      "paragraph": 42
+    },
+    {
+      "text": "(2020) 3 SCC 455",
+      "kind": "case_citation",
+      "paragraph": 51
+    },
+    {
+      "text": "Section 22 Customs Act, 1962",
+      "kind": "statute",
+      "paragraph": 51
+    },
+    {
+      "text": "Section 23 Customs Act, 1962",
+      "kind": "statute",
+      "paragraph": 51
+    },
+    {
+      "text": "Section 15(1)(b) Customs Act",
+      "kind": "statute",
+      "paragraph": 54
+    },
+    {
+      "text": "Section 17",
+      "kind": "statute",
+      "paragraph": 54
+    },
+    {
+      "text": "Section 23 Customs Act",
+      "kind": "statute",
+      "paragraph": 54
+    },
+    {
+      "text": "Section 46",
+      "kind": "statute",
+      "paragraph": 54
+    },
+    {
+      "text": "Section 22 Customs Act",
+      "kind": "statute",
+      "paragraph": 55
+    },
+    {
+      "text": "Section 23 Customs Act",
+      "kind": "statute",
+      "paragraph": 55
+    }
+  ]
+}

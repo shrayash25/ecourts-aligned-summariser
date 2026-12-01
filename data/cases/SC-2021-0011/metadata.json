@@ -1,0 +1,46 @@
+{
+  "case_id": "SC-2021-0011",
+  "title": "AMUDHAVALI & ORS. v. P. RUKUMANI & ORS.",
+  "court": "Supreme Court of India",
+  "bench": [
+    "R. SUBHASH REDDY",
+    "HRISHIKESH ROY"
+  ],
+  "decision_date": "2021-12-07",
+  "case_number": "CIVIL APPEAL No. 7464/2021",
+  "neutral_citation": "2021 INSC 832",
+  "case_type": "civil",
+  "category": "property",
+  "outcome": "disposed",
+  "statutes": [
+    "Article 226"
+  ],
+  "language_original": "ml",
+  "translation_method": "human",
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2021/regional/2021_12_596_602_MAL.pdf",
+  "summary": "The appellants claimed to have bought about 3.46 acres of land in Coimbatore from respondents 1 to 4 through a registered sale deed executed by their power of attorney holder. Respondents 1 to 4 later prepared and registered a cancellation deed and filed a civil suit (O.S. No.142 of 2008) seeking a declaration that the sale deed was void; part of the land was then sold to respondent 8, who claimed to be a bona fide purchaser. The appellants filed a writ petition challenging the unilateral cancellation. The Single Judge allowed it, holding a registered sale could not be cancelled without the buyers' consent, but the Division Bench set that aside, holding the matter involved factual disputes and would be decided in the pending suit. The Supreme Court noted that the appellants were already contesting the suit and had filed a written statement, and that registration of a document is subject to adjudication by the competent civil court. It declined to examine the validity of the cancellation deed. It disposed of the appeal by directing that the parties' rights be governed by the outcome of the suit, which was to be decided on merits, preferably within one year, with status quo on possession until then. No order as to costs.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Article 226",
+      "kind": "constitution",
+      "paragraph": 7
+    },
+    {
+      "text": "(2010) 15 SCC 207",
+      "kind": "case_citation",
+      "paragraph": 11
+    },
+    {
+      "text": "(2016) 10 SCC 767",
+      "kind": "case_citation",
+      "paragraph": 11
+    },
+    {
+      "text": "Section 64 Madhya Pradesh Cooperative Societies Act, 1960",
+      "kind": "statute",
+      "paragraph": 13
+    }
+  ]
+}

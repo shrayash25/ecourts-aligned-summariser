@@ -1,0 +1,87 @@
+{
+  "case_id": "SC-2023-0025",
+  "title": "MATHEWS J. NEDUMPARA & ORS. v. UNION OF INDIA & ORS.",
+  "court": "Supreme Court of India",
+  "bench": [
+    "SANJAY KISHAN KAUL",
+    "C.T. RAVIKUMAR",
+    "SUDHANSHU DHULIA"
+  ],
+  "decision_date": "2023-10-16",
+  "case_number": "WRIT PETITION (CIVIL) No. 320/2023",
+  "neutral_citation": "2023 INSC 918",
+  "case_type": "constitutional",
+  "category": "other constitutional",
+  "outcome": "dismissed",
+  "statutes": [
+    "Article 14"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2023/english/2023_13_1181_1190_EN.pdf",
+  "summary": "The petitioners, practising advocates, filed a writ petition under Article 32 of the Constitution seeking a declaration that the designation of Senior Advocates under Sections 16 and 23(5) of the Advocates Act, 1961, and Rule 2 of Order IV of the Supreme Court Rules, 2013, is unconstitutional. They said it creates a special class of advocates with privileges, in violation of Article 14, Article 19 and Article 21, and favours relatives of judges, Senior Advocates and politicians. They also attacked the Supreme Court's earlier Indira Jaising judgments on designation as judicial legislation. The Court found the pleadings reckless, with allegations against the Bar, the Bench and others, and noted that the first petitioner had earlier been held in contempt and debarred from practising before the Court. On the legal question, the Court held that constitutional validity can be challenged only for lack of legislative competence or violation of fundamental rights, and that legislative classification need only be reasoned and not palpably arbitrary. It found that the classification of advocates under Section 16 rests on a real difference built over decades and a transparent mechanism, with restrictions that come with designation. The petitioners had not discharged the burden of showing a clear transgression of Article 14. It called the petition a misadventure and dismissed it with no order as to costs.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Article 19",
+      "kind": "constitution",
+      "paragraph": 1
+    },
+    {
+      "text": "Article 21",
+      "kind": "constitution",
+      "paragraph": 1
+    },
+    {
+      "text": "Article 32",
+      "kind": "constitution",
+      "paragraph": 1
+    },
+    {
+      "text": "Section 16 Advocates Act, 1961",
+      "kind": "statute",
+      "paragraph": 1
+    },
+    {
+      "text": "Section 23(5) Advocates Act, 1961",
+      "kind": "statute",
+      "paragraph": 1
+    },
+    {
+      "text": "Section 16",
+      "kind": "statute",
+      "paragraph": 3
+    },
+    {
+      "text": "Section 23(5)",
+      "kind": "statute",
+      "paragraph": 3
+    },
+    {
+      "text": "(1996) 3 SCC 709",
+      "kind": "case_citation",
+      "paragraph": 14
+    },
+    {
+      "text": "Section 16",
+      "kind": "statute",
+      "paragraph": 15
+    },
+    {
+      "text": "Section 16",
+      "kind": "statute",
+      "paragraph": 17
+    },
+    {
+      "text": "Article 14",
+      "kind": "constitution",
+      "paragraph": 18
+    },
+    {
+      "text": "Article 14",
+      "kind": "constitution",
+      "paragraph": 19
+    }
+  ]
+}

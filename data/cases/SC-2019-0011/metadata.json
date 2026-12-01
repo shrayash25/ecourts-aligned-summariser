@@ -1,0 +1,29 @@
+{
+  "case_id": "SC-2019-0011",
+  "title": "DLF HOMES PANCHKULA PVT. LTD v. D.S. DHANDA, ETC. ETC.",
+  "court": "Supreme Court of India",
+  "bench": [
+    "D.Y. CHANDRACHUD",
+    "HEMANT GUPTA"
+  ],
+  "decision_date": "2019-05-10",
+  "case_number": "CIVIL APPEAL No. 4910/2019",
+  "neutral_citation": "2019 INSC 682",
+  "case_type": "consumer",
+  "category": "consumer dispute",
+  "outcome": "partly_allowed",
+  "statutes": [],
+  "language_original": "bn",
+  "translation_method": "human",
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2019/regional/2019_7_1061_1075_BEN.pdf",
+  "summary": "DLF Homes Panchkula Pvt. Ltd., a builder, appealed against National Consumer Disputes Redressal Commission orders that partly modified State Commission directions in complaints by flat buyers in its DLF Valley project at Panchkula. In the possession cases, the State Commission had ordered possession within four months, interest at 12 percent on the deposits from the promised date and costs, and the National Commission had substituted bank house-loan interest, a lumpsum of Rs.1 lakh per year of delay and Rs.1 lakh costs. In a second group of appeals, buyers had sought refunds and the State Commission had awarded interest at 15 percent. The Supreme Court noted that two earlier sets of appeals on the same project were settled by consent at 9 percent interest. It held that consumer forums cannot award interest or compensation by rule of thumb, that compensation under several heads for one default was unsustainable, and that exceptional reasons are needed to go above the agreed rate. It directed the builder to send the occupation certificate with its offer of possession, complete maintenance within two months, pay 9 percent interest for two months from the offer, and pay Rs.50,000 per complaint. In the refund cases it reduced interest to 9 percent and maintained the Rs.35,000 costs.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "(1992) 1 SCC 508",
+      "kind": "case_citation",
+      "paragraph": 18
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "case_id": "SC-2021-0010",
+  "title": "MANMOHAN NANDA v. UNITED INDIA ASSURANCE CO. LTD. & ANR",
+  "court": "Supreme Court of India",
+  "bench": [
+    "D.Y. CHANDRACHUD",
+    "B.V. NAGARATHNA"
+  ],
+  "decision_date": "2021-12-06",
+  "case_number": "CIVIL APPEAL No. 8386/2015",
+  "neutral_citation": "2021 INSC 826",
+  "case_type": "consumer",
+  "category": "consumer dispute",
+  "outcome": "allowed",
+  "statutes": [
+    "Section 21(9) Consumer Protection Act, 1986"
+  ],
+  "language_original": "ml",
+  "translation_method": "human",
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2021/regional/2021_11_1138_1180_MAL.pdf",
+  "summary": "The appellant, who was about to travel to the United States for a family wedding, bought an overseas mediclaim policy from United India Assurance Co. Ltd. after a medical examination that recorded type II diabetes and a normal ECG. On landing at San Francisco he suffered a heart attack and underwent angioplasty with stents. The insurer repudiated his claim on the ground that he had a history of hyperlipidaemia and diabetes, which were pre-existing conditions not disclosed, and the National Consumer Disputes Redressal Commission dismissed his complaint for non-disclosure of material facts. The Supreme Court considered the duty of utmost good faith and disclosure in insurance contracts and the rule that ambiguity is read against the insurer. It held that the insurer had been told of the diabetes and had considered the ECG and test reports before issuing the policy. The appellant took statins only as a precaution, and he had no knowledge of any heart ailment or hyperlipidaemia when answering the proposal form. The insurer could not later treat the heart attack as a pre-existing condition and repudiate the claim, and the exclusion clause had to be read against it. The Court allowed the appeal and set aside the Commission's dismissal. It directed the insurers to indemnify the medical expenses within one month with 6 percent interest, fixed the exchange rate, and awarded Rs.1,00,000 as costs.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 21(9) Consumer Protection Act, 1986",
+      "kind": "statute",
+      "paragraph": 8
+    },
+    {
+      "text": "(2009) 8 SCC 316",
+      "kind": "case_citation",
+      "paragraph": 12
+    },
+    {
+      "text": "(2020) 3 SCC 455",
+      "kind": "case_citation",
+      "paragraph": 14
+    },
+    {
+      "text": "(1991) 1 SCC 357",
+      "kind": "case_citation",
+      "paragraph": 16
+    },
+    {
+      "text": "(2019) 18 SCC 209",
+      "kind": "case_citation",
+      "paragraph": 16
+    },
+    {
+      "text": "(2020) 3 SCC 455",
+      "kind": "case_citation",
+      "paragraph": 21
+    },
+    {
+      "text": "(2021) 7 SCC 151",
+      "kind": "case_citation",
+      "paragraph": 21
+    },
+    {
+      "text": "2007 (98) DRJ 246",
+      "kind": "case_citation",
+      "paragraph": 21
+    },
+    {
+      "text": "Section 2(d)",
+      "kind": "statute",
+      "paragraph": 33
+    },
+    {
+      "text": "(2014) 1 SCC 686",
+      "kind": "case_citation",
+      "paragraph": 45
+    },
+    {
+      "text": "(2016) 3 SCC 49",
+      "kind": "case_citation",
+      "paragraph": 45
+    },
+    {
+      "text": "(2021) 7 SCC 151",
+      "kind": "case_citation",
+      "paragraph": 45
+    },
+    {
+      "text": "AIR 1960 SC 953",
+      "kind": "case_citation",
+      "paragraph": 45
+    },
+    {
+      "text": "AIR 1965 SC 1288",
+      "kind": "case_citation",
+      "paragraph": 45
+    },
+    {
+      "text": "AIR 1966 SC 1644",
+      "kind": "case_citation",
+      "paragraph": 45
+    },
+    {
+      "text": "AIR 1973 SC 2609",
+      "kind": "case_citation",
+      "paragraph": 45
+    },
+    {
+      "text": "(1991) 1 SCC 357",
+      "kind": "case_citation",
+      "paragraph": 50
+    },
+    {
+      "text": "(2009) 8 SCC 316",
+      "kind": "case_citation",
+      "paragraph": 50
+    },
+    {
+      "text": "(2019) 11 SCC 371",
+      "kind": "case_citation",
+      "paragraph": 50
+    },
+    {
+      "text": "(2019) 6 SCC 175",
+      "kind": "case_citation",
+      "paragraph": 50
+    },
+    {
+      "text": "(2020) 3 SCC 455",
+      "kind": "case_citation",
+      "paragraph": 50
+    },
+    {
+      "text": "2007 (98) DRJ 246",
+      "kind": "case_citation",
+      "paragraph": 50
+    },
+    {
+      "text": "AIR 2020 SC 5210",
+      "kind": "case_citation",
+      "paragraph": 51
+    },
+    {
+      "text": "Article 142",
+      "kind": "constitution",
+      "paragraph": 51
+    },
+    {
+      "text": "(2018) 7 SCC 479",
+      "kind": "case_citation",
+      "paragraph": 71
+    }
+  ]
+}

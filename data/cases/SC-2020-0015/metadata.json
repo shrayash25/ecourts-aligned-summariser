@@ -1,0 +1,187 @@
+{
+  "case_id": "SC-2020-0015",
+  "title": "DELHI TELEVISION LTD. v. DEPUTY COMMISSIONER OF INCOME TAX",
+  "court": "Supreme Court of India",
+  "bench": [
+    "L. NAGESWARA RAO",
+    "DEEPAK GUPTA"
+  ],
+  "decision_date": "2020-04-03",
+  "case_number": "CIVIL APPEAL No. 1008/2020",
+  "neutral_citation": "2020 INSC 330",
+  "case_type": "tax",
+  "category": "income tax",
+  "outcome": "allowed",
+  "statutes": [
+    "Section 147 Income Tax Act, 1961",
+    "Section 148 Income Tax Act, 1961"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2020/english/2020_7_649_673_EN.pdf",
+  "summary": "The assessee, an Indian television company, appealed against the Delhi High Court's dismissal of its writ petition challenging a 2015 notice under Section 148 of the Income Tax Act, 1961 reopening its assessment for assessment year 2008-09. The dispute concerned US$100 million step-up coupon bonds issued by its UK subsidiary, for which the assessing officer in 2012 had added a guarantee fee to the assessee's income. The revenue later said the funds were the assessee's own, routed through sham transactions, relying on a Dispute Resolution Panel order for the following year and complaints by minority shareholders. The questions were whether there was reason to believe that income had escaped assessment, whether the assessee failed to disclose fully and truly all material facts, and whether the notice invoked the second proviso to Section 147 with its extended limitation. The Supreme Court held that material from later assessment years gave reason to believe, but that the assessee had disclosed all primary facts, and the revenue had taken the opposite stand in the High Court. The notice did not invoke the second proviso and giving it for the first time in the order on objections was unfair. The appeal was allowed, the notice issued after four years quashed, and the revenue left free to issue a fresh notice under the second proviso if permissible.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 142(1) Income Tax Act, 1961",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 143 Income Tax Act, 1961",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 143(2) Income Tax Act, 1961",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 148 Income Tax Act, 1961",
+      "kind": "statute",
+      "paragraph": 5
+    },
+    {
+      "text": "Section 147",
+      "kind": "statute",
+      "paragraph": 7
+    },
+    {
+      "text": "Section 147 Income Tax Act, 1961",
+      "kind": "statute",
+      "paragraph": 8
+    },
+    {
+      "text": "Section 147 Income Tax Act, 1961",
+      "kind": "statute",
+      "paragraph": 11
+    },
+    {
+      "text": "Section 147 Income Tax Act, 1961",
+      "kind": "statute",
+      "paragraph": 12
+    },
+    {
+      "text": "Section 133C",
+      "kind": "statute",
+      "paragraph": 14
+    },
+    {
+      "text": "Section 139",
+      "kind": "statute",
+      "paragraph": 14
+    },
+    {
+      "text": "Section 142",
+      "kind": "statute",
+      "paragraph": 14
+    },
+    {
+      "text": "Section 143",
+      "kind": "statute",
+      "paragraph": 14
+    },
+    {
+      "text": "Section 147",
+      "kind": "statute",
+      "paragraph": 14
+    },
+    {
+      "text": "Section 148",
+      "kind": "statute",
+      "paragraph": 14
+    },
+    {
+      "text": "Section 92E",
+      "kind": "statute",
+      "paragraph": 14
+    },
+    {
+      "text": "(1993) 4 SCC 77",
+      "kind": "case_citation",
+      "paragraph": 21
+    },
+    {
+      "text": "(2001) 10 SCC 189",
+      "kind": "case_citation",
+      "paragraph": 21
+    },
+    {
+      "text": "Section 147 Income Tax Act",
+      "kind": "statute",
+      "paragraph": 21
+    },
+    {
+      "text": "Section 147 Income Tax Act, 1961",
+      "kind": "statute",
+      "paragraph": 21
+    },
+    {
+      "text": "Section 148 Income Tax Act",
+      "kind": "statute",
+      "paragraph": 21
+    },
+    {
+      "text": "Section 147 Income Tax Act, 1961",
+      "kind": "statute",
+      "paragraph": 22
+    },
+    {
+      "text": "Section 147 Income Tax Act, 1961",
+      "kind": "statute",
+      "paragraph": 23
+    },
+    {
+      "text": "Section 147 Income Tax Act, 1961",
+      "kind": "statute",
+      "paragraph": 26
+    },
+    {
+      "text": "(2012) 340 ITR 53",
+      "kind": "case_citation",
+      "paragraph": 28
+    },
+    {
+      "text": "AIR 1961 SC 372",
+      "kind": "case_citation",
+      "paragraph": 32
+    },
+    {
+      "text": "Section 147",
+      "kind": "statute",
+      "paragraph": 34
+    },
+    {
+      "text": "Section 147 Income Tax Act, 1961",
+      "kind": "statute",
+      "paragraph": 36
+    },
+    {
+      "text": "Section 149(1)(c) Income Tax Act, 1961",
+      "kind": "statute",
+      "paragraph": 36
+    },
+    {
+      "text": "Section 148 Income Tax Act, 1961",
+      "kind": "statute",
+      "paragraph": 38
+    },
+    {
+      "text": "(1978) 2 SCR 272",
+      "kind": "case_citation",
+      "paragraph": 40
+    },
+    {
+      "text": "Section 148",
+      "kind": "statute",
+      "paragraph": 40
+    },
+    {
+      "text": "Section 147 Income Tax Act, 1961",
+      "kind": "statute",
+      "paragraph": 43
+    }
+  ]
+}

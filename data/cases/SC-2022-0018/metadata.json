@@ -1,0 +1,106 @@
+{
+  "case_id": "SC-2022-0018",
+  "title": "K. RAMYA v. NATIONAL INSURANCE CO. LTD. & ANR.",
+  "court": "Supreme Court of India",
+  "bench": [
+    "SURYA KANT",
+    "V. RAMASUBRAMANIAN"
+  ],
+  "decision_date": "2022-09-30",
+  "case_number": "CIVIL APPEAL No. 7046/2022",
+  "neutral_citation": "2022 INSC 1044",
+  "case_type": "civil",
+  "category": "motor accident",
+  "outcome": "partly_allowed",
+  "statutes": [
+    "Section 168 Motor Vehicles Act, 1988"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2022/english/2022_18_238_251_EN.pdf",
+  "summary": "The appellants, the widow, minor children and parents of a businessman who died in a road collision on 10.06.2004, challenged a judgment of the Madras High Court (Madurai Bench). The Motor Vehicle Accident Claims Tribunal had held the other car's driver solely liable and awarded Rs. 4,29,37,700/- with interest at 7.5%, relying on the deceased's income tax returns and audit reports. On the insurer's appeal, the High Court agreed on liability but held that his income came mostly from capital assets and not personal skill. It treated his income as a notional Rs 25,000 a month and reduced compensation to Rs 57,90,000/-. Liability was not disputed in the Supreme Court; only quantum was. The Court held that compensation under Section 168 of the Motor Vehicles Act, 1988 must be just and fair, and that tax returns and audit reports are reliable evidence of income. The deceased ran his business ventures actively, so the whole business and investment income of about Rs 10,93,000/- was counted, and only a managerial-skill share of Rs 2,50,000/- was counted for rental and agricultural income. Adding 40% for future prospects, deducting one-fourth for personal expenses and applying a multiplier of 16 gave a loss of dependency of Rs 2,25,62,400/-. With the conventional heads, total compensation came to Rs 2,27,12,400/-, with interest at 7.5% from the claim petition. The High Court's judgment was set aside and the enhanced amount was to be paid within three months.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 168 Motor Vehicles Act, 1988",
+      "kind": "statute",
+      "paragraph": 9
+    },
+    {
+      "text": "(1999) 1 SCC 90",
+      "kind": "case_citation",
+      "paragraph": 11
+    },
+    {
+      "text": "(2002) 6 SCC 281",
+      "kind": "case_citation",
+      "paragraph": 11
+    },
+    {
+      "text": "(2005) 10 SCC 720",
+      "kind": "case_citation",
+      "paragraph": 11
+    },
+    {
+      "text": "(2008) 2 SCC 763",
+      "kind": "case_citation",
+      "paragraph": 11
+    },
+    {
+      "text": "(2009) 13 SCC 498",
+      "kind": "case_citation",
+      "paragraph": 11
+    },
+    {
+      "text": "(2017) 16 SCC 680",
+      "kind": "case_citation",
+      "paragraph": 11
+    },
+    {
+      "text": "Section 168 Motor Vehicles Act, 1988",
+      "kind": "statute",
+      "paragraph": 11
+    },
+    {
+      "text": "(2009) 13 SCC 710",
+      "kind": "case_citation",
+      "paragraph": 13
+    },
+    {
+      "text": "(2010) 10 SCC 341",
+      "kind": "case_citation",
+      "paragraph": 13
+    },
+    {
+      "text": "(2012) 11 SCC 738",
+      "kind": "case_citation",
+      "paragraph": 16
+    },
+    {
+      "text": "(2015) 2 SCC 764",
+      "kind": "case_citation",
+      "paragraph": 16
+    },
+    {
+      "text": "(2003) 7 SCC 484",
+      "kind": "case_citation",
+      "paragraph": 21
+    },
+    {
+      "text": "(2015) 9 SCC 150",
+      "kind": "case_citation",
+      "paragraph": 21
+    },
+    {
+      "text": "(2009) 6 SCC 121",
+      "kind": "case_citation",
+      "paragraph": 24
+    },
+    {
+      "text": "(2021) 11 SCC 780",
+      "kind": "case_citation",
+      "paragraph": 24
+    }
+  ]
+}

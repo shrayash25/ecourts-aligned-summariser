@@ -1,0 +1,311 @@
+{
+  "case_id": "SC-2020-0010",
+  "title": "STATE OF U.P. & ORS. v. VIRENDRA KUMAR & ORS.",
+  "court": "Supreme Court of India",
+  "bench": [
+    "ASHOK BHUSHAN",
+    "M.R. SHAH"
+  ],
+  "decision_date": "2020-02-10",
+  "case_number": "SPECIAL LEAVE PETITION (CRIMINAL) No. 4802/2019",
+  "neutral_citation": "2020 INSC 158",
+  "case_type": "service",
+  "category": "pension and retirement",
+  "outcome": "other",
+  "statutes": [
+    "Article 162"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2020/english/2020_2_699_726_EN.pdf",
+  "summary": "The petitions were filed by the State of Uttar Pradesh and the U.P. Avas Evam Vikas Parishad against Allahabad High Court (Lucknow Bench) judgments in favour of retired officers and employees of the Parishad. The High Court had directed that arrears of salary and revised pension, family pension and gratuity be fixed under the Parishad's Regulations of 19.05.2009, giving them the benefit of a government order implementing the Sixth Pay Commission. The State argued that an earlier Supreme Court decision in Preetam Singh's case wrongly held that conditions of service of the Parishad's employees were not its functions, so the State could not direct it on pension. Only the question of referring that decision to a larger Bench was argued. The Court examined the Uttar Pradesh Avas Evam Vikas Parishad Adhiniyam, 1965. It held that Section 15 begins with the words subject to the provisions of the Act and the rules and regulations, so the functions listed there are not exhaustive. It noted that Sections 8, 92, 94(2)(nn) and 95(1)(f), which had not been considered earlier, bear on conditions of service, and that the State has executive power under Article 162 of the Constitution. It concluded that Preetam Singh needed reconsideration and framed three questions on the Board's functions and the State's power. It did not decide the appeals but directed that the papers be placed before the Chief Justice to constitute a larger Bench quickly, because the matter mainly concerned retired employees awaiting pension arrears.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "(2014)15 SCC 774",
+      "kind": "case_citation",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 3",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 95",
+      "kind": "statute",
+      "paragraph": 5
+    },
+    {
+      "text": "(2014) 15 SCC 774",
+      "kind": "case_citation",
+      "paragraph": 7
+    },
+    {
+      "text": "Section 95(1)(f)",
+      "kind": "statute",
+      "paragraph": 7
+    },
+    {
+      "text": "Section 2",
+      "kind": "statute",
+      "paragraph": 17
+    },
+    {
+      "text": "Section 2(1)",
+      "kind": "statute",
+      "paragraph": 17
+    },
+    {
+      "text": "Section 15",
+      "kind": "statute",
+      "paragraph": 18
+    },
+    {
+      "text": "Section 2(1)",
+      "kind": "statute",
+      "paragraph": 18
+    },
+    {
+      "text": "Section 93",
+      "kind": "statute",
+      "paragraph": 19
+    },
+    {
+      "text": "Section 95",
+      "kind": "statute",
+      "paragraph": 19
+    },
+    {
+      "text": "Section 8",
+      "kind": "statute",
+      "paragraph": 20
+    },
+    {
+      "text": "Section 92",
+      "kind": "statute",
+      "paragraph": 20
+    },
+    {
+      "text": "Section 94(2)(nn)",
+      "kind": "statute",
+      "paragraph": 20
+    },
+    {
+      "text": "Section 95",
+      "kind": "statute",
+      "paragraph": 20
+    },
+    {
+      "text": "Section 15",
+      "kind": "statute",
+      "paragraph": 21
+    },
+    {
+      "text": "Section 1965",
+      "kind": "statute",
+      "paragraph": 21
+    },
+    {
+      "text": "Section 15",
+      "kind": "statute",
+      "paragraph": 23
+    },
+    {
+      "text": "Section 92",
+      "kind": "statute",
+      "paragraph": 23
+    },
+    {
+      "text": "Section 94(2)(nn)",
+      "kind": "statute",
+      "paragraph": 23
+    },
+    {
+      "text": "Section 15",
+      "kind": "statute",
+      "paragraph": 24
+    },
+    {
+      "text": "Section 15",
+      "kind": "statute",
+      "paragraph": 26
+    },
+    {
+      "text": "Section 15",
+      "kind": "statute",
+      "paragraph": 28
+    },
+    {
+      "text": "Section 15",
+      "kind": "statute",
+      "paragraph": 29
+    },
+    {
+      "text": "Section 15(1)",
+      "kind": "statute",
+      "paragraph": 29
+    },
+    {
+      "text": "Section 8",
+      "kind": "statute",
+      "paragraph": 29
+    },
+    {
+      "text": "Section 8",
+      "kind": "statute",
+      "paragraph": 30
+    },
+    {
+      "text": "Section 8(2)",
+      "kind": "statute",
+      "paragraph": 30
+    },
+    {
+      "text": "Section 8(2)",
+      "kind": "statute",
+      "paragraph": 31
+    },
+    {
+      "text": "Section 95(1)",
+      "kind": "statute",
+      "paragraph": 31
+    },
+    {
+      "text": "Section 15",
+      "kind": "statute",
+      "paragraph": 32
+    },
+    {
+      "text": "Section 15(1)",
+      "kind": "statute",
+      "paragraph": 32
+    },
+    {
+      "text": "Section 8",
+      "kind": "statute",
+      "paragraph": 32
+    },
+    {
+      "text": "Section 95",
+      "kind": "statute",
+      "paragraph": 32
+    },
+    {
+      "text": "Section 95(1)(f)",
+      "kind": "statute",
+      "paragraph": 32
+    },
+    {
+      "text": "Section 92",
+      "kind": "statute",
+      "paragraph": 33
+    },
+    {
+      "text": "Section 92(2)",
+      "kind": "statute",
+      "paragraph": 33
+    },
+    {
+      "text": "Section 95(2)",
+      "kind": "statute",
+      "paragraph": 33
+    },
+    {
+      "text": "Section 15(1)",
+      "kind": "statute",
+      "paragraph": 34
+    },
+    {
+      "text": "Section 8",
+      "kind": "statute",
+      "paragraph": 34
+    },
+    {
+      "text": "Section 92",
+      "kind": "statute",
+      "paragraph": 34
+    },
+    {
+      "text": "Section 95(1)(f)",
+      "kind": "statute",
+      "paragraph": 34
+    },
+    {
+      "text": "Section 8(1)",
+      "kind": "statute",
+      "paragraph": 35
+    },
+    {
+      "text": "Section 94(1)",
+      "kind": "statute",
+      "paragraph": 35
+    },
+    {
+      "text": "Section 95",
+      "kind": "statute",
+      "paragraph": 35
+    },
+    {
+      "text": "Section 95(2)",
+      "kind": "statute",
+      "paragraph": 36
+    },
+    {
+      "text": "Article 162",
+      "kind": "constitution",
+      "paragraph": 37
+    },
+    {
+      "text": "AIR 1955 SC 549",
+      "kind": "case_citation",
+      "paragraph": 38
+    },
+    {
+      "text": "Article 162",
+      "kind": "constitution",
+      "paragraph": 38
+    },
+    {
+      "text": "(1998) 3 SCC 495",
+      "kind": "case_citation",
+      "paragraph": 40
+    },
+    {
+      "text": "Article 162",
+      "kind": "constitution",
+      "paragraph": 41
+    },
+    {
+      "text": "Section 15",
+      "kind": "statute",
+      "paragraph": 43
+    },
+    {
+      "text": "Section 15(1)",
+      "kind": "statute",
+      "paragraph": 43
+    },
+    {
+      "text": "Section 8",
+      "kind": "statute",
+      "paragraph": 43
+    },
+    {
+      "text": "Section 92",
+      "kind": "statute",
+      "paragraph": 43
+    },
+    {
+      "text": "Section 94(2)(nn)",
+      "kind": "statute",
+      "paragraph": 43
+    },
+    {
+      "text": "Section 95(1)(f)",
+      "kind": "statute",
+      "paragraph": 43
+    }
+  ]
+}

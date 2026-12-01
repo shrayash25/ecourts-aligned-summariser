@@ -1,0 +1,41 @@
+{
+  "case_id": "SC-2023-0024",
+  "title": "ASSOCIATION OF OLD SETTLERS OF SIKKIM PRESIDENT SHRI RAM CHANDRA MUNDRA S/O LATE MURLIDHAR MUNDRA & ORS. v. UNION OF INDIA MINISTRY OF FINANCE SECRETARY GENERAL & ANR.",
+  "court": "Supreme Court of India",
+  "bench": [
+    "M.R. SHAH",
+    "B.V. NAGARATHNA"
+  ],
+  "decision_date": "2023-02-08",
+  "case_number": "MISCELLANEOUS APPLICATION No. 5112/2023",
+  "neutral_citation": "2023 INSC 106",
+  "case_type": "other",
+  "category": "income tax",
+  "outcome": "disposed",
+  "statutes": [
+    "Article 371"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2023/english/2023_10_368_371_EN.pdf",
+  "summary": "The Union of India and the State of Sikkim, along with others, filed miscellaneous applications seeking correction of certain phrases in paragraphs 10(a) and 77 of a judgment of 13 January 2023 that had disposed of a writ petition about the income tax exemption for Sikkimese people under Section 10(26AAA) of the Income Tax Act, 1961. The Court noted that the writ petitioners' counsel and the other counsel had not told it that the petition had been substantially amended, with twenty five amendments allowed in 2013, so the unamended petition had been used to describe the pleadings. Hearing all counsel, it found it just to make corrections. It deleted a sentence in paragraph 10(a) about there being no difference between the original inhabitants of Sikkim and persons of foreign origin settled there. It also deleted the words in paragraph 77 limiting the benefit of the exemption to the current financial year from 1 April 2022 onwards, so that the benefit runs from the day the Explanation was inserted. The Court said it had expressed nothing on Article 371-F of the Constitution, and that the references to the Sikkim Subjects Regulations and Rules were relevant only for the Explanation to the clause. The miscellaneous applications and the connected review petitions were disposed of, and the order is to be read as part of the judgment.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Article 371",
+      "kind": "constitution",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 10",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 10 Income Tax Act, 1961",
+      "kind": "statute",
+      "paragraph": 5
+    }
+  ]
+}

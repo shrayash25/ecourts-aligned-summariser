@@ -1,0 +1,254 @@
+{
+  "case_id": "SC-2022-0015",
+  "title": "SEPCO ELECTRIC POWER CONSTRUCTION CORPORATION v. POWER MECH PROJECTS LTD.",
+  "court": "Supreme Court of India",
+  "bench": [
+    "INDIRA BANERJEE",
+    "KRISHNA MURARI"
+  ],
+  "decision_date": "2022-09-19",
+  "case_number": "CIVIL APPEAL No. 6789/2022",
+  "neutral_citation": "2022 INSC 981",
+  "case_type": "civil",
+  "category": "arbitration",
+  "outcome": "dismissed",
+  "statutes": [
+    "Section 9 Conciliation Act, 1996",
+    "Section 36(2) Conciliation Act, 1996",
+    "Section 36 Conciliation Act, 1996",
+    "Order 38 Rule 5 CPC"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2022/english/2022_7_343_355_EN.pdf",
+  "summary": "The appellant, a company incorporated in China that held contracts for coal-based power projects in India, appealed against Delhi High Court orders requiring it to deposit the full awarded amount of about Rs. 142 crores. The respondent, an Indian sub-contractor, had won an arbitral award of that amount in October 2017. The appellant challenged the award under Section 34 of the Arbitration and Conciliation Act, 1996 and applied for a stay under Section 36(2). A week later the respondent applied under Section 9 for security. A Single Judge disposed of the Section 9 petition by directing deposit of 100 percent of the principal, adjusting amounts already furnished, and stayed enforcement of the award on deposit. The appellant argued that its stay application, filed first, should have been decided first and that clubbing the matters deprived it of an appeal. The Supreme Court held there is no rule that an earlier application must be heard first, that the two applications concerned the same award, and that Section 9 gives wide powers to secure the amount in dispute, guided by principles of the Code of Civil Procedure. It found no cogent ground to interfere with the award prima facie and held the High Court acted within its powers. The appeals were dismissed, with a request that the High Court decide the Section 34 applications within three months.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 34 Arbitration and Conciliation Act, 1996",
+      "kind": "statute",
+      "paragraph": 3
+    },
+    {
+      "text": "Section 36(2) Conciliation Act, 1996",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 9 Conciliation Act, 1996",
+      "kind": "statute",
+      "paragraph": 5
+    },
+    {
+      "text": "Section 9 Conciliation Act, 1996",
+      "kind": "statute",
+      "paragraph": 6
+    },
+    {
+      "text": "Section 9 Conciliation Act, 1996",
+      "kind": "statute",
+      "paragraph": 11
+    },
+    {
+      "text": "Section 36(2) Conciliation Act, 1996",
+      "kind": "statute",
+      "paragraph": 12
+    },
+    {
+      "text": "Section 9 Conciliation Act, 1996",
+      "kind": "statute",
+      "paragraph": 12
+    },
+    {
+      "text": "Section 36(2) Conciliation Act, 1996",
+      "kind": "statute",
+      "paragraph": 13
+    },
+    {
+      "text": "Section 9",
+      "kind": "statute",
+      "paragraph": 13
+    },
+    {
+      "text": "Section 36",
+      "kind": "statute",
+      "paragraph": 14
+    },
+    {
+      "text": "Section 36(2) Conciliation Act, 1996",
+      "kind": "statute",
+      "paragraph": 14
+    },
+    {
+      "text": "Section 9 Conciliation Act, 1996",
+      "kind": "statute",
+      "paragraph": 14
+    },
+    {
+      "text": "Section 36",
+      "kind": "statute",
+      "paragraph": 15
+    },
+    {
+      "text": "Section 36",
+      "kind": "statute",
+      "paragraph": 16
+    },
+    {
+      "text": "Article 136",
+      "kind": "constitution",
+      "paragraph": 18
+    },
+    {
+      "text": "Section 34",
+      "kind": "statute",
+      "paragraph": 19
+    },
+    {
+      "text": "Section 36 Conciliation Act, 1996",
+      "kind": "statute",
+      "paragraph": 19
+    },
+    {
+      "text": "Section 17",
+      "kind": "statute",
+      "paragraph": 20
+    },
+    {
+      "text": "Section 36",
+      "kind": "statute",
+      "paragraph": 20
+    },
+    {
+      "text": "Section 9",
+      "kind": "statute",
+      "paragraph": 20
+    },
+    {
+      "text": "Section 36(2)",
+      "kind": "statute",
+      "paragraph": 22
+    },
+    {
+      "text": "Section 9",
+      "kind": "statute",
+      "paragraph": 22
+    },
+    {
+      "text": "Section 36 Conciliation Act, 1996",
+      "kind": "statute",
+      "paragraph": 23
+    },
+    {
+      "text": "Section 36(2)",
+      "kind": "statute",
+      "paragraph": 23
+    },
+    {
+      "text": "Section 9",
+      "kind": "statute",
+      "paragraph": 23
+    },
+    {
+      "text": "Section 9",
+      "kind": "statute",
+      "paragraph": 24
+    },
+    {
+      "text": "Section 9",
+      "kind": "statute",
+      "paragraph": 25
+    },
+    {
+      "text": "Section 34",
+      "kind": "statute",
+      "paragraph": 27
+    },
+    {
+      "text": "Section 36",
+      "kind": "statute",
+      "paragraph": 27
+    },
+    {
+      "text": "Section 36(2)",
+      "kind": "statute",
+      "paragraph": 27
+    },
+    {
+      "text": "Section 36",
+      "kind": "statute",
+      "paragraph": 28
+    },
+    {
+      "text": "Section 36(3) Conciliation Act, 1996",
+      "kind": "statute",
+      "paragraph": 29
+    },
+    {
+      "text": "Section 34",
+      "kind": "statute",
+      "paragraph": 30
+    },
+    {
+      "text": "Section 36(3)",
+      "kind": "statute",
+      "paragraph": 30
+    },
+    {
+      "text": "Section 9",
+      "kind": "statute",
+      "paragraph": 31
+    },
+    {
+      "text": "2017 SCC Online Del 8934",
+      "kind": "case_citation",
+      "paragraph": 32
+    },
+    {
+      "text": "2020 SCC Online Bom 849",
+      "kind": "case_citation",
+      "paragraph": 32
+    },
+    {
+      "text": "Section 9",
+      "kind": "statute",
+      "paragraph": 32
+    },
+    {
+      "text": "2021 SCC Online Bom 75",
+      "kind": "case_citation",
+      "paragraph": 33
+    },
+    {
+      "text": "Section 9 Arbitration and Conciliation Act, 1996",
+      "kind": "statute",
+      "paragraph": 33
+    },
+    {
+      "text": "Section 9(ii)(b) Conciliation Act, 1996",
+      "kind": "statute",
+      "paragraph": 33
+    },
+    {
+      "text": "Section 36 Conciliation Act, 1996",
+      "kind": "statute",
+      "paragraph": 34
+    },
+    {
+      "text": "Section 9 Conciliation Act, 1996",
+      "kind": "statute",
+      "paragraph": 34
+    },
+    {
+      "text": "Section 9",
+      "kind": "statute",
+      "paragraph": 36
+    },
+    {
+      "text": "Section 34",
+      "kind": "statute",
+      "paragraph": 37
+    }
+  ]
+}

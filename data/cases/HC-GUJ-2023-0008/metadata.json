@@ -1,0 +1,35 @@
+{
+  "case_id": "HC-GUJ-2023-0008",
+  "title": "PATEL KALABHAI MAFATLAL HATHIDAS v. BABUBHAI SAVABHAI MORIYA (DELETED)",
+  "court": "High Court of Gujarat",
+  "bench": [
+    "HONOURABLE MS. JUSTICE S.V. PINTO"
+  ],
+  "decision_date": "2023-07-07",
+  "case_number": "FA/5244/2007",
+  "neutral_citation": null,
+  "case_type": "civil",
+  "category": "motor accident",
+  "outcome": "allowed",
+  "statutes": [
+    "Section 173 Motor Vehicles Act, 1988"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-high-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2023/court=24_17/bench=gujarathc/GJHC240544752007_1_2023-07-07.pdf",
+  "summary": "The appellant was a claimant who, aged about 42 and a farmer engaged in agriculture and animal husbandry, was injured when a tractor collided with the jeep in which he was sitting on the Vijapur-Visnagar road. He suffered fractures of his right leg and both arms, needed several operations and was assessed with 80 percent permanent disability as a whole. He claimed Rs.10 lakh under the Motor Vehicles Act, 1988. The Motor Accident Claims Tribunal, Mahesana held both drivers equally negligent, assessed his income at Rs.2,000 a month because he produced no income evidence, gave no future prospects and awarded Rs.4,15,000, payable jointly and severally by the opponents. The claimant appealed under Section 173 of the Act, arguing the compensation was inadequate. Relying on the Supreme Court's treatment of future prospects for the self-employed, the High Court granted 25 percent future prospects, raising monthly income to Rs.2,500, so that loss of income was Rs.2,000 a month, with a multiplier of 14, giving Rs.3,36,000 for future loss. It also increased the amounts for pain and suffering, attendant charges and special diet and transport, and found the total due was Rs.4,83,000. The appeal was allowed, the award modified, and the insurers were directed to pay an additional Rs.68,000 with 6 percent interest from the filing of the claim petition within four weeks.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 173 Motor Vehicles Act, 1988",
+      "kind": "statute",
+      "paragraph": 1
+    },
+    {
+      "text": "(2017) 16 SCC 680",
+      "kind": "case_citation",
+      "paragraph": 14
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "case_id": "SC-2020-0003",
+  "title": "POONAM DEVI AND OTHERS v. ORIENTAL INSURANCE CO. LTD.",
+  "court": "Supreme Court of India",
+  "bench": [
+    "ASHOK BHUSHAN",
+    "NAVIN SINHA"
+  ],
+  "decision_date": "2020-03-06",
+  "case_number": "CIVIL APPEAL No. 1836/2020",
+  "neutral_citation": "2020 INSC 291",
+  "case_type": "labour",
+  "category": "other labour",
+  "outcome": "allowed",
+  "statutes": [
+    "Section 3 Compensation Act, 1923"
+  ],
+  "language_original": "hi",
+  "translation_method": "human",
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2020/regional/2020_4_922_929_HIN.pdf",
+  "summary": "The appellants were the legal heirs of a 21-year-old truck driver who died while driving his employer's vehicle from Ambala to Meerut. At about noon in June 2003 he stopped near a bridge and went to the Yamuna canal to fetch water and bathe. He slipped into the canal and drowned. The Commissioner under the Workmen's Compensation Act, 1923 awarded compensation of Rs. 4,45,420 with 12 percent interest and a penalty on the employer under Section 4A(3)(b). On the insurance company's appeal, the High Court held that death occurred in the course of employment but did not arise out of it, because bathing in the canal was not incidental to the employment and was at the workman's own peril. The legal heirs appealed. The Supreme Court observed that the Act is beneficial legislation to be interpreted liberally, and that under Section 3 the accident must arise out of and in the course of employment. Applying the doctrine of notional extension of employment, it reasoned that the truck cabin would have been very hot in June, so fetching water for the truck and refreshing himself to drive safely was incidental to the employment. It distinguished a case where a man bathed in a pond after finishing his journey. The Court set aside the High Court's order, restored the Commissioner's order, directed payment within six weeks, and held no penalty arose since the employer had been deleted.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 4A(3)(b)",
+      "kind": "statute",
+      "paragraph": 1
+    },
+    {
+      "text": "(2019) 4 SCC 325",
+      "kind": "case_citation",
+      "paragraph": 4
+    },
+    {
+      "text": "(2009) 13 SCC 405",
+      "kind": "case_citation",
+      "paragraph": 5
+    },
+    {
+      "text": "Section 3 Compensation Act, 1923",
+      "kind": "statute",
+      "paragraph": 8
+    },
+    {
+      "text": "(2014) 14 SCC 21",
+      "kind": "case_citation",
+      "paragraph": 9
+    },
+    {
+      "text": "AIR 1964 SC 193",
+      "kind": "case_citation",
+      "paragraph": 9
+    },
+    {
+      "text": "Section 3(1) Compensation Act, 1923",
+      "kind": "statute",
+      "paragraph": 9
+    },
+    {
+      "text": "(2018) 11 SCC 642",
+      "kind": "case_citation",
+      "paragraph": 10
+    }
+  ]
+}

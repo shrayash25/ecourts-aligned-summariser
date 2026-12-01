@@ -1,0 +1,137 @@
+{
+  "case_id": "SC-2024-0018",
+  "title": "JAIPUR VIDYUT VITRAN NIGAM LTD. & ORS. v. ADANI POWER RAJASTHAN LTD. & ANR.",
+  "court": "Supreme Court of India",
+  "bench": [
+    "ANIRUDDHA BOSE",
+    "SANJAY KUMAR"
+  ],
+  "decision_date": "2024-03-18",
+  "case_number": "DIARYNO AND DIARYYR No. 21994/2022",
+  "neutral_citation": "2024 INSC 213",
+  "case_type": "civil",
+  "category": "contract",
+  "outcome": "dismissed",
+  "statutes": [
+    "Article 8",
+    "Order XII Rule 3 CPC"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2024/english/2024_3_1023_1043_EN.pdf",
+  "summary": "Adani Power Rajasthan Limited, a generating company, filed a miscellaneous application in appeals by the Rajasthan distribution licensees (Jaipur Vidyut Vitran Nigam Ltd. and others) that a three-Judge Bench had disposed of on 31.08.2020. The application sought a direction that the Discoms pay Rs.1376.35 crore as Late Payment Surcharge under Article 8.3.5 of the 2010 Power Purchase Agreement. The earlier judgment had upheld the applicant's change in law claim for the extra cost of imported coal, but had capped interest or late payment surcharge at the State Bank advance rate, not above 9 percent per annum, compounded annually. Review petitions by the Discoms were dismissed. The applicant's contempt petitions were closed, with the question of surcharge left open for an appropriate forum. At the hearing the applicant sought to withdraw the application, but the Discoms opposed it and sought costs. The Court held that, after the appeal was finally disposed of, it was functus officio and that a miscellaneous application could not be used to seek relief not granted, or to indirectly review the main judgment. It noted that such applications lie only in rare cases, such as correcting clerical errors, extending time, or where subsequent events make directions impossible to implement. It dismissed the application and imposed costs of Rs. 50,000 payable to the Supreme Court Legal Aid Committee.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 2(28) Electricity Act, 2003",
+      "kind": "statute",
+      "paragraph": 1
+    },
+    {
+      "text": "Article 8",
+      "kind": "constitution",
+      "paragraph": 2
+    },
+    {
+      "text": "Article 10",
+      "kind": "constitution",
+      "paragraph": 4
+    },
+    {
+      "text": "Article 8",
+      "kind": "constitution",
+      "paragraph": 4
+    },
+    {
+      "text": "Article 145",
+      "kind": "constitution",
+      "paragraph": 10
+    },
+    {
+      "text": "(1980) 4 SCC 680",
+      "kind": "case_citation",
+      "paragraph": 12
+    },
+    {
+      "text": "(1982) 2 SCC 398",
+      "kind": "case_citation",
+      "paragraph": 12
+    },
+    {
+      "text": "(1999) 9 SCC 323",
+      "kind": "case_citation",
+      "paragraph": 12
+    },
+    {
+      "text": "(2000) 7 SCC 296",
+      "kind": "case_citation",
+      "paragraph": 12
+    },
+    {
+      "text": "(2001) 5 SCC 714",
+      "kind": "case_citation",
+      "paragraph": 12
+    },
+    {
+      "text": "(2003) 2 SCC 501",
+      "kind": "case_citation",
+      "paragraph": 12
+    },
+    {
+      "text": "(2004 12 SCC 713",
+      "kind": "case_citation",
+      "paragraph": 12
+    },
+    {
+      "text": "(2004) 5 SCC 222",
+      "kind": "case_citation",
+      "paragraph": 12
+    },
+    {
+      "text": "(2004) 5 SCC 353",
+      "kind": "case_citation",
+      "paragraph": 12
+    },
+    {
+      "text": "(2021) 12 SCC 64",
+      "kind": "case_citation",
+      "paragraph": 12
+    },
+    {
+      "text": "(2023) 10 SCC 817",
+      "kind": "case_citation",
+      "paragraph": 12
+    },
+    {
+      "text": "Section 152",
+      "kind": "statute",
+      "paragraph": 15
+    },
+    {
+      "text": "Article 136",
+      "kind": "constitution",
+      "paragraph": 17
+    },
+    {
+      "text": "Section 112",
+      "kind": "statute",
+      "paragraph": 17
+    },
+    {
+      "text": "Section 148",
+      "kind": "statute",
+      "paragraph": 17
+    },
+    {
+      "text": "Section 152",
+      "kind": "statute",
+      "paragraph": 18
+    },
+    {
+      "text": "Article 8",
+      "kind": "constitution",
+      "paragraph": 21
+    }
+  ]
+}

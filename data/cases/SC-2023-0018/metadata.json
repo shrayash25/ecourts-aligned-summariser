@@ -1,0 +1,1198 @@
+{
+  "case_id": "SC-2023-0018",
+  "title": "DILIP B JIWRAJKA v. UNION OF INDIA & ORS",
+  "court": "Supreme Court of India",
+  "bench": [
+    "D.Y. CHANDRACHUD",
+    "J.B. PARDIWALA",
+    "MANOJ MISRA"
+  ],
+  "decision_date": "2023-11-09",
+  "case_number": "WRIT PETITION (CIVIL) No. 1281/2021",
+  "neutral_citation": "2023 INSC 1018",
+  "case_type": "constitutional",
+  "category": "insolvency",
+  "outcome": "dismissed",
+  "statutes": [
+    "Article 14",
+    "Article 21"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2023/english/2023_16_562_612_EN.pdf",
+  "summary": "A batch of 384 petitions under Article 32 of the Constitution, led by Dilip B Jiwrajka against the Union of India, challenged the constitutional validity of Sections 95 to 100 of the Insolvency and Bankruptcy Code, 2016. These provisions govern insolvency resolution for individuals and partnership firms, including personal guarantors to corporate debtors. They allow a creditor to apply for the process, impose an interim moratorium, provide for a resolution professional to examine the application and report, and leave the decision to the adjudicating authority. The petitioners argued among other things that the process breached natural justice, Article 14 and Article 21, because the debtor was not heard and the resolution professional had wide powers. The Court held that the resolution professional's role under Section 99 is purely facilitative and recommendatory, and that no judicial adjudication occurs before the adjudicating authority decides under Section 100. It held that the debtor can engage with the resolution professional and must be heard by the adjudicating authority, and that this requirement is read into Section 100. The Court found no manifest arbitrariness under Article 14, no impermissible retroactivity and no Article 21 violation. It held Sections 95 to 100 not unconstitutional and dismissed the writ petitions.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Article 32",
+      "kind": "constitution",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 95to100 Insolvency and Bankruptcy Code, 2016",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 94",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "(2021) 9 SCC 321",
+      "kind": "case_citation",
+      "paragraph": 5
+    },
+    {
+      "text": "Section 1(3)",
+      "kind": "statute",
+      "paragraph": 5
+    },
+    {
+      "text": "Section 2(e)",
+      "kind": "statute",
+      "paragraph": 5
+    },
+    {
+      "text": "Section 239(2)(g)",
+      "kind": "statute",
+      "paragraph": 5
+    },
+    {
+      "text": "Section 239(2)(m)",
+      "kind": "statute",
+      "paragraph": 5
+    },
+    {
+      "text": "Section 239(2)(zn)",
+      "kind": "statute",
+      "paragraph": 5
+    },
+    {
+      "text": "Section 249",
+      "kind": "statute",
+      "paragraph": 5
+    },
+    {
+      "text": "Section 78",
+      "kind": "statute",
+      "paragraph": 5
+    },
+    {
+      "text": "Section 79",
+      "kind": "statute",
+      "paragraph": 5
+    },
+    {
+      "text": "Section 94",
+      "kind": "statute",
+      "paragraph": 5
+    },
+    {
+      "text": "Section 60",
+      "kind": "statute",
+      "paragraph": 6
+    },
+    {
+      "text": "Section 3 Recovery of Debts Due to Banks and Financial Institutions Act, 1993",
+      "kind": "statute",
+      "paragraph": 9
+    },
+    {
+      "text": "Section 78",
+      "kind": "statute",
+      "paragraph": 9
+    },
+    {
+      "text": "Section 79(1)",
+      "kind": "statute",
+      "paragraph": 9
+    },
+    {
+      "text": "Section 94(1)",
+      "kind": "statute",
+      "paragraph": 10
+    },
+    {
+      "text": "Section 239",
+      "kind": "statute",
+      "paragraph": 11
+    },
+    {
+      "text": "Section 94",
+      "kind": "statute",
+      "paragraph": 11
+    },
+    {
+      "text": "Section 95",
+      "kind": "statute",
+      "paragraph": 11
+    },
+    {
+      "text": "Section 95(4)",
+      "kind": "statute",
+      "paragraph": 11
+    },
+    {
+      "text": "Section 96",
+      "kind": "statute",
+      "paragraph": 11
+    },
+    {
+      "text": "Section 94",
+      "kind": "statute",
+      "paragraph": 12
+    },
+    {
+      "text": "Section 95",
+      "kind": "statute",
+      "paragraph": 12
+    },
+    {
+      "text": "Section 97(5)",
+      "kind": "statute",
+      "paragraph": 12
+    },
+    {
+      "text": "Section 94",
+      "kind": "statute",
+      "paragraph": 13
+    },
+    {
+      "text": "Section 95",
+      "kind": "statute",
+      "paragraph": 13
+    },
+    {
+      "text": "Section 98",
+      "kind": "statute",
+      "paragraph": 13
+    },
+    {
+      "text": "Section 99",
+      "kind": "statute",
+      "paragraph": 13
+    },
+    {
+      "text": "Section 81",
+      "kind": "statute",
+      "paragraph": 14
+    },
+    {
+      "text": "Section 94",
+      "kind": "statute",
+      "paragraph": 14
+    },
+    {
+      "text": "Section 95",
+      "kind": "statute",
+      "paragraph": 14
+    },
+    {
+      "text": "Section 99",
+      "kind": "statute",
+      "paragraph": 14
+    },
+    {
+      "text": "Section 94",
+      "kind": "statute",
+      "paragraph": 16
+    },
+    {
+      "text": "Section 95",
+      "kind": "statute",
+      "paragraph": 16
+    },
+    {
+      "text": "Section 99(4)",
+      "kind": "statute",
+      "paragraph": 16
+    },
+    {
+      "text": "Section 100",
+      "kind": "statute",
+      "paragraph": 17
+    },
+    {
+      "text": "Section 99",
+      "kind": "statute",
+      "paragraph": 17
+    },
+    {
+      "text": "Section 100",
+      "kind": "statute",
+      "paragraph": 18
+    },
+    {
+      "text": "Section 100",
+      "kind": "statute",
+      "paragraph": 19
+    },
+    {
+      "text": "Section 101",
+      "kind": "statute",
+      "paragraph": 19
+    },
+    {
+      "text": "Section 114",
+      "kind": "statute",
+      "paragraph": 19
+    },
+    {
+      "text": "Section 94",
+      "kind": "statute",
+      "paragraph": 19
+    },
+    {
+      "text": "Section 95",
+      "kind": "statute",
+      "paragraph": 19
+    },
+    {
+      "text": "Section 96",
+      "kind": "statute",
+      "paragraph": 19
+    },
+    {
+      "text": "Section 117",
+      "kind": "statute",
+      "paragraph": 21
+    },
+    {
+      "text": "Section 119",
+      "kind": "statute",
+      "paragraph": 21
+    },
+    {
+      "text": "Section 239",
+      "kind": "statute",
+      "paragraph": 22
+    },
+    {
+      "text": "Section 94",
+      "kind": "statute",
+      "paragraph": 22
+    },
+    {
+      "text": "Section 95",
+      "kind": "statute",
+      "paragraph": 22
+    },
+    {
+      "text": "Section 100",
+      "kind": "statute",
+      "paragraph": 24
+    },
+    {
+      "text": "Section 7",
+      "kind": "statute",
+      "paragraph": 24
+    },
+    {
+      "text": "Section 9",
+      "kind": "statute",
+      "paragraph": 24
+    },
+    {
+      "text": "Section 95",
+      "kind": "statute",
+      "paragraph": 24
+    },
+    {
+      "text": "Section 96",
+      "kind": "statute",
+      "paragraph": 24
+    },
+    {
+      "text": "Section 97(1)",
+      "kind": "statute",
+      "paragraph": 24
+    },
+    {
+      "text": "Section 97(5)",
+      "kind": "statute",
+      "paragraph": 25
+    },
+    {
+      "text": "Article 14",
+      "kind": "constitution",
+      "paragraph": 26
+    },
+    {
+      "text": "Section 100",
+      "kind": "statute",
+      "paragraph": 26
+    },
+    {
+      "text": "Section 95",
+      "kind": "statute",
+      "paragraph": 26
+    },
+    {
+      "text": "Section 97(5)",
+      "kind": "statute",
+      "paragraph": 26
+    },
+    {
+      "text": "Section 99",
+      "kind": "statute",
+      "paragraph": 26
+    },
+    {
+      "text": "Section 99(4)",
+      "kind": "statute",
+      "paragraph": 26
+    },
+    {
+      "text": "Section 95",
+      "kind": "statute",
+      "paragraph": 28
+    },
+    {
+      "text": "Section 97(5)",
+      "kind": "statute",
+      "paragraph": 28
+    },
+    {
+      "text": "Section 99",
+      "kind": "statute",
+      "paragraph": 28
+    },
+    {
+      "text": "Section 99(4)",
+      "kind": "statute",
+      "paragraph": 28
+    },
+    {
+      "text": "Section 100",
+      "kind": "statute",
+      "paragraph": 30
+    },
+    {
+      "text": "Section 14",
+      "kind": "statute",
+      "paragraph": 30
+    },
+    {
+      "text": "Section 7",
+      "kind": "statute",
+      "paragraph": 30
+    },
+    {
+      "text": "Section 9",
+      "kind": "statute",
+      "paragraph": 30
+    },
+    {
+      "text": "Section 94",
+      "kind": "statute",
+      "paragraph": 30
+    },
+    {
+      "text": "Section 95",
+      "kind": "statute",
+      "paragraph": 30
+    },
+    {
+      "text": "Section 96",
+      "kind": "statute",
+      "paragraph": 30
+    },
+    {
+      "text": "Section 99",
+      "kind": "statute",
+      "paragraph": 30
+    },
+    {
+      "text": "Section 99(2)",
+      "kind": "statute",
+      "paragraph": 30
+    },
+    {
+      "text": "Section 100",
+      "kind": "statute",
+      "paragraph": 31
+    },
+    {
+      "text": "Section 101",
+      "kind": "statute",
+      "paragraph": 31
+    },
+    {
+      "text": "Section 14",
+      "kind": "statute",
+      "paragraph": 31
+    },
+    {
+      "text": "Section 96",
+      "kind": "statute",
+      "paragraph": 31
+    },
+    {
+      "text": "Article 14",
+      "kind": "constitution",
+      "paragraph": 32
+    },
+    {
+      "text": "Section 100",
+      "kind": "statute",
+      "paragraph": 32
+    },
+    {
+      "text": "Section 94",
+      "kind": "statute",
+      "paragraph": 32
+    },
+    {
+      "text": "Section 95",
+      "kind": "statute",
+      "paragraph": 32
+    },
+    {
+      "text": "Section 97(5)",
+      "kind": "statute",
+      "paragraph": 32
+    },
+    {
+      "text": "Section 99",
+      "kind": "statute",
+      "paragraph": 32
+    },
+    {
+      "text": "Section 99(3)",
+      "kind": "statute",
+      "paragraph": 32
+    },
+    {
+      "text": "Section 99(6)",
+      "kind": "statute",
+      "paragraph": 32
+    },
+    {
+      "text": "Section 100",
+      "kind": "statute",
+      "paragraph": 33
+    },
+    {
+      "text": "Section 101(2)(c)",
+      "kind": "statute",
+      "paragraph": 35
+    },
+    {
+      "text": "Section 14",
+      "kind": "statute",
+      "paragraph": 35
+    },
+    {
+      "text": "Section 17",
+      "kind": "statute",
+      "paragraph": 35
+    },
+    {
+      "text": "Section 5(27)",
+      "kind": "statute",
+      "paragraph": 35
+    },
+    {
+      "text": "Section 96",
+      "kind": "statute",
+      "paragraph": 35
+    },
+    {
+      "text": "Section 97",
+      "kind": "statute",
+      "paragraph": 35
+    },
+    {
+      "text": "Section 18",
+      "kind": "statute",
+      "paragraph": 37
+    },
+    {
+      "text": "Section 40",
+      "kind": "statute",
+      "paragraph": 37
+    },
+    {
+      "text": "Section 42",
+      "kind": "statute",
+      "paragraph": 37
+    },
+    {
+      "text": "Section 100",
+      "kind": "statute",
+      "paragraph": 39
+    },
+    {
+      "text": "Section 94",
+      "kind": "statute",
+      "paragraph": 39
+    },
+    {
+      "text": "Section 95(4)",
+      "kind": "statute",
+      "paragraph": 39
+    },
+    {
+      "text": "Section 96",
+      "kind": "statute",
+      "paragraph": 39
+    },
+    {
+      "text": "Section 14",
+      "kind": "statute",
+      "paragraph": 40
+    },
+    {
+      "text": "Section 96",
+      "kind": "statute",
+      "paragraph": 40
+    },
+    {
+      "text": "Section 95",
+      "kind": "statute",
+      "paragraph": 41
+    },
+    {
+      "text": "Section 6",
+      "kind": "statute",
+      "paragraph": 42
+    },
+    {
+      "text": "Section 10",
+      "kind": "statute",
+      "paragraph": 43
+    },
+    {
+      "text": "Section 5(5)",
+      "kind": "statute",
+      "paragraph": 43
+    },
+    {
+      "text": "Section 7",
+      "kind": "statute",
+      "paragraph": 43
+    },
+    {
+      "text": "Section 8",
+      "kind": "statute",
+      "paragraph": 43
+    },
+    {
+      "text": "Section 9",
+      "kind": "statute",
+      "paragraph": 43
+    },
+    {
+      "text": "Section 10",
+      "kind": "statute",
+      "paragraph": 46
+    },
+    {
+      "text": "Section 16",
+      "kind": "statute",
+      "paragraph": 46
+    },
+    {
+      "text": "Section 5(12)",
+      "kind": "statute",
+      "paragraph": 46
+    },
+    {
+      "text": "Section 5(27)",
+      "kind": "statute",
+      "paragraph": 46
+    },
+    {
+      "text": "Section 7",
+      "kind": "statute",
+      "paragraph": 46
+    },
+    {
+      "text": "Section 9",
+      "kind": "statute",
+      "paragraph": 46
+    },
+    {
+      "text": "Section 17",
+      "kind": "statute",
+      "paragraph": 47
+    },
+    {
+      "text": "Section 13",
+      "kind": "statute",
+      "paragraph": 48
+    },
+    {
+      "text": "Section 15",
+      "kind": "statute",
+      "paragraph": 48
+    },
+    {
+      "text": "Section 18",
+      "kind": "statute",
+      "paragraph": 48
+    },
+    {
+      "text": "Section 20",
+      "kind": "statute",
+      "paragraph": 48
+    },
+    {
+      "text": "Section 21",
+      "kind": "statute",
+      "paragraph": 49
+    },
+    {
+      "text": "Section 29",
+      "kind": "statute",
+      "paragraph": 49
+    },
+    {
+      "text": "Section 30",
+      "kind": "statute",
+      "paragraph": 49
+    },
+    {
+      "text": "Section 31",
+      "kind": "statute",
+      "paragraph": 49
+    },
+    {
+      "text": "Section 31",
+      "kind": "statute",
+      "paragraph": 50
+    },
+    {
+      "text": "Section 94",
+      "kind": "statute",
+      "paragraph": 50
+    },
+    {
+      "text": "Section 95",
+      "kind": "statute",
+      "paragraph": 50
+    },
+    {
+      "text": "Section 97",
+      "kind": "statute",
+      "paragraph": 50
+    },
+    {
+      "text": "Section 99",
+      "kind": "statute",
+      "paragraph": 51
+    },
+    {
+      "text": "Section 100",
+      "kind": "statute",
+      "paragraph": 52
+    },
+    {
+      "text": "Section 99",
+      "kind": "statute",
+      "paragraph": 52
+    },
+    {
+      "text": "Section 100(1)",
+      "kind": "statute",
+      "paragraph": 53
+    },
+    {
+      "text": "Section 94",
+      "kind": "statute",
+      "paragraph": 53
+    },
+    {
+      "text": "Section 95",
+      "kind": "statute",
+      "paragraph": 53
+    },
+    {
+      "text": "Section 99",
+      "kind": "statute",
+      "paragraph": 53
+    },
+    {
+      "text": "Section 100",
+      "kind": "statute",
+      "paragraph": 54
+    },
+    {
+      "text": "Section 94",
+      "kind": "statute",
+      "paragraph": 54
+    },
+    {
+      "text": "Section 95",
+      "kind": "statute",
+      "paragraph": 54
+    },
+    {
+      "text": "Section 99",
+      "kind": "statute",
+      "paragraph": 54
+    },
+    {
+      "text": "Section 100",
+      "kind": "statute",
+      "paragraph": 55
+    },
+    {
+      "text": "Section 78",
+      "kind": "statute",
+      "paragraph": 55
+    },
+    {
+      "text": "Section 94",
+      "kind": "statute",
+      "paragraph": 55
+    },
+    {
+      "text": "Section 95",
+      "kind": "statute",
+      "paragraph": 55
+    },
+    {
+      "text": "Section 14",
+      "kind": "statute",
+      "paragraph": 56
+    },
+    {
+      "text": "Section 96",
+      "kind": "statute",
+      "paragraph": 56
+    },
+    {
+      "text": "Section 100",
+      "kind": "statute",
+      "paragraph": 57
+    },
+    {
+      "text": "Section 94",
+      "kind": "statute",
+      "paragraph": 57
+    },
+    {
+      "text": "Section 95",
+      "kind": "statute",
+      "paragraph": 57
+    },
+    {
+      "text": "Section 96",
+      "kind": "statute",
+      "paragraph": 57
+    },
+    {
+      "text": "Section 14",
+      "kind": "statute",
+      "paragraph": 58
+    },
+    {
+      "text": "Section 14(1)(a)",
+      "kind": "statute",
+      "paragraph": 58
+    },
+    {
+      "text": "Section 96",
+      "kind": "statute",
+      "paragraph": 58
+    },
+    {
+      "text": "Section 100",
+      "kind": "statute",
+      "paragraph": 59
+    },
+    {
+      "text": "Section 100(1)",
+      "kind": "statute",
+      "paragraph": 59
+    },
+    {
+      "text": "Section 101(2)",
+      "kind": "statute",
+      "paragraph": 59
+    },
+    {
+      "text": "Section 101(2)(c)",
+      "kind": "statute",
+      "paragraph": 59
+    },
+    {
+      "text": "Section 14(1)(b)",
+      "kind": "statute",
+      "paragraph": 59
+    },
+    {
+      "text": "Section 96(1)(b)",
+      "kind": "statute",
+      "paragraph": 59
+    },
+    {
+      "text": "Section 99",
+      "kind": "statute",
+      "paragraph": 59
+    },
+    {
+      "text": "Section 95",
+      "kind": "statute",
+      "paragraph": 65
+    },
+    {
+      "text": "Section 99",
+      "kind": "statute",
+      "paragraph": 65
+    },
+    {
+      "text": "Section 99",
+      "kind": "statute",
+      "paragraph": 66
+    },
+    {
+      "text": "Section 97",
+      "kind": "statute",
+      "paragraph": 67
+    },
+    {
+      "text": "Section 98",
+      "kind": "statute",
+      "paragraph": 67
+    },
+    {
+      "text": "Section 99",
+      "kind": "statute",
+      "paragraph": 67
+    },
+    {
+      "text": "Section 100",
+      "kind": "statute",
+      "paragraph": 68
+    },
+    {
+      "text": "Section 97(5)",
+      "kind": "statute",
+      "paragraph": 68
+    },
+    {
+      "text": "(2019) 4 SCC 17",
+      "kind": "case_citation",
+      "paragraph": 69
+    },
+    {
+      "text": "(2020) 8 SCC 531",
+      "kind": "case_citation",
+      "paragraph": 69
+    },
+    {
+      "text": "AIR 1962 SC 1621",
+      "kind": "case_citation",
+      "paragraph": 69
+    },
+    {
+      "text": "Section 95",
+      "kind": "statute",
+      "paragraph": 69
+    },
+    {
+      "text": "Section 99",
+      "kind": "statute",
+      "paragraph": 69
+    },
+    {
+      "text": "Section 99",
+      "kind": "statute",
+      "paragraph": 70
+    },
+    {
+      "text": "Article 21",
+      "kind": "constitution",
+      "paragraph": 71
+    },
+    {
+      "text": "Section 99(4)",
+      "kind": "statute",
+      "paragraph": 71
+    },
+    {
+      "text": "(2017) 10 SCC 1",
+      "kind": "case_citation",
+      "paragraph": 72
+    },
+    {
+      "text": "Section 97(5)",
+      "kind": "statute",
+      "paragraph": 72
+    },
+    {
+      "text": "Section 99",
+      "kind": "statute",
+      "paragraph": 72
+    },
+    {
+      "text": "Section 100(1)",
+      "kind": "statute",
+      "paragraph": 73
+    },
+    {
+      "text": "Section 94",
+      "kind": "statute",
+      "paragraph": 73
+    },
+    {
+      "text": "Section 95",
+      "kind": "statute",
+      "paragraph": 73
+    },
+    {
+      "text": "Section 100",
+      "kind": "statute",
+      "paragraph": 74
+    },
+    {
+      "text": "Section 97(5)",
+      "kind": "statute",
+      "paragraph": 74
+    },
+    {
+      "text": "Section 99",
+      "kind": "statute",
+      "paragraph": 74
+    },
+    {
+      "text": "Section 99(2)",
+      "kind": "statute",
+      "paragraph": 74
+    },
+    {
+      "text": "Section 94",
+      "kind": "statute",
+      "paragraph": 75
+    },
+    {
+      "text": "Section 95",
+      "kind": "statute",
+      "paragraph": 75
+    },
+    {
+      "text": "Section 99",
+      "kind": "statute",
+      "paragraph": 75
+    },
+    {
+      "text": "Section 95",
+      "kind": "statute",
+      "paragraph": 76
+    },
+    {
+      "text": "Section 99",
+      "kind": "statute",
+      "paragraph": 76
+    },
+    {
+      "text": "Section 239(2)",
+      "kind": "statute",
+      "paragraph": 77
+    },
+    {
+      "text": "Section 94",
+      "kind": "statute",
+      "paragraph": 77
+    },
+    {
+      "text": "Section 95(1)",
+      "kind": "statute",
+      "paragraph": 77
+    },
+    {
+      "text": "Section 95(4)",
+      "kind": "statute",
+      "paragraph": 77
+    },
+    {
+      "text": "Section 100",
+      "kind": "statute",
+      "paragraph": 78
+    },
+    {
+      "text": "Section 94(1)",
+      "kind": "statute",
+      "paragraph": 78
+    },
+    {
+      "text": "Section 95",
+      "kind": "statute",
+      "paragraph": 78
+    },
+    {
+      "text": "Section 99",
+      "kind": "statute",
+      "paragraph": 78
+    },
+    {
+      "text": "Section 100",
+      "kind": "statute",
+      "paragraph": 79
+    },
+    {
+      "text": "Section 94",
+      "kind": "statute",
+      "paragraph": 79
+    },
+    {
+      "text": "Section 95",
+      "kind": "statute",
+      "paragraph": 79
+    },
+    {
+      "text": "Section 99",
+      "kind": "statute",
+      "paragraph": 79
+    },
+    {
+      "text": "(1981) 1 SCC 664",
+      "kind": "case_citation",
+      "paragraph": 80
+    },
+    {
+      "text": "(2004) 2 SCC 447",
+      "kind": "case_citation",
+      "paragraph": 80
+    },
+    {
+      "text": "(2012) 13 SCC 14",
+      "kind": "case_citation",
+      "paragraph": 80
+    },
+    {
+      "text": "Section 100",
+      "kind": "statute",
+      "paragraph": 80
+    },
+    {
+      "text": "Section 94",
+      "kind": "statute",
+      "paragraph": 80
+    },
+    {
+      "text": "Section 95",
+      "kind": "statute",
+      "paragraph": 80
+    },
+    {
+      "text": "Section 99",
+      "kind": "statute",
+      "paragraph": 80
+    },
+    {
+      "text": "Article 14",
+      "kind": "constitution",
+      "paragraph": 81
+    },
+    {
+      "text": "Article 21",
+      "kind": "constitution",
+      "paragraph": 81
+    },
+    {
+      "text": "Section 95",
+      "kind": "statute",
+      "paragraph": 81
+    },
+    {
+      "text": "Section 99",
+      "kind": "statute",
+      "paragraph": 81
+    },
+    {
+      "text": "Section 100",
+      "kind": "statute",
+      "paragraph": 82
+    },
+    {
+      "text": "Section 97(5)",
+      "kind": "statute",
+      "paragraph": 82
+    },
+    {
+      "text": "Section 99",
+      "kind": "statute",
+      "paragraph": 82
+    },
+    {
+      "text": "Section 95",
+      "kind": "statute",
+      "paragraph": 83
+    },
+    {
+      "text": "Article 14",
+      "kind": "constitution",
+      "paragraph": 84
+    },
+    {
+      "text": "Section 95",
+      "kind": "statute",
+      "paragraph": 84
+    },
+    {
+      "text": "Article 14",
+      "kind": "constitution",
+      "paragraph": 85
+    },
+    {
+      "text": "Section 99",
+      "kind": "statute",
+      "paragraph": 85
+    },
+    {
+      "text": "Article 14",
+      "kind": "constitution",
+      "paragraph": 86
+    },
+    {
+      "text": "Article 21",
+      "kind": "constitution",
+      "paragraph": 86
+    },
+    {
+      "text": "Section 100",
+      "kind": "statute",
+      "paragraph": 86
+    },
+    {
+      "text": "Section 94",
+      "kind": "statute",
+      "paragraph": 86
+    },
+    {
+      "text": "Section 95",
+      "kind": "statute",
+      "paragraph": 86
+    },
+    {
+      "text": "Section 96",
+      "kind": "statute",
+      "paragraph": 86
+    },
+    {
+      "text": "Section 97",
+      "kind": "statute",
+      "paragraph": 86
+    },
+    {
+      "text": "Section 97(5)",
+      "kind": "statute",
+      "paragraph": 86
+    },
+    {
+      "text": "Section 99",
+      "kind": "statute",
+      "paragraph": 86
+    },
+    {
+      "text": "Section 99(4)",
+      "kind": "statute",
+      "paragraph": 86
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "case_id": "HC-KAR-2023-0002",
+  "title": "MANOHARA R S v. THE STATE OF KARNATAKA",
+  "court": "High Court of Karnataka",
+  "bench": [
+    "G.NARENDAR",
+    "C.M. POONACHA"
+  ],
+  "decision_date": "2023-06-22",
+  "case_number": "WP/4524/2021",
+  "neutral_citation": null,
+  "case_type": "service",
+  "category": "promotion and seniority",
+  "outcome": "disposed",
+  "statutes": [
+    "Article 162"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-high-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2023/court=29_3/bench=karnataka_bng_old/KAHC010086482021_1_2025-12-10.pdf",
+  "summary": "Several direct-recruit Panchayat Development Officers (PDOs) and others filed interlocutory and impleadment applications in writ petitions before the Karnataka High Court challenging the proceedings of a three-member Committee. The Committee had been constituted under the Court's judgment of 22 June 2023, which had set aside a Tribunal order quashing the 2014 State-wise seniority list of PDOs. The dispute concerned seniority between direct recruits and promotees in the PDO cadre, created in 2009 by merging Panchayat Extension Officer posts. The Committee reported in June 2024 after hearing 176 objections, and the applications sought to set aside its findings and the related notification. The Court noted that challenge was allowed only for patent illegality. The State Government's affidavit said the PDO cadre was a district-level cadre until 2024. It said the 2010 recruits were selected through a common examination but appointed on four different dates in different districts. The State proposed that the first appointment-order date, 19.03.2010, be used as the common seniority date for all direct recruits of that batch, and that promotees' seniority run from their promotion orders. The Court found this stand valid, just and proper, disposed of all the applications with a direction to prepare the PDO seniority list accordingly, and disposed of all pending applications.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Article 162",
+      "kind": "constitution",
+      "paragraph": 3
+    },
+    {
+      "text": "(2017) 4 SCC 620",
+      "kind": "case_citation",
+      "paragraph": 10
+    }
+  ]
+}

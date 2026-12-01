@@ -1,0 +1,41 @@
+{
+  "case_id": "SC-2021-0017",
+  "title": "DEVENDRA PATHAK SARVODAYA COLLEGE OF EDUCATION v. NATIONAL COUNCIL FOR TEACHER EDUCATION AND ORS.",
+  "court": "Supreme Court of India",
+  "bench": [
+    "R.F. NARIMAN",
+    "BHUSHAN RAMKRISHNA GAVAI"
+  ],
+  "decision_date": "2021-08-11",
+  "case_number": "WRIT PETITION (CIVIL) No. 518/2021",
+  "neutral_citation": "2021 INSC 396",
+  "case_type": "constitutional",
+  "category": "education",
+  "outcome": "allowed",
+  "statutes": [
+    "Section 14(1) National Council for Teacher Education Act, 1993"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2021/english/2021_8_439_450_EN.pdf",
+  "summary": "A group of petitioner colleges and institutions filed writ petitions in the Supreme Court against the National Council for Teacher Education (NCTE) and its Regional Committees. They had applied, some as early as 2008 or 2015, for recognition to run B.Ed. and D.El.Ed. courses, and some applications had been pending for as long as six years amid repeated litigation. After scrutiny, visiting team reports and affiliating body certificates, NCTE or its Regional Committees found that the petitioners met the requirements of the NCTE Act, rules and regulations, including norms on instructional facilities, infrastructure and finances. They granted recognition, but only from Academic Session 2022-2023 and not 2021-2022. They relied on the cut-off dates set in an earlier Supreme Court decision, Maa Vaishno Devi Mahila Mahavidyalaya. The Court held that, once satisfied, there was no rational basis to deny recognition from 2021-2022. Counselling had not begun, the delay was not the petitioners' fault but that of NCTE or its Regional Committees, and the Court had itself modified the earlier timeline in other orders. The writ petitions were allowed. The cut-off date was extended, and the petitioners were declared entitled to recognition from 2021-2022. NCTE was to issue formal orders within three days and the States to consider affiliation within 15 days. The colleges could admit students for 2021-2022 and were to be included in counselling.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 14(1) National Council for Teacher Education Act, 1993",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 15",
+      "kind": "statute",
+      "paragraph": 11
+    },
+    {
+      "text": "(2013) 2 SCC 617",
+      "kind": "case_citation",
+      "paragraph": 32
+    }
+  ]
+}

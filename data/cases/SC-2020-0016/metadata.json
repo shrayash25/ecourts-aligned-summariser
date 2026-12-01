@@ -1,0 +1,52 @@
+{
+  "case_id": "SC-2020-0016",
+  "title": "KUSH KALRA v. UNION OF INDIA AND ORS.",
+  "court": "Supreme Court of India",
+  "bench": [
+    "ASHOK BHUSHAN",
+    "M.R. SHAH",
+    "R. SUBHASH REDDY"
+  ],
+  "decision_date": "2020-12-09",
+  "case_number": "WRIT PETITION (CIVIL) No. 1213/2020",
+  "neutral_citation": "2020 INSC 692",
+  "case_type": "family",
+  "category": "fundamental rights",
+  "outcome": "disposed",
+  "statutes": [
+    "Article 32"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2020/english/2020_12_1133_1138_EN.pdf",
+  "summary": "The petitioner filed a public interest writ petition under Article 32 against the practice of States and Union Territories of affixing posters outside the homes of Covid-19 positive persons in home isolation, and of circulating their names in residents' groups. He claimed violation of privacy, dignity and equality under Articles 14, 19 and 21, and said the practice was counterproductive because people avoided testing. Notice was not issued to the States and Union Territories, and the matter was decided after hearing the Solicitor General for the Union of India. The Union said that the Ministry of Health and Family Welfare home isolation guidelines contained no direction on posters, and pointed to a letter of 19.11.2020 reiterating this to the States. The petition recorded that Delhi and Punjab had withdrawn their orders on posters, and a Delhi High Court petition had been disposed of on the Delhi government's statement. The Court found it unnecessary to consider the detailed submissions in view of the guidelines issued under the Disaster Management Act, 2005. It observed that no State or Union Territory is required to paste posters outside such residences, and that they may do so only on a direction by the competent authority under that Act. The writ petition was disposed of accordingly.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Article 32",
+      "kind": "constitution",
+      "paragraph": 1
+    },
+    {
+      "text": "(2017) 10 SCC 1",
+      "kind": "case_citation",
+      "paragraph": 6
+    },
+    {
+      "text": "Article 14",
+      "kind": "constitution",
+      "paragraph": 6
+    },
+    {
+      "text": "Article 19",
+      "kind": "constitution",
+      "paragraph": 6
+    },
+    {
+      "text": "Article 21",
+      "kind": "constitution",
+      "paragraph": 6
+    }
+  ]
+}

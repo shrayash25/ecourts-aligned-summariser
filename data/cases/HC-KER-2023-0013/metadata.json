@@ -1,0 +1,23 @@
+{
+  "case_id": "HC-KER-2023-0013",
+  "title": "ARIF K.P., v. THE DISTRICT MEDICAL OFFICER (HEALTH),",
+  "court": "High Court of Kerala",
+  "bench": [
+    "HONOURABLE MR. JUSTICE ALEXANDER THOMAS",
+    "HONOURABLE MR.JUSTICE C. JAYACHANDRAN"
+  ],
+  "decision_date": "2023-08-02",
+  "case_number": "OP(KAT)/283/2023",
+  "neutral_citation": null,
+  "case_type": "service",
+  "category": "other service",
+  "outcome": "disposed",
+  "statutes": [],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-high-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2023/court=32_4/bench=highcourtofkerala/KLHC010477562023_1_2023-08-02.pdf",
+  "summary": "The petitioner, a clerk under suspension at the District T.B. Centre, Kannur, filed an original petition in the Kerala High Court against a 2023 order of the Kerala Administrative Tribunal in an original application he had brought. At the hearing his counsel told the Court that the document filed as the copy of the original application was actually the copy of a different original application, and had been wrongly marked. The copy of the correct application had been produced only as an additional document. Counsel also said that the Tribunal's final order in the other original application needed to be produced. In view of these mistakes, he asked for leave to withdraw the petition with liberty to file a fresh one with all documents correctly produced, so as to avoid confusion. The Division Bench granted that liberty. The Court did not decide the challenge to the Tribunal's order, and the original petition was dismissed as withdrawn.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": []
+}

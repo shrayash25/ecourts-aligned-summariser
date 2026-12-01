@@ -1,0 +1,36 @@
+{
+  "case_id": "SC-2022-0007",
+  "title": "GAURAV KUMAR BANSAL v. UNION OF INDIA & ORS.",
+  "court": "Supreme Court of India",
+  "bench": [
+    "M.R. SHAH",
+    "B.V. NAGARATHNA"
+  ],
+  "decision_date": "2022-03-24",
+  "case_number": "MISCELLANEOUS APPLICATION No. 1805/2021",
+  "neutral_citation": "2022 INSC 343",
+  "case_type": "constitutional",
+  "category": "other",
+  "outcome": "disposed",
+  "statutes": [
+    "Section 52 Disaster Management Act, 2005"
+  ],
+  "language_original": "pa",
+  "translation_method": "human",
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2022/regional/2022_2_568_573_PUN.pdf",
+  "summary": "This was a miscellaneous application by the Union of India, Ministry of Home Affairs, in a matter in which the Supreme Court had earlier ordered ex gratia payment to family members of people who died due to COVID-19. The Union asked the Court to modify its earlier orders to allow a central agency to carry out a sample scrutiny of the claims processed by States, and to fix an outer time limit of four weeks for claims. The Solicitor General said about 7,38,610 claims had been received, that genuine claimants must by now have come forward, and that open-ended receipt of claims invited false ones. The Court agreed that an outer limit was needed but found four weeks too short. It fixed sixty days from the order for deaths before 20.03.2022 and ninety days from the date of death for future deaths, continued the thirty-day processing period, and allowed late claims to go to the Grievance Redressal Committee in cases of extreme hardship. It ordered wide publicity. Noting that Section 52 of the Disaster Management Act, 2005 punishes false claims, it permitted a random scrutiny of 5% of claims from four named States within three months. The application was disposed of with these directions.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 52 Disaster Management Act, 2005",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 52",
+      "kind": "statute",
+      "paragraph": 6
+    }
+  ]
+}

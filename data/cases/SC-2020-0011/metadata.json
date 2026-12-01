@@ -1,0 +1,111 @@
+{
+  "case_id": "SC-2020-0011",
+  "title": "SHRIPAL BHATI AND ANR. v. STATE OF U.P. AND ORS.",
+  "court": "Supreme Court of India",
+  "bench": [
+    "MOHAN M. SHANTANAGOUDAR",
+    "KRISHNA MURARI"
+  ],
+  "decision_date": "2020-01-29",
+  "case_number": "CIVIL APPEAL No. 802/2020",
+  "neutral_citation": "2020 INSC 102",
+  "case_type": "service",
+  "category": "recruitment and appointment",
+  "outcome": "dismissed",
+  "statutes": [
+    "Section 79(c) Electricity Supply Act, 1948"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2020/english/2020_1_542_555_EN.pdf",
+  "summary": "The appellants, two Assistant Project Engineers (Electrical) at NOIDA, challenged the appointment of respondent no. 4, an officer of U.P. Power Corporation Ltd., as Project Engineer (Electrical) on deputation in 2014 and his absorption in 2015. The High Court dismissed their writ petition. The questions were whether deputation and absorption to this post were permissible under the NOIDA Service Regulations, 1981, and whether the appellants, who said their promotion prospects were affected, could challenge them. The Supreme Court held that Regulation 16 allows recruitment to any post by deputation, and reading Regulation 16(2) to limit Group A posts to direct recruitment and promotion would make that source redundant. The 2005 Recruitment and Promotion Policy, which provided for promotion alone, had never been implemented. The absorption was ordered by the State Government, which the Authority must follow, under rules whose application to employees of the corporation was supported by the 1987 Regulations. The Court also found that neither appellant had the eight years' experience needed for promotion when respondent no. 4 was appointed and absorbed, so they had no standing. The appeal was dismissed without costs.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 3 U.P. Industrial Development Act, 1976",
+      "kind": "statute",
+      "paragraph": 9
+    },
+    {
+      "text": "Section 19",
+      "kind": "statute",
+      "paragraph": 10
+    },
+    {
+      "text": "Section 5",
+      "kind": "statute",
+      "paragraph": 10
+    },
+    {
+      "text": "Section 16",
+      "kind": "statute",
+      "paragraph": 11
+    },
+    {
+      "text": "Section 19",
+      "kind": "statute",
+      "paragraph": 11
+    },
+    {
+      "text": "Section 16(i)(c)",
+      "kind": "statute",
+      "paragraph": 13
+    },
+    {
+      "text": "Article 309",
+      "kind": "constitution",
+      "paragraph": 17
+    },
+    {
+      "text": "Section 79(c) Electricity Supply Act, 1948",
+      "kind": "statute",
+      "paragraph": 19
+    },
+    {
+      "text": "Section 5",
+      "kind": "statute",
+      "paragraph": 20
+    },
+    {
+      "text": "Section 12",
+      "kind": "statute",
+      "paragraph": 22
+    },
+    {
+      "text": "Section 41 U.P. Urban Planning and Development Act",
+      "kind": "statute",
+      "paragraph": 22
+    },
+    {
+      "text": "Section 41 U.P. Urban Planning and Development Act, 1973",
+      "kind": "statute",
+      "paragraph": 22
+    },
+    {
+      "text": "Section 41 U.P. Urban Planning and Development Act, 1976",
+      "kind": "statute",
+      "paragraph": 22
+    },
+    {
+      "text": "Section 79(c) Electricity Supply Act, 1948",
+      "kind": "statute",
+      "paragraph": 22
+    },
+    {
+      "text": "Section 80",
+      "kind": "statute",
+      "paragraph": 22
+    },
+    {
+      "text": "2004 (13) SCC 736",
+      "kind": "case_citation",
+      "paragraph": 26
+    },
+    {
+      "text": "AIR 1976 SC 578",
+      "kind": "case_citation",
+      "paragraph": 26
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "case_id": "HC-DEL-2023-0001",
+  "title": "SARA CARRIERE DUBEY v. ASHISH DUBEY",
+  "court": "High Court of Delhi",
+  "bench": [
+    "SURESH  KUMAR  KAIT",
+    "NEENA BANSAL KRISHNA"
+  ],
+  "decision_date": "2023-08-01",
+  "case_number": "MAT.APP.(F.C.)/148/2023",
+  "neutral_citation": null,
+  "case_type": "family",
+  "category": "child custody",
+  "outcome": "dismissed",
+  "statutes": [
+    "Section 25 Guardian and Wards Act, 1890"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-high-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2023/court=7_26/bench=dhcdb/DLHC010201882023_1_2023-08-01.pdf",
+  "summary": "The appellant, a mother, challenged an order of the Family Court (South), Saket in a guardianship petition filed by the children's father under the Guardian and Wards Act, 1890. The parents had earlier jointly decided to send their two children abroad for studies. The Family Court, after interacting with the children, directed that the son and daughter go to two different schools in the UK in September 2023, with the father bearing all education costs, the mother's yearly visit to the UK and the children's vacation travel, and the children spending vacations with the mother in India. It refused the mother's requests to admit the children to a Delhi school or to the same school in the UK, and to have her relocation costs paid. The High Court bench stressed that the children's welfare is paramount. It noted that the children, whom it also met in chambers, clearly wanted to study abroad and had worked hard for their admissions, that admission to the same school could not be guaranteed, and that the mother's fears lacked a cogent basis. It held that her wish to relocate was not necessary to the children's welfare and could be pursued before an appropriate forum. Finding no merit, the Court dismissed the appeal and disposed of the pending applications.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 10",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 25 Guardian and Wards Act, 1890",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 7",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 12 Guardian and Wards Act, 1890",
+      "kind": "statute",
+      "paragraph": 3
+    },
+    {
+      "text": "Section 151 CPC",
+      "kind": "statute",
+      "paragraph": 3
+    },
+    {
+      "text": "(2019) 7 SCC 490",
+      "kind": "case_citation",
+      "paragraph": 9
+    },
+    {
+      "text": "(2017) 3 SCC 231",
+      "kind": "case_citation",
+      "paragraph": 11
+    }
+  ]
+}

@@ -1,0 +1,249 @@
+{
+  "case_id": "SC-2023-0016",
+  "title": "ALL INDIA JUDGES ASSOCIATION v. UNION OF INDIA & ORS",
+  "court": "Supreme Court of India",
+  "bench": [
+    "D.Y. CHANDRACHUD",
+    "V. RAMASUBRAMANIAN",
+    "PAMIDIGHANTAM SRI NARASIMHA"
+  ],
+  "decision_date": "2023-05-19",
+  "case_number": "WRIT PETITION (CIVIL) No. 643/2015",
+  "neutral_citation": "2023 INSC 564",
+  "case_type": "labour",
+  "category": "pension and retirement",
+  "outcome": "partly_allowed",
+  "statutes": [
+    "Article 21",
+    "Article 50",
+    "Article 14"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2023/english/2023_7_26_84_EN.pdf",
+  "summary": "This writ petition was brought by the All India Judges Association against the Union of India and the States to update the pay and service conditions of the district judiciary. The Court had appointed the Second National Judicial Pay Commission, which submitted its final report on 29.01.2020 covering pay, pension, family pension and allowances. The States and the Union objected, mainly that the 2.81 multiplier should not apply across cadres, that they lacked financial resources, and that their own rules differed on pension and gratuity. The Court restated principles from earlier judicial pay decisions: a unified judiciary needs uniform service conditions, judicial pay cannot be compared with executive staff, independence of the district judiciary is part of the basic structure, and access to an independent judiciary supports fundamental rights. It rejected the financial-resources objection, which it had already rejected earlier, and accepted the Commission's recommendations on pension, family pension, additional pension from age 75, gratuity and death benefits, effective from 01.01.2016. It deferred assistance to pensioners and the New Pension Scheme issue for later. The Court directed High Courts and authorities to amend service rules within three months. It set payment dates for arrears and revised pension, and listed the matter on 17.7.2023 for compliance and allowances.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "(1993) 4 SCC 288",
+      "kind": "case_citation",
+      "paragraph": 3
+    },
+    {
+      "text": "(2002) 4 SCC 247",
+      "kind": "case_citation",
+      "paragraph": 3
+    },
+    {
+      "text": "(2010) 15 SCC 170",
+      "kind": "case_citation",
+      "paragraph": 3
+    },
+    {
+      "text": "(2019) 12 SCC 314",
+      "kind": "case_citation",
+      "paragraph": 5
+    },
+    {
+      "text": "Article 21",
+      "kind": "constitution",
+      "paragraph": 12
+    },
+    {
+      "text": "(2012) 6 SCC 502",
+      "kind": "case_citation",
+      "paragraph": 13
+    },
+    {
+      "text": "Article 50",
+      "kind": "constitution",
+      "paragraph": 13
+    },
+    {
+      "text": "(1993) 4 SCC 288",
+      "kind": "case_citation",
+      "paragraph": 15
+    },
+    {
+      "text": "(1993) 4 SCC 288",
+      "kind": "case_citation",
+      "paragraph": 24
+    },
+    {
+      "text": "Article 50",
+      "kind": "constitution",
+      "paragraph": 24
+    },
+    {
+      "text": "(1993) 4 SCC 288",
+      "kind": "case_citation",
+      "paragraph": 26
+    },
+    {
+      "text": "(2012) 6 SCC 502",
+      "kind": "case_citation",
+      "paragraph": 26
+    },
+    {
+      "text": "(1993) 4 SCC 288",
+      "kind": "case_citation",
+      "paragraph": 27
+    },
+    {
+      "text": "(1993) 4 SCC 441",
+      "kind": "case_citation",
+      "paragraph": 30
+    },
+    {
+      "text": "(1998) 7 SCC 739",
+      "kind": "case_citation",
+      "paragraph": 30
+    },
+    {
+      "text": "(2016) 5 SCC 1",
+      "kind": "case_citation",
+      "paragraph": 30
+    },
+    {
+      "text": "(1980) 1 SCC 81",
+      "kind": "case_citation",
+      "paragraph": 32
+    },
+    {
+      "text": "(1996) 6 SCC 323",
+      "kind": "case_citation",
+      "paragraph": 32
+    },
+    {
+      "text": "(2012) 9 SCC 408",
+      "kind": "case_citation",
+      "paragraph": 32
+    },
+    {
+      "text": "(2016) 8 SCC 509",
+      "kind": "case_citation",
+      "paragraph": 32
+    },
+    {
+      "text": "Article 14",
+      "kind": "constitution",
+      "paragraph": 32
+    },
+    {
+      "text": "Article 21",
+      "kind": "constitution",
+      "paragraph": 32
+    },
+    {
+      "text": "Article 125",
+      "kind": "constitution",
+      "paragraph": 36
+    },
+    {
+      "text": "Article 221",
+      "kind": "constitution",
+      "paragraph": 36
+    },
+    {
+      "text": "(1993) 4 SCC 288",
+      "kind": "case_citation",
+      "paragraph": 43
+    },
+    {
+      "text": "(1993) 4 SCC 288",
+      "kind": "case_citation",
+      "paragraph": 46
+    },
+    {
+      "text": "(2002) 4 SCC 247",
+      "kind": "case_citation",
+      "paragraph": 51
+    },
+    {
+      "text": "(2010) 14 SCC 720",
+      "kind": "case_citation",
+      "paragraph": 51
+    },
+    {
+      "text": "Article 14",
+      "kind": "constitution",
+      "paragraph": 54
+    },
+    {
+      "text": "(1969) 2 SCR 113",
+      "kind": "case_citation",
+      "paragraph": 62
+    },
+    {
+      "text": "(2002) 4 SCC 247",
+      "kind": "case_citation",
+      "paragraph": 67
+    },
+    {
+      "text": "(2010) 15 SCC 170",
+      "kind": "case_citation",
+      "paragraph": 67
+    },
+    {
+      "text": "(2022) 7 SCC 494",
+      "kind": "case_citation",
+      "paragraph": 67
+    },
+    {
+      "text": "(1998) 2 SCC 688",
+      "kind": "case_citation",
+      "paragraph": 79
+    },
+    {
+      "text": "(2008) 12 SCC 219",
+      "kind": "case_citation",
+      "paragraph": 79
+    },
+    {
+      "text": "Section 7 Industrial Tribunals Act, 1947",
+      "kind": "statute",
+      "paragraph": 79
+    },
+    {
+      "text": "Section 7A Industrial Tribunals Act, 1947",
+      "kind": "statute",
+      "paragraph": 79
+    },
+    {
+      "text": "Section 11 CrPC",
+      "kind": "statute",
+      "paragraph": 81
+    },
+    {
+      "text": "Section 13 CrPC",
+      "kind": "statute",
+      "paragraph": 81
+    },
+    {
+      "text": "Section 261",
+      "kind": "statute",
+      "paragraph": 82
+    },
+    {
+      "text": "(1998) 2 SCC 688",
+      "kind": "case_citation",
+      "paragraph": 83
+    },
+    {
+      "text": "(2008) 12 SCC 219",
+      "kind": "case_citation",
+      "paragraph": 83
+    },
+    {
+      "text": "(2014) 14 SCC 444",
+      "kind": "case_citation",
+      "paragraph": 91
+    },
+    {
+      "text": "(2009) 14 SCC 49",
+      "kind": "case_citation",
+      "paragraph": 93
+    }
+  ]
+}

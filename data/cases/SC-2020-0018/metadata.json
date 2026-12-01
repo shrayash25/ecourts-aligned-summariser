@@ -1,0 +1,156 @@
+{
+  "case_id": "SC-2020-0018",
+  "title": "THE WORKMEN THROUGH THE CONVENER FCI LABOUR FEDERATION v. RAVUTHAR DAWOOD NASEEM",
+  "court": "Supreme Court of India",
+  "bench": [
+    "A.M. KHANWILKAR",
+    "DINESH MAHESHWARI"
+  ],
+  "decision_date": "2020-05-19",
+  "case_number": "REF. U/A 317(1) No. 10511/2011",
+  "neutral_citation": "2020 INSC 401",
+  "case_type": "labour",
+  "category": "contempt",
+  "outcome": "dismissed",
+  "statutes": [
+    "Section 10(1)(d) Industrial Disputes Act, 1947"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2020/english/2020_6_642_665_EN.pdf",
+  "summary": "A group of contempt petitions was filed by workmen's unions against the Food Corporation of India and its officers for not complying with the Supreme Court's judgment of 20.8.2018. That judgment had upheld awards of the Industrial Tribunal, Tamil Nadu, confirmed by the Madras High Court, directing the Corporation to regularise and departmentalise contract and casual labourers at its southern depots. The petitioners said the direction meant regularisation under the Departmental Labour System. The Corporation said it had already regularised the eligible workers under the Direct Payment System, that this was its policy since 1991, that the references and awards did not specify any system, that the Departmental Labour System had been notified a dying cadre, and that the financial burden would be very large. The Supreme Court held that civil contempt requires wilful disobedience beyond reasonable doubt. It found that neither the references, the awards, the High Court decisions nor its own judgment had directed regularisation specifically under the Departmental Labour System, and that the general direction left the Corporation to follow its policy and regularise under the Direct Payment System. It distinguished other cases in which clear directions had been given, and held that no case for contempt was made out. The petitions were dismissed and the show cause notices discharged.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 10(1) CL (R and A) Act",
+      "kind": "statute",
+      "paragraph": 3
+    },
+    {
+      "text": "Section 10(1)(d) Industrial Disputes Act, 1947",
+      "kind": "statute",
+      "paragraph": 3
+    },
+    {
+      "text": "Section 10(1) Contract Labour (Regulation and Abolition) Act",
+      "kind": "statute",
+      "paragraph": 5
+    },
+    {
+      "text": "(1985) 2 SCC 136",
+      "kind": "case_citation",
+      "paragraph": 9
+    },
+    {
+      "text": "(2001) 7 SCC 1",
+      "kind": "case_citation",
+      "paragraph": 9
+    },
+    {
+      "text": "(2019) 8 SCALE 124",
+      "kind": "case_citation",
+      "paragraph": 9
+    },
+    {
+      "text": "(2010) 12 SCC 770",
+      "kind": "case_citation",
+      "paragraph": 10
+    },
+    {
+      "text": "(2014) 16 SCC 88",
+      "kind": "case_citation",
+      "paragraph": 10
+    },
+    {
+      "text": "(2014) 7 SCC 416",
+      "kind": "case_citation",
+      "paragraph": 10
+    },
+    {
+      "text": "(1985) 1 SCC 591",
+      "kind": "case_citation",
+      "paragraph": 12
+    },
+    {
+      "text": "(1989) 4 SCC 255",
+      "kind": "case_citation",
+      "paragraph": 12
+    },
+    {
+      "text": "(1992) 4 SCC 697",
+      "kind": "case_citation",
+      "paragraph": 12
+    },
+    {
+      "text": "(1994) 6 SCC 332",
+      "kind": "case_citation",
+      "paragraph": 12
+    },
+    {
+      "text": "(2000) 3 SCC 282",
+      "kind": "case_citation",
+      "paragraph": 12
+    },
+    {
+      "text": "(2001) 7 SCC 530",
+      "kind": "case_citation",
+      "paragraph": 12
+    },
+    {
+      "text": "(2002) 4 SCC 21",
+      "kind": "case_citation",
+      "paragraph": 12
+    },
+    {
+      "text": "(2003) 11 SCC 1",
+      "kind": "case_citation",
+      "paragraph": 12
+    },
+    {
+      "text": "(2004) 1 SCC 360",
+      "kind": "case_citation",
+      "paragraph": 12
+    },
+    {
+      "text": "(2006) 1 SCC 275",
+      "kind": "case_citation",
+      "paragraph": 12
+    },
+    {
+      "text": "(2008) 14 SCC 392",
+      "kind": "case_citation",
+      "paragraph": 12
+    },
+    {
+      "text": "(2008) 16 SCC 592",
+      "kind": "case_citation",
+      "paragraph": 12
+    },
+    {
+      "text": "(2010) 3 SCC 705",
+      "kind": "case_citation",
+      "paragraph": 12
+    },
+    {
+      "text": "(2013) 9 SCC 600",
+      "kind": "case_citation",
+      "paragraph": 12
+    },
+    {
+      "text": "(2013) 9 SCC 753",
+      "kind": "case_citation",
+      "paragraph": 12
+    },
+    {
+      "text": "(2014) 16 SCC 204",
+      "kind": "case_citation",
+      "paragraph": 12
+    },
+    {
+      "text": "(2018) 9 SCC 469",
+      "kind": "case_citation",
+      "paragraph": 12
+    }
+  ]
+}

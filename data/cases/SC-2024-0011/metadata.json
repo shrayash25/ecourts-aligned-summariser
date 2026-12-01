@@ -1,0 +1,36 @@
+{
+  "case_id": "SC-2024-0011",
+  "title": "SUGIRTHA v. GOWTHAM",
+  "court": "Supreme Court of India",
+  "bench": [
+    "VIKRAM NATH",
+    "PRASANNA BHALACHANDRA VARALE"
+  ],
+  "decision_date": "2024-12-19",
+  "case_number": "No. 14833/2024",
+  "neutral_citation": "2024 INSC 1036",
+  "case_type": "family",
+  "category": "child custody",
+  "outcome": "partly_allowed",
+  "statutes": [
+    "Section 13(1)(ia) Hindu Marriage Act, 1955"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2024/english/2024_12_2089_2094_EN.pdf",
+  "summary": "The appellant mother challenged a Madras High Court judgment dismissing her miscellaneous appeal against interim visitation rights given to the respondent father during divorce proceedings. The parties, both doctors, married in 2021 and had a daughter born in June 2022; they lived separately from August 2022. The mother sought divorce under Section 13(1)(ia) of the Hindu Marriage Act, 1955 on the ground of cruelty, alleging domestic violence against her and the child. The Family Court, on the father's application under Section 26 of the Act, ordered the mother to bring the child every Sunday morning to a temple in Karur for the father to meet her. The High Court modified this to Sunday visits from 10 AM to 2 PM at Karur for two months and then alternate weekends. The mother's limited grievance was that Karur is about 150 kilometres from her home in Madurai, which made the travel hard on a two-year-old. The Supreme Court said the father's right to meet his child could not override the child's interest, and that the allegations of violence could not be decided at this stage. It found no cogent reasons for fixing Karur and held that the child's welfare was paramount. It shifted the venue to Madurai, in a public park or temple, with the mother present about ten feet away, on Sundays from 10 AM to 2 PM. The appeal was partly allowed on the place of visitation.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 13(1)(ia) Hindu Marriage Act, 1955",
+      "kind": "statute",
+      "paragraph": 3
+    },
+    {
+      "text": "Section 26",
+      "kind": "statute",
+      "paragraph": 4
+    }
+  ]
+}

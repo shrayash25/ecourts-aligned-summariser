@@ -1,0 +1,80 @@
+{
+  "case_id": "HC-MAD-2023-0011",
+  "title": "JOINT DIRECTOR v. M/S.MADURA COATS PVT LTD.,",
+  "court": "Madras High Court",
+  "bench": [
+    "HONOURABLE MR JUSTICE R.VIJAYAKUMAR"
+  ],
+  "decision_date": "2023-03-15",
+  "case_number": "CMA(MD)/200/2017",
+  "neutral_citation": null,
+  "case_type": "labour",
+  "category": "other labour",
+  "outcome": "remanded",
+  "statutes": [
+    "Section 18(1) Industrial Disputes Act"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-high-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2023/court=33_10/bench=mdubench/HCMD011010652017_1_2023-03-15.pdf",
+  "summary": "The appellants, the Joint Director and Recovery Officer of the Employees State Insurance Corporation, appealed under Section 82 of the ESI Act, 1948 against an ESI Court order that set aside their levy of damages on the respondent, Madura Coats Private Ltd., a textile mill at Tuticorin. The Corporation had levied Rs.6,94,601 under Section 85(B) for delayed payment of contribution on interim relief paid under a 1999 settlement, for December 1999 to July 2006. The mill paid the contribution on 22.09.2006, after the Supreme Court held on 19.07.2005 that interim relief counts as wages. Until then, a 2001 Madras High Court judgment had held the opposite. The ESI Court set aside the levy entirely. The High Court agreed that until 19.07.2005 the earlier High Court judgment prevailed, so the mill could not be faulted for that period. After that date, however, the mill could not claim to be unaware of the position, and it was in delay from 20.07.2005 to 21.09.2006. The levy could therefore not be set aside entirely. The High Court set aside both the ESI Court's order and the Corporation's order of 02.12.2006 and remitted the matter to the first appellant. The Corporation was to issue a fresh show cause notice and pass fresh orders for the period 20.07.2005 to 21.09.2006. The appeal was partly allowed.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 82 ESI Act, 1948",
+      "kind": "statute",
+      "paragraph": 0
+    },
+    {
+      "text": "Section 82 E.S.I Act",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 85 (B) of the ESI Act, 1948",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 18(1) Industrial Disputes Act",
+      "kind": "statute",
+      "paragraph": 3
+    },
+    {
+      "text": "Section 45A",
+      "kind": "statute",
+      "paragraph": 5
+    },
+    {
+      "text": "Section 85(b)",
+      "kind": "statute",
+      "paragraph": 6
+    },
+    {
+      "text": "Section 85(b)",
+      "kind": "statute",
+      "paragraph": 7
+    },
+    {
+      "text": "Section 85(b)",
+      "kind": "statute",
+      "paragraph": 8
+    },
+    {
+      "text": "Section 85 (B) of the E.S.I. Act",
+      "kind": "statute",
+      "paragraph": 9
+    },
+    {
+      "text": "Section 18(1) Industrial Disputes Act",
+      "kind": "statute",
+      "paragraph": 11
+    },
+    {
+      "text": "Section 85(b)",
+      "kind": "statute",
+      "paragraph": 13
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "case_id": "HC-BOM-2023-0009",
+  "title": "MUNICIPAL COMMISSIONER, PUNE MUNICIPAL CORPORATION AND ANR. v. SHRI. ASHISH LAXMAN CHAVAN",
+  "court": "High Court of Bombay",
+  "bench": [
+    "SHRI JUSTICE SANDEEP V. MARNE"
+  ],
+  "decision_date": "2023-11-01",
+  "case_number": "WP/8953/2018",
+  "neutral_citation": "2023:BHC-AS:33175",
+  "case_type": "labour",
+  "category": "industrial dispute",
+  "outcome": "allowed",
+  "statutes": [
+    "Section 28(1) Maharashtra Recognition of Trade Unions and Prevention of Unfair Labour Practices Act, 1971"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-high-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2023/court=27_1/bench=newas/HCBM010286902016_1_2023-11-01.pdf",
+  "summary": "The Pune Municipal Corporation filed a group of writ petitions against orders of the Industrial Court in complaints by its employees posted in the Octroi Department. The employees claimed unpaid 'Mushahira', a 20 percent incentive on compromise fees recovered from octroi evaders, under a 1984 Standing Committee resolution. The payment had been stopped from 2008-2009. The Industrial Court found an unfair labour practice and ordered payment within three months, with interest at 6 percent on default. The Corporation argued that the Octroi Department was not an industry and that the complaints were time barred and without any right. The High Court left open whether the Octroi Department is an industry, because earlier decisions diverged. On the merits it held that Section 51 of the Maharashtra Municipal Corporations Act, 1949 treats any grant of special pay or allowances as the creation of a new post needing prior State Government sanction, and nothing showed that sanction was obtained. It also held that the resolution made payment depend on the Municipal Commissioner approving the vehicles, so no right to demand it arose. The Court held that the Corporation had rightly discontinued the scheme, set aside the Industrial Court's orders and made the Rule absolute, with no order as to costs.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 28(1) Maharashtra Recognition of Trade Unions and Prevention of Unfair Labour Practices Act, 1971",
+      "kind": "statute",
+      "paragraph": 3
+    },
+    {
+      "text": "(2003) 9 SCC 290",
+      "kind": "case_citation",
+      "paragraph": 8
+    },
+    {
+      "text": "2003 (10) SCALE 481",
+      "kind": "case_citation",
+      "paragraph": 8
+    },
+    {
+      "text": "Section 25F",
+      "kind": "statute",
+      "paragraph": 13
+    },
+    {
+      "text": "Section 25F(b) Industrial Disputes Act",
+      "kind": "statute",
+      "paragraph": 13
+    },
+    {
+      "text": "Section 51 Maharashtra Municipal Corporations Act, 1949",
+      "kind": "statute",
+      "paragraph": 20
+    },
+    {
+      "text": "Section 53",
+      "kind": "statute",
+      "paragraph": 20
+    },
+    {
+      "text": "Section 51",
+      "kind": "statute",
+      "paragraph": 21
+    }
+  ]
+}

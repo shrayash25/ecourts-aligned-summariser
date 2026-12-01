@@ -1,0 +1,373 @@
+{
+  "case_id": "SC-2023-0002",
+  "title": "CENTRAL BOARD OF DAWOODI BOHRA COMMUNITY & ANR. v. THE STATE OF MAHARASHTRA &ANR.",
+  "court": "Supreme Court of India",
+  "bench": [
+    "SANJAY KISHAN KAUL",
+    "SANJIV KHANNA",
+    "ABHAY S. OKA",
+    "VIKRAM NATH",
+    "J.K. MAHESHWARI"
+  ],
+  "decision_date": "2023-02-10",
+  "case_number": "WRIT PETITION (CIVIL) No. 740/1986",
+  "neutral_citation": "2023 INSC 115",
+  "case_type": "constitutional",
+  "category": "fundamental rights",
+  "outcome": "other",
+  "statutes": [
+    "Article 26",
+    "Article 25",
+    "Article 26(b)",
+    "Article 21",
+    "Article 17"
+  ],
+  "language_original": "hi",
+  "translation_method": "human",
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2023/regional/2023_1_293_316_HIN.pdf",
+  "summary": "The petitioners, the Central Board of the Dawoodi Bohra community and another, filed a writ petition in 1986 asking for a direction to the State of Maharashtra to give effect to the Bombay Protection of Ex-communication Act, 1949, after reconsideration of a Constitution Bench decision that had struck down that Act as violating Article 26(b) in respect of the community's head's power to ex-communicate. A Constitution Bench of five Judges heard the preliminary issue whether that decision needed reconsideration. The Ex-communication Act had meanwhile been repealed by the Maharashtra Protection of People from Social Boycott Act, 2016, and the respondent, the community's head, argued that nothing survived. The Court held that the petition survived, since the earlier decision had invalidated the whole Act though it considered only the Dawoodi Bohra community, and the question remained whether the head's power to ex-communicate was protected by Article 26(b). It noted that Article 26 is subject to morality, that the earlier decision did not consider the argument on morality or balance Article 26(b) against other fundamental rights such as Article 21, and that these questions were pending before a nine-Judge Bench in the Sabarimala review. It directed that the petition be tagged with the review petition before the nine-Judge Bench and asked the Registry to seek the Chief Justice's directions.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Article 32",
+      "kind": "constitution",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 2 Ex-communication Act",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 3 Ex-communication Act",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "Article 25",
+      "kind": "constitution",
+      "paragraph": 3
+    },
+    {
+      "text": "Article 26",
+      "kind": "constitution",
+      "paragraph": 3
+    },
+    {
+      "text": "Article 26(b)",
+      "kind": "constitution",
+      "paragraph": 3
+    },
+    {
+      "text": "AIR 1962 SC 853",
+      "kind": "case_citation",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 20 Redressal) Act, 2016",
+      "kind": "statute",
+      "paragraph": 5
+    },
+    {
+      "text": "2005 (2) SCC 673",
+      "kind": "case_citation",
+      "paragraph": 6
+    },
+    {
+      "text": "AIR 1962 SC 853",
+      "kind": "case_citation",
+      "paragraph": 6
+    },
+    {
+      "text": "2014 (9) SCC 1",
+      "kind": "case_citation",
+      "paragraph": 7
+    },
+    {
+      "text": "2018 (10) SCC 1",
+      "kind": "case_citation",
+      "paragraph": 7
+    },
+    {
+      "text": "2018 (8) SCC 501",
+      "kind": "case_citation",
+      "paragraph": 7
+    },
+    {
+      "text": "2019 (11) SCC 1",
+      "kind": "case_citation",
+      "paragraph": 7
+    },
+    {
+      "text": "Article 17",
+      "kind": "constitution",
+      "paragraph": 7
+    },
+    {
+      "text": "Article 19(1)(a)",
+      "kind": "constitution",
+      "paragraph": 7
+    },
+    {
+      "text": "Article 19(1)(c)",
+      "kind": "constitution",
+      "paragraph": 7
+    },
+    {
+      "text": "Article 25",
+      "kind": "constitution",
+      "paragraph": 7
+    },
+    {
+      "text": "Article 25(2)",
+      "kind": "constitution",
+      "paragraph": 7
+    },
+    {
+      "text": "Article 26",
+      "kind": "constitution",
+      "paragraph": 7
+    },
+    {
+      "text": "Article 26",
+      "kind": "constitution",
+      "paragraph": 9
+    },
+    {
+      "text": "Article 14",
+      "kind": "constitution",
+      "paragraph": 10
+    },
+    {
+      "text": "Article 17",
+      "kind": "constitution",
+      "paragraph": 10
+    },
+    {
+      "text": "Article 19",
+      "kind": "constitution",
+      "paragraph": 10
+    },
+    {
+      "text": "Article 21",
+      "kind": "constitution",
+      "paragraph": 10
+    },
+    {
+      "text": "Article 26",
+      "kind": "constitution",
+      "paragraph": 10
+    },
+    {
+      "text": "2020 (2) SCC 1",
+      "kind": "case_citation",
+      "paragraph": 11
+    },
+    {
+      "text": "Article 25",
+      "kind": "constitution",
+      "paragraph": 11
+    },
+    {
+      "text": "Article 26",
+      "kind": "constitution",
+      "paragraph": 11
+    },
+    {
+      "text": "Article 26(b)",
+      "kind": "constitution",
+      "paragraph": 11
+    },
+    {
+      "text": "Article 26",
+      "kind": "constitution",
+      "paragraph": 13
+    },
+    {
+      "text": "2020 (3) SCC 52",
+      "kind": "case_citation",
+      "paragraph": 15
+    },
+    {
+      "text": "Section 2",
+      "kind": "statute",
+      "paragraph": 15
+    },
+    {
+      "text": "Section 3",
+      "kind": "statute",
+      "paragraph": 15
+    },
+    {
+      "text": "Article 25",
+      "kind": "constitution",
+      "paragraph": 16
+    },
+    {
+      "text": "Article 26",
+      "kind": "constitution",
+      "paragraph": 16
+    },
+    {
+      "text": "Article 26(b)",
+      "kind": "constitution",
+      "paragraph": 16
+    },
+    {
+      "text": "Article 25",
+      "kind": "constitution",
+      "paragraph": 17
+    },
+    {
+      "text": "Article 26",
+      "kind": "constitution",
+      "paragraph": 17
+    },
+    {
+      "text": "Article 26(b)",
+      "kind": "constitution",
+      "paragraph": 17
+    },
+    {
+      "text": "Article 25",
+      "kind": "constitution",
+      "paragraph": 18
+    },
+    {
+      "text": "Article 26",
+      "kind": "constitution",
+      "paragraph": 18
+    },
+    {
+      "text": "Article 26(b)",
+      "kind": "constitution",
+      "paragraph": 19
+    },
+    {
+      "text": "Section 2(a)",
+      "kind": "statute",
+      "paragraph": 19
+    },
+    {
+      "text": "Article 26",
+      "kind": "constitution",
+      "paragraph": 20
+    },
+    {
+      "text": "1986 (3) SCC 156",
+      "kind": "case_citation",
+      "paragraph": 22
+    },
+    {
+      "text": "2017 (10) SCC 1",
+      "kind": "case_citation",
+      "paragraph": 22
+    },
+    {
+      "text": "Article 21",
+      "kind": "constitution",
+      "paragraph": 23
+    },
+    {
+      "text": "Article 25",
+      "kind": "constitution",
+      "paragraph": 24
+    },
+    {
+      "text": "Article 26",
+      "kind": "constitution",
+      "paragraph": 24
+    },
+    {
+      "text": "Article 26(b)",
+      "kind": "constitution",
+      "paragraph": 24
+    },
+    {
+      "text": "Article 25",
+      "kind": "constitution",
+      "paragraph": 25
+    },
+    {
+      "text": "Article 26",
+      "kind": "constitution",
+      "paragraph": 25
+    },
+    {
+      "text": "1947 SCC OnLine PC 63",
+      "kind": "case_citation",
+      "paragraph": 28
+    },
+    {
+      "text": "Article 26",
+      "kind": "constitution",
+      "paragraph": 28
+    },
+    {
+      "text": "Article 26(b)",
+      "kind": "constitution",
+      "paragraph": 28
+    },
+    {
+      "text": "Article 25",
+      "kind": "constitution",
+      "paragraph": 29
+    },
+    {
+      "text": "AIR 1958 SC 255",
+      "kind": "case_citation",
+      "paragraph": 30
+    },
+    {
+      "text": "Article 25(1)",
+      "kind": "constitution",
+      "paragraph": 30
+    },
+    {
+      "text": "Article 26",
+      "kind": "constitution",
+      "paragraph": 30
+    },
+    {
+      "text": "Article 26(b)",
+      "kind": "constitution",
+      "paragraph": 30
+    },
+    {
+      "text": "Article 21",
+      "kind": "constitution",
+      "paragraph": 31
+    },
+    {
+      "text": "Article 21",
+      "kind": "constitution",
+      "paragraph": 32
+    },
+    {
+      "text": "Article 26(b)",
+      "kind": "constitution",
+      "paragraph": 32
+    },
+    {
+      "text": "Article 14",
+      "kind": "constitution",
+      "paragraph": 33
+    },
+    {
+      "text": "Article 25",
+      "kind": "constitution",
+      "paragraph": 33
+    },
+    {
+      "text": "Article 25(1)",
+      "kind": "constitution",
+      "paragraph": 33
+    },
+    {
+      "text": "Article 26",
+      "kind": "constitution",
+      "paragraph": 33
+    }
+  ]
+}

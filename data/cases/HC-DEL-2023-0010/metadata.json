@@ -1,0 +1,796 @@
+{
+  "case_id": "HC-DEL-2023-0010",
+  "title": "BHOLE NATH FOODS LIMITED. v. DEPUTY COMMISSIONER OF INCOME TAX, CIRCLE-4-2, DELHI & ANR.",
+  "court": "High Court of Delhi",
+  "bench": [
+    "RAJIV SHAKDHER",
+    "MR. GIRISH KATHPALIA"
+  ],
+  "decision_date": "2023-11-10",
+  "case_number": "W.P.(C)/1751/2023",
+  "neutral_citation": null,
+  "case_type": "tax",
+  "category": "income tax",
+  "outcome": "allowed",
+  "statutes": [
+    "Article 142"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-high-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2023/court=7_26/bench=dhcdb/DLHC010042222023_1_2023-11-10.pdf",
+  "summary": "A large batch of writ petitions by assessees (individuals, companies and a trust) challenged orders under Section 148A(d) and notices under Section 148 of the Income Tax Act, 1961 for Assessment Years 2016-17 and 2017-18, along with, in some cases, a CBDT Instruction of 11 May 2022. The common question was whether the notices were within the limitation in Section 149(1)(a), as substituted by the Finance Act 2021, when the alleged escaped income was below Rs.50 lakhs, so that the extended period under Section 149(1)(b) was unavailable. The revenue relied on the Supreme Court's decision in Ashish Agarwal, the Taxation and Other Laws (Relaxation and Amendment of Certain Provisions) Act, 2020 and its notifications, and a theory that the notices travelled back in time to their original dates. The High Court examined the new regime and its background and held that it could not accept this reading. It concluded that the impugned orders and notices could not be sustained, and declared the passages of the Instruction propounding the travel back in time theory bad in law. The writ petitions were disposed of on those terms.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 148 Income Tax Act, 1961",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 149",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 149(1)",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "(2023) 1 SCC 617",
+      "kind": "case_citation",
+      "paragraph": 3
+    },
+    {
+      "text": "Article 123",
+      "kind": "constitution",
+      "paragraph": 3
+    },
+    {
+      "text": "Section 119 Act and the Taxation and Other Laws (Relaxation and Amendment of Certain Provisions) Act, 2020",
+      "kind": "statute",
+      "paragraph": 3
+    },
+    {
+      "text": "Section 148",
+      "kind": "statute",
+      "paragraph": 3
+    },
+    {
+      "text": "Section 149(1)(a)",
+      "kind": "statute",
+      "paragraph": 3
+    },
+    {
+      "text": "Section 2(1)(a)",
+      "kind": "statute",
+      "paragraph": 5
+    },
+    {
+      "text": "Section 2(1)(a)(ii)",
+      "kind": "statute",
+      "paragraph": 5
+    },
+    {
+      "text": "Section 3(1)",
+      "kind": "statute",
+      "paragraph": 5
+    },
+    {
+      "text": "Section 3(1)(a)",
+      "kind": "statute",
+      "paragraph": 5
+    },
+    {
+      "text": "Section 3(1)",
+      "kind": "statute",
+      "paragraph": 6
+    },
+    {
+      "text": "Section 147",
+      "kind": "statute",
+      "paragraph": 7
+    },
+    {
+      "text": "Section 148",
+      "kind": "statute",
+      "paragraph": 7
+    },
+    {
+      "text": "Section 148A",
+      "kind": "statute",
+      "paragraph": 7
+    },
+    {
+      "text": "Section 149",
+      "kind": "statute",
+      "paragraph": 7
+    },
+    {
+      "text": "Section 151A",
+      "kind": "statute",
+      "paragraph": 7
+    },
+    {
+      "text": "Section 148",
+      "kind": "statute",
+      "paragraph": 10
+    },
+    {
+      "text": "Section 149",
+      "kind": "statute",
+      "paragraph": 10
+    },
+    {
+      "text": "Section 151",
+      "kind": "statute",
+      "paragraph": 10
+    },
+    {
+      "text": "Section 148",
+      "kind": "statute",
+      "paragraph": 11
+    },
+    {
+      "text": "Section 149",
+      "kind": "statute",
+      "paragraph": 13
+    },
+    {
+      "text": "Article 142",
+      "kind": "constitution",
+      "paragraph": 15
+    },
+    {
+      "text": "Section 148",
+      "kind": "statute",
+      "paragraph": 15
+    },
+    {
+      "text": "Section 148A(b)",
+      "kind": "statute",
+      "paragraph": 15
+    },
+    {
+      "text": "Section 148",
+      "kind": "statute",
+      "paragraph": 17
+    },
+    {
+      "text": "Section 148A(b)",
+      "kind": "statute",
+      "paragraph": 17
+    },
+    {
+      "text": "Section 148A(c)",
+      "kind": "statute",
+      "paragraph": 17
+    },
+    {
+      "text": "Section 148A(d)",
+      "kind": "statute",
+      "paragraph": 17
+    },
+    {
+      "text": "Section 149",
+      "kind": "statute",
+      "paragraph": 17
+    },
+    {
+      "text": "Section 149(1)(a)",
+      "kind": "statute",
+      "paragraph": 17
+    },
+    {
+      "text": "Section 148",
+      "kind": "statute",
+      "paragraph": 18
+    },
+    {
+      "text": "Section 148",
+      "kind": "statute",
+      "paragraph": 19
+    },
+    {
+      "text": "Section 148A(b)",
+      "kind": "statute",
+      "paragraph": 19
+    },
+    {
+      "text": "Section 149",
+      "kind": "statute",
+      "paragraph": 19
+    },
+    {
+      "text": "Section 149(1)(a)",
+      "kind": "statute",
+      "paragraph": 19
+    },
+    {
+      "text": "Section 14",
+      "kind": "statute",
+      "paragraph": 20
+    },
+    {
+      "text": "Section 142(1)",
+      "kind": "statute",
+      "paragraph": 20
+    },
+    {
+      "text": "Section 143(1)",
+      "kind": "statute",
+      "paragraph": 20
+    },
+    {
+      "text": "Section 148",
+      "kind": "statute",
+      "paragraph": 20
+    },
+    {
+      "text": "Section 7 Insolvency and Bankruptcy Code, 2016",
+      "kind": "statute",
+      "paragraph": 20
+    },
+    {
+      "text": "Section 148",
+      "kind": "statute",
+      "paragraph": 21
+    },
+    {
+      "text": "Section 148A(b)",
+      "kind": "statute",
+      "paragraph": 21
+    },
+    {
+      "text": "Section 148A(d)",
+      "kind": "statute",
+      "paragraph": 21
+    },
+    {
+      "text": "(2004) 8 SCC 1",
+      "kind": "case_citation",
+      "paragraph": 23
+    },
+    {
+      "text": "(2005) 7 SCC 396",
+      "kind": "case_citation",
+      "paragraph": 23
+    },
+    {
+      "text": "(2010) 4 SCC 603",
+      "kind": "case_citation",
+      "paragraph": 23
+    },
+    {
+      "text": "(2015) 376 ITR 596",
+      "kind": "case_citation",
+      "paragraph": 23
+    },
+    {
+      "text": "1963 SCC OnLine SC 55",
+      "kind": "case_citation",
+      "paragraph": 23
+    },
+    {
+      "text": "2023 (2) TMI 1081",
+      "kind": "case_citation",
+      "paragraph": 23
+    },
+    {
+      "text": "2023 (3) TMI 104",
+      "kind": "case_citation",
+      "paragraph": 23
+    },
+    {
+      "text": "Article 142",
+      "kind": "constitution",
+      "paragraph": 23
+    },
+    {
+      "text": "Section 147",
+      "kind": "statute",
+      "paragraph": 23
+    },
+    {
+      "text": "Section 148",
+      "kind": "statute",
+      "paragraph": 23
+    },
+    {
+      "text": "Section 148A(b)",
+      "kind": "statute",
+      "paragraph": 23
+    },
+    {
+      "text": "Section 148A(d)",
+      "kind": "statute",
+      "paragraph": 23
+    },
+    {
+      "text": "Section 149",
+      "kind": "statute",
+      "paragraph": 23
+    },
+    {
+      "text": "Section 149(1)",
+      "kind": "statute",
+      "paragraph": 23
+    },
+    {
+      "text": "Section 149(1)(a)",
+      "kind": "statute",
+      "paragraph": 23
+    },
+    {
+      "text": "Section 149(1)(b)",
+      "kind": "statute",
+      "paragraph": 23
+    },
+    {
+      "text": "Section 151",
+      "kind": "statute",
+      "paragraph": 23
+    },
+    {
+      "text": "Section 2",
+      "kind": "statute",
+      "paragraph": 23
+    },
+    {
+      "text": "(2006) 282 ITR 273",
+      "kind": "case_citation",
+      "paragraph": 24
+    },
+    {
+      "text": "2022:DHC:3709-DB",
+      "kind": "case_citation",
+      "paragraph": 24
+    },
+    {
+      "text": "AIR 1961 SC 964",
+      "kind": "case_citation",
+      "paragraph": 24
+    },
+    {
+      "text": "AIR 1964 SC 1013",
+      "kind": "case_citation",
+      "paragraph": 24
+    },
+    {
+      "text": "AIR 1965 SC 1150",
+      "kind": "case_citation",
+      "paragraph": 24
+    },
+    {
+      "text": "[2023] 451 ITR 196",
+      "kind": "case_citation",
+      "paragraph": 24
+    },
+    {
+      "text": "Article 142",
+      "kind": "constitution",
+      "paragraph": 24
+    },
+    {
+      "text": "Section 148",
+      "kind": "statute",
+      "paragraph": 24
+    },
+    {
+      "text": "Section 148(a)(b)",
+      "kind": "statute",
+      "paragraph": 24
+    },
+    {
+      "text": "Section 148(a)(d)",
+      "kind": "statute",
+      "paragraph": 24
+    },
+    {
+      "text": "Section 148A(b)",
+      "kind": "statute",
+      "paragraph": 24
+    },
+    {
+      "text": "Section 149",
+      "kind": "statute",
+      "paragraph": 24
+    },
+    {
+      "text": "Section 149(1)",
+      "kind": "statute",
+      "paragraph": 24
+    },
+    {
+      "text": "Section 149(1)(a)",
+      "kind": "statute",
+      "paragraph": 24
+    },
+    {
+      "text": "Section 3(1)",
+      "kind": "statute",
+      "paragraph": 24
+    },
+    {
+      "text": "Section 148",
+      "kind": "statute",
+      "paragraph": 25
+    },
+    {
+      "text": "Section 148A(d)",
+      "kind": "statute",
+      "paragraph": 25
+    },
+    {
+      "text": "Section 149",
+      "kind": "statute",
+      "paragraph": 25
+    },
+    {
+      "text": "Section 148",
+      "kind": "statute",
+      "paragraph": 26
+    },
+    {
+      "text": "Section 149",
+      "kind": "statute",
+      "paragraph": 26
+    },
+    {
+      "text": "Section 149(1)",
+      "kind": "statute",
+      "paragraph": 26
+    },
+    {
+      "text": "Section 149",
+      "kind": "statute",
+      "paragraph": 27
+    },
+    {
+      "text": "Section 148",
+      "kind": "statute",
+      "paragraph": 28
+    },
+    {
+      "text": "Section 149(1)",
+      "kind": "statute",
+      "paragraph": 28
+    },
+    {
+      "text": "Section 3(1)",
+      "kind": "statute",
+      "paragraph": 30
+    },
+    {
+      "text": "Section 148",
+      "kind": "statute",
+      "paragraph": 31
+    },
+    {
+      "text": "Section 148A(d)",
+      "kind": "statute",
+      "paragraph": 31
+    },
+    {
+      "text": "Section 149",
+      "kind": "statute",
+      "paragraph": 31
+    },
+    {
+      "text": "Section 149(1)(a)",
+      "kind": "statute",
+      "paragraph": 31
+    },
+    {
+      "text": "Section 3(1)",
+      "kind": "statute",
+      "paragraph": 31
+    },
+    {
+      "text": "2021 SCC OnLine All 799",
+      "kind": "case_citation",
+      "paragraph": 32
+    },
+    {
+      "text": "Article 142",
+      "kind": "constitution",
+      "paragraph": 32
+    },
+    {
+      "text": "Section 147to151 IT Act",
+      "kind": "statute",
+      "paragraph": 32
+    },
+    {
+      "text": "Section 148 IT Act",
+      "kind": "statute",
+      "paragraph": 32
+    },
+    {
+      "text": "Section 149 IT Act",
+      "kind": "statute",
+      "paragraph": 32
+    },
+    {
+      "text": "Section 151",
+      "kind": "statute",
+      "paragraph": 32
+    },
+    {
+      "text": "Section 148",
+      "kind": "statute",
+      "paragraph": 34
+    },
+    {
+      "text": "Section 148A(b)",
+      "kind": "statute",
+      "paragraph": 34
+    },
+    {
+      "text": "Section 149",
+      "kind": "statute",
+      "paragraph": 36
+    },
+    {
+      "text": "Section 149(1)(a)",
+      "kind": "statute",
+      "paragraph": 37
+    },
+    {
+      "text": "Section 149",
+      "kind": "statute",
+      "paragraph": 39
+    },
+    {
+      "text": "Article 141",
+      "kind": "constitution",
+      "paragraph": 40
+    },
+    {
+      "text": "Article 142",
+      "kind": "constitution",
+      "paragraph": 40
+    },
+    {
+      "text": "Section 148",
+      "kind": "statute",
+      "paragraph": 42
+    },
+    {
+      "text": "Section 149",
+      "kind": "statute",
+      "paragraph": 42
+    },
+    {
+      "text": "Section 151",
+      "kind": "statute",
+      "paragraph": 42
+    },
+    {
+      "text": "Section 3(1)",
+      "kind": "statute",
+      "paragraph": 42
+    },
+    {
+      "text": "Section 148",
+      "kind": "statute",
+      "paragraph": 43
+    },
+    {
+      "text": "Section 147to151 Income Tax Act, 1961",
+      "kind": "statute",
+      "paragraph": 44
+    },
+    {
+      "text": "Section 148",
+      "kind": "statute",
+      "paragraph": 44
+    },
+    {
+      "text": "Section 149",
+      "kind": "statute",
+      "paragraph": 44
+    },
+    {
+      "text": "Section 151",
+      "kind": "statute",
+      "paragraph": 44
+    },
+    {
+      "text": "Section 3(1) Relaxation Act",
+      "kind": "statute",
+      "paragraph": 44
+    },
+    {
+      "text": "Section 3(1) Relaxation Act, 2020",
+      "kind": "statute",
+      "paragraph": 44
+    },
+    {
+      "text": "Section 6 General Clauses Act",
+      "kind": "statute",
+      "paragraph": 44
+    },
+    {
+      "text": "Section 148",
+      "kind": "statute",
+      "paragraph": 46
+    },
+    {
+      "text": "Section 149",
+      "kind": "statute",
+      "paragraph": 46
+    },
+    {
+      "text": "Section 149",
+      "kind": "statute",
+      "paragraph": 47
+    },
+    {
+      "text": "(2004) 3 SCC 1",
+      "kind": "case_citation",
+      "paragraph": 48
+    },
+    {
+      "text": "(2009) 2 SCC 315",
+      "kind": "case_citation",
+      "paragraph": 48
+    },
+    {
+      "text": "(2010) 10 SCC 141",
+      "kind": "case_citation",
+      "paragraph": 48
+    },
+    {
+      "text": "(2011) 10 SCC 543",
+      "kind": "case_citation",
+      "paragraph": 48
+    },
+    {
+      "text": "(2014) 11 SCC 744",
+      "kind": "case_citation",
+      "paragraph": 48
+    },
+    {
+      "text": "1999 4 SCC 149",
+      "kind": "case_citation",
+      "paragraph": 48
+    },
+    {
+      "text": "AIR 1941 Lah 139",
+      "kind": "case_citation",
+      "paragraph": 48
+    },
+    {
+      "text": "Section 11 CPC",
+      "kind": "statute",
+      "paragraph": 48
+    },
+    {
+      "text": "Section 149",
+      "kind": "statute",
+      "paragraph": 48
+    },
+    {
+      "text": "Section 149(1)(a)",
+      "kind": "statute",
+      "paragraph": 48
+    },
+    {
+      "text": "Section 149(1)(a)",
+      "kind": "statute",
+      "paragraph": 49
+    },
+    {
+      "text": "Section 3(1)",
+      "kind": "statute",
+      "paragraph": 49
+    },
+    {
+      "text": "Section 148",
+      "kind": "statute",
+      "paragraph": 50
+    },
+    {
+      "text": "Section 148A(b)",
+      "kind": "statute",
+      "paragraph": 50
+    },
+    {
+      "text": "Section 148A(d)",
+      "kind": "statute",
+      "paragraph": 50
+    },
+    {
+      "text": "Section 149",
+      "kind": "statute",
+      "paragraph": 50
+    },
+    {
+      "text": "Section 149(1)(a)",
+      "kind": "statute",
+      "paragraph": 50
+    },
+    {
+      "text": "Section 148",
+      "kind": "statute",
+      "paragraph": 51
+    },
+    {
+      "text": "Section 149",
+      "kind": "statute",
+      "paragraph": 51
+    },
+    {
+      "text": "Section 151",
+      "kind": "statute",
+      "paragraph": 51
+    },
+    {
+      "text": "Section 119",
+      "kind": "statute",
+      "paragraph": 52
+    },
+    {
+      "text": "Section 149",
+      "kind": "statute",
+      "paragraph": 52
+    },
+    {
+      "text": "Section 149(1)",
+      "kind": "statute",
+      "paragraph": 52
+    },
+    {
+      "text": "Section 147",
+      "kind": "statute",
+      "paragraph": 53
+    },
+    {
+      "text": "Section 148",
+      "kind": "statute",
+      "paragraph": 53
+    },
+    {
+      "text": "Section 148A",
+      "kind": "statute",
+      "paragraph": 53
+    },
+    {
+      "text": "Section 149",
+      "kind": "statute",
+      "paragraph": 53
+    },
+    {
+      "text": "Section 153A",
+      "kind": "statute",
+      "paragraph": 53
+    },
+    {
+      "text": "Section 153B",
+      "kind": "statute",
+      "paragraph": 53
+    },
+    {
+      "text": "Section 153C",
+      "kind": "statute",
+      "paragraph": 53
+    },
+    {
+      "text": "Section 153D",
+      "kind": "statute",
+      "paragraph": 53
+    },
+    {
+      "text": "Section 148",
+      "kind": "statute",
+      "paragraph": 54
+    },
+    {
+      "text": "Section 148A(d)",
+      "kind": "statute",
+      "paragraph": 54
+    }
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "case_id": "SC-2022-0010",
+  "title": "BOARD OF CONTROL FOR CRICKET IN INDIA v. REGIONAL DIRECTOR EMPLOYEES’ STATE INSURANCE CORPORATION AND ANR",
+  "court": "Supreme Court of India",
+  "bench": [
+    "M.R. SHAH",
+    "PAMIDIGHANTAM SRI NARASIMHA"
+  ],
+  "decision_date": "2022-08-18",
+  "case_number": "SPECIAL LEAVE PETITION (CIVIL) No. 13554/2022",
+  "neutral_citation": "2022 INSC 848",
+  "case_type": "labour",
+  "category": "other labour",
+  "outcome": "dismissed",
+  "statutes": [
+    "Section 1(5) Employees State Insurance Act, 1948"
+  ],
+  "language_original": "mr",
+  "translation_method": "human",
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2022/regional/2022_17_681_695_MAR.pdf",
+  "summary": "The petitioner, the Board of Control for Cricket in India (BCCI), challenged a Bombay High Court judgment dismissing its first appeal against the Employees' Insurance Court, Bombay. That court had declared the BCCI to be a \"shop\" under a Maharashtra government notification of 18.09.1978 issued under Section 1(5) of the Employees State Insurance Act, 1948, and remitted the matter for determining its contribution. The Employees' State Insurance Corporation had claimed contributions for the period from May 2007 to March 2014. The BCCI argued that its predominant object was to promote cricket, that it was not engaged in trading or commercial activity, and relied on decisions concerning the Income Tax Act. The Supreme Court relied on its earlier decision in Bangalore Turf Club Limited, which required a liberal reading of the Act as welfare legislation. It held that the BCCI's systematic activities of selling tickets, providing entertainment for a price and earning income from international tours and the Indian Premier League made it a \"shop\". The predominant-activity argument had no substance, since overall activities mattered. The Court found no reason to interfere, dismissed the special leave petitions and disposed of pending applications.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 1(5) Employees State Insurance Act, 1948",
+      "kind": "statute",
+      "paragraph": 1
+    },
+    {
+      "text": "2014 (9) SCC 657",
+      "kind": "case_citation",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 1(5) Employees State Insurance Act, 1948",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 2A Employees State Insurance Act, 1948",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 45A Employees State Insurance Act, 1948",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "(1995) 2 SCC 161",
+      "kind": "case_citation",
+      "paragraph": 4
+    },
+    {
+      "text": "(2002) 4 SCC 57",
+      "kind": "case_citation",
+      "paragraph": 4
+    },
+    {
+      "text": "(1987) 2 SCC 101",
+      "kind": "case_citation",
+      "paragraph": 8
+    },
+    {
+      "text": "(1987) 4 SCC 203",
+      "kind": "case_citation",
+      "paragraph": 8
+    },
+    {
+      "text": "(1992) 4 SCC 245",
+      "kind": "case_citation",
+      "paragraph": 8
+    },
+    {
+      "text": "(1994) 1 SCC 445",
+      "kind": "case_citation",
+      "paragraph": 8
+    },
+    {
+      "text": "(2000) 1 SCC 332",
+      "kind": "case_citation",
+      "paragraph": 8
+    },
+    {
+      "text": "(2004) 6 SCC 191",
+      "kind": "case_citation",
+      "paragraph": 8
+    },
+    {
+      "text": "(2009) 9 SCC 61",
+      "kind": "case_citation",
+      "paragraph": 8
+    },
+    {
+      "text": "AIR 1964 SC 1272",
+      "kind": "case_citation",
+      "paragraph": 8
+    },
+    {
+      "text": "AIR 1987 SC 1166",
+      "kind": "case_citation",
+      "paragraph": 8
+    },
+    {
+      "text": "Article 21",
+      "kind": "constitution",
+      "paragraph": 8
+    },
+    {
+      "text": "Article 25(2)",
+      "kind": "constitution",
+      "paragraph": 8
+    },
+    {
+      "text": "Article 38",
+      "kind": "constitution",
+      "paragraph": 8
+    },
+    {
+      "text": "Article 39",
+      "kind": "constitution",
+      "paragraph": 8
+    },
+    {
+      "text": "Article 39(e)",
+      "kind": "constitution",
+      "paragraph": 8
+    },
+    {
+      "text": "Article 41",
+      "kind": "constitution",
+      "paragraph": 8
+    },
+    {
+      "text": "Article 43",
+      "kind": "constitution",
+      "paragraph": 8
+    },
+    {
+      "text": "Article 7(b)",
+      "kind": "constitution",
+      "paragraph": 8
+    },
+    {
+      "text": "Section 1(5) Employees State Insurance Act, 1948",
+      "kind": "statute",
+      "paragraph": 8
+    },
+    {
+      "text": "Section 38",
+      "kind": "statute",
+      "paragraph": 8
+    },
+    {
+      "text": "Article 136",
+      "kind": "constitution",
+      "paragraph": 9
+    },
+    {
+      "text": "(1995) 2 SCC 161",
+      "kind": "case_citation",
+      "paragraph": 11
+    },
+    {
+      "text": "(2002) 4 SCC 57",
+      "kind": "case_citation",
+      "paragraph": 11
+    }
+  ]
+}

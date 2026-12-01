@@ -1,0 +1,34 @@
+{
+  "case_id": "SC-2021-0014",
+  "title": "THE STATE OF MADHYA PRADESH & ORS. v. ASHISH AWASTHI",
+  "court": "Supreme Court of India",
+  "bench": [
+    "M.R. SHAH",
+    "SANJIV KHANNA"
+  ],
+  "decision_date": "2021-11-18",
+  "case_number": "CIVIL APPEAL No. 6903/2021",
+  "neutral_citation": "2021 INSC 759",
+  "case_type": "service",
+  "category": "recruitment and appointment",
+  "outcome": "allowed",
+  "statutes": [],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2021/english/2021_7_444_449_EN.pdf",
+  "summary": "The State of Madhya Pradesh appealed against a Division Bench decision of the Madhya Pradesh High Court in favour of the respondent, whose father, a work charge employee, died in 2015. Under the policy then in force, dependants of work charge employees were not eligible for compassionate appointment and received Rs. 2 lakhs, which the respondent was paid. A circular of 31.08.2016 later extended eligibility to such dependants. The State rejected the respondent's application as the circular applied only prospectively, and the Single Judge dismissed his writ petition, but the Division Bench directed the State to consider his claim under the later circular. The Supreme Court held that, as settled by its earlier decisions, a claim for compassionate appointment must be decided on the policy prevailing on the date of the employee's death, not a later one. It also rejected the plea that the respondent, since appointed pursuant to the High Court order, should be protected, because quashing the judgment carries consequences. The appeal succeeded and the Division Bench judgment was set aside. The Court said the respondent was not entitled to appointment under the 2016 circular, and that the Rs. 2 lakhs, reportedly returned by him, be paid back to him. A connected appeal was allowed likewise, with no order as to costs.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "(2020) 10 SCC 496",
+      "kind": "case_citation",
+      "paragraph": 4
+    },
+    {
+      "text": "(2020) 2 SCC 729",
+      "kind": "case_citation",
+      "paragraph": 4
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "case_id": "HC-MAD-2023-0001",
+  "title": "P.MARIAMMAL v. K.NANTHAKUMAR, I.A.S.",
+  "court": "Madras High Court",
+  "bench": [
+    "HONOURABLE MRS JUSTICE S.SRIMATHY"
+  ],
+  "decision_date": "2023-11-07",
+  "case_number": "CONT P(MD)/243/2022",
+  "neutral_citation": null,
+  "case_type": "other",
+  "category": "contempt",
+  "outcome": "disposed",
+  "statutes": [
+    "Section 11 Contempt of Court Act, 1971"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-high-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2023/court=33_10/bench=mdubench/HCMD010097132022_1_2023-11-07.pdf",
+  "summary": "The petitioner, a vocational instructor appointed in 1997 on consolidated pay in a private school run on a self-financing basis, filed a contempt petition alleging non-compliance with an earlier order of 02.09.2021 in her writ petition. That order had directed the respondents to grant approval so that her services would be regularised and her pay scale upgraded on par with junior instructors who benefited from a 2002 Government Order. She relied on the case of another instructor, Susila, where the benefit was given. The respondents said the petitioner had resigned and joined a government school, that her school had no sanctioned post and was granted permission to start vocational courses on the condition of no government aid or post, that she was appointed after the cut-off years of 1991-1992 unlike those she compared herself with, and that they had filed a writ appeal against the order. The Court noted that the issue had serious consequences for the State and the writ appeal was pending. It held there was no wilful contempt and closed the contempt petition. It added that the parties' rights would arise after the writ appeal was decided and that both sides must act on the orders passed there.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 11 Contempt of Court Act, 1971",
+      "kind": "statute",
+      "paragraph": 0
+    },
+    {
+      "text": "Section 14 (A) of the Tamil Nadu Recognized Private School (Regulation Act) Act",
+      "kind": "statute",
+      "paragraph": 8
+    }
+  ]
+}

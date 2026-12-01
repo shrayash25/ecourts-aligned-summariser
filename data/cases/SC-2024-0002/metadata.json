@@ -1,0 +1,32 @@
+{
+  "case_id": "SC-2024-0002",
+  "title": "ASSOCIATION OF DEMOCRATIC REFORMS & ANR. v. UNION OF INDIA & ORS.",
+  "court": "Supreme Court of India",
+  "bench": [
+    "D.Y. CHANDRACHUD",
+    "SANJIV KHANNA",
+    "BHUSHAN RAMKRISHNA GAVAI",
+    "J.B. PARDIWALA",
+    "MANOJ MISRA"
+  ],
+  "decision_date": "2024-03-18",
+  "case_number": "MISCELLANEOUS APPLICATION No. 596/2024",
+  "neutral_citation": "2024 INSC 226",
+  "case_type": "other",
+  "category": "elections",
+  "outcome": "disposed",
+  "statutes": [],
+  "language_original": "gu",
+  "translation_method": "human",
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2024/regional/2024_3_1315_1319_GUJ.pdf",
+  "summary": "These were two miscellaneous applications arising from the Supreme Court's judgment of 15 February 2024 in the Electoral Bonds matter, which directed the State Bank of India (SBI) to give the Election Commission details of Electoral Bonds purchased and of political parties that received contributions through them, since the interim order of 12 April 2019. In the first application, the relief sought was to pre-date the point from which disclosure was to be made. The Court held that this would amount to a substantive modification of the judgment, which cannot be done in a miscellaneous application, and dismissed it as not maintainable. In the second application, the Court read paragraph 221 of the judgment and held that the word 'include' in the directions was illustrative and not exhaustive, so SBI had to make a complete disclosure of all details in its possession, including the alphanumeric and serial numbers of the bonds. Senior counsel for SBI stated that SBI had no reservation in disclosing all such details. To give full effect to the judgment, the Court directed the Chairman and Managing Director of SBI to file an affidavit by 5.00 pm on 21 March 2024 stating that all details had been disclosed and none withheld. It directed the Election Commission to upload the details forthwith on receipt. The applications were disposed of.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "2024 SCC OnLine SC 150",
+      "kind": "case_citation",
+      "paragraph": 6
+    }
+  ]
+}

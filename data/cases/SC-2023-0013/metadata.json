@@ -1,0 +1,121 @@
+{
+  "case_id": "SC-2023-0013",
+  "title": "THE ESI CORPORATION v. M/S. RADHIKA THEATRE",
+  "court": "Supreme Court of India",
+  "bench": [
+    "M.R. SHAH",
+    "C.T. RAVIKUMAR"
+  ],
+  "decision_date": "2023-01-20",
+  "case_number": "CIVIL APPEAL No. 312/2023",
+  "neutral_citation": "2023 INSC 60",
+  "case_type": "labour",
+  "category": "other labour",
+  "outcome": "allowed",
+  "statutes": [
+    "Section 1 ESI Act"
+  ],
+  "language_original": "te",
+  "translation_method": "human",
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2023/regional/2023_1_1045_1064_TEL.pdf",
+  "summary": "The appellant was the Employees' State Insurance Corporation. The respondent had run a cinema theatre since 1981 and paid ESI contributions up to September 1989, but stopped because it employed fewer than 20 persons. The Corporation issued demand notices, and the respondent challenged a notice dated 31.08.1994 before the Employees Insurance Court, which dismissed its case. The Telangana High Court allowed the respondent's appeal and set aside the notices, holding that Sub-section (6) of Section 1 of the ESI Act, inserted with effect from 20.10.1989, could not apply retrospectively to establishments set up earlier. The Supreme Court framed the question as whether, for demand notices after 20.10.1989, an establishment set up earlier is covered by the Act even if its employees fall below the specified number. Treating the Act as social welfare legislation to be read liberally, as in Bangalore Turf Club, it held that from 20.10.1989 every factory or establishment to which the Act applies is governed by it regardless of the number of persons employed. Applying Section 1(6) to demand notices for the period after that date is therefore not retrospective, and only notices for earlier periods would involve retrospective application. The Court held the High Court had seriously erred, allowed the appeal, set aside the High Court judgment and restored the demand notices for the period after 20.10.1989, with no costs.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 1 ESI Act",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 1 ESI Act, 1948",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "(2014) 9 SCC 657",
+      "kind": "case_citation",
+      "paragraph": 3
+    },
+    {
+      "text": "Section 1 ESI Act",
+      "kind": "statute",
+      "paragraph": 3
+    },
+    {
+      "text": "Section 1 ESI Act",
+      "kind": "statute",
+      "paragraph": 5
+    },
+    {
+      "text": "(2000) 1 SCC 332",
+      "kind": "case_citation",
+      "paragraph": 6
+    },
+    {
+      "text": "(2009) 2 SCC (L&S) 573",
+      "kind": "case_citation",
+      "paragraph": 6
+    },
+    {
+      "text": "(2009) 9 SCC 61",
+      "kind": "case_citation",
+      "paragraph": 6
+    },
+    {
+      "text": "AIR 1964 SC 1272",
+      "kind": "case_citation",
+      "paragraph": 6
+    },
+    {
+      "text": "Article 21",
+      "kind": "constitution",
+      "paragraph": 6
+    },
+    {
+      "text": "Article 25(2)",
+      "kind": "constitution",
+      "paragraph": 6
+    },
+    {
+      "text": "Article 38",
+      "kind": "constitution",
+      "paragraph": 6
+    },
+    {
+      "text": "Article 39",
+      "kind": "constitution",
+      "paragraph": 6
+    },
+    {
+      "text": "Article 39(e)",
+      "kind": "constitution",
+      "paragraph": 6
+    },
+    {
+      "text": "Article 41",
+      "kind": "constitution",
+      "paragraph": 6
+    },
+    {
+      "text": "Article 43",
+      "kind": "constitution",
+      "paragraph": 6
+    },
+    {
+      "text": "Article 7(b)",
+      "kind": "constitution",
+      "paragraph": 6
+    },
+    {
+      "text": "Section 38",
+      "kind": "statute",
+      "paragraph": 6
+    },
+    {
+      "text": "Section 1 ESI Act",
+      "kind": "statute",
+      "paragraph": 7
+    }
+  ]
+}

@@ -1,0 +1,255 @@
+{
+  "case_id": "SC-2021-0008",
+  "title": "PRASHANT SINGH RAJPUT v. THE STATE OF MADHYA PRADESH AND ANR.",
+  "court": "Supreme Court of India",
+  "bench": [
+    "D.Y. CHANDRACHUD",
+    "B.V. NAGARATHNA"
+  ],
+  "decision_date": "2021-10-08",
+  "case_number": "CRIMINAL APPEAL No. 1202/2021",
+  "neutral_citation": "2021 INSC 645",
+  "case_type": "criminal",
+  "category": "anticipatory bail",
+  "outcome": "allowed",
+  "statutes": [
+    "Section 164 CrPC",
+    "Section 161 CrPC",
+    "Section 173 CrPC",
+    "Section 438 CrPC",
+    "Section 34 IPC"
+  ],
+  "language_original": "ta",
+  "translation_method": "human",
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2021/regional/2021_10_161_179_TAM.pdf",
+  "summary": "The appellant, the complainant and an eyewitness in a murder case, challenged High Court of Madhya Pradesh orders granting anticipatory bail under Section 438 of the Code of Criminal Procedure to two accused, Jogendra Singh and Suryabhan Singh. The FIR alleged that four accused arrived in a jeep and that his brother-in-law Vikas Singh was shot dead after earlier enmity. It said Jogendra Singh held the deceased while he was shot and Suryabhan Singh struck the appellant on the head with the butt of a gun. The High Court relied on the investigating officer's report, which said both men were in Jabalpur, 40 km away. A Magistrate had earlier ordered further investigation, finding deficiencies, and the trial court had rejected their bail applications. The Supreme Court noted that a challenge to a bail grant is judged on whether the order was perverse, illegal or unjustified, and that anticipatory bail turns on the nature and gravity of the offence and the role attributed to the accused. It held that the High Court ignored the clear deficiencies in the investigation, the specific roles alleged against both men in the FIR and in the statements under Sections 161 and 164, and the seriousness of the murder. The appeals were allowed and the High Court's orders granting anticipatory bail were set aside.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 302",
+      "kind": "statute",
+      "paragraph": 1
+    },
+    {
+      "text": "Section 323",
+      "kind": "statute",
+      "paragraph": 1
+    },
+    {
+      "text": "Section 34 IPC",
+      "kind": "statute",
+      "paragraph": 1
+    },
+    {
+      "text": "Section 438 CrPC",
+      "kind": "statute",
+      "paragraph": 1
+    },
+    {
+      "text": "Section 173 CrPC",
+      "kind": "statute",
+      "paragraph": 3
+    },
+    {
+      "text": "Section 438 CrPC",
+      "kind": "statute",
+      "paragraph": 3
+    },
+    {
+      "text": "Section 173 CrPC",
+      "kind": "statute",
+      "paragraph": 6
+    },
+    {
+      "text": "Section 20(b)(ii)(c)",
+      "kind": "statute",
+      "paragraph": 6
+    },
+    {
+      "text": "Section 25(1)(1b)(a)",
+      "kind": "statute",
+      "paragraph": 6
+    },
+    {
+      "text": "Section 379 IPC",
+      "kind": "statute",
+      "paragraph": 6
+    },
+    {
+      "text": "Section 8",
+      "kind": "statute",
+      "paragraph": 6
+    },
+    {
+      "text": "Section 154 CrPC",
+      "kind": "statute",
+      "paragraph": 7
+    },
+    {
+      "text": "Section 161 CrPC",
+      "kind": "statute",
+      "paragraph": 7
+    },
+    {
+      "text": "Section 164 CrPC",
+      "kind": "statute",
+      "paragraph": 7
+    },
+    {
+      "text": "Section 294 IPC",
+      "kind": "statute",
+      "paragraph": 8
+    },
+    {
+      "text": "Section 323 IPC",
+      "kind": "statute",
+      "paragraph": 8
+    },
+    {
+      "text": "Section 324 IPC",
+      "kind": "statute",
+      "paragraph": 8
+    },
+    {
+      "text": "Section 34 IPC",
+      "kind": "statute",
+      "paragraph": 8
+    },
+    {
+      "text": "Section 506 IPC",
+      "kind": "statute",
+      "paragraph": 8
+    },
+    {
+      "text": "Section 379 IPC",
+      "kind": "statute",
+      "paragraph": 9
+    },
+    {
+      "text": "Section 439 CrPC",
+      "kind": "statute",
+      "paragraph": 9
+    },
+    {
+      "text": "Section 173 CrPC",
+      "kind": "statute",
+      "paragraph": 10
+    },
+    {
+      "text": "Section 161 CrPC",
+      "kind": "statute",
+      "paragraph": 13
+    },
+    {
+      "text": "Section 164 CrPC",
+      "kind": "statute",
+      "paragraph": 13
+    },
+    {
+      "text": "(2020) 2 SCC 118",
+      "kind": "case_citation",
+      "paragraph": 17
+    },
+    {
+      "text": "Section 161 CrPC",
+      "kind": "statute",
+      "paragraph": 17
+    },
+    {
+      "text": "Section 164 CrPC",
+      "kind": "statute",
+      "paragraph": 17
+    },
+    {
+      "text": "Section 161 CrPC",
+      "kind": "statute",
+      "paragraph": 20
+    },
+    {
+      "text": "Section 161",
+      "kind": "statute",
+      "paragraph": 21
+    },
+    {
+      "text": "Section 164 CrPC",
+      "kind": "statute",
+      "paragraph": 21
+    },
+    {
+      "text": "Section 164 CrPC",
+      "kind": "statute",
+      "paragraph": 22
+    },
+    {
+      "text": "Section 164 CrPC",
+      "kind": "statute",
+      "paragraph": 23
+    },
+    {
+      "text": "(2014) 16 SCC 508",
+      "kind": "case_citation",
+      "paragraph": 24
+    },
+    {
+      "text": "(2015) 3 SCC (Cri) 527",
+      "kind": "case_citation",
+      "paragraph": 24
+    },
+    {
+      "text": "2014 SCC OnLine All 16031",
+      "kind": "case_citation",
+      "paragraph": 24
+    },
+    {
+      "text": "(1985) 2 SCC 597",
+      "kind": "case_citation",
+      "paragraph": 25
+    },
+    {
+      "text": "(2020) 5 SCC 1",
+      "kind": "case_citation",
+      "paragraph": 25
+    },
+    {
+      "text": "2020 SCC OnLine SC 1031",
+      "kind": "case_citation",
+      "paragraph": 25
+    },
+    {
+      "text": "Section 161 CrPC",
+      "kind": "statute",
+      "paragraph": 27
+    },
+    {
+      "text": "Section 164 CrPC",
+      "kind": "statute",
+      "paragraph": 27
+    },
+    {
+      "text": "Section 173 CrPC",
+      "kind": "statute",
+      "paragraph": 28
+    },
+    {
+      "text": "Section 161 CrPC",
+      "kind": "statute",
+      "paragraph": 29
+    },
+    {
+      "text": "Section 164 CrPC",
+      "kind": "statute",
+      "paragraph": 29
+    },
+    {
+      "text": "Section 161 CrPC",
+      "kind": "statute",
+      "paragraph": 30
+    },
+    {
+      "text": "Section 164 CrPC",
+      "kind": "statute",
+      "paragraph": 30
+    }
+  ]
+}

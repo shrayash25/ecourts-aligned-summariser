@@ -1,0 +1,97 @@
+{
+  "case_id": "SC-2023-0011",
+  "title": "ASHWINI KUMAR UPADHYAY  v. UNION OF INDIA & ANR.",
+  "court": "Supreme Court of India",
+  "bench": [
+    "D.Y. CHANDRACHUD",
+    "PAMIDIGHANTAM SRI NARASIMHA",
+    "MANOJ MISRA"
+  ],
+  "decision_date": "2023-11-09",
+  "case_number": "WRIT PETITION (CIVIL) No. 699/2016",
+  "neutral_citation": "2023 INSC 991",
+  "case_type": "constitutional",
+  "category": "other constitutional",
+  "outcome": "disposed",
+  "statutes": [
+    "Section 8 Representation of Peoples Act, 1951"
+  ],
+  "language_original": "te",
+  "translation_method": "human",
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2023/regional/2023_14_266_282_TEL.pdf",
+  "summary": "This was a public interest writ petition under Article 32 of the Constitution, filed by Ashwini Kumar Upadhyay against the Union of India. It sought two reliefs: expeditious disposal of criminal cases against elected members of Parliament and Legislative Assemblies, and a ruling on the constitutional validity of Section 8 of the Representation of Peoples Act, 1951. The Court recounted its monitoring since 2017, including an earlier decision requiring trials of sitting legislators to conclude within a year of framing of charges, and the move from special courts to designated courts in each district. It noted data showing 5,175 such cases pending as of November 2022, of which 2,116 had been pending over five years. Because conditions varied between States and districts, the Court left the method to the High Courts under their superintendence. It directed each Chief Justice to register a suo motu case before a Special Bench. It also directed priority for cases punishable with death or life imprisonment, then those with five years or more, and no adjournments except for rare and compelling reasons. Stay orders were to be reviewed, designated courts given infrastructure, and a district-wise information tab created on High Court websites. The petition was disposed of on the first prayer, and the Section 8 challenge was left to be listed separately.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Article 32",
+      "kind": "constitution",
+      "paragraph": 1
+    },
+    {
+      "text": "Section 8 Representation of Peoples Act, 1951",
+      "kind": "statute",
+      "paragraph": 1
+    },
+    {
+      "text": "(2015) 11 SCC 433",
+      "kind": "case_citation",
+      "paragraph": 3
+    },
+    {
+      "text": "Section 8(1) RP Act",
+      "kind": "statute",
+      "paragraph": 3
+    },
+    {
+      "text": "Section 8(2) RP Act",
+      "kind": "statute",
+      "paragraph": 3
+    },
+    {
+      "text": "Section 8(3) RP Act",
+      "kind": "statute",
+      "paragraph": 3
+    },
+    {
+      "text": "2018 (16) SCC 299",
+      "kind": "case_citation",
+      "paragraph": 9
+    },
+    {
+      "text": "Article 21",
+      "kind": "constitution",
+      "paragraph": 9
+    },
+    {
+      "text": "(2018) 16 SCC 299",
+      "kind": "case_citation",
+      "paragraph": 10
+    },
+    {
+      "text": "(2019) 14 SCC 6155",
+      "kind": "case_citation",
+      "paragraph": 11
+    },
+    {
+      "text": "Section 321 CrPC",
+      "kind": "statute",
+      "paragraph": 11
+    },
+    {
+      "text": "2023 SCC OnLine SC 673",
+      "kind": "case_citation",
+      "paragraph": 36
+    },
+    {
+      "text": "Article 227",
+      "kind": "constitution",
+      "paragraph": 36
+    },
+    {
+      "text": "Section 8 Representation of Peoples Act, 1951",
+      "kind": "statute",
+      "paragraph": 36
+    }
+  ]
+}

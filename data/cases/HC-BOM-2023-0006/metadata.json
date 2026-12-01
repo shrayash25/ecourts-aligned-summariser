@@ -1,0 +1,28 @@
+{
+  "case_id": "HC-BOM-2023-0006",
+  "title": "PANVEL MUNICIPAL CORPORATION PANVEL AND ANR v. PANDURANG RAMA MHATRE AND ANR",
+  "court": "High Court of Bombay",
+  "bench": [
+    "SHRI JUSTICE SANDEEP V. MARNE"
+  ],
+  "decision_date": "2023-10-17",
+  "case_number": "WP/11940/2019",
+  "neutral_citation": "2023:BHC-AS:30967",
+  "case_type": "labour",
+  "category": "pension and retirement",
+  "outcome": "partly_allowed",
+  "statutes": [],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-high-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2023/court=27_1/bench=newas/HCBM010416022019_1_2023-10-17.pdf",
+  "summary": "Panvel Municipal Corporation and its Commissioner cum Administrator filed four writ petitions challenging a judgment of the Industrial Court, Thane. The respondents were former daily wage workers of the erstwhile Panvel Municipal Council, engaged between 1972 and 1977 and regularized by an order dated 11/12/2000. After they retired, they were denied pension because their service from regularization was under the ten years required by the Pension Rules. They filed complaints under the Maharashtra Recognition of Trade Unions and Prevention of Unfair Labour Practices Act, 1971, and the Industrial Court allowed them. It directed that their service from initial appointment count as qualifying service under Rule 30 of the Maharashtra Civil Services (Pension) Rules, 1982, and awarded costs of Rs.10,000 to each. The High Court held that Rule 30 did not apply. It found that the pre-absorption service was not against regularly sanctioned posts and was paid from contingencies, so Note 1 of Rule 57 applied rather than Rule 33, and only one-half of that service could count. It therefore modified the Industrial Court's order to count only 50% of the service until 11/12/2000, directed payment of pensionary benefits and arrears within four months, made the costs easy, and disposed of the petitions.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 28(1)",
+      "kind": "statute",
+      "paragraph": 4
+    }
+  ]
+}

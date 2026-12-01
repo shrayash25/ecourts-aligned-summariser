@@ -1,0 +1,656 @@
+{
+  "case_id": "SC-2023-0017",
+  "title": "VERNON v. THE STATE OF MAHARASHTRA & ANR.",
+  "court": "Supreme Court of India",
+  "bench": [
+    "ANIRUDDHA BOSE",
+    "SUDHANSHU DHULIA"
+  ],
+  "decision_date": "2023-07-28",
+  "case_number": "CRIMINAL APPEAL No. 639/2023",
+  "neutral_citation": "2023 INSC 655",
+  "case_type": "criminal",
+  "category": "bail",
+  "outcome": "allowed",
+  "statutes": [
+    "Article 21"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2023/english/2023_10_867_912_EN.pdf",
+  "summary": "The appellants, Vernon Gonsalves, a writer and columnist, and Arun Ferreira, an advocate and human rights activist, were arrested in August 2018 in the Bhima-Koregaon case. They were charged under several sections of the Indian Penal Code and Sections 13, 16, 17, 18, 18B, 20, 38, 39 and 40 of the Unlawful Activities (Prevention) Act, 1967, on the allegation that they were linked with the banned Communist Party of India (Maoist). The Special Judge and the Bombay High Court refused them bail. The Supreme Court considered the bail restriction in Section 43D(5) of the Act, which requires the Court to be satisfied that the accusation is not prima facie true before granting bail, and followed Watali and Najeeb. It found that the letters and witness statements came from co-accused, were hearsay and had little probative value. No terrorist act, or intention to further a terrorist organisation's activities, was attributed to the appellants, and holding certain literature was not an offence. It also found the funds allegation against Ferreira was not credibly shown to be connected with any terrorist act. Taking into account that they had been in custody for almost five years and Article 21, the Court held that bail should be granted. It set aside the High Court judgments and ordered release on bail on conditions to be set by the Special Court, including a bar on leaving Maharashtra, surrender of passports and keeping mobile phones active.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 117",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 120B",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 121",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 121A",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 124A",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 13",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 153A",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 16",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 17",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 18",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 18B",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 20",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 34 IPC",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 38",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 39",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 40",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 505(1)(b)",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 6(5)",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 8 National Investigation Agency Act, 2008",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 2(m)",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "(2021) 3 SCC 713",
+      "kind": "case_citation",
+      "paragraph": 6
+    },
+    {
+      "text": "(2021) 3 SCC 723",
+      "kind": "case_citation",
+      "paragraph": 6
+    },
+    {
+      "text": "(2021) 3 SCC 725",
+      "kind": "case_citation",
+      "paragraph": 6
+    },
+    {
+      "text": "2021 SCC OnLine SC 1000",
+      "kind": "case_citation",
+      "paragraph": 6
+    },
+    {
+      "text": "Section 43D(5)",
+      "kind": "statute",
+      "paragraph": 6
+    },
+    {
+      "text": "2023 SCC OnLine SC 338",
+      "kind": "case_citation",
+      "paragraph": 8
+    },
+    {
+      "text": "Section 10",
+      "kind": "statute",
+      "paragraph": 8
+    },
+    {
+      "text": "(1962) 1 Cri LJ 215",
+      "kind": "case_citation",
+      "paragraph": 9
+    },
+    {
+      "text": "(1962) 3 SCR 622",
+      "kind": "case_citation",
+      "paragraph": 9
+    },
+    {
+      "text": "(1978) 1 SCC 118",
+      "kind": "case_citation",
+      "paragraph": 9
+    },
+    {
+      "text": "(2001) 6 SCC 338",
+      "kind": "case_citation",
+      "paragraph": 9
+    },
+    {
+      "text": "(2004) 7 SCC 528",
+      "kind": "case_citation",
+      "paragraph": 9
+    },
+    {
+      "text": "(2005) 2 SCC 13",
+      "kind": "case_citation",
+      "paragraph": 9
+    },
+    {
+      "text": "(2005) 5 SCC 294",
+      "kind": "case_citation",
+      "paragraph": 9
+    },
+    {
+      "text": "(2019) 5 SCC 1",
+      "kind": "case_citation",
+      "paragraph": 9
+    },
+    {
+      "text": "AIR 1962 SC 253",
+      "kind": "case_citation",
+      "paragraph": 9
+    },
+    {
+      "text": "Section 13",
+      "kind": "statute",
+      "paragraph": 9
+    },
+    {
+      "text": "Section 173 CrPC",
+      "kind": "statute",
+      "paragraph": 9
+    },
+    {
+      "text": "Section 21",
+      "kind": "statute",
+      "paragraph": 9
+    },
+    {
+      "text": "Section 21(4)",
+      "kind": "statute",
+      "paragraph": 9
+    },
+    {
+      "text": "Section 15",
+      "kind": "statute",
+      "paragraph": 11
+    },
+    {
+      "text": "Section 167",
+      "kind": "statute",
+      "paragraph": 11
+    },
+    {
+      "text": "Section 173",
+      "kind": "statute",
+      "paragraph": 11
+    },
+    {
+      "text": "Section 2",
+      "kind": "statute",
+      "paragraph": 11
+    },
+    {
+      "text": "Section 268",
+      "kind": "statute",
+      "paragraph": 11
+    },
+    {
+      "text": "Section 3",
+      "kind": "statute",
+      "paragraph": 11
+    },
+    {
+      "text": "Section 40",
+      "kind": "statute",
+      "paragraph": 11
+    },
+    {
+      "text": "Section 438",
+      "kind": "statute",
+      "paragraph": 11
+    },
+    {
+      "text": "Section 10 Unlawful Activities (Prevention) Act",
+      "kind": "statute",
+      "paragraph": 12
+    },
+    {
+      "text": "Section 13 Unlawful Activities (Prevention) Act",
+      "kind": "statute",
+      "paragraph": 12
+    },
+    {
+      "text": "Section 16 Unlawful Activities (Prevention) Act",
+      "kind": "statute",
+      "paragraph": 12
+    },
+    {
+      "text": "Section 17 Unlawful Activities (Prevention) Act",
+      "kind": "statute",
+      "paragraph": 12
+    },
+    {
+      "text": "Section 18 Unlawful Activities (Prevention) Act",
+      "kind": "statute",
+      "paragraph": 12
+    },
+    {
+      "text": "Section 20 Unlawful Activities (Prevention) Act",
+      "kind": "statute",
+      "paragraph": 12
+    },
+    {
+      "text": "Section 23 Unlawful Activities (Prevention) Act",
+      "kind": "statute",
+      "paragraph": 12
+    },
+    {
+      "text": "Section 40(2) Unlawful Activities (Prevention) Act",
+      "kind": "statute",
+      "paragraph": 12
+    },
+    {
+      "text": "Section 164",
+      "kind": "statute",
+      "paragraph": 13
+    },
+    {
+      "text": "Section 10(a)(i)",
+      "kind": "statute",
+      "paragraph": 14
+    },
+    {
+      "text": "Section 10(a)(ii)(iii)(iv)",
+      "kind": "statute",
+      "paragraph": 14
+    },
+    {
+      "text": "Section 10(b)",
+      "kind": "statute",
+      "paragraph": 14
+    },
+    {
+      "text": "Section 120B",
+      "kind": "statute",
+      "paragraph": 14
+    },
+    {
+      "text": "Section 121A",
+      "kind": "statute",
+      "paragraph": 14
+    },
+    {
+      "text": "Section 13(1)(b)",
+      "kind": "statute",
+      "paragraph": 14
+    },
+    {
+      "text": "Section 16",
+      "kind": "statute",
+      "paragraph": 14
+    },
+    {
+      "text": "Section 17",
+      "kind": "statute",
+      "paragraph": 14
+    },
+    {
+      "text": "Section 18",
+      "kind": "statute",
+      "paragraph": 14
+    },
+    {
+      "text": "Section 20",
+      "kind": "statute",
+      "paragraph": 14
+    },
+    {
+      "text": "Section 23",
+      "kind": "statute",
+      "paragraph": 14
+    },
+    {
+      "text": "Section 25(1b)",
+      "kind": "statute",
+      "paragraph": 14
+    },
+    {
+      "text": "Section 4(b) Explosives Substances Act, 1908",
+      "kind": "statute",
+      "paragraph": 14
+    },
+    {
+      "text": "Section 5 Explosives Substances Act, 1908",
+      "kind": "statute",
+      "paragraph": 14
+    },
+    {
+      "text": "Section 9 (B) of the Explosives Act, 1884",
+      "kind": "statute",
+      "paragraph": 14
+    },
+    {
+      "text": "Section 43D",
+      "kind": "statute",
+      "paragraph": 15
+    },
+    {
+      "text": "Section 117",
+      "kind": "statute",
+      "paragraph": 16
+    },
+    {
+      "text": "Section 120B",
+      "kind": "statute",
+      "paragraph": 16
+    },
+    {
+      "text": "Section 121A",
+      "kind": "statute",
+      "paragraph": 16
+    },
+    {
+      "text": "Section 18",
+      "kind": "statute",
+      "paragraph": 16
+    },
+    {
+      "text": "Section 18B",
+      "kind": "statute",
+      "paragraph": 16
+    },
+    {
+      "text": "Section 20",
+      "kind": "statute",
+      "paragraph": 16
+    },
+    {
+      "text": "Section 38",
+      "kind": "statute",
+      "paragraph": 16
+    },
+    {
+      "text": "Section 39",
+      "kind": "statute",
+      "paragraph": 16
+    },
+    {
+      "text": "2022 SCC OnLine Bom 5174",
+      "kind": "case_citation",
+      "paragraph": 23
+    },
+    {
+      "text": "Section 40",
+      "kind": "statute",
+      "paragraph": 23
+    },
+    {
+      "text": "Section 13",
+      "kind": "statute",
+      "paragraph": 24
+    },
+    {
+      "text": "Section 16",
+      "kind": "statute",
+      "paragraph": 24
+    },
+    {
+      "text": "Section 17",
+      "kind": "statute",
+      "paragraph": 24
+    },
+    {
+      "text": "Section 18",
+      "kind": "statute",
+      "paragraph": 24
+    },
+    {
+      "text": "Section 18B",
+      "kind": "statute",
+      "paragraph": 24
+    },
+    {
+      "text": "Section 20",
+      "kind": "statute",
+      "paragraph": 24
+    },
+    {
+      "text": "Section 38",
+      "kind": "statute",
+      "paragraph": 24
+    },
+    {
+      "text": "Section 39",
+      "kind": "statute",
+      "paragraph": 24
+    },
+    {
+      "text": "Section 40",
+      "kind": "statute",
+      "paragraph": 24
+    },
+    {
+      "text": "Section 15",
+      "kind": "statute",
+      "paragraph": 25
+    },
+    {
+      "text": "Section 16",
+      "kind": "statute",
+      "paragraph": 25
+    },
+    {
+      "text": "Section 15(1)",
+      "kind": "statute",
+      "paragraph": 26
+    },
+    {
+      "text": "Section 15(1)(b)",
+      "kind": "statute",
+      "paragraph": 26
+    },
+    {
+      "text": "Section 17",
+      "kind": "statute",
+      "paragraph": 27
+    },
+    {
+      "text": "Section 18",
+      "kind": "statute",
+      "paragraph": 29
+    },
+    {
+      "text": "Section 15 UAP Act",
+      "kind": "statute",
+      "paragraph": 30
+    },
+    {
+      "text": "Section 20",
+      "kind": "statute",
+      "paragraph": 30
+    },
+    {
+      "text": "Section 20",
+      "kind": "statute",
+      "paragraph": 31
+    },
+    {
+      "text": "Section 15",
+      "kind": "statute",
+      "paragraph": 32
+    },
+    {
+      "text": "Section 2(k)",
+      "kind": "statute",
+      "paragraph": 32
+    },
+    {
+      "text": "Section 2(m)",
+      "kind": "statute",
+      "paragraph": 32
+    },
+    {
+      "text": "Section 15",
+      "kind": "statute",
+      "paragraph": 33
+    },
+    {
+      "text": "Section 2(k)",
+      "kind": "statute",
+      "paragraph": 33
+    },
+    {
+      "text": "Section 2(m)",
+      "kind": "statute",
+      "paragraph": 33
+    },
+    {
+      "text": "Section 38",
+      "kind": "statute",
+      "paragraph": 33
+    },
+    {
+      "text": "Section 20",
+      "kind": "statute",
+      "paragraph": 34
+    },
+    {
+      "text": "Section 38",
+      "kind": "statute",
+      "paragraph": 34
+    },
+    {
+      "text": "(1988) 2 SCC 271",
+      "kind": "case_citation",
+      "paragraph": 35
+    },
+    {
+      "text": "(1990) 4 SCC 76",
+      "kind": "case_citation",
+      "paragraph": 35
+    },
+    {
+      "text": "(1994) 4 SCC 602",
+      "kind": "case_citation",
+      "paragraph": 35
+    },
+    {
+      "text": "Section 38",
+      "kind": "statute",
+      "paragraph": 38
+    },
+    {
+      "text": "Section 39",
+      "kind": "statute",
+      "paragraph": 38
+    },
+    {
+      "text": "Section 43D(5)",
+      "kind": "statute",
+      "paragraph": 38
+    },
+    {
+      "text": "Section 40",
+      "kind": "statute",
+      "paragraph": 39
+    },
+    {
+      "text": "Section 37 Narcotic Drugs and Psychotropic Substances Act, 1985",
+      "kind": "statute",
+      "paragraph": 40
+    },
+    {
+      "text": "Section 13",
+      "kind": "statute",
+      "paragraph": 41
+    },
+    {
+      "text": "Section 43D(5)",
+      "kind": "statute",
+      "paragraph": 41
+    },
+    {
+      "text": "Article 21",
+      "kind": "constitution",
+      "paragraph": 42
+    },
+    {
+      "text": "(1978) 1 SCC 118",
+      "kind": "case_citation",
+      "paragraph": 43
+    },
+    {
+      "text": "(2005) 2 SCC 13",
+      "kind": "case_citation",
+      "paragraph": 43
+    },
+    {
+      "text": "AIR 1962 SC 253",
+      "kind": "case_citation",
+      "paragraph": 43
+    },
+    {
+      "text": "Article 14",
+      "kind": "constitution",
+      "paragraph": 43
+    },
+    {
+      "text": "Article 21",
+      "kind": "constitution",
+      "paragraph": 43
+    }
+  ]
+}

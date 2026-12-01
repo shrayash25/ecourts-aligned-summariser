@@ -1,0 +1,830 @@
+{
+  "case_id": "SC-2020-0007",
+  "title": "THE COMMERCIAL TAX OFFICER & ANR. v. MOHAN BREWERIES AND DISTILLERIES LIMITED",
+  "court": "Supreme Court of India",
+  "bench": [
+    "A.M. KHANWILKAR",
+    "DINESH MAHESHWARI"
+  ],
+  "decision_date": "2020-06-29",
+  "case_number": "CIVIL APPEAL No. 7164/2013",
+  "neutral_citation": "2020 INSC 446",
+  "case_type": "tax",
+  "category": "other tax",
+  "outcome": "partly_allowed",
+  "statutes": [
+    "Section 2(r) Tamil Nadu General Sales Tax Act",
+    "Section 3(7) Tamil Nadu General Sales Tax Act",
+    "Section 7 Madhya Pradesh Act",
+    "Section 3 Tamil Nadu General Sales Tax Act",
+    "Section 8(3)(b) Central Sales Tax Act"
+  ],
+  "language_original": "ta",
+  "translation_method": "human",
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2020/regional/2020_6_865_954_TAM.pdf",
+  "summary": "A batch of tax appeals was decided together between the Commercial Tax Officer (the revenue) and Mohan Breweries and Distilleries Limited, which manufactures beer and Indian Made Foreign Liquor and buys empty bottles from unregistered dealers under bought notes. The Madras High Court had held that purchase tax under Section 7-A of the Tamil Nadu General Sales Tax Act, 1959 applied to the purchase of empty bottles. But it also held that the assessee could rely on the revenue's clarifications of 1989 and 2000, withdrawn only prospectively in 2002, and that cash discount given to the State marketing corporation was not taxable. Both sides appealed, and the assessee separately appealed against a later High Court order for earlier assessment years. The Supreme Court held that the bottles were neither consumed nor used in manufacture, because manufacture was complete before bottling, but were used for bottling as part of the assessee's business and so were used otherwise under Section 7-A(1)(a). The fact that sales tax was charged on the bottles when sold with the liquor did not prevent purchase tax. The clarifications could not override the courts' interpretation of the statute, so the High Court erred in giving the assessee their benefit. The Court upheld the High Court's view that cash discount is excluded from turnover under Explanation 2(iii) to Section 2(r). The revenue's appeal was partly allowed, the assessee's appeal against the High Court's order of 2004 was dismissed, and the assessee's appeals for the earlier assessment years were dismissed.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 7",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 2(r) Tamil Nadu General Sales Tax Act",
+      "kind": "statute",
+      "paragraph": 3
+    },
+    {
+      "text": "Section 7",
+      "kind": "statute",
+      "paragraph": 3
+    },
+    {
+      "text": "(1989) 74 STC 379",
+      "kind": "case_citation",
+      "paragraph": 6
+    },
+    {
+      "text": "(1998) 108 STC 598",
+      "kind": "case_citation",
+      "paragraph": 6
+    },
+    {
+      "text": "(2000) 120 STC 493",
+      "kind": "case_citation",
+      "paragraph": 6
+    },
+    {
+      "text": "(2002) 125 STC 500",
+      "kind": "case_citation",
+      "paragraph": 6
+    },
+    {
+      "text": "Section 2(r) Tamil Nadu General Sales Tax Act",
+      "kind": "statute",
+      "paragraph": 6
+    },
+    {
+      "text": "Section 28",
+      "kind": "statute",
+      "paragraph": 6
+    },
+    {
+      "text": "Section 3",
+      "kind": "statute",
+      "paragraph": 6
+    },
+    {
+      "text": "Section 3(7) Tamil Nadu General Sales Tax Act",
+      "kind": "statute",
+      "paragraph": 6
+    },
+    {
+      "text": "Section 7",
+      "kind": "statute",
+      "paragraph": 6
+    },
+    {
+      "text": "(1986) 63 STC 316",
+      "kind": "case_citation",
+      "paragraph": 7
+    },
+    {
+      "text": "Section 7",
+      "kind": "statute",
+      "paragraph": 7
+    },
+    {
+      "text": "(1975) 36 STC 191",
+      "kind": "case_citation",
+      "paragraph": 8
+    },
+    {
+      "text": "(1999) 115 STC 427",
+      "kind": "case_citation",
+      "paragraph": 8
+    },
+    {
+      "text": "(2001) 124 STC 586",
+      "kind": "case_citation",
+      "paragraph": 8
+    },
+    {
+      "text": "(2002) 126 STC 122",
+      "kind": "case_citation",
+      "paragraph": 8
+    },
+    {
+      "text": "[1975] 36 STC 191",
+      "kind": "case_citation",
+      "paragraph": 8
+    },
+    {
+      "text": "[1998] 108 STC 598",
+      "kind": "case_citation",
+      "paragraph": 8
+    },
+    {
+      "text": "[1999] 115 STC 427",
+      "kind": "case_citation",
+      "paragraph": 8
+    },
+    {
+      "text": "[2001] 124 STC 586",
+      "kind": "case_citation",
+      "paragraph": 8
+    },
+    {
+      "text": "[2002] 125 STC 500",
+      "kind": "case_citation",
+      "paragraph": 8
+    },
+    {
+      "text": "Section 2(r) Tamil Nadu General Sales Tax Act",
+      "kind": "statute",
+      "paragraph": 8
+    },
+    {
+      "text": "Section 28",
+      "kind": "statute",
+      "paragraph": 8
+    },
+    {
+      "text": "Section 28A Tamil Nadu General Sales Tax Act",
+      "kind": "statute",
+      "paragraph": 8
+    },
+    {
+      "text": "Section 7",
+      "kind": "statute",
+      "paragraph": 8
+    },
+    {
+      "text": "Section 7",
+      "kind": "statute",
+      "paragraph": 9
+    },
+    {
+      "text": "(1965) 16 STC 563",
+      "kind": "case_citation",
+      "paragraph": 10
+    },
+    {
+      "text": "(1973) 32 STC 623",
+      "kind": "case_citation",
+      "paragraph": 10
+    },
+    {
+      "text": "(1979) 4 SCC 56",
+      "kind": "case_citation",
+      "paragraph": 10
+    },
+    {
+      "text": "(1988) 2 SCC 348",
+      "kind": "case_citation",
+      "paragraph": 10
+    },
+    {
+      "text": "(1989) 4 SCC 640",
+      "kind": "case_citation",
+      "paragraph": 10
+    },
+    {
+      "text": "(1993) 88 STC 98",
+      "kind": "case_citation",
+      "paragraph": 10
+    },
+    {
+      "text": "(2000) 3 SCC 1",
+      "kind": "case_citation",
+      "paragraph": 10
+    },
+    {
+      "text": "(2006) 1 SCC 777",
+      "kind": "case_citation",
+      "paragraph": 10
+    },
+    {
+      "text": "(2008) 11 SCC 482",
+      "kind": "case_citation",
+      "paragraph": 10
+    },
+    {
+      "text": "(2010) 11 SCC 745",
+      "kind": "case_citation",
+      "paragraph": 10
+    },
+    {
+      "text": "(2011) 13 SCC 588",
+      "kind": "case_citation",
+      "paragraph": 10
+    },
+    {
+      "text": "AIR 1963 SC 906",
+      "kind": "case_citation",
+      "paragraph": 10
+    },
+    {
+      "text": "Section 3 Tamil Nadu General Sales Tax Act",
+      "kind": "statute",
+      "paragraph": 10
+    },
+    {
+      "text": "Section 7",
+      "kind": "statute",
+      "paragraph": 10
+    },
+    {
+      "text": "(2008) 13 SCC 1",
+      "kind": "case_citation",
+      "paragraph": 11
+    },
+    {
+      "text": "(2011) 13 SCC 247",
+      "kind": "case_citation",
+      "paragraph": 11
+    },
+    {
+      "text": "(2016) 8 SCC 604",
+      "kind": "case_citation",
+      "paragraph": 11
+    },
+    {
+      "text": "(2017) 4 SCC 613",
+      "kind": "case_citation",
+      "paragraph": 11
+    },
+    {
+      "text": "1997 (94) ELT 3",
+      "kind": "case_citation",
+      "paragraph": 11
+    },
+    {
+      "text": "2007 (217) ELT 163",
+      "kind": "case_citation",
+      "paragraph": 11
+    },
+    {
+      "text": "Section 7",
+      "kind": "statute",
+      "paragraph": 11
+    },
+    {
+      "text": "(1969) 24 STC 343",
+      "kind": "case_citation",
+      "paragraph": 12
+    },
+    {
+      "text": "Section 6",
+      "kind": "statute",
+      "paragraph": 12
+    },
+    {
+      "text": "Section 7 Madhya Pradesh General Sales Tax Act, 1959",
+      "kind": "statute",
+      "paragraph": 12
+    },
+    {
+      "text": "Section 8(3)(b) Central Sales Tax Act",
+      "kind": "statute",
+      "paragraph": 12
+    },
+    {
+      "text": "Section 28",
+      "kind": "statute",
+      "paragraph": 13
+    },
+    {
+      "text": "Section 7",
+      "kind": "statute",
+      "paragraph": 13
+    },
+    {
+      "text": "Section 2(r) Tamil Nadu General Sales Tax Act",
+      "kind": "statute",
+      "paragraph": 14
+    },
+    {
+      "text": "Section 2(r) Tamil Nadu General Sales Tax Act",
+      "kind": "statute",
+      "paragraph": 15
+    },
+    {
+      "text": "Section 7",
+      "kind": "statute",
+      "paragraph": 15
+    },
+    {
+      "text": "Section 3 Tamil Nadu Act",
+      "kind": "statute",
+      "paragraph": 17
+    },
+    {
+      "text": "Section 4",
+      "kind": "statute",
+      "paragraph": 17
+    },
+    {
+      "text": "Section 5",
+      "kind": "statute",
+      "paragraph": 17
+    },
+    {
+      "text": "Section 7",
+      "kind": "statute",
+      "paragraph": 17
+    },
+    {
+      "text": "Section 7",
+      "kind": "statute",
+      "paragraph": 18
+    },
+    {
+      "text": "Section 7",
+      "kind": "statute",
+      "paragraph": 19
+    },
+    {
+      "text": "(1981) 47 STC 30",
+      "kind": "case_citation",
+      "paragraph": 20
+    },
+    {
+      "text": "[1965] 16 STC 563",
+      "kind": "case_citation",
+      "paragraph": 20
+    },
+    {
+      "text": "Section 3(7) Tamil Nadu General Sales Tax Act",
+      "kind": "statute",
+      "paragraph": 20
+    },
+    {
+      "text": "Section 7",
+      "kind": "statute",
+      "paragraph": 20
+    },
+    {
+      "text": "Section 8(3)(b) Central Sales Tax Act",
+      "kind": "statute",
+      "paragraph": 20
+    },
+    {
+      "text": "Article 226",
+      "kind": "constitution",
+      "paragraph": 21
+    },
+    {
+      "text": "Section 3",
+      "kind": "statute",
+      "paragraph": 21
+    },
+    {
+      "text": "Section 4",
+      "kind": "statute",
+      "paragraph": 21
+    },
+    {
+      "text": "Section 5",
+      "kind": "statute",
+      "paragraph": 21
+    },
+    {
+      "text": "Section 7 Madhya Pradesh Act",
+      "kind": "statute",
+      "paragraph": 21
+    },
+    {
+      "text": "Section 7",
+      "kind": "statute",
+      "paragraph": 22
+    },
+    {
+      "text": "(1988) 2 SCC 264",
+      "kind": "case_citation",
+      "paragraph": 23
+    },
+    {
+      "text": "[1969] 24 STC 343",
+      "kind": "case_citation",
+      "paragraph": 23
+    },
+    {
+      "text": "[1969] 3 SCR 490",
+      "kind": "case_citation",
+      "paragraph": 23
+    },
+    {
+      "text": "[1980] 3 SCR 1271",
+      "kind": "case_citation",
+      "paragraph": 23
+    },
+    {
+      "text": "[1980] 46 STC 63",
+      "kind": "case_citation",
+      "paragraph": 23
+    },
+    {
+      "text": "Section 5",
+      "kind": "statute",
+      "paragraph": 23
+    },
+    {
+      "text": "Section 5A(1)(a) Kerala General Sales Tax Act",
+      "kind": "statute",
+      "paragraph": 23
+    },
+    {
+      "text": "Section 6",
+      "kind": "statute",
+      "paragraph": 23
+    },
+    {
+      "text": "Section 7 Madhya Pradesh Act",
+      "kind": "statute",
+      "paragraph": 23
+    },
+    {
+      "text": "Section 7 Tamil Nadu General Sales Tax Act",
+      "kind": "statute",
+      "paragraph": 23
+    },
+    {
+      "text": "Section 15",
+      "kind": "statute",
+      "paragraph": 24
+    },
+    {
+      "text": "Section 17",
+      "kind": "statute",
+      "paragraph": 24
+    },
+    {
+      "text": "Section 5 Central Sales Tax Act, 1956",
+      "kind": "statute",
+      "paragraph": 24
+    },
+    {
+      "text": "Section 9 Haryana Act",
+      "kind": "statute",
+      "paragraph": 24
+    },
+    {
+      "text": "(2004) 1 SCC 755",
+      "kind": "case_citation",
+      "paragraph": 26
+    },
+    {
+      "text": "Section 15",
+      "kind": "statute",
+      "paragraph": 27
+    },
+    {
+      "text": "Section 17",
+      "kind": "statute",
+      "paragraph": 27
+    },
+    {
+      "text": "Section 3",
+      "kind": "statute",
+      "paragraph": 27
+    },
+    {
+      "text": "Section 4",
+      "kind": "statute",
+      "paragraph": 27
+    },
+    {
+      "text": "Section 5 Central Sales Tax Act, 1956",
+      "kind": "statute",
+      "paragraph": 27
+    },
+    {
+      "text": "Section 6",
+      "kind": "statute",
+      "paragraph": 27
+    },
+    {
+      "text": "Section 7",
+      "kind": "statute",
+      "paragraph": 27
+    },
+    {
+      "text": "Section 7",
+      "kind": "statute",
+      "paragraph": 28
+    },
+    {
+      "text": "Section 7",
+      "kind": "statute",
+      "paragraph": 29
+    },
+    {
+      "text": "Section 9 Haryana Act",
+      "kind": "statute",
+      "paragraph": 29
+    },
+    {
+      "text": "Section 7",
+      "kind": "statute",
+      "paragraph": 30
+    },
+    {
+      "text": "Section 3",
+      "kind": "statute",
+      "paragraph": 31
+    },
+    {
+      "text": "Section 3(1) Tamil Nadu General Sales Tax Act",
+      "kind": "statute",
+      "paragraph": 31
+    },
+    {
+      "text": "Section 4",
+      "kind": "statute",
+      "paragraph": 31
+    },
+    {
+      "text": "Section 7",
+      "kind": "statute",
+      "paragraph": 31
+    },
+    {
+      "text": "Section 7",
+      "kind": "statute",
+      "paragraph": 32
+    },
+    {
+      "text": "Section 6",
+      "kind": "statute",
+      "paragraph": 33
+    },
+    {
+      "text": "Section 7 Madhya Pradesh Act",
+      "kind": "statute",
+      "paragraph": 33
+    },
+    {
+      "text": "Section 7",
+      "kind": "statute",
+      "paragraph": 34
+    },
+    {
+      "text": "Section 7",
+      "kind": "statute",
+      "paragraph": 35
+    },
+    {
+      "text": "Section 7",
+      "kind": "statute",
+      "paragraph": 36
+    },
+    {
+      "text": "Section 3",
+      "kind": "statute",
+      "paragraph": 37
+    },
+    {
+      "text": "Section 3(1) Tamil Nadu General Sales Tax Act",
+      "kind": "statute",
+      "paragraph": 37
+    },
+    {
+      "text": "Section 4",
+      "kind": "statute",
+      "paragraph": 37
+    },
+    {
+      "text": "Section 7",
+      "kind": "statute",
+      "paragraph": 37
+    },
+    {
+      "text": "Section 7",
+      "kind": "statute",
+      "paragraph": 38
+    },
+    {
+      "text": "Section 7",
+      "kind": "statute",
+      "paragraph": 39
+    },
+    {
+      "text": "AIR 1963 SC 791",
+      "kind": "case_citation",
+      "paragraph": 41
+    },
+    {
+      "text": "Section 2(f) Central Excise Act, 1944",
+      "kind": "statute",
+      "paragraph": 41
+    },
+    {
+      "text": "Section 7",
+      "kind": "statute",
+      "paragraph": 41
+    },
+    {
+      "text": "Section 28",
+      "kind": "statute",
+      "paragraph": 43
+    },
+    {
+      "text": "Section 7",
+      "kind": "statute",
+      "paragraph": 45
+    },
+    {
+      "text": "Section 7",
+      "kind": "statute",
+      "paragraph": 46
+    },
+    {
+      "text": "Section 7",
+      "kind": "statute",
+      "paragraph": 47
+    },
+    {
+      "text": "(1990) 2 SCC 259",
+      "kind": "case_citation",
+      "paragraph": 48
+    },
+    {
+      "text": "(1997) 7 SCC 638",
+      "kind": "case_citation",
+      "paragraph": 48
+    },
+    {
+      "text": "AIR 1957 SC 521",
+      "kind": "case_citation",
+      "paragraph": 48
+    },
+    {
+      "text": "AIR 1967 SC 849",
+      "kind": "case_citation",
+      "paragraph": 48
+    },
+    {
+      "text": "Section 53",
+      "kind": "statute",
+      "paragraph": 48
+    },
+    {
+      "text": "Section 6 Bombay Land Requisition Act",
+      "kind": "statute",
+      "paragraph": 48
+    },
+    {
+      "text": "Section 7",
+      "kind": "statute",
+      "paragraph": 49
+    },
+    {
+      "text": "Section 7",
+      "kind": "statute",
+      "paragraph": 50
+    },
+    {
+      "text": "Section 7",
+      "kind": "statute",
+      "paragraph": 51
+    },
+    {
+      "text": "Section 3 Tamil Nadu Act",
+      "kind": "statute",
+      "paragraph": 52
+    },
+    {
+      "text": "Section 3 Tamil Nadu General Sales Tax Act",
+      "kind": "statute",
+      "paragraph": 52
+    },
+    {
+      "text": "Section 3(1)",
+      "kind": "statute",
+      "paragraph": 52
+    },
+    {
+      "text": "Section 3(7) Tamil Nadu Act",
+      "kind": "statute",
+      "paragraph": 52
+    },
+    {
+      "text": "Section 3(7) Tamil Nadu General Sales Tax Act",
+      "kind": "statute",
+      "paragraph": 52
+    },
+    {
+      "text": "Section 5 Kerala Act",
+      "kind": "statute",
+      "paragraph": 52
+    },
+    {
+      "text": "Section 5 Tamil Nadu General Sales Tax Act",
+      "kind": "statute",
+      "paragraph": 52
+    },
+    {
+      "text": "Section 5(5)",
+      "kind": "statute",
+      "paragraph": 52
+    },
+    {
+      "text": "Section 7",
+      "kind": "statute",
+      "paragraph": 52
+    },
+    {
+      "text": "Section 7",
+      "kind": "statute",
+      "paragraph": 53
+    },
+    {
+      "text": "Section 28",
+      "kind": "statute",
+      "paragraph": 55
+    },
+    {
+      "text": "Section 7",
+      "kind": "statute",
+      "paragraph": 55
+    },
+    {
+      "text": "Section 7(a)",
+      "kind": "statute",
+      "paragraph": 55
+    },
+    {
+      "text": "Section 7A",
+      "kind": "statute",
+      "paragraph": 55
+    },
+    {
+      "text": "(2004) 6 SCC 719",
+      "kind": "case_citation",
+      "paragraph": 57
+    },
+    {
+      "text": "Section 115",
+      "kind": "statute",
+      "paragraph": 59
+    },
+    {
+      "text": "Section 65(105)(zr)",
+      "kind": "statute",
+      "paragraph": 59
+    },
+    {
+      "text": "Section 65(23) Finance Act, 1994",
+      "kind": "statute",
+      "paragraph": 59
+    },
+    {
+      "text": "Section 28",
+      "kind": "statute",
+      "paragraph": 61
+    },
+    {
+      "text": "Section 7",
+      "kind": "statute",
+      "paragraph": 61
+    },
+    {
+      "text": "Section 7",
+      "kind": "statute",
+      "paragraph": 62
+    },
+    {
+      "text": "Section 7",
+      "kind": "statute",
+      "paragraph": 64
+    },
+    {
+      "text": "Section 2(r) Tamil Nadu General Sales Tax Act",
+      "kind": "statute",
+      "paragraph": 65
+    },
+    {
+      "text": "Section 7",
+      "kind": "statute",
+      "paragraph": 66
+    },
+    {
+      "text": "Section 7",
+      "kind": "statute",
+      "paragraph": 67
+    },
+    {
+      "text": "Section 7",
+      "kind": "statute",
+      "paragraph": 68
+    },
+    {
+      "text": "Section 7",
+      "kind": "statute",
+      "paragraph": 69
+    }
+  ]
+}

@@ -1,0 +1,958 @@
+{
+  "case_id": "SC-2022-0001",
+  "title": "NEERAJ DUTTA v. STATE (GOVT. OF N.C.T. OF DELHI)",
+  "court": "Supreme Court of India",
+  "bench": [
+    "S. ABDUL NAZEER",
+    "BHUSHAN RAMKRISHNA GAVAI",
+    "A.S. BOPANNA",
+    "V. RAMASUBRAMANIAN",
+    "B.V. NAGARATHNA"
+  ],
+  "decision_date": "2022-12-15",
+  "case_number": "CRIMINAL APPEAL No. 1669/2009",
+  "neutral_citation": "2022 INSC 1280",
+  "case_type": "criminal",
+  "category": "corruption",
+  "outcome": "other",
+  "statutes": [
+    "Section 20 Corruption Act, 1988",
+    "Section 7 Corruption Act, 1988",
+    "Section 13(1)(d) Corruption Act, 1988",
+    "Section 4 Evidence Act",
+    "Section 114 Evidence Act"
+  ],
+  "language_original": "hi",
+  "translation_method": "human",
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2022/regional/2022_5_104_161_HIN.pdf",
+  "summary": "A Constitution Bench of five judges of the Supreme Court decided a reference arising in the criminal appeal of Neeraj Dutta against the State (Government of NCT of Delhi), under the Prevention of Corruption Act, 1988. The question was whether, when the complainant gives no direct evidence of a demand for illegal gratification because he has died, is unavailable or turned hostile, the guilt of a public servant under Section 7 and Section 13(1)(d) read with Section 13(2) can be inferred from other evidence. Two earlier three-judge decisions, B. Jayaraj and P. Satyanarayana Murthy, had been seen as conflicting with M. Narasinga Rao. The Court reviewed the provisions, the earlier decisions and the Evidence Act on proof and presumptions. It held that proof of demand and acceptance of illegal gratification is essential, and may be shown by direct evidence or circumstantial evidence. A presumption of fact may be drawn only when foundational facts are proved. If the complainant is hostile, dead or unavailable, demand can be proved through other witnesses, documents or circumstances, and the trial does not abate or end in acquittal. The legal presumption under Section 20 applies to Section 7 but not Section 13(1)(d)(i) and (ii). The Court found no conflict between the three decisions. It answered the reference by holding that inference of guilt from other evidence is permissible, and directed that individual cases be placed before appropriate Benches.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "(2015) 10 SCC 152",
+      "kind": "case_citation",
+      "paragraph": 1
+    },
+    {
+      "text": "Section 13(1)(d)(i)",
+      "kind": "statute",
+      "paragraph": 1
+    },
+    {
+      "text": "Section 7",
+      "kind": "statute",
+      "paragraph": 1
+    },
+    {
+      "text": "(1980) 2 SCC 390",
+      "kind": "case_citation",
+      "paragraph": 2
+    },
+    {
+      "text": "(1982) 3 SCC 466",
+      "kind": "case_citation",
+      "paragraph": 2
+    },
+    {
+      "text": "(2001) 1 SCC 691",
+      "kind": "case_citation",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 13(1)(d)",
+      "kind": "statute",
+      "paragraph": 3
+    },
+    {
+      "text": "Section 13(2) Prevention of Corruption Act, 1988",
+      "kind": "statute",
+      "paragraph": 3
+    },
+    {
+      "text": "Section 7",
+      "kind": "statute",
+      "paragraph": 3
+    },
+    {
+      "text": "(2001) 1 SCC 691",
+      "kind": "case_citation",
+      "paragraph": 5
+    },
+    {
+      "text": "(2014) 13 SCC 55",
+      "kind": "case_citation",
+      "paragraph": 5
+    },
+    {
+      "text": "(2015) 10 SCC 152",
+      "kind": "case_citation",
+      "paragraph": 5
+    },
+    {
+      "text": "Section 13(1)(d)",
+      "kind": "statute",
+      "paragraph": 5
+    },
+    {
+      "text": "Section 13(2) Prevention of Corruption Act, 1988",
+      "kind": "statute",
+      "paragraph": 5
+    },
+    {
+      "text": "Section 7",
+      "kind": "statute",
+      "paragraph": 5
+    },
+    {
+      "text": "Section 13(1)(d)(i)",
+      "kind": "statute",
+      "paragraph": 6
+    },
+    {
+      "text": "Section 20 Prevention of Corruption Act, 1988",
+      "kind": "statute",
+      "paragraph": 6
+    },
+    {
+      "text": "Section 7",
+      "kind": "statute",
+      "paragraph": 6
+    },
+    {
+      "text": "(2002) 5 SCC 86",
+      "kind": "case_citation",
+      "paragraph": 7
+    },
+    {
+      "text": "AIR 1956 SC 476",
+      "kind": "case_citation",
+      "paragraph": 7
+    },
+    {
+      "text": "Section 11",
+      "kind": "statute",
+      "paragraph": 7
+    },
+    {
+      "text": "Section 12",
+      "kind": "statute",
+      "paragraph": 7
+    },
+    {
+      "text": "Section 13",
+      "kind": "statute",
+      "paragraph": 7
+    },
+    {
+      "text": "Section 13(1)(a)",
+      "kind": "statute",
+      "paragraph": 7
+    },
+    {
+      "text": "Section 13(1)(d) Corruption Act, 1988",
+      "kind": "statute",
+      "paragraph": 7
+    },
+    {
+      "text": "Section 14",
+      "kind": "statute",
+      "paragraph": 7
+    },
+    {
+      "text": "Section 2",
+      "kind": "statute",
+      "paragraph": 7
+    },
+    {
+      "text": "Section 20 Corruption Act, 1988",
+      "kind": "statute",
+      "paragraph": 7
+    },
+    {
+      "text": "Section 7 Corruption Act, 1988",
+      "kind": "statute",
+      "paragraph": 7
+    },
+    {
+      "text": "(1997) 9 SCC 477",
+      "kind": "case_citation",
+      "paragraph": 8
+    },
+    {
+      "text": "Section 161 IPC",
+      "kind": "statute",
+      "paragraph": 8
+    },
+    {
+      "text": "Section 4(1)",
+      "kind": "statute",
+      "paragraph": 8
+    },
+    {
+      "text": "Section 5(1)(a)",
+      "kind": "statute",
+      "paragraph": 8
+    },
+    {
+      "text": "Section 5(1)(c)",
+      "kind": "statute",
+      "paragraph": 8
+    },
+    {
+      "text": "Section 5(1)(d)",
+      "kind": "statute",
+      "paragraph": 8
+    },
+    {
+      "text": "Section 5(2)",
+      "kind": "statute",
+      "paragraph": 8
+    },
+    {
+      "text": "Section 7 Corruption Act, 1988",
+      "kind": "statute",
+      "paragraph": 8
+    },
+    {
+      "text": "(2001) 1 SCC 691",
+      "kind": "case_citation",
+      "paragraph": 9
+    },
+    {
+      "text": "(2014) 13 SCC 55",
+      "kind": "case_citation",
+      "paragraph": 9
+    },
+    {
+      "text": "(2015) 10 SCC 152",
+      "kind": "case_citation",
+      "paragraph": 9
+    },
+    {
+      "text": "Section 13(1)(d) Corruption Act, 1988",
+      "kind": "statute",
+      "paragraph": 9
+    },
+    {
+      "text": "Section 13(2)",
+      "kind": "statute",
+      "paragraph": 9
+    },
+    {
+      "text": "Section 7",
+      "kind": "statute",
+      "paragraph": 9
+    },
+    {
+      "text": "(1980) 2 SCC 390",
+      "kind": "case_citation",
+      "paragraph": 10
+    },
+    {
+      "text": "(1998) 7 SCC 337",
+      "kind": "case_citation",
+      "paragraph": 10
+    },
+    {
+      "text": "(2009) 6 SCC 587",
+      "kind": "case_citation",
+      "paragraph": 10
+    },
+    {
+      "text": "(2011) 6 SCC 450",
+      "kind": "case_citation",
+      "paragraph": 10
+    },
+    {
+      "text": "Section 114 Evidence Act",
+      "kind": "statute",
+      "paragraph": 10
+    },
+    {
+      "text": "Section 13(1)(d) Corruption Act, 1988",
+      "kind": "statute",
+      "paragraph": 10
+    },
+    {
+      "text": "Section 13(1)(d)(i)",
+      "kind": "statute",
+      "paragraph": 10
+    },
+    {
+      "text": "Section 13(2) Corruption Act, 1988",
+      "kind": "statute",
+      "paragraph": 10
+    },
+    {
+      "text": "Section 164 CrPC",
+      "kind": "statute",
+      "paragraph": 10
+    },
+    {
+      "text": "Section 20 Corruption Act, 1988",
+      "kind": "statute",
+      "paragraph": 10
+    },
+    {
+      "text": "Section 4 Evidence Act",
+      "kind": "statute",
+      "paragraph": 10
+    },
+    {
+      "text": "Section 4(1)",
+      "kind": "statute",
+      "paragraph": 10
+    },
+    {
+      "text": "Section 7 Corruption Act, 1988",
+      "kind": "statute",
+      "paragraph": 10
+    },
+    {
+      "text": "(1982) 3 SCC 466",
+      "kind": "case_citation",
+      "paragraph": 11
+    },
+    {
+      "text": "Section 20 Corruption Act, 1988",
+      "kind": "statute",
+      "paragraph": 12
+    },
+    {
+      "text": "(2022) 4 SCC 574",
+      "kind": "case_citation",
+      "paragraph": 14
+    },
+    {
+      "text": "Section 114 Corruption Act, 1988",
+      "kind": "statute",
+      "paragraph": 14
+    },
+    {
+      "text": "Section 114 Evidence Act",
+      "kind": "statute",
+      "paragraph": 14
+    },
+    {
+      "text": "Section 13(1)(d) Corruption Act, 1988",
+      "kind": "statute",
+      "paragraph": 14
+    },
+    {
+      "text": "Section 13(1)(d)(i)",
+      "kind": "statute",
+      "paragraph": 14
+    },
+    {
+      "text": "Section 20 Corruption Act, 1988",
+      "kind": "statute",
+      "paragraph": 14
+    },
+    {
+      "text": "Section 4 Evidence Act",
+      "kind": "statute",
+      "paragraph": 14
+    },
+    {
+      "text": "Section 59 Evidence Act",
+      "kind": "statute",
+      "paragraph": 14
+    },
+    {
+      "text": "Section 60 Evidence Act",
+      "kind": "statute",
+      "paragraph": 14
+    },
+    {
+      "text": "Section 7 Corruption Act, 1988",
+      "kind": "statute",
+      "paragraph": 14
+    },
+    {
+      "text": "(2009) 15 SCC 200",
+      "kind": "case_citation",
+      "paragraph": 15
+    },
+    {
+      "text": "(2010) 15 SCC 1",
+      "kind": "case_citation",
+      "paragraph": 15
+    },
+    {
+      "text": "(2015) 11 SCC 314",
+      "kind": "case_citation",
+      "paragraph": 15
+    },
+    {
+      "text": "(2015) 3 SCC 247",
+      "kind": "case_citation",
+      "paragraph": 15
+    },
+    {
+      "text": "(2016) 1 SCC 713",
+      "kind": "case_citation",
+      "paragraph": 15
+    },
+    {
+      "text": "(2017) 8 SCC 136",
+      "kind": "case_citation",
+      "paragraph": 15
+    },
+    {
+      "text": "Section 13(1)(d)(i)",
+      "kind": "statute",
+      "paragraph": 17
+    },
+    {
+      "text": "Section 20 Corruption Act, 1988",
+      "kind": "statute",
+      "paragraph": 17
+    },
+    {
+      "text": "Section 7",
+      "kind": "statute",
+      "paragraph": 17
+    },
+    {
+      "text": "Section 20 Corruption Act, 1988",
+      "kind": "statute",
+      "paragraph": 20
+    },
+    {
+      "text": "Section 11 Act. The Act",
+      "kind": "statute",
+      "paragraph": 21
+    },
+    {
+      "text": "Section 13(1)(a)",
+      "kind": "statute",
+      "paragraph": 21
+    },
+    {
+      "text": "Section 13(1)(d)",
+      "kind": "statute",
+      "paragraph": 21
+    },
+    {
+      "text": "Section 161 IPC",
+      "kind": "statute",
+      "paragraph": 21
+    },
+    {
+      "text": "Section 165 IPC",
+      "kind": "statute",
+      "paragraph": 21
+    },
+    {
+      "text": "Section 20",
+      "kind": "statute",
+      "paragraph": 21
+    },
+    {
+      "text": "Section 31 Corruption Act, 1988",
+      "kind": "statute",
+      "paragraph": 21
+    },
+    {
+      "text": "Section 4",
+      "kind": "statute",
+      "paragraph": 21
+    },
+    {
+      "text": "Section 7 Act. The Act",
+      "kind": "statute",
+      "paragraph": 21
+    },
+    {
+      "text": "(2000) 5 SCC 88",
+      "kind": "case_citation",
+      "paragraph": 23
+    },
+    {
+      "text": "Section 114 Evidence Act",
+      "kind": "statute",
+      "paragraph": 25
+    },
+    {
+      "text": "Section 13(1)(d)",
+      "kind": "statute",
+      "paragraph": 25
+    },
+    {
+      "text": "Section 13(2) Corruption Act, 1988",
+      "kind": "statute",
+      "paragraph": 25
+    },
+    {
+      "text": "Section 20 Corruption Act, 1988",
+      "kind": "statute",
+      "paragraph": 25
+    },
+    {
+      "text": "Section 20(1) Corruption Act, 1988",
+      "kind": "statute",
+      "paragraph": 25
+    },
+    {
+      "text": "Section 7",
+      "kind": "statute",
+      "paragraph": 25
+    },
+    {
+      "text": "Section 161 IPC",
+      "kind": "statute",
+      "paragraph": 26
+    },
+    {
+      "text": "Section 13(1)(d)",
+      "kind": "statute",
+      "paragraph": 28
+    },
+    {
+      "text": "Section 13(2) Prevention of Corruption Act, 1988",
+      "kind": "statute",
+      "paragraph": 28
+    },
+    {
+      "text": "Section 7",
+      "kind": "statute",
+      "paragraph": 28
+    },
+    {
+      "text": "Section 13(1)(d) Corruption Act, 1988",
+      "kind": "statute",
+      "paragraph": 29
+    },
+    {
+      "text": "Section 154 Evidence Act",
+      "kind": "statute",
+      "paragraph": 29
+    },
+    {
+      "text": "Section 3 Evidence Act",
+      "kind": "statute",
+      "paragraph": 29
+    },
+    {
+      "text": "Section 4 Evidence Act",
+      "kind": "statute",
+      "paragraph": 29
+    },
+    {
+      "text": "Section 59 Evidence Act",
+      "kind": "statute",
+      "paragraph": 29
+    },
+    {
+      "text": "Section 60 Evidence Act",
+      "kind": "statute",
+      "paragraph": 29
+    },
+    {
+      "text": "Section 61 Evidence Act",
+      "kind": "statute",
+      "paragraph": 29
+    },
+    {
+      "text": "Section 62 Evidence Act",
+      "kind": "statute",
+      "paragraph": 29
+    },
+    {
+      "text": "Section 63 Evidence Act",
+      "kind": "statute",
+      "paragraph": 29
+    },
+    {
+      "text": "Section 64 Evidence Act",
+      "kind": "statute",
+      "paragraph": 29
+    },
+    {
+      "text": "Section 65 Evidence Act",
+      "kind": "statute",
+      "paragraph": 29
+    },
+    {
+      "text": "Section 7",
+      "kind": "statute",
+      "paragraph": 29
+    },
+    {
+      "text": "Section 3 Evidence Act",
+      "kind": "statute",
+      "paragraph": 30
+    },
+    {
+      "text": "Section 313 CrPC",
+      "kind": "statute",
+      "paragraph": 32
+    },
+    {
+      "text": "Section 59 Evidence Act",
+      "kind": "statute",
+      "paragraph": 36
+    },
+    {
+      "text": "Section 14 Evidence Act",
+      "kind": "statute",
+      "paragraph": 37
+    },
+    {
+      "text": "Section 65 Corruption Act, 1988",
+      "kind": "statute",
+      "paragraph": 37
+    },
+    {
+      "text": "Section 8 Evidence Act",
+      "kind": "statute",
+      "paragraph": 37
+    },
+    {
+      "text": "(2013) 4 SCC 206",
+      "kind": "case_citation",
+      "paragraph": 38
+    },
+    {
+      "text": "Section 3",
+      "kind": "statute",
+      "paragraph": 39
+    },
+    {
+      "text": "Section 60 Evidence Act",
+      "kind": "statute",
+      "paragraph": 39
+    },
+    {
+      "text": "Section 61",
+      "kind": "statute",
+      "paragraph": 42
+    },
+    {
+      "text": "Section 65",
+      "kind": "statute",
+      "paragraph": 42
+    },
+    {
+      "text": "Section 67to73 Evidence Act",
+      "kind": "statute",
+      "paragraph": 42
+    },
+    {
+      "text": "Section 62 Evidence Act",
+      "kind": "statute",
+      "paragraph": 43
+    },
+    {
+      "text": "Section 63 Evidence Act",
+      "kind": "statute",
+      "paragraph": 43
+    },
+    {
+      "text": "Section 64 Evidence Act",
+      "kind": "statute",
+      "paragraph": 44
+    },
+    {
+      "text": "Section 65 Evidence Act",
+      "kind": "statute",
+      "paragraph": 45
+    },
+    {
+      "text": "Section 66",
+      "kind": "statute",
+      "paragraph": 45
+    },
+    {
+      "text": "Section 67(2)",
+      "kind": "statute",
+      "paragraph": 45
+    },
+    {
+      "text": "Section 78",
+      "kind": "statute",
+      "paragraph": 45
+    },
+    {
+      "text": "Section 105 Evidence Act",
+      "kind": "statute",
+      "paragraph": 46
+    },
+    {
+      "text": "Section 4 Evidence Act",
+      "kind": "statute",
+      "paragraph": 46
+    },
+    {
+      "text": "Section 79 Evidence Act",
+      "kind": "statute",
+      "paragraph": 46
+    },
+    {
+      "text": "Section 80 Evidence Act",
+      "kind": "statute",
+      "paragraph": 46
+    },
+    {
+      "text": "Section 81 Evidence Act",
+      "kind": "statute",
+      "paragraph": 46
+    },
+    {
+      "text": "Section 83 Evidence Act",
+      "kind": "statute",
+      "paragraph": 46
+    },
+    {
+      "text": "Section 85 Evidence Act",
+      "kind": "statute",
+      "paragraph": 46
+    },
+    {
+      "text": "Section 89 Evidence Act",
+      "kind": "statute",
+      "paragraph": 46
+    },
+    {
+      "text": "(2008) 4 SCC 54",
+      "kind": "case_citation",
+      "paragraph": 47
+    },
+    {
+      "text": "(2009) 2 SCC 513",
+      "kind": "case_citation",
+      "paragraph": 47
+    },
+    {
+      "text": "Section 138 NI Act",
+      "kind": "statute",
+      "paragraph": 47
+    },
+    {
+      "text": "Section 20 Corruption Act, 1988",
+      "kind": "statute",
+      "paragraph": 48
+    },
+    {
+      "text": "AIR 1958 SC 61",
+      "kind": "case_citation",
+      "paragraph": 49
+    },
+    {
+      "text": "Section 20 Corruption Act, 1988",
+      "kind": "statute",
+      "paragraph": 49
+    },
+    {
+      "text": "Section 4(1)",
+      "kind": "statute",
+      "paragraph": 49
+    },
+    {
+      "text": "AIR 1964 SC 575",
+      "kind": "case_citation",
+      "paragraph": 50
+    },
+    {
+      "text": "Section 114 Evidence Act",
+      "kind": "statute",
+      "paragraph": 50
+    },
+    {
+      "text": "Section 20 Corruption Act, 1988",
+      "kind": "statute",
+      "paragraph": 50
+    },
+    {
+      "text": "Section 4(1)",
+      "kind": "statute",
+      "paragraph": 50
+    },
+    {
+      "text": "Section 4 Evidence Act",
+      "kind": "statute",
+      "paragraph": 52
+    },
+    {
+      "text": "AIR 2018 SC 2027",
+      "kind": "case_citation",
+      "paragraph": 53
+    },
+    {
+      "text": "Section 293",
+      "kind": "statute",
+      "paragraph": 53
+    },
+    {
+      "text": "(1984) 4 SCC 116",
+      "kind": "case_citation",
+      "paragraph": 55
+    },
+    {
+      "text": "(2013) 4 SCC 668",
+      "kind": "case_citation",
+      "paragraph": 55
+    },
+    {
+      "text": "AIR 1961 SC 1316",
+      "kind": "case_citation",
+      "paragraph": 56
+    },
+    {
+      "text": "(2000) 8 SCC 571",
+      "kind": "case_citation",
+      "paragraph": 57
+    },
+    {
+      "text": "Section 20 Corruption Act, 1988",
+      "kind": "statute",
+      "paragraph": 57
+    },
+    {
+      "text": "(2017) 15 SCC 560",
+      "kind": "case_citation",
+      "paragraph": 58
+    },
+    {
+      "text": "Section 13 Corruption Act, 1988",
+      "kind": "statute",
+      "paragraph": 58
+    },
+    {
+      "text": "Section 7 Corruption Act, 1988",
+      "kind": "statute",
+      "paragraph": 58
+    },
+    {
+      "text": "Section 20 Corruption Act, 1988",
+      "kind": "statute",
+      "paragraph": 59
+    },
+    {
+      "text": "(2004) 9 SCC 319",
+      "kind": "case_citation",
+      "paragraph": 60
+    },
+    {
+      "text": "(2015) 10 SCC 230",
+      "kind": "case_citation",
+      "paragraph": 60
+    },
+    {
+      "text": "(2015) 7 SCC 283",
+      "kind": "case_citation",
+      "paragraph": 60
+    },
+    {
+      "text": "Section 114 Evidence Act",
+      "kind": "statute",
+      "paragraph": 60
+    },
+    {
+      "text": "(2015) 11 SCC 213",
+      "kind": "case_citation",
+      "paragraph": 61
+    },
+    {
+      "text": "(1979) 3 SCC 90",
+      "kind": "case_citation",
+      "paragraph": 62
+    },
+    {
+      "text": "Section 154 Evidence Act",
+      "kind": "statute",
+      "paragraph": 64
+    },
+    {
+      "text": "Section 154 Evidence Act",
+      "kind": "statute",
+      "paragraph": 65
+    },
+    {
+      "text": "(1976) 1 SCC 727",
+      "kind": "case_citation",
+      "paragraph": 66
+    },
+    {
+      "text": "AIR 1922 PC 409",
+      "kind": "case_citation",
+      "paragraph": 66
+    },
+    {
+      "text": "Section 142 Evidence Act",
+      "kind": "statute",
+      "paragraph": 66
+    },
+    {
+      "text": "Section 154 Evidence Act",
+      "kind": "statute",
+      "paragraph": 66
+    },
+    {
+      "text": "Section 13(1)(d)",
+      "kind": "statute",
+      "paragraph": 68
+    },
+    {
+      "text": "Section 13(1)(d)(i)",
+      "kind": "statute",
+      "paragraph": 68
+    },
+    {
+      "text": "Section 20 Corruption Act, 1988",
+      "kind": "statute",
+      "paragraph": 68
+    },
+    {
+      "text": "Section 7 Corruption Act, 1988",
+      "kind": "statute",
+      "paragraph": 68
+    },
+    {
+      "text": "Section 13(1)(d)(i)",
+      "kind": "statute",
+      "paragraph": 69
+    },
+    {
+      "text": "Section 154 Evidence Act",
+      "kind": "statute",
+      "paragraph": 69
+    },
+    {
+      "text": "Section 7",
+      "kind": "statute",
+      "paragraph": 69
+    },
+    {
+      "text": "Section 13(1)(d)",
+      "kind": "statute",
+      "paragraph": 70
+    },
+    {
+      "text": "Section 13(2) Corruption Act, 1988",
+      "kind": "statute",
+      "paragraph": 70
+    },
+    {
+      "text": "Section 7",
+      "kind": "statute",
+      "paragraph": 70
+    },
+    {
+      "text": "(1997) 4 SCC 14",
+      "kind": "case_citation",
+      "paragraph": 71
+    },
+    {
+      "text": "(2006) 8 SCC 693",
+      "kind": "case_citation",
+      "paragraph": 71
+    },
+    {
+      "text": "(2011) 10 SCC 259",
+      "kind": "case_citation",
+      "paragraph": 71
+    }
+  ]
+}

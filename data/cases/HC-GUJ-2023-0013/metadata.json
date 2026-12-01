@@ -1,0 +1,45 @@
+{
+  "case_id": "HC-GUJ-2023-0013",
+  "title": "CHIMANBHAI KALYANSINH THAKOR (DELETED) v. PRABHAT CHHAGANBHAI PATEL",
+  "court": "High Court of Gujarat",
+  "bench": [
+    "HONOURABLE MS. JUSTICE GITA GOPI"
+  ],
+  "decision_date": "2023-01-17",
+  "case_number": "FA/2420/2018",
+  "neutral_citation": null,
+  "case_type": "civil",
+  "category": "motor accident",
+  "outcome": "partly_allowed",
+  "statutes": [
+    "Section 166 Motor Vehicles Act, 1988"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-high-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2023/court=24_17/bench=gujarathc/GJHC240045472018_6_2023-01-17.pdf",
+  "summary": "The appellants, two sons and a third claimant who were the legal heirs of a woman killed when the auto rickshaw she was travelling in overturned after its driver lost control, appealed under Section 166 of the Motor Vehicles Act, 1988 against an award of the Motor Accident Claims Tribunal, Panchmahals at Godhra, granting Rs. 3,74,800. The driver had been held solely negligent and that finding was not challenged. The claimants said the Tribunal had not assessed the deceased's income as the runner of a Mahila Gruh Udhyog, earning Rs. 8,000 to Rs. 10,000 a month, and that the awards for consortium, estate and funeral expenses were inadequate. The insurer said there was no documentary evidence. The High Court held that, absent documents, the deceased was to be treated as a housewife or skilled labourer under the Gujarat minimum wage schedule, at Rs. 3,000 a month. It added 25 percent future prospects, deducted one-third, applied a multiplier of 14, and awarded Rs. 40,000 consortium to each son plus estate and funeral amounts, totalling Rs. 5,30,000. The insurer was directed to deposit the additional Rs. 1,55,200 with 7.5 percent interest, and the appeal was partly allowed.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 166 Motor Vehicles Act, 1988",
+      "kind": "statute",
+      "paragraph": 1
+    },
+    {
+      "text": "(2009) 6 SCC 121",
+      "kind": "case_citation",
+      "paragraph": 9
+    },
+    {
+      "text": "(2017) 16 SCC 680",
+      "kind": "case_citation",
+      "paragraph": 9
+    },
+    {
+      "text": "(2018) 18 SCC 130",
+      "kind": "case_citation",
+      "paragraph": 10
+    }
+  ]
+}

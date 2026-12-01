@@ -1,0 +1,148 @@
+{
+  "case_id": "SC-2023-0022",
+  "title": "DIVYA v. UNION OF INDIA & ORS.",
+  "court": "Supreme Court of India",
+  "bench": [
+    "J.K. MAHESHWARI",
+    "K.V. VISWANATHAN"
+  ],
+  "decision_date": "2023-10-09",
+  "case_number": "WRIT PETITION (CIVIL) No. 724/2023",
+  "neutral_citation": "2023 INSC 900",
+  "case_type": "constitutional",
+  "category": "recruitment and appointment",
+  "outcome": "dismissed",
+  "statutes": [
+    "Article 73",
+    "Article 14",
+    "Article 142"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2023/english/2023_15_44_82_EN.pdf",
+  "summary": "Three writ petitions were filed by candidates in the Civil Services Examination, 2022 who had claimed the Economically Weaker Section (EWS) category and whom the Union Public Service Commission (UPSC) treated as General or rejected. The lead petitioner, Divya, had not obtained an Income and Asset Certificate for Financial Year 2020-2021 by the closing date of 22.02.2022, saying COVID-19 prevented it. The petitioners in the other two petitions had uploaded certificates showing the wrong financial year or the wrong document, and tried to correct this later. The questions were what the EWS eligibility requirement was under the Office Memoranda of 19.01.2019 and 31.01.2019 and Rules 13, 27 and 28 of the CSE-2022 Rules, whether the cut-off date was valid, and whether the Rules were enforceable and constitutional. The Supreme Court held that EWS eligibility arises only on possession of the required certificate based on 2020-21 income, in the prescribed format, by 22.02.2022. It held that the Rules have the force of enforceable law and that the cut-off was not arbitrary under Article 14. Selective relaxation would be unfair to others, and cadres had already been allotted. It held that the pandemic exception in an earlier case could not become a rule and that Divya had time to obtain the certificate. It held that UPSC rightly treated the other petitioners' defects as material, and it declined to use Article 142. All the writ petitions were dismissed with no order as to costs.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Article 14",
+      "kind": "constitution",
+      "paragraph": 20
+    },
+    {
+      "text": "(1980) 2 SCC 752",
+      "kind": "case_citation",
+      "paragraph": 33
+    },
+    {
+      "text": "(2005) 9 SCC 779",
+      "kind": "case_citation",
+      "paragraph": 33
+    },
+    {
+      "text": "(2016) 4 SCC 754",
+      "kind": "case_citation",
+      "paragraph": 33
+    },
+    {
+      "text": "(2017) 11 SCC 276",
+      "kind": "case_citation",
+      "paragraph": 33
+    },
+    {
+      "text": "(2018) 18 SCC 242",
+      "kind": "case_citation",
+      "paragraph": 33
+    },
+    {
+      "text": "2020 SCC OnLine SC 1472",
+      "kind": "case_citation",
+      "paragraph": 33
+    },
+    {
+      "text": "2022 SCC OnLine SC 1341",
+      "kind": "case_citation",
+      "paragraph": 33
+    },
+    {
+      "text": "(1997) 4 SCC 18",
+      "kind": "case_citation",
+      "paragraph": 34
+    },
+    {
+      "text": "(2003) 3 SCC 548",
+      "kind": "case_citation",
+      "paragraph": 37
+    },
+    {
+      "text": "(2000) 5 SCC 262",
+      "kind": "case_citation",
+      "paragraph": 46
+    },
+    {
+      "text": "(2007) 4 SCC 54",
+      "kind": "case_citation",
+      "paragraph": 46
+    },
+    {
+      "text": "Section 3 All India Services Act, 1951",
+      "kind": "statute",
+      "paragraph": 48
+    },
+    {
+      "text": "Article 73",
+      "kind": "constitution",
+      "paragraph": 49
+    },
+    {
+      "text": "Article 73",
+      "kind": "constitution",
+      "paragraph": 50
+    },
+    {
+      "text": "(1990)2 SCC 669",
+      "kind": "case_citation",
+      "paragraph": 51
+    },
+    {
+      "text": "(1997) 4 SCC 18",
+      "kind": "case_citation",
+      "paragraph": 55
+    },
+    {
+      "text": "(1997) 4 SCC 18",
+      "kind": "case_citation",
+      "paragraph": 59
+    },
+    {
+      "text": "Article 14",
+      "kind": "constitution",
+      "paragraph": 61
+    },
+    {
+      "text": "(2008) 9 SCC 403",
+      "kind": "case_citation",
+      "paragraph": 76
+    },
+    {
+      "text": "Article 14to16",
+      "kind": "constitution",
+      "paragraph": 80
+    },
+    {
+      "text": "Article 142",
+      "kind": "constitution",
+      "paragraph": 84
+    },
+    {
+      "text": "Article 142",
+      "kind": "constitution",
+      "paragraph": 85
+    },
+    {
+      "text": "Article 73",
+      "kind": "constitution",
+      "paragraph": 86
+    }
+  ]
+}

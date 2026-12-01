@@ -1,0 +1,66 @@
+{
+  "case_id": "SC-2024-0003",
+  "title": "M/S BHAGWATI MEDICAL HALL & ANR. v. CENTRAL DRUGS STANDARD CONTROL ORGANIZATION & ORS",
+  "court": "Supreme Court of India",
+  "bench": [
+    "VIKRAM NATH",
+    "PRASANNA BHALACHANDRA VARALE"
+  ],
+  "decision_date": "2024-12-18",
+  "case_number": "No. 14735/2024",
+  "neutral_citation": "2024 INSC 1048",
+  "case_type": "constitutional",
+  "category": "fundamental rights",
+  "outcome": "allowed",
+  "statutes": [
+    "Section 26A Cosmetics Act, 1940"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2024/english/2024_12_2102_2112_EN.pdf",
+  "summary": "The appellants, proprietors of medical shops in Agra holding licences under the Drugs and Cosmetics Act, 1940, sold a herbal preparation called aromatic tincture of cardamom. After a District Magistrate order of 28.02.2022 and a Drug Inspector's direction of 11.04.2022 restricting its sale, they filed a writ petition in the Allahabad High Court, which was dismissed on the view that alcohol mixed tincture is a prohibited article; a review was also dismissed. The authorities argued that the tincture had very high alcohol content and was being misused as cheap liquor. The Supreme Court held that only the Central Government, by a notification under Section 26A of the Act, can regulate, restrict or prohibit a drug in the public interest, and no such notification existed for this tincture. Section 22(1)(d), relied on by the authorities, is procedural and does not allow new prohibitions. If misuse was a concern, authorities could enforce record-keeping and pharmacist requirements or approach the Central Government. The Court allowed the appeals, set aside the High Court orders, quashed the two administrative orders and barred curbs on the appellants' licensed business absent a valid notified restriction.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Article 19(1)(g)",
+      "kind": "constitution",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 26A Cosmetics Act, 1940",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 22 Cosmetics Act, 1940",
+      "kind": "statute",
+      "paragraph": 5
+    },
+    {
+      "text": "Section 26A Cosmetics Act, 1940",
+      "kind": "statute",
+      "paragraph": 7
+    },
+    {
+      "text": "Section 26A Cosmetics Act, 1940",
+      "kind": "statute",
+      "paragraph": 8
+    },
+    {
+      "text": "Section 26A Cosmetics Act, 1940",
+      "kind": "statute",
+      "paragraph": 9
+    },
+    {
+      "text": "Section 22(1)(d) Cosmetics Act, 1940",
+      "kind": "statute",
+      "paragraph": 33
+    },
+    {
+      "text": "Section 26A Cosmetics Act, 1940",
+      "kind": "statute",
+      "paragraph": 33
+    }
+  ]
+}

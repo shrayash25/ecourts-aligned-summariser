@@ -1,0 +1,230 @@
+{
+  "case_id": "SC-2024-0004",
+  "title": "MAFABHAI MOTIBHAI SAGAR v. STATE OF GUJARAT & ORS.",
+  "court": "Supreme Court of India",
+  "bench": [
+    "ABHAY S. OKA",
+    "AUGUSTINE GEORGE MASIH"
+  ],
+  "decision_date": "2024-10-21",
+  "case_number": "CRIMINAL APPEAL No. 4307/2024",
+  "neutral_citation": "2024 INSC 806",
+  "case_type": "criminal",
+  "category": "other criminal",
+  "outcome": "partly_allowed",
+  "statutes": [
+    "Section 432 CrPC",
+    "Article 14",
+    "Section 473 BNSS",
+    "Article 21",
+    "Section 401 CrPC"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2024/english/2024_10_1448_1461_EN.pdf",
+  "summary": "The appellant, Mafabhai Motibhai Sagar, was serving a life sentence imposed in 2008 for an offence under Section 302 read with Sections 147 and 148 of the Indian Penal Code, and his conviction had become final. His appeal originally concerned the rejection of parole by the Gujarat High Court. During the hearing the Court directed the State to decide his pending remission application. The Gujarat Home Department then remitted the rest of his sentence on four conditions, and the Court allowed him to amend the appeal to challenge conditions 1 and 2. Condition 1 required him to behave decently for two years with two sureties. Condition 2 provided that if he committed a cognizable offence or caused serious injury, he would be arrested and serve the remaining sentence. The Supreme Court held that remission under Section 432(1) of the Code of Criminal Procedure can carry conditions, but they must be reasonable and satisfy Article 14. It held that the word \"decently\" was vague and subjective and so arbitrary. It clarified that condition 2 does not mean automatic cancellation, because registration of an offence is not by itself a ground and cancellation requires a show cause notice and a hearing. The first part of condition 1 was struck down and the sureties cancelled to that extent. The appeal was partly allowed.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 432 CrPC",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 473",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 147 IPC",
+      "kind": "statute",
+      "paragraph": 3
+    },
+    {
+      "text": "Section 148 IPC",
+      "kind": "statute",
+      "paragraph": 3
+    },
+    {
+      "text": "Section 302",
+      "kind": "statute",
+      "paragraph": 3
+    },
+    {
+      "text": "Section 432 CrPC",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "Article 14",
+      "kind": "constitution",
+      "paragraph": 6
+    },
+    {
+      "text": "Article 21",
+      "kind": "constitution",
+      "paragraph": 6
+    },
+    {
+      "text": "Section 401 CrPC",
+      "kind": "statute",
+      "paragraph": 7
+    },
+    {
+      "text": "Section 432 CrPC",
+      "kind": "statute",
+      "paragraph": 7
+    },
+    {
+      "text": "Section 432 CrPC",
+      "kind": "statute",
+      "paragraph": 8
+    },
+    {
+      "text": "(1977) 2 SCC 485",
+      "kind": "case_citation",
+      "paragraph": 9
+    },
+    {
+      "text": "(2006) 8 SCC 161",
+      "kind": "case_citation",
+      "paragraph": 9
+    },
+    {
+      "text": "(2016) 7 SCC 1",
+      "kind": "case_citation",
+      "paragraph": 9
+    },
+    {
+      "text": "[1977] 3 SCR 393",
+      "kind": "case_citation",
+      "paragraph": 9
+    },
+    {
+      "text": "[2015] 14 SCR 613",
+      "kind": "case_citation",
+      "paragraph": 9
+    },
+    {
+      "text": "Section 432 CrPC",
+      "kind": "statute",
+      "paragraph": 9
+    },
+    {
+      "text": "Section 433",
+      "kind": "statute",
+      "paragraph": 9
+    },
+    {
+      "text": "(2013) 3 SCC 294",
+      "kind": "case_citation",
+      "paragraph": 10
+    },
+    {
+      "text": "Section 432 CrPC",
+      "kind": "statute",
+      "paragraph": 10
+    },
+    {
+      "text": "Section 432(1) CrPC",
+      "kind": "statute",
+      "paragraph": 11
+    },
+    {
+      "text": "Article 14",
+      "kind": "constitution",
+      "paragraph": 12
+    },
+    {
+      "text": "Article 21",
+      "kind": "constitution",
+      "paragraph": 12
+    },
+    {
+      "text": "Section 432 CrPC",
+      "kind": "statute",
+      "paragraph": 12
+    },
+    {
+      "text": "Article 14",
+      "kind": "constitution",
+      "paragraph": 13
+    },
+    {
+      "text": "Section 432 CrPC",
+      "kind": "statute",
+      "paragraph": 13
+    },
+    {
+      "text": "Section 303 IPC",
+      "kind": "statute",
+      "paragraph": 14
+    },
+    {
+      "text": "Section 401 CrPC",
+      "kind": "statute",
+      "paragraph": 14
+    },
+    {
+      "text": "Section 432 CrPC",
+      "kind": "statute",
+      "paragraph": 14
+    },
+    {
+      "text": "Section 473 BNSS",
+      "kind": "statute",
+      "paragraph": 14
+    },
+    {
+      "text": "Article 226",
+      "kind": "constitution",
+      "paragraph": 15
+    },
+    {
+      "text": "Section 432 CrPC",
+      "kind": "statute",
+      "paragraph": 15
+    },
+    {
+      "text": "Section 473 BNSS",
+      "kind": "statute",
+      "paragraph": 15
+    },
+    {
+      "text": "Section 432 CrPC",
+      "kind": "statute",
+      "paragraph": 16
+    },
+    {
+      "text": "Section 473 BNSS",
+      "kind": "statute",
+      "paragraph": 16
+    },
+    {
+      "text": "Article 14",
+      "kind": "constitution",
+      "paragraph": 17
+    },
+    {
+      "text": "Article 21",
+      "kind": "constitution",
+      "paragraph": 17
+    },
+    {
+      "text": "Article 226",
+      "kind": "constitution",
+      "paragraph": 17
+    },
+    {
+      "text": "Section 432 CrPC",
+      "kind": "statute",
+      "paragraph": 17
+    },
+    {
+      "text": "Section 473 BNSS",
+      "kind": "statute",
+      "paragraph": 17
+    }
+  ]
+}

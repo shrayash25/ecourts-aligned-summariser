@@ -1,0 +1,121 @@
+{
+  "case_id": "SC-2020-0009",
+  "title": "RAJNEESH KHAJURIA v. M/S. WOCKHARDT LTD. & ANR.",
+  "court": "Supreme Court of India",
+  "bench": [
+    "L. NAGESWARA RAO",
+    "HEMANT GUPTA"
+  ],
+  "decision_date": "2020-01-15",
+  "case_number": "CIVIL APPEAL No. 8989/2019",
+  "neutral_citation": "2020 INSC 43",
+  "case_type": "labour",
+  "category": "industrial dispute",
+  "outcome": "dismissed",
+  "statutes": [
+    "Section 2(s) Industrial Dispute Act, 1947"
+  ],
+  "language_original": "mr",
+  "translation_method": "human",
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2020/regional/2020_1_1005_1023_MAR.pdf",
+  "summary": "The appellant, a Field Sales Officer employed by a pharmaceutical company, was transferred in 2005 from Sagar in Madhya Pradesh to Mumbai under a term of his appointment letter. He did not join, reminders were sent, and his services were terminated on 15 April 2005. He and a union filed a complaint before the Industrial Court under the Maharashtra Recognition of Trade Unions and Prevention of Unfair Labour Practices Act, 1971, alleging that the transfer was mala fide and an unfair labour practice, and that the termination letter was fake because he never received it. The Industrial Court ruled in his favour, but the Bombay High Court allowed the employer's writ petition and set that order aside. The Supreme Court held that an order that was issued and sent out is communicated whatever the date of receipt, so non-receipt did not make the termination fake. It held that the transfer, made under a power in the appointment letter, was not shown to be mala fide, since the allegations were against persons who were not impleaded and no malice in law was shown. It further held that a challenge to termination lies before the Labour Court and not the Industrial Court. The appeal was dismissed.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 2(s) Industrial Dispute Act, 1947",
+      "kind": "statute",
+      "paragraph": 6
+    },
+    {
+      "text": "Section 3(5)",
+      "kind": "statute",
+      "paragraph": 6
+    },
+    {
+      "text": "Section 4",
+      "kind": "statute",
+      "paragraph": 11
+    },
+    {
+      "text": "Section 6",
+      "kind": "statute",
+      "paragraph": 11
+    },
+    {
+      "text": "(1969) 3 SCC 28",
+      "kind": "case_citation",
+      "paragraph": 12
+    },
+    {
+      "text": "(2000) 5 SCC 630",
+      "kind": "case_citation",
+      "paragraph": 15
+    },
+    {
+      "text": "(2003) 4 SCC 739",
+      "kind": "case_citation",
+      "paragraph": 16
+    },
+    {
+      "text": "(1964) 4 SCR 733",
+      "kind": "case_citation",
+      "paragraph": 17
+    },
+    {
+      "text": "(1974) 4 SCC 3",
+      "kind": "case_citation",
+      "paragraph": 17
+    },
+    {
+      "text": "(2003) 4 SCC 579",
+      "kind": "case_citation",
+      "paragraph": 17
+    },
+    {
+      "text": "(2003) 4 SCC 739",
+      "kind": "case_citation",
+      "paragraph": 17
+    },
+    {
+      "text": "(2005) 8 SCC 760",
+      "kind": "case_citation",
+      "paragraph": 17
+    },
+    {
+      "text": "(2007) 9 SCC 768",
+      "kind": "case_citation",
+      "paragraph": 17
+    },
+    {
+      "text": "AIR 1964 SC 72",
+      "kind": "case_citation",
+      "paragraph": 17
+    },
+    {
+      "text": "AIR 1974 SC 555",
+      "kind": "case_citation",
+      "paragraph": 17
+    },
+    {
+      "text": "(2013) 1 SCC 524",
+      "kind": "case_citation",
+      "paragraph": 18
+    },
+    {
+      "text": "Section 32",
+      "kind": "statute",
+      "paragraph": 22
+    },
+    {
+      "text": "Section 7",
+      "kind": "statute",
+      "paragraph": 22
+    },
+    {
+      "text": "Section 7",
+      "kind": "statute",
+      "paragraph": 23
+    }
+  ]
+}

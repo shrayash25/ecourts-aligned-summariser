@@ -1,0 +1,34 @@
+{
+  "case_id": "SC-2022-0016",
+  "title": "GOKAL CHAND (D) THR. LRS. v. AXIS BANK LTD. & ANR.",
+  "court": "Supreme Court of India",
+  "bench": [
+    "K.M. JOSEPH",
+    "HRISHIKESH ROY"
+  ],
+  "decision_date": "2022-12-15",
+  "case_number": "CIVIL APPEAL No. 9237/2022",
+  "neutral_citation": "2022 INSC 1287",
+  "case_type": "consumer",
+  "category": "consumer dispute",
+  "outcome": "allowed",
+  "statutes": [],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2022/english/2022_17_739_751_EN.pdf",
+  "summary": "The appellants were the legal representatives of Gokal Chand, who took a home loan from Axis Bank on the condition that his life be insured. The bank sanctioned the loan on 25 July 2017 and paid the insurance premium of Rs.6,24,172 from the loan amount to the insurer, Max Life Insurance. Gokal Chand underwent a treadmill test on 30 July 2017 that showed no health issue, and he died of cardiac arrest on 8 August 2017. After the death was reported on 16 August 2017, the insurer sent a letter dated 3 August 2017 postponing the proposal by six months, citing the treadmill test finding. It refunded the premium on 17 August and later declined the policy. The State Commission dismissed the consumer complaint for lack of privity of contract, and the National Commission dismissed the appeal. The insurer argued that no concluded insurance contract existed. The Supreme Court followed its earlier decision in D. Srinivas, holding that acceptance and retention of the premium after a compulsory medical examination showed acceptance of the proposal. It found that the back-dated letter, sent only after the death was intimated and on an unfounded medical reason, showed mala fide conduct and deficiency in service. It set aside the National Commission's order, allowed the appeal and the complaint, and directed the insurer to process the claim and pay the sum due. The parties were to bear their own costs.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "(1984) 2 SCC 719",
+      "kind": "case_citation",
+      "paragraph": 23
+    },
+    {
+      "text": "(2018) 3 SCC 653",
+      "kind": "case_citation",
+      "paragraph": 23
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "case_id": "HC-GUJ-2023-0011",
+  "title": "STATE OF GUJARAT v. SHAHEJAD MAHAMMADISMAIL MARCHANT",
+  "court": "High Court of Gujarat",
+  "bench": [
+    "HONOURABLE MR. JUSTICE J. C. DOSHI"
+  ],
+  "decision_date": "2023-06-26",
+  "case_number": "CR.A/1236/2015",
+  "neutral_citation": null,
+  "case_type": "criminal",
+  "category": "other criminal",
+  "outcome": "dismissed",
+  "statutes": [
+    "Section 135 Indian Electricity Act, 2003",
+    "Section 135 Electricity Act"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-high-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2023/court=24_17/bench=gujarathc/GJHC240489512015_1_2023-06-26.pdf",
+  "summary": "The State of Gujarat appealed under Section 378 of the Code of Criminal Procedure, 1973 against the acquittal of the respondent accused by the Special Judge, Jamnagar, who had tried him under Section 135 of the Indian Electricity Act, 2003 for theft of electricity by taking an illegal direct connection. The prosecution examined three witnesses and produced documents. The High Court recalled the settled principle that an acquittal is not to be disturbed unless the trial court's reasoning is perverse or the view taken is not possible on the evidence. It noted several gaps in the prosecution case: the complaint was lodged about eleven months after the checking, with no explanation, although the provision required it within 24 hours; it was not shown that the complainant was authorised by the Electricity Board; no panchnama of seized material, photographs or videography existed; it was not established that the spot belonged to the accused; the FIR named a different person from the charge sheet; and no independent person was present at the checking. The Court found the acquittal fairly reasoned, held that no ground for interference was made out, and dismissed the State's appeal, cancelling any bail bond.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 135 Indian Electricity Act, 2003",
+      "kind": "statute",
+      "paragraph": 1
+    },
+    {
+      "text": "Section 378(1)(3) CrPC",
+      "kind": "statute",
+      "paragraph": 1
+    },
+    {
+      "text": "Section 135 Indian Electricity Act, 2003",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 209",
+      "kind": "statute",
+      "paragraph": 3
+    },
+    {
+      "text": "Section 135 Electricity Act",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 313",
+      "kind": "statute",
+      "paragraph": 6
+    },
+    {
+      "text": "Section 135 Electricity Act, 2003",
+      "kind": "statute",
+      "paragraph": 8
+    },
+    {
+      "text": "AIR 1995 SC 280",
+      "kind": "case_citation",
+      "paragraph": 10
+    },
+    {
+      "text": "Section 378",
+      "kind": "statute",
+      "paragraph": 10
+    },
+    {
+      "text": "Section 379",
+      "kind": "statute",
+      "paragraph": 10
+    },
+    {
+      "text": "(2011) 11 SCC 444",
+      "kind": "case_citation",
+      "paragraph": 11
+    },
+    {
+      "text": "(2011) 6 SCC 394",
+      "kind": "case_citation",
+      "paragraph": 11
+    },
+    {
+      "text": "Section 135 Electricity Act",
+      "kind": "statute",
+      "paragraph": 12
+    },
+    {
+      "text": "(1996) 9 SCC 225",
+      "kind": "case_citation",
+      "paragraph": 13
+    }
+  ]
+}

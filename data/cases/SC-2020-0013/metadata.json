@@ -1,0 +1,84 @@
+{
+  "case_id": "SC-2020-0013",
+  "title": "RAJASTHAN STATE ROAD TRANSPORT CORP. MANAGING DIRECTOR & ANR.  v. RAMESH KUMAR SHARMA",
+  "court": "Supreme Court of India",
+  "bench": [
+    "SANJAY KISHAN KAUL",
+    "K.M. JOSEPH"
+  ],
+  "decision_date": "2020-01-16",
+  "case_number": "CIVIL APPEAL No. 7472/2011",
+  "neutral_citation": "2020 INSC 47",
+  "case_type": "labour",
+  "category": "industrial dispute",
+  "outcome": "dismissed",
+  "statutes": [],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2020/english/2020_1_113_119_EN.pdf",
+  "summary": "The appellant management, referred to in the judgment as the Rajasthan State Road Transport Corporation, appealed against orders that refused to reject a civil suit filed by workmen. The workmen sued in the Civil Judge's court at Jaipur for a declaration and permanent injunction against a fine the management had imposed on them. They said the fine breached Regulation 35 of the non-statutory standing order, which they described as a breach of a contractual obligation. The management applied under Order VII Rule 11 of the Code of Civil Procedure to reject the plaint and send the workmen to their remedy under the Industrial Disputes Act, 1947. The Civil Judge dismissed that application in 2006 and the High Court dismissed the revision petition in 2008. The Supreme Court applied the principles in earlier decisions on the Premier Automobiles case and the Krishna Kant case. A civil suit based on the general law of contract is maintainable, while a dispute about rights created by the Industrial Disputes Act must go to the forums under that Act. It held that recovery of a fine is not covered by Section 2-A of that Act and that the impugned orders were in a sense interlocutory. It saw no ground to interfere and dismissed the appeal. Because the workmen had waited about fifteen years, it directed the Civil Judge to try Civil Suit No.774/2005 within six months of receiving the order. The connected appeals were also dismissed.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "(1976) 1 SCC 496",
+      "kind": "case_citation",
+      "paragraph": 0
+    },
+    {
+      "text": "[1976] 1 SCR 427",
+      "kind": "case_citation",
+      "paragraph": 0
+    },
+    {
+      "text": "Section 2",
+      "kind": "statute",
+      "paragraph": 0
+    },
+    {
+      "text": "1976(1) SCC 496",
+      "kind": "case_citation",
+      "paragraph": 6
+    },
+    {
+      "text": "Section 2(k)",
+      "kind": "statute",
+      "paragraph": 6
+    },
+    {
+      "text": "Section 2A",
+      "kind": "statute",
+      "paragraph": 6
+    },
+    {
+      "text": "1995) 5 SCC 75",
+      "kind": "case_citation",
+      "paragraph": 7
+    },
+    {
+      "text": "Section 2",
+      "kind": "statute",
+      "paragraph": 7
+    },
+    {
+      "text": "Section 2(k)",
+      "kind": "statute",
+      "paragraph": 7
+    },
+    {
+      "text": "Section 2",
+      "kind": "statute",
+      "paragraph": 9
+    },
+    {
+      "text": "Section 2(k)",
+      "kind": "statute",
+      "paragraph": 9
+    },
+    {
+      "text": "Section 2",
+      "kind": "statute",
+      "paragraph": 10
+    }
+  ]
+}

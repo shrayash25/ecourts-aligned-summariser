@@ -1,0 +1,31 @@
+{
+  "case_id": "HC-KER-2023-0001",
+  "title": "THRESIA @ PENNAMMA v. MATHAI ANTHRAYOUS",
+  "court": "High Court of Kerala",
+  "bench": [
+    "HONOURABLE MR. JUSTICE A.MUHAMED MUSTAQUE",
+    "HONOURABLE MRS. JUSTICE SOPHY THOMAS"
+  ],
+  "decision_date": "2023-07-06",
+  "case_number": "Mat.Appeal/601/2017",
+  "neutral_citation": null,
+  "case_type": "family",
+  "category": "divorce",
+  "outcome": "dismissed",
+  "statutes": [
+    "Section 10(x) Indian Divorce (Amendment) Act, 2001"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-high-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2023/court=32_4/bench=highcourtofkerala/KLHC010272042017_1_2023-07-06.pdf",
+  "summary": "The appellant wife challenged a Family Court decree granting divorce to the respondent husband under Section 10(x) of the Indian Divorce (Amendment) Act, 2001. The parties were Roman Catholics married in 1975 with two children who are now adults. The husband, who suffers from cancer, alleged that from 2004 they lived separately and that neglect and isolation during his illness amounted to cruelty; the Family Court granted divorce and noted the marriage had broken down irretrievably. The High Court observed that the parties had lived apart for more than 19 years, the marriage was dead with no scope of revival, and the wife had refused mutual consent mainly because she occupies the ground floor of the residence. It found this a fit case for divorce. The Court tried to persuade the husband to let the wife stay downstairs, which he declined, but ordered that she may continue to stay on the ground floor until alternate accommodation is found and must not disturb him. The decree of divorce was affirmed and the appeal dismissed without costs.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 10(x) Indian Divorce (Amendment) Act, 2001",
+      "kind": "statute",
+      "paragraph": 1
+    }
+  ]
+}

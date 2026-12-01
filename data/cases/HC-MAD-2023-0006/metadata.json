@@ -1,0 +1,139 @@
+{
+  "case_id": "HC-MAD-2023-0006",
+  "title": "Sukumaran v. The Inspector of Police",
+  "court": "Madras High Court",
+  "bench": [
+    "HONOURABLE MR JUSTICE SATHI KUMAR SUKUMARA KURUP"
+  ],
+  "decision_date": "2023-06-13",
+  "case_number": "CRL OP(MD)/14722/2022",
+  "neutral_citation": null,
+  "case_type": "criminal",
+  "category": "quashing",
+  "outcome": "dismissed",
+  "statutes": [
+    "Section 482 CrPC",
+    "Section 147 IPC",
+    "Section 148 IPC",
+    "Section 294(b) IPC",
+    "Section 341 IPC"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-high-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2023/court=33_10/bench=mdubench/HCMD010772262022_1_2023-06-13.pdf",
+  "summary": "The three petitioners, accused 2, 3 and 4 in a pending criminal case, asked the Madurai Bench of the Madras High Court under Section 482 of the Criminal Procedure Code to quash the charge sheet in C.C.No.44 of 2020 before the Judicial Magistrate, Paramakudi. The second respondent, a trustee of the Vellalar Sabhai, had complained that its ambulance was sold illegally for Rs.5,22,000, that the proceeds were not deposited with the trust, and that the petitioners abused and attacked him. Cognizance was taken for offences under Sections 147, 148, 294(b), 341, 352, 355, 506(ii) and 379 of the Indian Penal Code. The petitioners argued that an earlier complaint by the same person had been dismissed and gave a different account of who sold the vehicle. They also argued that there was rivalry among members and that the case was a counter blast. The respondents said these points were matters of defence for the trial court. The Court agreed that these were defences which it could not consider in its extraordinary jurisdiction under Section 482. It answered the point against the petitioners, dismissed the petition, held the case could not be quashed, and closed the connected miscellaneous petition.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 482 CrPC",
+      "kind": "statute",
+      "paragraph": 0
+    },
+    {
+      "text": "Section 147 IPC",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 148 IPC",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 294(b) IPC",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 341 IPC",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 352 IPC",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 355 IPC",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 379 IPC",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 420 IPC",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 506(ii) IPC",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 147 IPC",
+      "kind": "statute",
+      "paragraph": 3
+    },
+    {
+      "text": "Section 148 IPC",
+      "kind": "statute",
+      "paragraph": 3
+    },
+    {
+      "text": "Section 294(b) IPC",
+      "kind": "statute",
+      "paragraph": 3
+    },
+    {
+      "text": "Section 341 IPC",
+      "kind": "statute",
+      "paragraph": 3
+    },
+    {
+      "text": "Section 352 IPC",
+      "kind": "statute",
+      "paragraph": 3
+    },
+    {
+      "text": "Section 355 IPC",
+      "kind": "statute",
+      "paragraph": 3
+    },
+    {
+      "text": "Section 379 IPC",
+      "kind": "statute",
+      "paragraph": 3
+    },
+    {
+      "text": "Section 506(ii) IPC",
+      "kind": "statute",
+      "paragraph": 3
+    },
+    {
+      "text": "Section 482 CrPC",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 482 CrPC",
+      "kind": "statute",
+      "paragraph": 5
+    },
+    {
+      "text": "AIR 1992 SC 604",
+      "kind": "case_citation",
+      "paragraph": 7
+    },
+    {
+      "text": "Section 482 CrPC",
+      "kind": "statute",
+      "paragraph": 7
+    }
+  ]
+}

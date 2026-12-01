@@ -1,0 +1,61 @@
+{
+  "case_id": "SC-2021-0005",
+  "title": "SAFIQ AHMAD v. ICICI LOMBARD GENERAL INSURANCE CO. LTD. & OTHERS",
+  "court": "Supreme Court of India",
+  "bench": [
+    "M.R. SHAH",
+    "SANJIV KHANNA"
+  ],
+  "decision_date": "2021-12-16",
+  "case_number": "SPECIAL LEAVE PETITION (CIVIL) No. 1110/2017",
+  "neutral_citation": "2021 INSC 910",
+  "case_type": "civil",
+  "category": "motor accident",
+  "outcome": "other",
+  "statutes": [
+    "Section 159 Motor Vehicles Act"
+  ],
+  "language_original": "ml",
+  "translation_method": "human",
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2021/regional/2021_9_560_572_MAL.pdf",
+  "summary": "This was an interim order in a special leave petition concerned with fake claim petitions filed to obtain compensation under the Motor Vehicles Act and the Workmen Compensation Act in Uttar Pradesh. The Special Investigating Team (SIT) filed a status report saying that it had received 1376 suspicious claims, completed enquiry into 247, found 198 accused prima facie guilty of cognizable offences, and registered 92 criminal cases. In 28 of those cases advocates were named as accused, and charge sheets had been filed against 11 advocates. The Bar Council of Uttar Pradesh filed an affidavit describing its steps, including disciplinary committees formed after the Bar Council of India suspended 28 advocates, and the Court appreciated those steps. The insurance companies described the modus operandi of the fraud and complained that Sections 158(6) and 159 of the Motor Vehicles Act were not followed, and suggested linking accident reports to national vehicle databases and setting up SITs in every State. The Court urged the SIT to expedite its work and to file a further affidavit on charge sheets and charges framed. It asked the Bar Councils to conclude disciplinary proceedings quickly. Before giving wider directions, it directed that the Ministry of Transport be impleaded and asked the Additional Solicitor General to assist, and listed the matter for 25 January 2022. No final decision was made.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "(2007) 12 SCC 354",
+      "kind": "case_citation",
+      "paragraph": 11
+    },
+    {
+      "text": "(2010) 2 SCC 607",
+      "kind": "case_citation",
+      "paragraph": 11
+    },
+    {
+      "text": "(2010) 6 SCC 768",
+      "kind": "case_citation",
+      "paragraph": 11
+    },
+    {
+      "text": "2021 SCC OnLine SC 418",
+      "kind": "case_citation",
+      "paragraph": 11
+    },
+    {
+      "text": "Section 158(6)",
+      "kind": "statute",
+      "paragraph": 11
+    },
+    {
+      "text": "Section 159 Motor Vehicles Act",
+      "kind": "statute",
+      "paragraph": 11
+    },
+    {
+      "text": "Section 166",
+      "kind": "statute",
+      "paragraph": 11
+    }
+  ]
+}

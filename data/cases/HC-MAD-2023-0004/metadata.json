@@ -1,0 +1,76 @@
+{
+  "case_id": "HC-MAD-2023-0004",
+  "title": "THE REGIONAL DIRECTOR, v. MANGALORE GANESH BEEDI WORKS",
+  "court": "Madras High Court",
+  "bench": [
+    "HONOURABLE DR JUSTICE ANITA SUMANTH",
+    "HONOURABLE MR JUSTICE R.VIJAYAKUMAR"
+  ],
+  "decision_date": "2023-09-29",
+  "case_number": "WA(MD)/204/2019",
+  "neutral_citation": null,
+  "case_type": "labour",
+  "category": "other labour",
+  "outcome": "allowed",
+  "statutes": [
+    "Section 91A Employees' State Insurance Act, 1948"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-high-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2023/court=33_10/bench=mdubench/HCMD010408852019_1_2023-09-29.pdf",
+  "summary": "The Employees' State Insurance Corporation, through its Regional Director and Joint Regional Director, appealed against a single judge's order allowing writ petitions filed by Mangalore Ganesh Beedi Works, a beedi manufacturer. The manufacturer had sought to quash Government Orders rejecting its requests for exemption under Section 87 of the Employees' State Insurance Act, 1948 for two periods in 2011 to 2013. The single judge allowed the petitions mainly by following an earlier decision that found discrimination between similarly placed cooperative societies, and on the ground that the authorities gave no new reason for rejecting exemption. The Division Bench held that the earlier ruling helped only where identity of service conditions and employee benefits was established, and no material showed such identity among beedi manufacturers. It also held that exemption is granted for one year at a time, that conditions and benefits cannot be assumed to stay the same from year to year, and that the writ affidavits made no averment that they did. The Court therefore could not find that exemption in one year entitled the employer to it in later periods. It found the impugned order unsustainable, allowed the writ appeal with no costs and closed the connected miscellaneous petition.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 87",
+      "kind": "statute",
+      "paragraph": 3
+    },
+    {
+      "text": "Section 87",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 88",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 90",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 91",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 91A Employees' State Insurance Act, 1948",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 87 Employees' State Insurance Act, 1948",
+      "kind": "statute",
+      "paragraph": 6
+    },
+    {
+      "text": "Article 14",
+      "kind": "constitution",
+      "paragraph": 9
+    },
+    {
+      "text": "Section 87",
+      "kind": "statute",
+      "paragraph": 18
+    },
+    {
+      "text": "Section 91 (A) of the Act",
+      "kind": "statute",
+      "paragraph": 18
+    }
+  ]
+}

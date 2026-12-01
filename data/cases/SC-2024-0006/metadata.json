@@ -1,0 +1,71 @@
+{
+  "case_id": "SC-2024-0006",
+  "title": "IDBI BANK LTD. v. RAMSWAROOP DALIYA AND ORS.",
+  "court": "Supreme Court of India",
+  "bench": [
+    "PANKAJ MITHAL",
+    "R MAHADEVAN"
+  ],
+  "decision_date": "2024-10-16",
+  "case_number": "CIVIL APPEAL No. 11115/2024",
+  "neutral_citation": "2024 INSC 780",
+  "case_type": "civil",
+  "category": "property",
+  "outcome": "dismissed",
+  "statutes": [
+    "Article 142"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2024/english/2024_10_1371_1380_EN.pdf",
+  "summary": "IDBI Bank Ltd., the appellant, challenged a High Court judgment and a review order in favour of the respondents, who were auction purchasers of a property in Telangana. They were the highest bidders at an e-auction on 10.04.2018 for Rs. 1,42,50,000/- and deposited 25% that day. The sale was confirmed, but the balance was not deposited within 15 days and no sale certificate was issued. The Bank cancelled the auction on 24.12.2019. The High Court allowed the respondents' writ petition and directed issue of the sale certificate. The Bank relied on Rule 9(4) of the Security Interest (Enforcement) Rules, 2002, saying the balance was not paid within the time allowed. The Supreme Court held that the cancellation order did not mention any default and the plea was first raised in a counter affidavit, which cannot supplement an order. It held that the period in Rule 9(4) is extendable by written agreement and that the Bank's silence amounted to a consensual extension. The delay arose from the Bank's own refusal to accept payment, because of a complaint to the CBI, an advisory from the Enforcement Directorate and a High Court stay, and the respondents were ready and willing to pay. It also held that the unilateral cancellation without notice violated natural justice. The Court found no error in the High Court's directions to issue the sale certificate after the balance was deposited within four weeks. The appeals were dismissed with no order as to costs.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "(1978) 1 SCC 405",
+      "kind": "case_citation",
+      "paragraph": 14
+    },
+    {
+      "text": "[1978] 2 SCR 272",
+      "kind": "case_citation",
+      "paragraph": 14
+    },
+    {
+      "text": "(2013) 10 SCC 83",
+      "kind": "case_citation",
+      "paragraph": 18
+    },
+    {
+      "text": "(2023) 2 SCC 168",
+      "kind": "case_citation",
+      "paragraph": 18
+    },
+    {
+      "text": "[2013] 8 SCR 532",
+      "kind": "case_citation",
+      "paragraph": 18
+    },
+    {
+      "text": "[2022] 16 SCR 1108",
+      "kind": "case_citation",
+      "paragraph": 18
+    },
+    {
+      "text": "(2023) 10 SCC 232",
+      "kind": "case_citation",
+      "paragraph": 21
+    },
+    {
+      "text": "[2023] 14 SCR 666",
+      "kind": "case_citation",
+      "paragraph": 21
+    },
+    {
+      "text": "Article 142",
+      "kind": "constitution",
+      "paragraph": 21
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "case_id": "SC-2024-0013",
+  "title": "M/S DAIMLER CHRYSLER INDIA PVT. LTD. v. M/S CONTROLS & SWITCHGEAR COMPANY LTD. & ANR.",
+  "court": "Supreme Court of India",
+  "bench": [
+    "BELA M. TRIVEDI",
+    "PANKAJ MITHAL"
+  ],
+  "decision_date": "2024-07-09",
+  "case_number": "CIVIL APPEAL No. 353/2008",
+  "neutral_citation": "2024 INSC 496",
+  "case_type": "consumer",
+  "category": "consumer dispute",
+  "outcome": "partly_allowed",
+  "statutes": [
+    "Section 2(1)(d) Consumer Protection Act, 1986"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2024/english/2024_7_416_442_EN.pdf",
+  "summary": "These consumer appeals raised the question whether a company's purchase of a vehicle for the use of its directors is a purchase for a commercial purpose under Section 2(1)(d) of the Consumer Protection Act, 1986, which would take the company outside the definition of consumer. In one appeal, Daimler Chrysler India, now Mercedes Benz India, challenged a National Commission order that it replace or refund the price of a luxury car bought by Controls and Switchgear Company for its directors, which overheated at the centre hump. In the other appeals, Mercedes Benz challenged the Commission's findings in the case of CG Power and Industrial Solutions and its Managing Director, whose car's airbags did not deploy in a frontal collision. The Commission had awarded Rs.5 lakh each for deficiency in service and unfair trade practice, and the complainant cross-appealed. The Supreme Court held that commercial purpose depends on the dominant purpose and a close nexus with a profit-generating activity, that the seller bears the burden of proving it, and that the sellers had shown no such nexus, so both complaints were maintainable. It upheld the finding of a defect in the first car and of unfair trade practice and deficiency in the second. Because the first complainant had used the car for about seventeen years after refusing a buy-back offer, it was allowed to keep the car and the refund was reduced to Rs.36 lakh. The first appeal was partly allowed and the other appeals were dismissed.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 2(1)(d) Consumer Protection Act, 1986",
+      "kind": "statute",
+      "paragraph": 1
+    },
+    {
+      "text": "(2013) CPJ 72",
+      "kind": "case_citation",
+      "paragraph": 5
+    },
+    {
+      "text": "Section 2(1)(d)",
+      "kind": "statute",
+      "paragraph": 9
+    },
+    {
+      "text": "Section 2(1)(d)",
+      "kind": "statute",
+      "paragraph": 11
+    },
+    {
+      "text": "(1995) 3 SCC 583",
+      "kind": "case_citation",
+      "paragraph": 12
+    },
+    {
+      "text": "(2020) 2 SCC 265",
+      "kind": "case_citation",
+      "paragraph": 12
+    },
+    {
+      "text": "[1995] 3 SCR 174",
+      "kind": "case_citation",
+      "paragraph": 12
+    },
+    {
+      "text": "[2019] 14 SCR 563",
+      "kind": "case_citation",
+      "paragraph": 12
+    },
+    {
+      "text": "(2022) 5 SCC 42",
+      "kind": "case_citation",
+      "paragraph": 13
+    },
+    {
+      "text": "[2022] 5 SCR 945",
+      "kind": "case_citation",
+      "paragraph": 13
+    },
+    {
+      "text": "(2023) 8 SCC 362",
+      "kind": "case_citation",
+      "paragraph": 15
+    },
+    {
+      "text": "(2024) 1 SCC 8",
+      "kind": "case_citation",
+      "paragraph": 15
+    },
+    {
+      "text": "[2023] 14 SCR 394",
+      "kind": "case_citation",
+      "paragraph": 15
+    },
+    {
+      "text": "[2023] 3 SCR 448",
+      "kind": "case_citation",
+      "paragraph": 15
+    },
+    {
+      "text": "(2020) 1 SCC (Civ) 320",
+      "kind": "case_citation",
+      "paragraph": 17
+    },
+    {
+      "text": "(2020) 2 SCC 265",
+      "kind": "case_citation",
+      "paragraph": 17
+    },
+    {
+      "text": "Section 2(1)(d)",
+      "kind": "statute",
+      "paragraph": 18
+    },
+    {
+      "text": "Section 2(1)(f)",
+      "kind": "statute",
+      "paragraph": 24
+    },
+    {
+      "text": "Section 2(1)(r) Consumer Protection Act, 1986",
+      "kind": "statute",
+      "paragraph": 34
+    },
+    {
+      "text": "Section 2(1)(r)",
+      "kind": "statute",
+      "paragraph": 39
+    }
+  ]
+}

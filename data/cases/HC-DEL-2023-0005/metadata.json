@@ -1,0 +1,55 @@
+{
+  "case_id": "HC-DEL-2023-0005",
+  "title": "ASHOK KUMAR v. M S PANEX OVERSEAS & ANR.",
+  "court": "High Court of Delhi",
+  "bench": [
+    "MANOJ KUMAR OHRI"
+  ],
+  "decision_date": "2023-03-24",
+  "case_number": "FAO/72/2022",
+  "neutral_citation": null,
+  "case_type": "labour",
+  "category": "other labour",
+  "outcome": "dismissed",
+  "statutes": [
+    "Section 5 Limitation Act"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-high-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2023/court=7_26/bench=dhcdb/DLHC010113452022_1_2023-03-24.pdf",
+  "summary": "The appellant, described as a poor workman, appealed under Section 30 of the Employees Compensation Act, 1923 against orders of the Commissioner, Employee's Compensation dismissing his claim. He said he worked as an embroidery master for the respondents and was injured in an accident on the way to work in 2015. His earlier claim was withdrawn with liberty to refile, a second was dismissed because he was covered under the Employees' State Insurance scheme, and a third was dismissed in April 2017, as was his restoration application. The Commissioner also noted that he had a claim pending before a Motor Accident Claims Tribunal for the same accident. The High Court first condoned the delay in filing the appeal, taking into account the Supreme Court's order excluding the period from 15 March 2020 to 2 October 2021 from limitation. On the merits, it held that Section 53 of the Employees' State Insurance Act, 1948 bars an insured person from claiming compensation under the Workmen's Compensation Act or any other law for an employment injury. It found no ground to entertain the appeal, upheld the impugned order and dismissed the appeal.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 5 Limitation Act",
+      "kind": "statute",
+      "paragraph": 1
+    },
+    {
+      "text": "Article 227",
+      "kind": "constitution",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 167 Motor Vehicles Act, 1988",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 30 Employees Compensation Act, 1923",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 53",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 53 ESIC Act",
+      "kind": "statute",
+      "paragraph": 5
+    }
+  ]
+}

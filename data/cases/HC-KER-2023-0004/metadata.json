@@ -1,0 +1,41 @@
+{
+  "case_id": "HC-KER-2023-0004",
+  "title": "RAHUL v. K.SUDHEESH",
+  "court": "High Court of Kerala",
+  "bench": [
+    "HONOURABLE MR. JUSTICE P.B.SURESH KUMAR",
+    "HONOURABLE MRS. JUSTICE SOPHY THOMAS"
+  ],
+  "decision_date": "2023-04-10",
+  "case_number": "RCRev./49/2019",
+  "neutral_citation": null,
+  "case_type": "other",
+  "category": "eviction",
+  "outcome": "disposed",
+  "statutes": [
+    "Section 11(2)(b) Kerala Buildings (Lease and Rent Control) Act"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-high-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2023/court=32_4/bench=highcourtofkerala/KLHC010082382019_1_2023-04-10.pdf",
+  "summary": "The revision petitioners were tenants who challenged an order of the Rent Control Appellate Authority confirming their eviction under Section 11(2)(b) of the Kerala Buildings (Lease and Rent Control) Act, on a petition by the landlord for arrears of rent. Earlier, in a separate petition between the same parties, the Rent Control Court had fixed fair rent at Rs.7.50 per sq. ft. with a 10% enhancement every year, and the tenants' revision against that was pending. The Rent Control Court had dismissed the landlord's eviction petition because the fair rent order had not become final. The Appellate Authority allowed the landlord's appeal, noting there was no stay, and gave the tenants a chance to clear arrears up to December 2015, failing which possession would go to the landlord. The tenants argued eviction should not have been ordered before the fair rent was finalised. The High Court noted that the earlier revision had since been disposed of, upholding the fair rent but reducing the annual increase to 5%. With both sides agreeing, it disposed of the revision, directing the tenants to pay arrears as modified by that judgment when exercising their right under Section 11(2)(c) of the Act.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 11(2)(b) Kerala Buildings (Lease and Rent Control) Act",
+      "kind": "statute",
+      "paragraph": 1
+    },
+    {
+      "text": "Section 11(2)(b) Rent Control) Act",
+      "kind": "statute",
+      "paragraph": 3
+    },
+    {
+      "text": "Section 11(2)(c) Rent Control) Act",
+      "kind": "statute",
+      "paragraph": 5
+    }
+  ]
+}

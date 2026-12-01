@@ -1,0 +1,76 @@
+{
+  "case_id": "SC-2019-0014",
+  "title": "TUKARAM S/O SADASHIV CHAUDHARI v. THE EXECUTIVE ENGINEER, MAHARASHTRA STATE ELECTRICITY DISTRIBUTION COMPANY LTD. & ANR.",
+  "court": "Supreme Court of India",
+  "bench": [
+    "D.Y. CHANDRACHUD",
+    "HEMANT GUPTA"
+  ],
+  "decision_date": "2019-04-08",
+  "case_number": "CIVIL APPEAL No. 3578/2019",
+  "neutral_citation": "2019 INSC 471",
+  "case_type": "consumer",
+  "category": "consumer dispute",
+  "outcome": "allowed",
+  "statutes": [
+    "Section 166 IPC"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2019/english/2019_5_765_770_EN.pdf",
+  "summary": "The appellant, an agriculturist, applied in December 1996 for an electricity connection for a bore well on his agricultural land and paid the required charges, but the connection was not given for nearly nineteen years. The respondent electricity distribution company raised a bill for consumption and claimed a connection had been granted and that the delay was the appellant's fault because he did not submit a test report. The District Forum partly allowed his consumer complaint and awarded compensation, but the State Commission reversed it. On the appellant's revision, the National Consumer Disputes Redressal Commission initially dismissed it, but on review awarded Rs 2,00,000. The appellant appealed to the Supreme Court, saying this was inadequate. The Supreme Court found that the appellant submitted the test report only in March 2005, so the respondent was not to blame for the earlier delay. However, there was no cogent explanation for the further decade before the connection was given in September 2015, after a High Court order. The Court held that the appellant suffered hardship from this unexplained delay and that Rs 2,00,000 was not fair compensation. It enhanced the compensation to Rs 5,00,000, payable within four weeks, failing which it would carry 9 percent interest, and allowed the appeal with no costs.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 166 IPC",
+      "kind": "statute",
+      "paragraph": 13
+    },
+    {
+      "text": "Section 167 IPC",
+      "kind": "statute",
+      "paragraph": 13
+    },
+    {
+      "text": "Section 34 IPC",
+      "kind": "statute",
+      "paragraph": 13
+    },
+    {
+      "text": "Section 384 IPC",
+      "kind": "statute",
+      "paragraph": 13
+    },
+    {
+      "text": "Section 420 IPC",
+      "kind": "statute",
+      "paragraph": 13
+    },
+    {
+      "text": "Section 465 IPC",
+      "kind": "statute",
+      "paragraph": 13
+    },
+    {
+      "text": "Section 468 IPC",
+      "kind": "statute",
+      "paragraph": 13
+    },
+    {
+      "text": "Section 471 IPC",
+      "kind": "statute",
+      "paragraph": 13
+    },
+    {
+      "text": "Section 477A IPC",
+      "kind": "statute",
+      "paragraph": 13
+    },
+    {
+      "text": "Section 66D Information Technology Act, 2002",
+      "kind": "statute",
+      "paragraph": 13
+    }
+  ]
+}

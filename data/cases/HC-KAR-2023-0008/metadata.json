@@ -1,0 +1,30 @@
+{
+  "case_id": "HC-KAR-2023-0008",
+  "title": "SMT VIJAYALAKSHMI @ SUDHA M R v. SMT SHYAMALA",
+  "court": "High Court of Karnataka",
+  "bench": [
+    "H.P.SANDESH"
+  ],
+  "decision_date": "2023-01-13",
+  "case_number": "RSA/1751/2017",
+  "neutral_citation": null,
+  "case_type": "civil",
+  "category": "property",
+  "outcome": "dismissed",
+  "statutes": [
+    "Section 100 CPC"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-high-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2023/court=29_3/bench=karnataka_bng_old/KAHC010403612017_1_2023-01-13.pdf",
+  "summary": "The appellants, the first defendant and her husband, brought a second appeal under Section 100 of the Code of Civil Procedure against the judgment of the first appellate court in a suit for permanent injunction. The plaintiff and the first defendant were daughters of the late Venkatesh Nayak by different wives. The plaintiff said her father bequeathed his property to her by a Will in 2005, that the revenue records were changed to her name over the first defendant's objection, and that the defendants were interfering with her possession of the A and B schedule properties. The defendants disputed the Will as forged and claimed a one-third share. The trial court decreed the suit for the A schedule property and dismissed it for the B schedule property. The first appellate court allowed the plaintiff's appeal, granted relief for the B schedule property as well, and dismissed the defendants' appeal. The High Court noted that both courts had considered the evidence, that the revenue documents stood in the plaintiff's name, and that a notice from the defendants admitted her possession. As the plaintiff had separately filed a suit for declaration that was pending, the defendants could raise their objections to the Will there. The Court found no substantial question of law and dismissed the appeal.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 100 CPC",
+      "kind": "statute",
+      "paragraph": 8
+    }
+  ]
+}

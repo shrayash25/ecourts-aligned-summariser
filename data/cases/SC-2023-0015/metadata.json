@@ -1,0 +1,470 @@
+{
+  "case_id": "SC-2023-0015",
+  "title": "THE STATE OF HIMACHAL PRADESH AND OTHERS v. GOEL BUS SERVICE KULLU ETC. ETC.",
+  "court": "Supreme Court of India",
+  "bench": [
+    "SANJAY KISHAN KAUL",
+    "ABHAY S. OKA",
+    "VIKRAM NATH"
+  ],
+  "decision_date": "2023-01-13",
+  "case_number": "CIVIL APPEAL No. 5534/2011",
+  "neutral_citation": "2023 INSC 27",
+  "case_type": "constitutional",
+  "category": "other tax",
+  "outcome": "allowed",
+  "statutes": [
+    "Article 246",
+    "Article 14",
+    "Section 10(3) U.P. Motor Vehicles Taxation Act, 1997",
+    "Article 301"
+  ],
+  "language_original": "ml",
+  "translation_method": "human",
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2023/regional/2023_5_879_917_MAL.pdf",
+  "summary": "The State of Himachal Pradesh appealed, in a reference to a three-Judge Bench, against a High Court judgment in writ petitions by bus operators such as Goel Bus Service. The operators had challenged provisions of the Himachal Pradesh Motor Vehicles Taxation Act, 1972, inserted by the 1999 and 2001 amendments, which levy a special road tax. The High Court upheld the provisions but held Section 3A(3) ultra vires. That sub-section levies further special road tax where a transport vehicle is plied without a valid permit or contrary to its permit. The High Court treated it as a penalty beyond the State's legislative competence and quashed related notifications. The Supreme Court held that tax statutes call for judicial restraint. It found Section 3A(3) was neither manifestly unjust nor glaringly unconstitutional, and was a regulatory and compensatory levy to fund road maintenance in a hilly State and to deter violations. It followed earlier decisions treating such impositions as regulatory. It rejected the argument that the provision was repugnant to Section 192A of the Motor Vehicles Act, 1988, since Parliament had laid down no principles of taxation under Entry 35 of List III. It upheld lump sum levies, allowed the appeals, set aside the High Court judgment and dismissed the writ petitions, with no order as to costs.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "(1998) 9 SCC 676",
+      "kind": "case_citation",
+      "paragraph": 1
+    },
+    {
+      "text": "(1998) 9 SCC 676",
+      "kind": "case_citation",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 4",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 4(b)(3)",
+      "kind": "statute",
+      "paragraph": 3
+    },
+    {
+      "text": "Section 3",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 4",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 5",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 3",
+      "kind": "statute",
+      "paragraph": 5
+    },
+    {
+      "text": "Section 3A(3)",
+      "kind": "statute",
+      "paragraph": 5
+    },
+    {
+      "text": "(1974) 2 SCC 777",
+      "kind": "case_citation",
+      "paragraph": 8
+    },
+    {
+      "text": "(1981) 4 SCC 675",
+      "kind": "case_citation",
+      "paragraph": 8
+    },
+    {
+      "text": "(1984) 1 SCC 168",
+      "kind": "case_citation",
+      "paragraph": 8
+    },
+    {
+      "text": "(1988) 4 SCC 290",
+      "kind": "case_citation",
+      "paragraph": 8
+    },
+    {
+      "text": "(2000) 5 SCC 471",
+      "kind": "case_citation",
+      "paragraph": 8
+    },
+    {
+      "text": "(2002) 2 SCC 188",
+      "kind": "case_citation",
+      "paragraph": 8
+    },
+    {
+      "text": "(2003) 9 SCC 92",
+      "kind": "case_citation",
+      "paragraph": 8
+    },
+    {
+      "text": "(2004) 3 SCC 1",
+      "kind": "case_citation",
+      "paragraph": 8
+    },
+    {
+      "text": "(2005) 4 SCC 53",
+      "kind": "case_citation",
+      "paragraph": 8
+    },
+    {
+      "text": "(2005) 7 SCC 615",
+      "kind": "case_citation",
+      "paragraph": 8
+    },
+    {
+      "text": "(2015) 11 SCC 462",
+      "kind": "case_citation",
+      "paragraph": 8
+    },
+    {
+      "text": "(2018) 1 SCC 242",
+      "kind": "case_citation",
+      "paragraph": 8
+    },
+    {
+      "text": "(2019) 2 SCC 505",
+      "kind": "case_citation",
+      "paragraph": 8
+    },
+    {
+      "text": "2002 SCC Online All 75",
+      "kind": "case_citation",
+      "paragraph": 8
+    },
+    {
+      "text": "2021 SCC Online SC 7",
+      "kind": "case_citation",
+      "paragraph": 8
+    },
+    {
+      "text": "Section 3",
+      "kind": "statute",
+      "paragraph": 8
+    },
+    {
+      "text": "Section 3(a)",
+      "kind": "statute",
+      "paragraph": 8
+    },
+    {
+      "text": "(2004) 1 SCC 320",
+      "kind": "case_citation",
+      "paragraph": 9
+    },
+    {
+      "text": "(2004) 10 SCC 201",
+      "kind": "case_citation",
+      "paragraph": 9
+    },
+    {
+      "text": "(2006) 8 SCC 613",
+      "kind": "case_citation",
+      "paragraph": 9
+    },
+    {
+      "text": "Section 192",
+      "kind": "statute",
+      "paragraph": 9
+    },
+    {
+      "text": "Section 3A(3)",
+      "kind": "statute",
+      "paragraph": 9
+    },
+    {
+      "text": "Article 246",
+      "kind": "constitution",
+      "paragraph": 11
+    },
+    {
+      "text": "Article 4",
+      "kind": "constitution",
+      "paragraph": 11
+    },
+    {
+      "text": "Article 254",
+      "kind": "constitution",
+      "paragraph": 12
+    },
+    {
+      "text": "Article 246",
+      "kind": "constitution",
+      "paragraph": 13
+    },
+    {
+      "text": "Section 66",
+      "kind": "statute",
+      "paragraph": 16
+    },
+    {
+      "text": "Section 192A",
+      "kind": "statute",
+      "paragraph": 17
+    },
+    {
+      "text": "Section 66",
+      "kind": "statute",
+      "paragraph": 17
+    },
+    {
+      "text": "Section 192A",
+      "kind": "statute",
+      "paragraph": 18
+    },
+    {
+      "text": "Section 66",
+      "kind": "statute",
+      "paragraph": 18
+    },
+    {
+      "text": "Section 3A",
+      "kind": "statute",
+      "paragraph": 19
+    },
+    {
+      "text": "Section 3B",
+      "kind": "statute",
+      "paragraph": 19
+    },
+    {
+      "text": "Section 3C",
+      "kind": "statute",
+      "paragraph": 19
+    },
+    {
+      "text": "Section 3",
+      "kind": "statute",
+      "paragraph": 20
+    },
+    {
+      "text": "Section 41 Motor Vehicles Act, 1988",
+      "kind": "statute",
+      "paragraph": 20
+    },
+    {
+      "text": "Section 3",
+      "kind": "statute",
+      "paragraph": 21
+    },
+    {
+      "text": "Section 3A",
+      "kind": "statute",
+      "paragraph": 21
+    },
+    {
+      "text": "Section 3A",
+      "kind": "statute",
+      "paragraph": 22
+    },
+    {
+      "text": "Section 3A(3)",
+      "kind": "statute",
+      "paragraph": 22
+    },
+    {
+      "text": "AIR 1992 Rajasthan 181",
+      "kind": "case_citation",
+      "paragraph": 23
+    },
+    {
+      "text": "Section 3",
+      "kind": "statute",
+      "paragraph": 23
+    },
+    {
+      "text": "Section 3A(3)",
+      "kind": "statute",
+      "paragraph": 23
+    },
+    {
+      "text": "Section 3A(3)",
+      "kind": "statute",
+      "paragraph": 24
+    },
+    {
+      "text": "(1981) 4 SCC 675",
+      "kind": "case_citation",
+      "paragraph": 26
+    },
+    {
+      "text": "Article 14",
+      "kind": "constitution",
+      "paragraph": 26
+    },
+    {
+      "text": "(2000) 5 SCC 471",
+      "kind": "case_citation",
+      "paragraph": 27
+    },
+    {
+      "text": "Article 14",
+      "kind": "constitution",
+      "paragraph": 27
+    },
+    {
+      "text": "Article 19(1)(g)",
+      "kind": "constitution",
+      "paragraph": 27
+    },
+    {
+      "text": "Section 9 Reserve Bank of India Act",
+      "kind": "statute",
+      "paragraph": 27
+    },
+    {
+      "text": "(2018) 1 SCC 242",
+      "kind": "case_citation",
+      "paragraph": 28
+    },
+    {
+      "text": "Section 3(a)(3)",
+      "kind": "statute",
+      "paragraph": 29
+    },
+    {
+      "text": "(2005) 7 SCC 615",
+      "kind": "case_citation",
+      "paragraph": 32
+    },
+    {
+      "text": "Section 10(3) U.P. Motor Vehicles Taxation Act, 1997",
+      "kind": "statute",
+      "paragraph": 32
+    },
+    {
+      "text": "(2005) 4 SCC 53",
+      "kind": "case_citation",
+      "paragraph": 33
+    },
+    {
+      "text": "Article 14",
+      "kind": "constitution",
+      "paragraph": 33
+    },
+    {
+      "text": "Article 19(1)(g)",
+      "kind": "constitution",
+      "paragraph": 33
+    },
+    {
+      "text": "Section 10(3) Rajasthan Motor Vehicles Taxation Act, 1951",
+      "kind": "statute",
+      "paragraph": 33
+    },
+    {
+      "text": "Article 301",
+      "kind": "constitution",
+      "paragraph": 36
+    },
+    {
+      "text": "Section 63(7) Motor Vehicles Act",
+      "kind": "statute",
+      "paragraph": 36
+    },
+    {
+      "text": "Article 301",
+      "kind": "constitution",
+      "paragraph": 37
+    },
+    {
+      "text": "Article 256",
+      "kind": "constitution",
+      "paragraph": 38
+    },
+    {
+      "text": "Article 257",
+      "kind": "constitution",
+      "paragraph": 38
+    },
+    {
+      "text": "Article 73",
+      "kind": "constitution",
+      "paragraph": 38
+    },
+    {
+      "text": "Section 192",
+      "kind": "statute",
+      "paragraph": 38
+    },
+    {
+      "text": "Section 192A",
+      "kind": "statute",
+      "paragraph": 38
+    },
+    {
+      "text": "Section 3A(3)",
+      "kind": "statute",
+      "paragraph": 38
+    },
+    {
+      "text": "Section 66",
+      "kind": "statute",
+      "paragraph": 38
+    },
+    {
+      "text": "Section 3A(3)",
+      "kind": "statute",
+      "paragraph": 40
+    },
+    {
+      "text": "Section 3",
+      "kind": "statute",
+      "paragraph": 41
+    },
+    {
+      "text": "Section 3A",
+      "kind": "statute",
+      "paragraph": 41
+    },
+    {
+      "text": "Section 10(3) U.P. Motor Vehicles Taxation Act, 1997",
+      "kind": "statute",
+      "paragraph": 45
+    },
+    {
+      "text": "Section 192A",
+      "kind": "statute",
+      "paragraph": 47
+    },
+    {
+      "text": "Section 3A(3)",
+      "kind": "statute",
+      "paragraph": 47
+    },
+    {
+      "text": "Section 66(1)",
+      "kind": "statute",
+      "paragraph": 47
+    },
+    {
+      "text": "Section 3A(3)",
+      "kind": "statute",
+      "paragraph": 48
+    },
+    {
+      "text": "(2005) 4 SCC 53",
+      "kind": "case_citation",
+      "paragraph": 49
+    },
+    {
+      "text": "Section 3A(3)",
+      "kind": "statute",
+      "paragraph": 49
+    },
+    {
+      "text": "Section 3A(3)",
+      "kind": "statute",
+      "paragraph": 50
+    }
+  ]
+}

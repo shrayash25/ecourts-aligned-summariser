@@ -1,0 +1,215 @@
+{
+  "case_id": "HC-MAD-2023-0007",
+  "title": "THE DEPUTY REGIONAL DIRECTOR, v. M/S.B.V.V PAPER INDUSTRIES LTD",
+  "court": "Madras High Court",
+  "bench": [
+    "HONOURABLE MR JUSTICE K.MURALI SHANKAR"
+  ],
+  "decision_date": "2023-10-31",
+  "case_number": "CMA(MD)/698/2018",
+  "neutral_citation": null,
+  "case_type": "labour",
+  "category": "other labour",
+  "outcome": "allowed",
+  "statutes": [
+    "Section 82 ESI Act, 1948"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-high-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2023/court=33_10/bench=mdubench/HCMD010925612018_1_2023-10-31.pdf",
+  "summary": "The Employees State Insurance Corporation and its Recovery Officer appealed against an order of the Employees State Insurance Court, Madurai, which had set aside an order under Section 45-A of the ESI Act assessing contribution of Rs 2,27,263 against a paper mill for October 2003 to March 2004, along with the recovery notices. The mill, covered by the ESI Act and declared a sick industrial company by the Board for Industrial and Financial Reconstruction, argued that under Section 22 of the Sick Industrial Companies Act the Corporation needed the Board's consent before such proceedings. The ESI Court had accepted this, presuming the Corporation had been impleaded as a security creditor because its Inspector did not specifically deny it. The High Court held there was no evidence that the Corporation was so impleaded and that the presumption was unwarranted. Relying on a Full Bench decision that Section 22 does not apply to provident fund dues, it held that the ESI Act is also a labour welfare measure and Section 22 has no application to proceedings under it. It also held that the Corporation, whose contributions are statutory dues with priority under Section 94 of the ESI Act, is not a creditor or security creditor. The appeal was allowed, the ESI Court's order set aside, and the parties bore their own costs.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 82 ESI Act, 1948",
+      "kind": "statute",
+      "paragraph": 0
+    },
+    {
+      "text": "Section 45",
+      "kind": "statute",
+      "paragraph": 3
+    },
+    {
+      "text": "Section 75(1) Employees' State Insurance Act",
+      "kind": "statute",
+      "paragraph": 3
+    },
+    {
+      "text": "Section 22",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 3(1)(o) Sick Industrial Companies Act",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 45",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 22",
+      "kind": "statute",
+      "paragraph": 5
+    },
+    {
+      "text": "Section 45",
+      "kind": "statute",
+      "paragraph": 6
+    },
+    {
+      "text": "Section 45",
+      "kind": "statute",
+      "paragraph": 7
+    },
+    {
+      "text": "Section 22",
+      "kind": "statute",
+      "paragraph": 8
+    },
+    {
+      "text": "Section 22",
+      "kind": "statute",
+      "paragraph": 9
+    },
+    {
+      "text": "Section 45",
+      "kind": "statute",
+      "paragraph": 9
+    },
+    {
+      "text": "Section 22",
+      "kind": "statute",
+      "paragraph": 11
+    },
+    {
+      "text": "Section 45",
+      "kind": "statute",
+      "paragraph": 11
+    },
+    {
+      "text": "Section 16",
+      "kind": "statute",
+      "paragraph": 14
+    },
+    {
+      "text": "Section 17",
+      "kind": "statute",
+      "paragraph": 14
+    },
+    {
+      "text": "Section 22",
+      "kind": "statute",
+      "paragraph": 14
+    },
+    {
+      "text": "Section 25",
+      "kind": "statute",
+      "paragraph": 14
+    },
+    {
+      "text": "(2006) 8 SCC 677",
+      "kind": "case_citation",
+      "paragraph": 15
+    },
+    {
+      "text": "(2007) 1 MLJ 661",
+      "kind": "case_citation",
+      "paragraph": 15
+    },
+    {
+      "text": "Section 16",
+      "kind": "statute",
+      "paragraph": 17
+    },
+    {
+      "text": "Section 17",
+      "kind": "statute",
+      "paragraph": 17
+    },
+    {
+      "text": "Section 22",
+      "kind": "statute",
+      "paragraph": 17
+    },
+    {
+      "text": "Section 16",
+      "kind": "statute",
+      "paragraph": 18
+    },
+    {
+      "text": "Section 17",
+      "kind": "statute",
+      "paragraph": 18
+    },
+    {
+      "text": "Section 22",
+      "kind": "statute",
+      "paragraph": 18
+    },
+    {
+      "text": "Section 22(1)",
+      "kind": "statute",
+      "paragraph": 18
+    },
+    {
+      "text": "Section 25",
+      "kind": "statute",
+      "paragraph": 18
+    },
+    {
+      "text": "Section 32",
+      "kind": "statute",
+      "paragraph": 18
+    },
+    {
+      "text": "Section 22",
+      "kind": "statute",
+      "paragraph": 19
+    },
+    {
+      "text": "Section 22(1)",
+      "kind": "statute",
+      "paragraph": 19
+    },
+    {
+      "text": "Section 22",
+      "kind": "statute",
+      "paragraph": 20
+    },
+    {
+      "text": "Section 22",
+      "kind": "statute",
+      "paragraph": 23
+    },
+    {
+      "text": "Section 22",
+      "kind": "statute",
+      "paragraph": 24
+    },
+    {
+      "text": "Section 3(10)",
+      "kind": "statute",
+      "paragraph": 26
+    },
+    {
+      "text": "Section 3(11)",
+      "kind": "statute",
+      "paragraph": 26
+    },
+    {
+      "text": "Section 94 Employees' State Insurance Act",
+      "kind": "statute",
+      "paragraph": 27
+    },
+    {
+      "text": "Section 45",
+      "kind": "statute",
+      "paragraph": 28
+    }
+  ]
+}

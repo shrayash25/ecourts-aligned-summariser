@@ -1,0 +1,100 @@
+{
+  "case_id": "HC-MAD-2023-0010",
+  "title": "THE DEPUTY DIRECTOR (INS.II) v. M/S.VISWABHARATHI TEXTILES (P)LTD.,",
+  "court": "Madras High Court",
+  "bench": [
+    "HONOURABLE MR JUSTICE R.VIJAYAKUMAR"
+  ],
+  "decision_date": "2023-06-01",
+  "case_number": "CMA(MD)/686/2019",
+  "neutral_citation": null,
+  "case_type": "labour",
+  "category": "other labour",
+  "outcome": "partly_allowed",
+  "statutes": [
+    "Section 82 E.S.I Act, 1948"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-high-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2023/court=33_10/bench=mdubench/HCMD010634932019_1_2023-06-01.pdf",
+  "summary": "The appellant, the Employees' State Insurance Corporation, appealed under Section 82 of the E.S.I. Act, 1948 against part of an order of the ESI Court (Labour Court), Madurai, in a dispute with the respondent, a textile mill at Vadamadurai. The Act had been extended to that area from 01.08.2001. The Corporation had demanded Rs.15,57,270 in contribution for April 2007 to September 2008 under Section 45-A, based on presumed wages because the employer did not produce wage records. An earlier clarificatory High Court order, obtained by the employer and not challenged by the Corporation, said contribution would be payable prospectively from 01.10.2007. The Labour Court set aside the demand for April to September 2007 and confirmed it for October 2007 to September 2008, but held that no interest or damages could be charged for the period before its own order. The High Court held that the clarificatory order bound the Corporation, which could not call it per incuriam without challenging it, so the demand for April to September 2007 was rightly set aside. It rejected the argument based on presumed wages and on lack of medical facilities. It held that interest and damages under Sections 39(5) and 85-B run from the due date, and so set aside the waiver. The appeal was partly allowed.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 82 E.S.I Act, 1948",
+      "kind": "statute",
+      "paragraph": 0
+    },
+    {
+      "text": "Section 45",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 45",
+      "kind": "statute",
+      "paragraph": 5
+    },
+    {
+      "text": "Section 39(5)",
+      "kind": "statute",
+      "paragraph": 6
+    },
+    {
+      "text": "Section 45",
+      "kind": "statute",
+      "paragraph": 6
+    },
+    {
+      "text": "Section 85(b)",
+      "kind": "statute",
+      "paragraph": 6
+    },
+    {
+      "text": "Section 39(5)",
+      "kind": "statute",
+      "paragraph": 7
+    },
+    {
+      "text": "Section 45",
+      "kind": "statute",
+      "paragraph": 7
+    },
+    {
+      "text": "Section 45",
+      "kind": "statute",
+      "paragraph": 12
+    },
+    {
+      "text": "(2010) 3 SCC 353",
+      "kind": "case_citation",
+      "paragraph": 14
+    },
+    {
+      "text": "2022 SCC Online SC 1460",
+      "kind": "case_citation",
+      "paragraph": 15
+    },
+    {
+      "text": "Section 45",
+      "kind": "statute",
+      "paragraph": 17
+    },
+    {
+      "text": "Section 39(5)",
+      "kind": "statute",
+      "paragraph": 18
+    },
+    {
+      "text": "Section 85",
+      "kind": "statute",
+      "paragraph": 18
+    },
+    {
+      "text": "Section 45",
+      "kind": "statute",
+      "paragraph": 19
+    }
+  ]
+}

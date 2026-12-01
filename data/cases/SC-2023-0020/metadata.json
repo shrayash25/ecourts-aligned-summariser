@@ -1,0 +1,58 @@
+{
+  "case_id": "SC-2023-0020",
+  "title": "MALIK MAZHAR SULTAN & ANR v. U P PUBLIC SERVICE COMMISSION & ORS IN THE MATTER OF: STATE OF HARYANA",
+  "court": "Supreme Court of India",
+  "bench": [
+    "D.Y. CHANDRACHUD",
+    "J.B. PARDIWALA",
+    "MANOJ MISRA"
+  ],
+  "decision_date": "2023-09-26",
+  "case_number": "CIVIL APPEAL No. 1867/2006",
+  "neutral_citation": "2023 INSC 860",
+  "case_type": "service",
+  "category": "recruitment and appointment",
+  "outcome": "dismissed",
+  "statutes": [
+    "Article 234",
+    "Article 309"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2023/english/2023_12_682_696_EN.pdf",
+  "summary": "In the long-running Malik Mazhar Sultan proceedings about timely filling of judicial vacancies, the State of Haryana filed an application. It sought a direction that recruitment of judicial officers in the Judicial Branch of the Haryana Civil Service follow Part C of the Punjab Civil Service (Judicial Branch) Rules, 1951, under which the Public Service Commission would run the process. It also asked to modify the Court's order of 12 February 2009. The issue concerned 175 posts of Junior Civil Judges. The State argued that the Rules gave the Public Service Commission the role of selection and the High Court only a limited interview role. The High Court of Punjab and Haryana argued that since 2007 recruitment had consistently been done by a Selection Committee with three High Court Judges and other members, including under Rule 7B notified in 2020. The Court noted Article 234 of the Constitution and held that any change from the consistent practice needed consultation with the High Court and cogent objective material, which the State had not provided. It dismissed the application. It directed the State to take steps within two weeks to ensure recruitment by a Committee of three High Court Judges, the Chief Secretary, the Advocate General and the Chairperson of the Public Service Commission, with logistical support from the Commission.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Article 235",
+      "kind": "constitution",
+      "paragraph": 14
+    },
+    {
+      "text": "Article 234",
+      "kind": "constitution",
+      "paragraph": 16
+    },
+    {
+      "text": "Article 309",
+      "kind": "constitution",
+      "paragraph": 16
+    },
+    {
+      "text": "Article 234",
+      "kind": "constitution",
+      "paragraph": 20
+    },
+    {
+      "text": "Article 309",
+      "kind": "constitution",
+      "paragraph": 20
+    },
+    {
+      "text": "Article 234",
+      "kind": "constitution",
+      "paragraph": 22
+    }
+  ]
+}

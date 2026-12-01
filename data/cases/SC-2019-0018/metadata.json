@@ -1,0 +1,81 @@
+{
+  "case_id": "SC-2019-0018",
+  "title": "ARUN KUMAR MANGLIK v. CHIRAYU HEALTH AND MEDICARE PRIVATE LTD. & ANR.",
+  "court": "Supreme Court of India",
+  "bench": [
+    "D.Y. CHANDRACHUD",
+    "HEMANT GUPTA"
+  ],
+  "decision_date": "2019-01-09",
+  "case_number": "CIVIL APPEAL No. 227/2019",
+  "neutral_citation": "2019 INSC 43",
+  "case_type": "consumer",
+  "category": "consumer dispute",
+  "outcome": "allowed",
+  "statutes": [
+    "Article 2"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2019/english/2019_3_281_309_EN.pdf",
+  "summary": "The appellant's wife, aged about 56, was diagnosed with dengue fever and admitted to the first respondent hospital in Bhopal, where she died the same day after cardiac arrest. The State Consumer Disputes Redressal Commission held the respondents guilty of medical negligence and awarded Rs. 6 lakh with 9 percent interest, but the National Consumer Disputes Redressal Commission reversed this and dismissed the claim. The Supreme Court found that, although fluids were given, there was no monitoring of blood parameters between 7.30 am and about 7 pm, contrary to the World Health Organisation and national dengue guidelines. The patient also had prior cardiac complications and needed close in-hospital monitoring. The Medical Council's ethics committee had likewise found that the treatment was not timely. Applying the standard of reasonable care from its medical negligence decisions, the Court held that the hospital failed to meet that standard and that the National Commission had displaced the State Commission's findings without cogent reasoning. It restored the finding of negligence against the hospital but held the hospital's Director, who was neither treating nor referring doctor, not personally liable. It held that the State Commission erred in quantifying compensation, since a non-working spouse's contribution has an economic equivalent. It enhanced compensation to Rs. 15 lakh from the hospital with 9 percent interest and allowed the appeals.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "(2010) 3 SCC 480",
+      "kind": "case_citation",
+      "paragraph": 22
+    },
+    {
+      "text": "(2005) 6 SCC 1",
+      "kind": "case_citation",
+      "paragraph": 32
+    },
+    {
+      "text": "(1995) 6 SCC 651",
+      "kind": "case_citation",
+      "paragraph": 35
+    },
+    {
+      "text": "(2005) 7 SCC 1",
+      "kind": "case_citation",
+      "paragraph": 35
+    },
+    {
+      "text": "(2009) 6 SCC 1",
+      "kind": "case_citation",
+      "paragraph": 35
+    },
+    {
+      "text": "(2010) 5 SCC 513",
+      "kind": "case_citation",
+      "paragraph": 40
+    },
+    {
+      "text": "Article 2",
+      "kind": "constitution",
+      "paragraph": 40
+    },
+    {
+      "text": "Article 21",
+      "kind": "constitution",
+      "paragraph": 40
+    },
+    {
+      "text": "(2009) 3 SCC 1",
+      "kind": "case_citation",
+      "paragraph": 43
+    },
+    {
+      "text": "(2009) 3 SCC 663",
+      "kind": "case_citation",
+      "paragraph": 53
+    },
+    {
+      "text": "(2017) 13 SCALE 12",
+      "kind": "case_citation",
+      "paragraph": 57
+    }
+  ]
+}

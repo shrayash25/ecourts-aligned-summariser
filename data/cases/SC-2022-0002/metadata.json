@@ -1,0 +1,147 @@
+{
+  "case_id": "SC-2022-0002",
+  "title": "STATE BANK OF INDIA & ANR. v. K.S. VISHWANATH",
+  "court": "Supreme Court of India",
+  "bench": [
+    "M.R. SHAH",
+    "B.V. NAGARATHNA"
+  ],
+  "decision_date": "2022-05-20",
+  "case_number": "CIVIL APPEAL No. 3490/2022",
+  "neutral_citation": "2022 INSC 616",
+  "case_type": "service",
+  "category": "disciplinary proceedings",
+  "outcome": "allowed",
+  "statutes": [
+    "Article 226",
+    "Article 227"
+  ],
+  "language_original": "hi",
+  "translation_method": "human",
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2022/regional/2022_4_143_161_HIN.pdf",
+  "summary": "The appellants were the State Bank of India and another, and the respondent was a former Deputy Manager (Cash) of the Bank who had been dismissed after a departmental enquiry. The charge was that on 6th August 1996 he used a forged remittance letter to withdraw Rs.10 lakhs from another branch and did not account for it, along with non-disclosure of certain investments. The Enquiry Officer found the first charge proved and the second partly proved on the evidence of nine witnesses and 41 documents, and the disciplinary and appellate authorities upheld dismissal. A Single Judge of the Karnataka High Court set aside the punishment and ordered consequential benefits without back wages, and the Division Bench dismissed the Bank's writ appeal. The Supreme Court held that the High Court, in judicial review under Articles 226 and 227, had wrongly reappreciated the evidence as if it were an appellate authority. It rejected the argument that his acquittal in the criminal case barred the disciplinary finding, since he got the benefit of doubt and the standards of proof differ. It found dismissal not disproportionate. The Court allowed the appeal, set aside the High Court's judgments, restored the dismissal order, and made no order as to costs.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "(2020) 3 SCC 423",
+      "kind": "case_citation",
+      "paragraph": 3
+    },
+    {
+      "text": "Article 226",
+      "kind": "constitution",
+      "paragraph": 3
+    },
+    {
+      "text": "Article 227",
+      "kind": "constitution",
+      "paragraph": 3
+    },
+    {
+      "text": "(1984) 4 SCC 635",
+      "kind": "case_citation",
+      "paragraph": 4
+    },
+    {
+      "text": "AIR 1978 SC 1277",
+      "kind": "case_citation",
+      "paragraph": 4
+    },
+    {
+      "text": "Article 136",
+      "kind": "constitution",
+      "paragraph": 4
+    },
+    {
+      "text": "(1964) 4 SCR 718",
+      "kind": "case_citation",
+      "paragraph": 7
+    },
+    {
+      "text": "(1995) 6 SCC 749",
+      "kind": "case_citation",
+      "paragraph": 7
+    },
+    {
+      "text": "(1997) 7 SCC 463",
+      "kind": "case_citation",
+      "paragraph": 7
+    },
+    {
+      "text": "(1999) 5 SCC 762",
+      "kind": "case_citation",
+      "paragraph": 7
+    },
+    {
+      "text": "(2000) 1 SCC 416",
+      "kind": "case_citation",
+      "paragraph": 7
+    },
+    {
+      "text": "(2011) 1 SCC (L&S) 721",
+      "kind": "case_citation",
+      "paragraph": 7
+    },
+    {
+      "text": "(2011) 4 SCC 584",
+      "kind": "case_citation",
+      "paragraph": 7
+    },
+    {
+      "text": "(2015) 1 SCC (L&S) 554",
+      "kind": "case_citation",
+      "paragraph": 7
+    },
+    {
+      "text": "(2015) 2 SCC 610",
+      "kind": "case_citation",
+      "paragraph": 7
+    },
+    {
+      "text": "(2017) 1 SCC (L&S) 335",
+      "kind": "case_citation",
+      "paragraph": 7
+    },
+    {
+      "text": "(2017) 2 SCC 308",
+      "kind": "case_citation",
+      "paragraph": 7
+    },
+    {
+      "text": "1998 SCC OnLine Bom 97",
+      "kind": "case_citation",
+      "paragraph": 7
+    },
+    {
+      "text": "AIR 1963 SC 1723",
+      "kind": "case_citation",
+      "paragraph": 7
+    },
+    {
+      "text": "AIR 1964 SC 364",
+      "kind": "case_citation",
+      "paragraph": 7
+    },
+    {
+      "text": "Article 226",
+      "kind": "constitution",
+      "paragraph": 7
+    },
+    {
+      "text": "Article 227",
+      "kind": "constitution",
+      "paragraph": 7
+    },
+    {
+      "text": "(1995) 6 SCC 749",
+      "kind": "case_citation",
+      "paragraph": 8
+    },
+    {
+      "text": "AIR 1963 SC 1723",
+      "kind": "case_citation",
+      "paragraph": 8
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "case_id": "SC-2023-0027",
+  "title": "MOHIDEEN ABDUL KHADAR (DEAD)THROUGH LRS. v. RAHMATH BEEVI (D) THR. HER LRS. AND ORS.",
+  "court": "Supreme Court of India",
+  "bench": [
+    "ANIRUDDHA BOSE",
+    "SUDHANSHU DHULIA"
+  ],
+  "decision_date": "2023-11-01",
+  "case_number": "SPECIAL LEAVE TO PETITION (CIVIL)... No. 24748/2023",
+  "neutral_citation": "2023 INSC 969",
+  "case_type": "civil",
+  "category": "property",
+  "outcome": "dismissed",
+  "statutes": [
+    "Section 100 CPC"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2023/english/2023_14_164_172_EN.pdf",
+  "summary": "The petitioners, two nephews of the late Mohideen Abdul Khadar, who died on 14.06.2019, sought special leave to appeal as his legatees. The dispute concerned two adjacent blocks of land in Kadayanallur, Tamil Nadu. Mohideen had bought the first scheduled property from Ameenal Beevi in 1989 and said she had rented him the second scheduled property, for which he claimed protection under the Tamil Nadu City Tenants Protection Act, 1921. Rahmath Beevi bought the second property from Ameenal Beevi in 1995 and served notices to quit under Section 106 of the Transfer of Property Act, 1882. Mohideen sued for a declaration of title and an injunction, and Rahmath Beevi sued for vacant possession. The Trial Court gave Mohideen a declaration for the first property and decreed Rahmath Beevi's suit, but the First Appellate Court reversed the second-property and possession findings. The High Court, in second appeals under Section 100 of the Code of Civil Procedure, restored the possession decree, found the quit notice valid and denied Mohideen the Act's protection. The Supreme Court saw no reason to interfere. It accepted the 15 by 18 feet measurement of the second property and the High Court's findings on notice and tenancy. It did not decide the petitioners' standing as legatees, because it ruled against them on the merits. The petitions were dismissed, interim orders were vacated and there was no order as to costs.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 106",
+      "kind": "statute",
+      "paragraph": 3
+    },
+    {
+      "text": "Section 100 CPC",
+      "kind": "statute",
+      "paragraph": 6
+    },
+    {
+      "text": "Section 106 Transfer of Property Act",
+      "kind": "statute",
+      "paragraph": 8
+    },
+    {
+      "text": "Section 464",
+      "kind": "statute",
+      "paragraph": 8
+    }
+  ]
+}

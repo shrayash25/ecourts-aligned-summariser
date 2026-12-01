@@ -1,0 +1,66 @@
+{
+  "case_id": "SC-2021-0013",
+  "title": "SHANTILATA SETHY AND ANOTHER v. M/S DIVISIONAL MANAGER, THE NEW INDIA INDIA ASSURANCE COMPANY LIMITED AND ANR.",
+  "court": "Supreme Court of India",
+  "bench": [
+    "D.Y. CHANDRACHUD",
+    "A.S. BOPANNA"
+  ],
+  "decision_date": "2021-12-11",
+  "case_number": "CIVIL APPEAL No. 7657/2021",
+  "neutral_citation": "2021 INSC 871",
+  "case_type": "labour",
+  "category": "other labour",
+  "outcome": "allowed",
+  "statutes": [
+    "Section 4 (A) of the Act"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2021/english/2021_12_145_151_EN.pdf",
+  "summary": "The appellants, a farming couple, were the parents of a 24-year-old helper on a truck who died after the driver lost control and the truck dashed into him on 30 October 2004. They claimed compensation under the Workmen's Compensation Act, 1923 from the employer's insurer, the New India Assurance Company. The Commissioner awarded Rs.2,64,895 with 12% interest from the date of the accident, treating a daily food payment of Rs.25 as part of wages. The Orissa High Court reduced the compensation to Rs.1,98,807.70 on the minimum wage of Rs.910, saying there was no material on his salary of Rs.2,400 a month. It also cut interest to 8% from the date of the award. The Supreme Court set the High Court's judgment aside. The employer had stated the salary of Rs.2,400 and this was never discredited, and informal workers are not given wage receipts. The Rs.25 food payment was a special expense excluded from wages under Section 2(m). The Court also criticised the insurer for dragging a poor family into litigation over a small sum. It fixed compensation at Rs.2,62,164 with 12% interest from the date of the accident, gave credit for sums already paid, ordered the balance paid within one month and awarded costs of Rs 1 lakh. The appeals were allowed.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 2(m)",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 4",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "(1976) 1 SCC 289",
+      "kind": "case_citation",
+      "paragraph": 6
+    },
+    {
+      "text": "(2019) 11 SCC 514",
+      "kind": "case_citation",
+      "paragraph": 6
+    },
+    {
+      "text": "AIR 1976 SC 222",
+      "kind": "case_citation",
+      "paragraph": 6
+    },
+    {
+      "text": "Section 4",
+      "kind": "statute",
+      "paragraph": 6
+    },
+    {
+      "text": "Section 4 (A) of the Act",
+      "kind": "statute",
+      "paragraph": 6
+    },
+    {
+      "text": "Section 2(m)",
+      "kind": "statute",
+      "paragraph": 9
+    }
+  ]
+}

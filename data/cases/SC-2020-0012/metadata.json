@@ -1,0 +1,31 @@
+{
+  "case_id": "SC-2020-0012",
+  "title": "BALWANT SINGH (D) THR. LR. v. DUNGAR SINGH (D) THR. LRS.",
+  "court": "Supreme Court of India",
+  "bench": [
+    "R. BANUMATHI",
+    "A.S. BOPANNA"
+  ],
+  "decision_date": "2020-02-12",
+  "case_number": "CIVIL APPEAL No. 7850/2009",
+  "neutral_citation": "2020 INSC 172",
+  "case_type": "civil",
+  "category": "arbitration",
+  "outcome": "disposed",
+  "statutes": [
+    "Section 39(1)(6) Arbitration Act, 1940"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2020/english/2020_1_609_615_EN.pdf",
+  "summary": "The appellant, one of two brothers, challenged a judgment of the High Court of Rajasthan at Jodhpur that made an arbitral award the rule of the court. After their father's death the brothers had disputed the partition of family properties. By an agreement dated 23.11.1981 they appointed three arbitrators, who were close relatives of the parties, to partition houses, land, shares and jewellery, and the arbitrators gave a unanimous award. The District Judge, Udaipur, refused to make the award a rule of the court, finding the proceedings hurried and the award unclear. On appeal under the Arbitration Act, 1940, the High Court held that no misconduct was alleged, that the arbitrators were appointed by mutual consent and that the award was passed after due deliberation. The Supreme Court agreed with the High Court, noting that both parties were present, consented in writing and put forward their claims. The parties then settled further. In place of 40 tolas of jewellery, the appellant's legal representatives would pay Rs.10,00,000/- to the other side within nine months, with 9% interest if late. Other items were adjusted by a chart, including handing over a house by 31.05.2020 and dividing shares within three months. The award was modified by consent in those terms, the appeal was disposed of and the registry was directed to draw up the decree.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 39(1)(6) Arbitration Act, 1940",
+      "kind": "statute",
+      "paragraph": 4
+    }
+  ]
+}

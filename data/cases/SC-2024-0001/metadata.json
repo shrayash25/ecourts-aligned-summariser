@@ -1,0 +1,55 @@
+{
+  "case_id": "SC-2024-0001",
+  "title": "YAGWATI @ POONAM v. GHANSHYAM",
+  "court": "Supreme Court of India",
+  "bench": [
+    "VIKRAM NATH"
+  ],
+  "decision_date": "2024-01-29",
+  "case_number": "CIVIL APPEAL No. 1318/2024",
+  "neutral_citation": "2024 INSC 1100",
+  "case_type": "family",
+  "category": "maintenance",
+  "outcome": "allowed",
+  "statutes": [
+    "Section 18 Hindu Adoption and Maintenance Act, 1956"
+  ],
+  "language_original": "pa",
+  "translation_method": "human",
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2024/regional/2024_1_1100_1104_PUN.pdf",
+  "summary": "The appellant wife appealed to the Supreme Court seeking higher maintenance under Section 18 of the Hindu Adoption and Maintenance Act, 1956 from her husband, an Assistant Manager at Bharat Sanchar Nigam Limited. The couple married in 1982 and had three children, and after the marriage broke down in 1998 the husband lived with two of the children. He obtained an ex-parte divorce decree in 2005, which was later set aside in 2011. The Family Court in Jaipur had granted her Rs. 3,000 a month, and the Rajasthan High Court enhanced this to Rs. 6,000 and then Rs. 10,000 a month from 2006. She argued that his salary was far higher, relying on an RTI reply showing a monthly salary of Rs.1,05,871, and that arrears had not been paid despite the High Court's direction. The respondent said he had retired and received only a pension. Considering the circumstances, the Supreme Court enhanced maintenance to Rs. 20,000 a month from the date of its order and ordered arrears to be paid in instalments. It directed the Family Court to quantify the arrears and fix instalments so that, with regular maintenance, the total did not exceed 50 percent of his pension, and to direct BSNL to credit the amounts to the appellant's account. The appeals were allowed.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 18 Hindu Adoption and Maintenance Act, 1956",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 13 Hindu Marriage Act, 1955",
+      "kind": "statute",
+      "paragraph": 5
+    },
+    {
+      "text": "Section 18",
+      "kind": "statute",
+      "paragraph": 6
+    },
+    {
+      "text": "Section 20 Maintenance Act, 1956",
+      "kind": "statute",
+      "paragraph": 6
+    },
+    {
+      "text": "Section 13",
+      "kind": "statute",
+      "paragraph": 7
+    },
+    {
+      "text": "Section 18 Maintenance Act, 1956",
+      "kind": "statute",
+      "paragraph": 12
+    }
+  ]
+}

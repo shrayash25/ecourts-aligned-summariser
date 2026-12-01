@@ -1,0 +1,56 @@
+{
+  "case_id": "HC-DEL-2023-0009",
+  "title": "DEEPAK KUMAR v. PREETI RANI",
+  "court": "High Court of Delhi",
+  "bench": [
+    "SURESH  KUMAR  KAIT",
+    "NEENA BANSAL KRISHNA"
+  ],
+  "decision_date": "2023-09-21",
+  "case_number": "MAT.APP.(F.C.)/116/2020",
+  "neutral_citation": null,
+  "case_type": "family",
+  "category": "divorce",
+  "outcome": "allowed",
+  "statutes": [
+    "Section 13(1)(ia) Hindu Marriage Act, 1955"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-high-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2023/court=7_26/bench=dhcdb/DLHC010274712020_1_2023-09-21.pdf",
+  "summary": "The appellant husband appealed under Section 19 of the Family Courts Act, 1984 against an ex-parte judgment and decree of the Principal Judge, Family Court, which declined to dissolve his marriage to the respondent wife on the ground of cruelty under Section 13(1)(ia) of the Hindu Marriage Act, 1955. The parties married in 2009 and had two sons. The husband said the wife neglected her obligations, frequently visited her parental home and left the matrimonial home. An earlier divorce petition ended in a settlement in March 2018, but the wife left again about three months later. The wife did not appear before the Family Court and was proceeded against ex-parte. That court found the cruelty allegations vague. The High Court noted that the husband's testimony was unrebutted and unchallenged and that the wife had given no explanation for withdrawing from her matrimonial obligations. She had lived separately since 2016, and reconciliation efforts had failed. Relying on Supreme Court decisions, the Court held that a long period of continuous separation with no possibility of reconciliation amounts to mental cruelty. It concluded that the husband had been treated with mental cruelty, dissolved the marriage under Section 13(1)(ia), and allowed the appeal.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 13(1)(ia) Hindu Marriage Act, 1955",
+      "kind": "statute",
+      "paragraph": 1
+    },
+    {
+      "text": "Section 19 Family Courts Act, 1984",
+      "kind": "statute",
+      "paragraph": 1
+    },
+    {
+      "text": "(2007) 4 SCC 511",
+      "kind": "case_citation",
+      "paragraph": 20
+    },
+    {
+      "text": "Section 13(1)",
+      "kind": "statute",
+      "paragraph": 20
+    },
+    {
+      "text": "(2006) 4 SCC 558",
+      "kind": "case_citation",
+      "paragraph": 21
+    },
+    {
+      "text": "Section 13(1)(ia)",
+      "kind": "statute",
+      "paragraph": 28
+    }
+  ]
+}

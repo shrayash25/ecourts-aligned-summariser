@@ -1,0 +1,136 @@
+{
+  "case_id": "HC-DEL-2023-0002",
+  "title": "PMC FINCORP LTD., v. ASSISTANT COMMISSIONER OFLNCOME TAX,",
+  "court": "High Court of Delhi",
+  "bench": [
+    "RAJIV SHAKDHER",
+    "MR. GIRISH KATHPALIA"
+  ],
+  "decision_date": "2023-11-07",
+  "case_number": "W.P.(C)/12545/2018",
+  "neutral_citation": null,
+  "case_type": "tax",
+  "category": "income tax",
+  "outcome": "allowed",
+  "statutes": [
+    "Section 148 Income Tax Act, 1961"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-high-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2023/court=7_26/bench=dhcdb/DLHC014378562018_1_2023-11-07.pdf",
+  "summary": "The petitioner, PMC Fincorp Ltd. (formerly Priti Mercantile Company Ltd.), challenged before the Delhi High Court a notice dated 30.03.2018 issued under Section 148 of the Income Tax Act, 1961 for Assessment Year 2011-12, and the order of 24.09.2018 disposing of its objections. Its return had first been processed under Section 143(1), and a 2013 notice under Section 148 followed, based on an alleged Rs. 50 lakh accommodation entry from Transnational Growth Fund Ltd. After several notices and replies, the Assessing Officer framed an assessment order on 30.03.2015 under Section 143(3) read with Section 147 and made no addition for that entry. In 2018 reassessment was started again on the same material. The petitioner argued this was a change of opinion. The revenue argued the 2015 order was silent on the query raised in 2013. The Court found the material in both rounds was the same and that the 2015 order itself referred to the notices and the two seized sheets, so the query had been raised and answered. Applying the principle that reassessment is invalid in that situation, the Court allowed the writ petition and quashed the 2018 notice and the order on objections.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 148 Income Tax Act, 1961",
+      "kind": "statute",
+      "paragraph": 1
+    },
+    {
+      "text": "Section 142(1)",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 143(1)",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 143(2)",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 148",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 142(1)",
+      "kind": "statute",
+      "paragraph": 5
+    },
+    {
+      "text": "Section 143(3)",
+      "kind": "statute",
+      "paragraph": 5
+    },
+    {
+      "text": "Section 147",
+      "kind": "statute",
+      "paragraph": 5
+    },
+    {
+      "text": "Section 127",
+      "kind": "statute",
+      "paragraph": 6
+    },
+    {
+      "text": "Section 148",
+      "kind": "statute",
+      "paragraph": 6
+    },
+    {
+      "text": "Section 142(1)",
+      "kind": "statute",
+      "paragraph": 9
+    },
+    {
+      "text": "Section 148",
+      "kind": "statute",
+      "paragraph": 9
+    },
+    {
+      "text": "Section 148",
+      "kind": "statute",
+      "paragraph": 10
+    },
+    {
+      "text": "Section 143(1) I.T. Act, 1961",
+      "kind": "statute",
+      "paragraph": 11
+    },
+    {
+      "text": "Section 144",
+      "kind": "statute",
+      "paragraph": 11
+    },
+    {
+      "text": "Section 147",
+      "kind": "statute",
+      "paragraph": 11
+    },
+    {
+      "text": "Section 148 I.T. Act, 1961",
+      "kind": "statute",
+      "paragraph": 11
+    },
+    {
+      "text": "Section 142(1)",
+      "kind": "statute",
+      "paragraph": 14
+    },
+    {
+      "text": "Section 143(1)",
+      "kind": "statute",
+      "paragraph": 14
+    },
+    {
+      "text": "Section 143(2)",
+      "kind": "statute",
+      "paragraph": 14
+    },
+    {
+      "text": "Section 148",
+      "kind": "statute",
+      "paragraph": 14
+    },
+    {
+      "text": "Section 143(1)",
+      "kind": "statute",
+      "paragraph": 17
+    }
+  ]
+}

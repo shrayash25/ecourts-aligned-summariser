@@ -1,0 +1,161 @@
+{
+  "case_id": "HC-GUJ-2023-0002",
+  "title": "THE STATE OF GUJARAT v. SHAILESH KALIDAS MEHTA",
+  "court": "High Court of Gujarat",
+  "bench": [
+    "HONOURABLE MR. JUSTICE J. C. DOSHI"
+  ],
+  "decision_date": "2023-03-24",
+  "case_number": "CR.A/283/2008",
+  "neutral_citation": null,
+  "case_type": "criminal",
+  "category": "other criminal",
+  "outcome": "dismissed",
+  "statutes": [
+    "Section 378 CrPC",
+    "Section 306 IPC"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-high-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2023/court=24_17/bench=gujarathc/GJHC240415782008_1_2023-03-24.pdf",
+  "summary": "The State of Gujarat appealed under Section 378 of the Code of Criminal Procedure against the judgment of the 2nd Additional Sessions Judge, Bhavnagar, which had acquitted the husband, mother-in-law and sister-in-law of a woman who died after setting herself on fire. They had been charged under Sections 498A, 306, 323 and 114 of the Indian Penal Code. The prosecution relied on two statements of the deceased recorded about 15 minutes apart, an FIR and a dying declaration before an Executive Magistrate. The High Court found that the two statements gave different accounts of why she set herself on fire, that neither record mentioned the presence of the police officer, doctor or Magistrate recorded in the other, and that the thumb impression was not clearly identified and no ink mark was noted in the post-mortem note. Her mother turned hostile, and the mother and a neighbour said she suffered from headache and stomach pain and had earlier tried to end her life. The Court held that nothing showed cruelty or any overt act of abetment, only general wear and tear of life. It added that an acquittal is not to be reversed unless the trial court's findings are perverse. The appeal was dismissed and the acquittal upheld.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 114 IPC",
+      "kind": "statute",
+      "paragraph": 1
+    },
+    {
+      "text": "Section 306 IPC",
+      "kind": "statute",
+      "paragraph": 1
+    },
+    {
+      "text": "Section 323 IPC",
+      "kind": "statute",
+      "paragraph": 1
+    },
+    {
+      "text": "Section 378 CrPC",
+      "kind": "statute",
+      "paragraph": 1
+    },
+    {
+      "text": "Section 498(a) IPC",
+      "kind": "statute",
+      "paragraph": 1
+    },
+    {
+      "text": "Section 209",
+      "kind": "statute",
+      "paragraph": 3
+    },
+    {
+      "text": "Section 313",
+      "kind": "statute",
+      "paragraph": 6
+    },
+    {
+      "text": "Section 306 IPC",
+      "kind": "statute",
+      "paragraph": 8
+    },
+    {
+      "text": "Section 498(a) IPC",
+      "kind": "statute",
+      "paragraph": 8
+    },
+    {
+      "text": "(2019) 8 SCC 779",
+      "kind": "case_citation",
+      "paragraph": 10
+    },
+    {
+      "text": "2010(9) SCR 705",
+      "kind": "case_citation",
+      "paragraph": 10
+    },
+    {
+      "text": "Section 113 (A) of the Evidence Act",
+      "kind": "statute",
+      "paragraph": 10
+    },
+    {
+      "text": "Section 13",
+      "kind": "statute",
+      "paragraph": 10
+    },
+    {
+      "text": "Section 32 Evidence Act",
+      "kind": "statute",
+      "paragraph": 10
+    },
+    {
+      "text": "Section 107 IPC",
+      "kind": "statute",
+      "paragraph": 11
+    },
+    {
+      "text": "Section 306 IPC",
+      "kind": "statute",
+      "paragraph": 11
+    },
+    {
+      "text": "1999(3) GLR 2536",
+      "kind": "case_citation",
+      "paragraph": 12
+    },
+    {
+      "text": "Section 306 IPC",
+      "kind": "statute",
+      "paragraph": 12
+    },
+    {
+      "text": "Section 498A IPC",
+      "kind": "statute",
+      "paragraph": 12
+    },
+    {
+      "text": "(1996) 9 SCC 225",
+      "kind": "case_citation",
+      "paragraph": 14
+    },
+    {
+      "text": "AIR 1995 SC 280",
+      "kind": "case_citation",
+      "paragraph": 15
+    },
+    {
+      "text": "Section 378",
+      "kind": "statute",
+      "paragraph": 15
+    },
+    {
+      "text": "Section 379",
+      "kind": "statute",
+      "paragraph": 15
+    },
+    {
+      "text": "(2011) 11 SCC 444",
+      "kind": "case_citation",
+      "paragraph": 16
+    },
+    {
+      "text": "(2011) 6 SCC 394",
+      "kind": "case_citation",
+      "paragraph": 16
+    },
+    {
+      "text": "AIR 2023 SC 94",
+      "kind": "case_citation",
+      "paragraph": 17
+    },
+    {
+      "text": "Section 378 CrPC",
+      "kind": "statute",
+      "paragraph": 19
+    }
+  ]
+}

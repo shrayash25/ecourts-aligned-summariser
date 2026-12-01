@@ -1,0 +1,46 @@
+{
+  "case_id": "SC-2021-0002",
+  "title": "UNION OF INDIA & ANR v. OMKAR NATH DHAR (D) THROUGH L.RS.",
+  "court": "Supreme Court of India",
+  "bench": [
+    "HEMANT GUPTA",
+    "A.S. BOPANNA"
+  ],
+  "decision_date": "2021-10-07",
+  "case_number": "MISCELLANEOUS APPLICATION No. 1468/2021",
+  "neutral_citation": "2021 INSC 633",
+  "case_type": "service",
+  "category": "eviction",
+  "outcome": "dismissed",
+  "statutes": [
+    "Article 142"
+  ],
+  "language_original": "ml",
+  "translation_method": "human",
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2021/regional/2021_6_1056_1065_MAL.pdf",
+  "summary": "The Supreme Court disposed of three applications, including M.A. No. 1468 of 2021, filed in Union of India v. Omkar Nath Dhar. The applicants were retired Central Government employees who are Kashmiri migrants occupying government accommodation in Delhi and the National Capital Region. They relied on an Office Memorandum of 28.3.2017, modified on 19.5.2017, which gave retired Kashmiri migrants alternate accommodation under a scheme framed on a Delhi High Court direction. They sought recall or modification of the Court's order of 5.8.2021. One application was by the legal heir of the respondent, who had died in 2020. The applicants argued that the migrants were victims of terrorism and a class apart, that they should get the same benefit as the 31 retirees protected in an earlier case, and that the earlier directions were not under Article 142. The Union said migrants were being rehabilitated and returning to the Valley. The Court found no reason to modify its earlier order. It held that the earlier case showed only a compassionate view, that the High Court's direction had not been approved, and that the Office Memorandum could not meet the test of Article 14 and was arbitrary and discriminatory. It held that a Kashmiri migrant could keep government accommodation for three years after retirement. The applications were dismissed, the time to vacate was extended to 30.11.2021 and the Union was given liberty to seek modification as to the 31 retirees.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Article 142",
+      "kind": "constitution",
+      "paragraph": 6
+    },
+    {
+      "text": "Article 370",
+      "kind": "constitution",
+      "paragraph": 10
+    },
+    {
+      "text": "Article 142",
+      "kind": "constitution",
+      "paragraph": 13
+    },
+    {
+      "text": "Article 14",
+      "kind": "constitution",
+      "paragraph": 15
+    }
+  ]
+}

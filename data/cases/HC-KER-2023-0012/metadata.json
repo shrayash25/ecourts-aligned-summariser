@@ -1,0 +1,22 @@
+{
+  "case_id": "HC-KER-2023-0012",
+  "title": "SHAJENDRA BABU v. SHEEJA",
+  "court": "High Court of Kerala",
+  "bench": [
+    "HONOURABLE MR. JUSTICE P.V.KUNHIKRISHNAN"
+  ],
+  "decision_date": "2023-09-18",
+  "case_number": "OP(Crl.)/611/2023",
+  "neutral_citation": null,
+  "case_type": "family",
+  "category": "maintenance",
+  "outcome": "disposed",
+  "statutes": [],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-high-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2023/court=32_4/bench=highcourtofkerala/KLHC010572212023_1_2023-09-18.pdf",
+  "summary": "The petitioner, a 58-year-old man, filed an original petition (criminal) in the High Court of Kerala against an interim order of 06.07.2023 of the Family Court, Kollam in a maintenance case. He asked the High Court to set aside that order, remand the matter, and direct the Family Court to decide his petition on merits within a fixed time after allowing him to lead evidence. When the petition was first taken up on 08.08.2023, the High Court admitted it and stayed the impugned order on condition that he deposit arrears of maintenance from the date of the petition at Rs 3,500 per month. When the matter was next heard, both sides admitted that this interim order had not been complied with. The Court therefore held that the original petition need not be retained. Without deciding the dispute on its merits, it disposed of the petition by directing the Family Court, Kollam to dispose of the main maintenance case as expeditiously as possible.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": []
+}

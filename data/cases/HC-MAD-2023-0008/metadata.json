@@ -1,0 +1,65 @@
+{
+  "case_id": "HC-MAD-2023-0008",
+  "title": "The Managing Director v. M.Karuppiah(DIED)",
+  "court": "Madras High Court",
+  "bench": [
+    "HONOURABLE MR JUSTICE K.MURALI SHANKAR"
+  ],
+  "decision_date": "2023-09-26",
+  "case_number": "CMA(MD)/718/2019",
+  "neutral_citation": null,
+  "case_type": "civil",
+  "category": "motor accident",
+  "outcome": "partly_allowed",
+  "statutes": [
+    "Section 173 Motor Vehicles Act"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-high-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2023/court=33_10/bench=mdubench/HCMD010612452019_1_2023-09-26.pdf",
+  "summary": "The Tamil Nadu State Transport Corporation, Virudhunagar, appealed under Section 173 of the Motor Vehicles Act against an award of the Motor Accident Claims Tribunal granting Rs.2,63,300 with interest at 7.5 percent to a claimant injured in a two-wheeler accident in 2015. The Corporation said it disputed only the quantum. The Medical Board had fixed disability at 34 percent. The claimant died while the appeal was pending, and his wife, daughter and sons were brought on record as legal representatives. The High Court upheld the Tribunal's amounts for disability at Rs.3,500 per percentage point and for medical expenses, and raised loss of income from three months to four months. Relying on the Supreme Court's view that on the death of the injured a claim for personal injuries abates but a claim for loss to the estate survives, it held that the legal representatives were not entitled to anything for pain and suffering or future medical expenses. It granted fresh amounts for transport expenses, extra nourishment and loss of dress and articles. The Court partly allowed the appeal and reduced the compensation to Rs.2,34,793 with interest at 7.5 percent and costs. It divided the amount among the respondents, directed the Corporation to deposit it within four weeks, and ordered the parties to bear their own costs.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 173 Motor Vehicles Act",
+      "kind": "statute",
+      "paragraph": 0
+    },
+    {
+      "text": "Section 166",
+      "kind": "statute",
+      "paragraph": 9
+    },
+    {
+      "text": "Section 166(1)(a)",
+      "kind": "statute",
+      "paragraph": 9
+    },
+    {
+      "text": "Section 306 Indian Succession Act, 1925",
+      "kind": "statute",
+      "paragraph": 11
+    },
+    {
+      "text": "2015 (2) GLH 499",
+      "kind": "case_citation",
+      "paragraph": 14
+    },
+    {
+      "text": "Section 306 Evidence Act",
+      "kind": "statute",
+      "paragraph": 14
+    },
+    {
+      "text": "1991 ACJ 185",
+      "kind": "case_citation",
+      "paragraph": 15
+    },
+    {
+      "text": "AIR 1985 P&H 2",
+      "kind": "case_citation",
+      "paragraph": 15
+    }
+  ]
+}

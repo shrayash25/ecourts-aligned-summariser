@@ -1,0 +1,39 @@
+{
+  "case_id": "SC-2022-0012",
+  "title": "THE CHIEF EXECUTIVE OFFICER, BHILAI STEEL PLANT, BHILAI v. MAHESH KUMAR GONNADE & ORS.",
+  "court": "Supreme Court of India",
+  "bench": [
+    "SANJAY KISHAN KAUL",
+    "HRISHIKESH ROY"
+  ],
+  "decision_date": "2022-07-11",
+  "case_number": "CIVIL APPEAL No. 4990/2021",
+  "neutral_citation": "2022 INSC 675",
+  "case_type": "service",
+  "category": "recruitment and appointment",
+  "outcome": "allowed",
+  "statutes": [],
+  "language_original": "ta",
+  "translation_method": "human",
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2022/regional/2022_6_979_988_TAM.pdf",
+  "summary": "The appellant, the Chief Executive Officer of Bhilai Steel Plant, challenged a Chhattisgarh High Court judgment that set aside the termination of respondent No. 1, who had joined in 1995 as a Management Trainee (Technical) against a Scheduled Tribe vacancy on the strength of a 1987 Halba ST caste certificate. In 2015 the High-Level Caste Scrutiny Committee found that he belonged to the Halba/Koshti community, classed as OBC in the State, and cancelled the certificate. He had not taken part in the Committee's proceedings or challenged its finding. His service was terminated and his service benefits forfeited. The Central Administrative Tribunal dismissed his application in limine, but the High Court relied on the Milind decision and granted him relief with back wages and seniority. The Supreme Court held that the High Court misapplied Milind, which, as clarified in Dattatray, does not protect a person who obtained employment on a false claim to reserved tribe status, since this deprives a genuine candidate. The respondent had not challenged the Committee's finding or the 2016 circular cancelling the earlier protective circular, and an OBC person could not hold a post meant for Scheduled Tribes. The Court allowed the appeal, held he could not be retained in the post, directed that emoluments already paid not be recovered, and held him disentitled to pensionary benefits. The parties bore their own costs.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "(2001) 1 SCC 4",
+      "kind": "case_citation",
+      "paragraph": 6
+    },
+    {
+      "text": "(2008) 4 SCC 612",
+      "kind": "case_citation",
+      "paragraph": 6
+    },
+    {
+      "text": "(2017) 8 SCC 670",
+      "kind": "case_citation",
+      "paragraph": 11
+    }
+  ]
+}

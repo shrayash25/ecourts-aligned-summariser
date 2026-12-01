@@ -1,0 +1,281 @@
+{
+  "case_id": "SC-2019-0015",
+  "title": "ALOK KUMAR VERMA v. UNION OF INDIA & ANR.",
+  "court": "Supreme Court of India",
+  "bench": [
+    "RANJAN GOGOI",
+    "SANJAY KISHAN KAUL",
+    "K.M. JOSEPH"
+  ],
+  "decision_date": "2019-01-08",
+  "case_number": "WRIT PETITION (CIVIL) No. 1309/2018",
+  "neutral_citation": "2019 INSC 36",
+  "case_type": "constitutional",
+  "category": "corruption",
+  "outcome": "remanded",
+  "statutes": [
+    "Section 4B(2) Delhi Special Police Establishment Act, 1946",
+    "Section 4A(1) Delhi Special Police Establishment Act, 1946",
+    "Section 4A Delhi Special Police Establishment Act, 1946",
+    "Section 8(1)(a) Central Vigilance Commission Act, 2003",
+    "Section 4 Delhi Special Police Establishment Act, 1946"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2019/english/2019_1_100_129_EN.pdf",
+  "summary": "The petitioners were Alok Kumar Verma, then Director of the Central Bureau of Investigation (CBI), and the society Common Cause. They challenged three orders of 23 October 2018: an order of the Central Vigilance Commission divesting the Director of his powers, functions and duties pending an inquiry into a corruption complaint, a Government order doing the same, and an order asking a Joint Director to look after the Director's functions. The petitioners argued that, under Sections 4A and 4B of the Delhi Special Police Establishment Act, 1946 and the history leading from the Supreme Court's earlier directions, the Director's office must be insulated from outside interference, so that no such step could be taken without the prior consent of the high-power Committee that recommends the Director's appointment. The Union and the Commission argued that the Committee's role ended with the recommendation and that the Director remained a civil servant. The Court held that the legislative intent was complete insulation of the Director, so the word 'transferred' in Section 4B(2) covered divestment of powers, and the General Clauses Act did not apply. It set aside the three orders without examining the merits, directed the Committee to consider the matter within a week, and confined the reinstated Director to routine functions in the meantime. Both writ petitions and all applications were disposed of.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 4(1) Delhi Special Police Establishment Act, 1946",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 8(1)(a) Central Vigilance Commission Act, 2003",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 8(1)(b) Central Vigilance Commission Act, 2003",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 13(2)",
+      "kind": "statute",
+      "paragraph": 9
+    },
+    {
+      "text": "Section 7",
+      "kind": "statute",
+      "paragraph": 9
+    },
+    {
+      "text": "Section 7A Corruption Act, 1988",
+      "kind": "statute",
+      "paragraph": 9
+    },
+    {
+      "text": "Section 11 Central Vigilance Commission Act, 2003",
+      "kind": "statute",
+      "paragraph": 10
+    },
+    {
+      "text": "Section 8(1)(a) Central Vigilance Commission Act, 2003",
+      "kind": "statute",
+      "paragraph": 10
+    },
+    {
+      "text": "Section 8(1)(d) Central Vigilance Commission Act, 2003",
+      "kind": "statute",
+      "paragraph": 10
+    },
+    {
+      "text": "Section 3",
+      "kind": "statute",
+      "paragraph": 13
+    },
+    {
+      "text": "Section 2(1)",
+      "kind": "statute",
+      "paragraph": 14
+    },
+    {
+      "text": "Section 3",
+      "kind": "statute",
+      "paragraph": 14
+    },
+    {
+      "text": "Section 4 Delhi Special Police Establishment Act, 1946",
+      "kind": "statute",
+      "paragraph": 15
+    },
+    {
+      "text": "(1998) 1 SCC 226",
+      "kind": "case_citation",
+      "paragraph": 17
+    },
+    {
+      "text": "(1991) 3 SCC 47",
+      "kind": "case_citation",
+      "paragraph": 28
+    },
+    {
+      "text": "Article 142",
+      "kind": "constitution",
+      "paragraph": 28
+    },
+    {
+      "text": "Article 32",
+      "kind": "constitution",
+      "paragraph": 28
+    },
+    {
+      "text": "Section 11",
+      "kind": "statute",
+      "paragraph": 28
+    },
+    {
+      "text": "Section 16 General Clauses Act, 1897",
+      "kind": "statute",
+      "paragraph": 28
+    },
+    {
+      "text": "Section 20 Lokpal and Lokayuktas Act, 2013",
+      "kind": "statute",
+      "paragraph": 28
+    },
+    {
+      "text": "Section 4 Central Vigilance Commission Act, 2003",
+      "kind": "statute",
+      "paragraph": 28
+    },
+    {
+      "text": "Section 4 Delhi Special Police Establishment Act, 1946",
+      "kind": "statute",
+      "paragraph": 28
+    },
+    {
+      "text": "Section 4A",
+      "kind": "statute",
+      "paragraph": 28
+    },
+    {
+      "text": "Section 4A(1) Delhi Special Police Establishment Act, 1946",
+      "kind": "statute",
+      "paragraph": 28
+    },
+    {
+      "text": "Section 4B",
+      "kind": "statute",
+      "paragraph": 28
+    },
+    {
+      "text": "Section 4B(1) Delhi Special Police Establishment Act, 1946",
+      "kind": "statute",
+      "paragraph": 28
+    },
+    {
+      "text": "Section 4B(2) Delhi Special Police Establishment Act, 1946",
+      "kind": "statute",
+      "paragraph": 28
+    },
+    {
+      "text": "Section 6 Central Vigilance Commission Act, 2003",
+      "kind": "statute",
+      "paragraph": 28
+    },
+    {
+      "text": "Section 8 Central Vigilance Commission Act, 2003",
+      "kind": "statute",
+      "paragraph": 28
+    },
+    {
+      "text": "Section 4A Delhi Special Police Establishment Act, 1946",
+      "kind": "statute",
+      "paragraph": 29
+    },
+    {
+      "text": "Section 4A(1) Delhi Special Police Establishment Act, 1946",
+      "kind": "statute",
+      "paragraph": 30
+    },
+    {
+      "text": "Section 26 CVC Act, 2003",
+      "kind": "statute",
+      "paragraph": 32
+    },
+    {
+      "text": "Section 4A Delhi Special Police Establishment Act, 1946",
+      "kind": "statute",
+      "paragraph": 32
+    },
+    {
+      "text": "Section 4A",
+      "kind": "statute",
+      "paragraph": 34
+    },
+    {
+      "text": "Section 4B Delhi Special Police Establishment Act, 1946",
+      "kind": "statute",
+      "paragraph": 34
+    },
+    {
+      "text": "(2006) 8 SCC 1",
+      "kind": "case_citation",
+      "paragraph": 35
+    },
+    {
+      "text": "Section 20(4)",
+      "kind": "statute",
+      "paragraph": 35
+    },
+    {
+      "text": "Section 4(2006)",
+      "kind": "statute",
+      "paragraph": 35
+    },
+    {
+      "text": "Section 4B",
+      "kind": "statute",
+      "paragraph": 35
+    },
+    {
+      "text": "Section 4B(2) Delhi Special Police Establishment Act, 1946",
+      "kind": "statute",
+      "paragraph": 35
+    },
+    {
+      "text": "Section 6 Central Vigilance Commission Act, 2003",
+      "kind": "statute",
+      "paragraph": 35
+    },
+    {
+      "text": "Section 4A(1) Delhi Special Police Establishment Act, 1946",
+      "kind": "statute",
+      "paragraph": 36
+    },
+    {
+      "text": "Section 4B(2) Delhi Special Police Establishment Act, 1946",
+      "kind": "statute",
+      "paragraph": 36
+    },
+    {
+      "text": "Section 14 General Clauses Act, 1897",
+      "kind": "statute",
+      "paragraph": 37
+    },
+    {
+      "text": "Section 15 General Clauses Act, 1897",
+      "kind": "statute",
+      "paragraph": 37
+    },
+    {
+      "text": "Section 16 General Clauses Act, 1897",
+      "kind": "statute",
+      "paragraph": 37
+    },
+    {
+      "text": "Section 4A Delhi Special Police Establishment Act, 1946",
+      "kind": "statute",
+      "paragraph": 37
+    },
+    {
+      "text": "Section 4B Delhi Special Police Establishment Act, 1946",
+      "kind": "statute",
+      "paragraph": 37
+    },
+    {
+      "text": "Section 4A(1) DSPE Act, 1946",
+      "kind": "statute",
+      "paragraph": 40
+    },
+    {
+      "text": "Article 32",
+      "kind": "constitution",
+      "paragraph": 42
+    }
+  ]
+}

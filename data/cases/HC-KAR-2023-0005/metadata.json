@@ -1,0 +1,40 @@
+{
+  "case_id": "HC-KAR-2023-0005",
+  "title": "THE STATE OF KARNATAKA BY v. A RAVICHANDRA",
+  "court": "High Court of Karnataka",
+  "bench": [
+    "P.N.DESAI"
+  ],
+  "decision_date": "2023-03-16",
+  "case_number": "CRL.A/1566/2015",
+  "neutral_citation": null,
+  "case_type": "criminal",
+  "category": "other criminal",
+  "outcome": "dismissed",
+  "statutes": [
+    "Section 504 IPC"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-high-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2023/court=29_3/bench=karnataka_bng_old/KAHC010436202015_1_2023-03-16.pdf",
+  "summary": "The State of Karnataka appealed under Section 378 of the Code of Criminal Procedure against the acquittal of the respondent, a labourer, by the Senior Civil Judge and JMFC, Kadur, of offences under Sections 504 and 324 of the Indian Penal Code. The prosecution alleged that when the complainant went to an Anganavadi to ask the accused's wife to repay Rs. 2,000, the accused came with a chopper, abused him and struck him on the head. The High Court reviewed the evidence of eight witnesses. It noted long-standing enmity and cases between the accused and the complainant, an allegation that the complainant had a relationship with the accused's wife, and inconsistencies in the accounts of the complainant and the wife. The independent witness examined did not support the prosecution, the Anganavadi assistant who was present was not examined, no blood or blood-stained clothes were found at the scene, the recovery of the weapon was doubtful, and the doctor said the simple injuries could be caused by a fall. The Court held that, as an appellate court, it would interfere with an acquittal only if it was capricious or caused miscarriage of justice. Finding no grounds, it dismissed the appeal and confirmed the acquittal.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 324 IPC",
+      "kind": "statute",
+      "paragraph": 1
+    },
+    {
+      "text": "Section 504 IPC",
+      "kind": "statute",
+      "paragraph": 1
+    },
+    {
+      "text": "Section 378(1)",
+      "kind": "statute",
+      "paragraph": 27
+    }
+  ]
+}

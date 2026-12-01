@@ -1,0 +1,30 @@
+{
+  "case_id": "SC-2019-0009",
+  "title": "STATE OF ODISHA & ORS. v. MANJU NAIK",
+  "court": "Supreme Court of India",
+  "bench": [
+    "R. BANUMATHI",
+    "A.S. BOPANNA",
+    "HRISHIKESH ROY"
+  ],
+  "decision_date": "2019-12-04",
+  "case_number": "CIVIL APPEAL No. 9204/2019",
+  "neutral_citation": "2019 INSC 1316",
+  "case_type": "service",
+  "category": "pension and retirement",
+  "outcome": "allowed",
+  "statutes": [],
+  "language_original": "or",
+  "translation_method": "human",
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2019/regional/2019_14_473_484_ORI.pdf",
+  "summary": "The State of Odisha and others appealed against the Orissa High Court's dismissal of their challenge to an order of the Odisha Administrative Tribunal. The respondent was the widow of a government employee who had been retired on 6.7.1996 on grounds of mental incapacity and died on 24.7.1996. She had asked the Tribunal for pay fixation and family pension, but not invalid pension. The Tribunal nevertheless directed the authorities to sanction invalid pension under Rule 39 of the Orissa Civil Services (Pension) Rules, 1992 and then family pension for her. The employee, after excluding unauthorised absence and suspension, had only 4 years 6 months and 29 days of qualifying service, and service gratuity and other terminal benefits had been paid to the widow, who was also given a government job under the Rehabilitation Assistance Scheme. The Supreme Court held that Rule 39 must be read with Rule 47 and the other Rules, which require ten years of qualifying service for pension, and that this requirement applies to invalid pension as well, approving an earlier decision on similar rules. It also noted that the Tribunal had granted relief that was never claimed. The impugned orders of the Tribunal and High Court were set aside and the appeal was allowed, with parties bearing their own costs.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "(2007) 6 SCC 16",
+      "kind": "case_citation",
+      "paragraph": 22
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "case_id": "SC-2019-0008",
+  "title": "MANIK KUTUM v. JULIE KUTUM",
+  "court": "Supreme Court of India",
+  "bench": [
+    "ABHAY MANOHAR SAPRE",
+    "DINESH MAHESHWARI"
+  ],
+  "decision_date": "2019-03-07",
+  "case_number": "CRIMINAL APPEAL No. 448/2019",
+  "neutral_citation": "2019 INSC 332",
+  "case_type": "family",
+  "category": "maintenance",
+  "outcome": "partly_allowed",
+  "statutes": [
+    "Section 125 CrPC"
+  ],
+  "language_original": "pa",
+  "translation_method": "human",
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2019/regional/2019_2_916_920_PUN.pdf",
+  "summary": "The appellant, a husband working as a Constable in the RPF, appealed against a Gauhati High Court order in a maintenance case brought by his wife under Section 125 of the Code of Criminal Procedure, 1973. The magistrate had awarded Rs.2,000 per month for the minor daughter but refused maintenance to the wife on the ground that she was not the legally married wife. In revision, the High Court found she was the legally wedded wife and sent the case back to the magistrate to fix maintenance afresh after taking evidence on income. The Supreme Court held that the High Court should not have remanded the matter, since a remand is needed only where some factual inquiry is required, a finding is missing, or fresh evidence has been filed. Here all the material for fixing maintenance was already on record, and remand would only prolong the litigation to the wife's harm. The wife was not earning and had no independent income, while the husband's salary was between Rs.30,000 and Rs.35,000 per month. The Court fixed Rs.8,000 per month for the wife and upheld Rs.2,000 for the daughter, a total of Rs.10,000 from 1 March 2019. The appeal was disposed of with that modification of the High Court's order.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 125 CrPC",
+      "kind": "statute",
+      "paragraph": 4
+    }
+  ]
+}

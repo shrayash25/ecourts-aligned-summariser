@@ -1,0 +1,73 @@
+{
+  "case_id": "SC-2019-0012",
+  "title": "M/S AVINASH HITECH CITY 2 SOCIETY & ORS. v. BODDU MANIKYA MALINI & ANR. ETC.",
+  "court": "Supreme Court of India",
+  "bench": [
+    "ARUN MISHRA",
+    "M.R. SHAH"
+  ],
+  "decision_date": "2019-09-06",
+  "case_number": "CIVIL APPEAL No. 7047/2019",
+  "neutral_citation": "2019 INSC 1011",
+  "case_type": "civil",
+  "category": "arbitration",
+  "outcome": "allowed",
+  "statutes": [
+    "Section 8 Arbitration and Conciliation Act, 1996",
+    "Section 23 Andhra Pradesh Societies Registration Act, 2001",
+    "Section 8 Arbitration and Conciliation Act"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2019/english/2019_12_95_106_EN.pdf",
+  "summary": "The appellants, Avinash Hitech City 2 Society and others, challenged a High Court judgment that confirmed the refusal of the Principal District Judge, Ranga Reddy, to refer a dispute to arbitration under Section 8 of the Arbitration and Conciliation Act, 1996. The respondents were land-owners and members of the society, which had become co-developer of an SEZ project under development agreements, supplementary agreements and an Addendum. They had petitioned the District Judge under Section 23 of the Andhra Pradesh Societies Registration Act, 2001, claiming their share of the lease rents collected by the society and seeking accounts and other relief. The appellants relied on the arbitration clause, Clause 19 of the Addendum. The lower courts held that the dispute was not covered by that clause. The Supreme Court read Clause 19 as a whole and held that it applied to any dispute among the parties arising out of, in connection with or relating to the Agreement. The dispute concerned sharing of rent from leased space under Clause 13 and the respondents' claim relied on the agreements and Addendum, so it was connected to them. The Court held that both courts erred in not referring the dispute to arbitration. It allowed the appeals, set aside the High Court and District Judge orders, allowed the Section 8 applications and referred the disputes to arbitration, with no costs.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 8 Arbitration and Conciliation Act, 1996",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 23 Andhra Pradesh Societies Registration Act, 2001",
+      "kind": "statute",
+      "paragraph": 3
+    },
+    {
+      "text": "Section 8 Arbitration and Conciliation Act",
+      "kind": "statute",
+      "paragraph": 3
+    },
+    {
+      "text": "Section 8 Arbitration and Conciliation Act, 1996",
+      "kind": "statute",
+      "paragraph": 3
+    },
+    {
+      "text": "Section 23 Andhra Pradesh Societies Registration Act, 2001",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 8 Arbitration and Conciliation Act",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 8 Arbitration and Conciliation Act, 1996",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 23 Andhra Pradesh Societies Registration Act, 2001",
+      "kind": "statute",
+      "paragraph": 6
+    },
+    {
+      "text": "Section 8 Arbitration and Conciliation Act, 1996",
+      "kind": "statute",
+      "paragraph": 8
+    }
+  ]
+}

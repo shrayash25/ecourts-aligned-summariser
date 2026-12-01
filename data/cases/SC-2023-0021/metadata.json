@@ -1,0 +1,171 @@
+{
+  "case_id": "SC-2023-0021",
+  "title": "CC AND CE AND ST, NOIDA v. M/S INTERARCH BUILDING PRODUCTS PVT. LTD.",
+  "court": "Supreme Court of India",
+  "bench": [
+    "M.R. SHAH",
+    "KRISHNA MURARI"
+  ],
+  "decision_date": "2023-05-02",
+  "case_number": "CIVIL APPEAL No. 11330/2018",
+  "neutral_citation": "2023 INSC 476",
+  "case_type": "tax",
+  "category": "other tax",
+  "outcome": "remanded",
+  "statutes": [
+    "Section 67 Finance Act, 1994"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2023/english/2023_7_977_1003_EN.pdf",
+  "summary": "The Revenue (the Commissioner of Customs, Central Excise and Service Tax, Noida) appealed against a Customs, Excise and Service Tax Appellate Tribunal order in favour of M/s Interarch Building Products Pvt. Ltd. The assessee manufactured and erected pre-engineered steel buildings and had paid service tax under commercial or industrial construction service while availing CENVAT Credit on inputs. The Department said the services were works contract service and that the assessee had to follow Rule 2A of the Service Tax (Determination of Value) Rules, 2006 or the Composition Scheme, neither of which permits CENVAT Credit on inputs. It claimed about Rs.112.60 crore of credit was inadmissible. The Tribunal held the composition scheme was optional, that Rule 2A was subject to Section 67 of the Finance Act, 1994, and that the assessee could pay on the full contract value and take the credit. The Supreme Court held that this would make Rule 2A and the Composition Scheme otiose. Valuation of works contract service had to follow Rule 2A, or the assessee could opt for the Composition Scheme. The Revenue conceded that the demand for January to May 2007 was unsustainable, and the Court agreed. The Court allowed the appeal, set aside the Tribunal's order, and remitted the matter to the Tribunal to decide limitation and recompute the demands under Rule 2A within three months, with no order as to costs.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 4",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 65",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 65(105)(zzq) Finance Act, 1994",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 67 Finance Act, 1994",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 73(1)",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 73A",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 73B",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 75",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 77",
+      "kind": "statute",
+      "paragraph": 2
+    },
+    {
+      "text": "(1993) 1 SCC 364",
+      "kind": "case_citation",
+      "paragraph": 4
+    },
+    {
+      "text": "(2016) 1 SCC 170",
+      "kind": "case_citation",
+      "paragraph": 4
+    },
+    {
+      "text": "(2018) 3 SCC 782",
+      "kind": "case_citation",
+      "paragraph": 4
+    },
+    {
+      "text": "Article 366(29a)(b)",
+      "kind": "constitution",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 64(54)",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 65",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 65(105)",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 66",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 66E",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 66E(h) Finance Act, 1994",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 67",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 67(1)",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 93",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 94",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "2014 (35) STR 351",
+      "kind": "case_citation",
+      "paragraph": 6
+    },
+    {
+      "text": "Section 67 Finance Act, 1994",
+      "kind": "statute",
+      "paragraph": 6
+    },
+    {
+      "text": "Section 64(54)",
+      "kind": "statute",
+      "paragraph": 8
+    },
+    {
+      "text": "Section 65(105)",
+      "kind": "statute",
+      "paragraph": 8
+    },
+    {
+      "text": "Section 66",
+      "kind": "statute",
+      "paragraph": 8
+    },
+    {
+      "text": "Section 67 Finance Act, 1994",
+      "kind": "statute",
+      "paragraph": 8
+    }
+  ]
+}

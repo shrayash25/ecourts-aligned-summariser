@@ -1,0 +1,108 @@
+{
+  "case_id": "SC-2023-0012",
+  "title": "JAVED SHAUKAT ALI QURESHI v. STATE OF GUJARAT",
+  "court": "Supreme Court of India",
+  "bench": [
+    "ABHAY S. OKA",
+    "SANJAY KAROL"
+  ],
+  "decision_date": "2023-09-13",
+  "case_number": "CRIMINAL APPEAL No. 1012/2022",
+  "neutral_citation": "2023 INSC 829",
+  "case_type": "criminal",
+  "category": "other criminal",
+  "outcome": "allowed",
+  "statutes": [
+    "Section 149 IPC",
+    "Article 136",
+    "Article 21"
+  ],
+  "language_original": "gu",
+  "translation_method": "human",
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2023/regional/2023_12_220_234_GUJ.pdf",
+  "summary": "The appellant, accused no.6 in a prosecution arising from a mob attack in the Shah Alam area of Ahmedabad on 7 November 2003, was convicted with six others under Sections 396, 395, 307, 435 and 201 read with Section 149 of the Indian Penal Code. The High Court upheld the convictions but reduced the maximum sentence to 10 years. The only evidence against the appellant was the testimony of PW-2, a passenger in an auto-rickshaw, who said he snatched her gold chain. The Supreme Court appointed an Amicus Curiae to argue the appeal. It held that PW-2 did not know him, he was one of 50 to 100 people around the vehicle, no test identification parade was held, she had little time to observe him, and she identified him in court about two years later. Her evidence was not wholly reliable and had no corroboration, so the conviction could not stand. The Court also noted that it had earlier acquitted accused nos.1, 5 and 13 after rejecting the evidence of police constables PW-25 and PW-26, on whom the convictions of accused nos.2, 3 and 4 also rested. Applying the principle of parity and Article 21, it acquitted accused nos.3 and 4 using its power under Article 136, and recalled the dismissal of accused no.2's special leave petition and acquitted him as well. The appeal was allowed.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 149 IPC",
+      "kind": "statute",
+      "paragraph": 1
+    },
+    {
+      "text": "Section 201",
+      "kind": "statute",
+      "paragraph": 1
+    },
+    {
+      "text": "Section 307",
+      "kind": "statute",
+      "paragraph": 1
+    },
+    {
+      "text": "Section 395",
+      "kind": "statute",
+      "paragraph": 1
+    },
+    {
+      "text": "Section 396 IPC",
+      "kind": "statute",
+      "paragraph": 1
+    },
+    {
+      "text": "Section 435",
+      "kind": "statute",
+      "paragraph": 1
+    },
+    {
+      "text": "AIR 1957 SC 614",
+      "kind": "case_citation",
+      "paragraph": 7
+    },
+    {
+      "text": "Section 134 Evidence Act",
+      "kind": "statute",
+      "paragraph": 7
+    },
+    {
+      "text": "AIR 1976 SC 2566",
+      "kind": "case_citation",
+      "paragraph": 13
+    },
+    {
+      "text": "Section 149 IPC",
+      "kind": "statute",
+      "paragraph": 13
+    },
+    {
+      "text": "(2003) 11 SCC 241",
+      "kind": "case_citation",
+      "paragraph": 16
+    },
+    {
+      "text": "Article 136",
+      "kind": "constitution",
+      "paragraph": 16
+    },
+    {
+      "text": "Article 136",
+      "kind": "constitution",
+      "paragraph": 17
+    },
+    {
+      "text": "Article 21",
+      "kind": "constitution",
+      "paragraph": 17
+    },
+    {
+      "text": "(1982) 2 SCC 101",
+      "kind": "case_citation",
+      "paragraph": 18
+    },
+    {
+      "text": "Article 21",
+      "kind": "constitution",
+      "paragraph": 19
+    }
+  ]
+}

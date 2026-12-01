@@ -1,0 +1,195 @@
+{
+  "case_id": "SC-2024-0010",
+  "title": "DOLLY RANI v. MANISH KUMAR CHANCHAL",
+  "court": "Supreme Court of India",
+  "bench": [
+    "B.V. NAGARATHNA",
+    "AUGUSTINE GEORGE MASIH"
+  ],
+  "decision_date": "2024-04-19",
+  "case_number": "TRANSFER PETITION (CIVIL) No. 2043/2023",
+  "neutral_citation": "2024 INSC 355",
+  "case_type": "family",
+  "category": "divorce",
+  "outcome": "disposed",
+  "statutes": [
+    "Section 7 Hindu Marriage Act, 1955",
+    "Article 142",
+    "Section 8 Hindu Marriage Act, 1955",
+    "Section 13(l)(ia) Hindu Marriage Act, 1955",
+    "Section 13(1)(ia) Hindu Marriage Act, 1955"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2024/english/2024_5_510_522_EN.pdf",
+  "summary": "The petitioner wife, a commercial pilot, filed a transfer petition under Section 25 of the Code of Civil Procedure asking to move the respondent husband's divorce petition under Section 13(1)(ia) of the Hindu Marriage Act, 1955 from the Family Court at Muzaffarpur to Ranchi. Both parties were trained commercial pilots. They had obtained a marriage certificate from a samiti and a registration certificate under the Uttar Pradesh Marriage Registration Rules, 2017, although the ceremony was to take place later. She had filed an FIR under Section 498A and other provisions and a maintenance case, and he had sought divorce. While the petition was pending, the parties filed a joint application under Article 142 of the Constitution, stating that no marriage ceremony had been performed and asking for a declaration that there was no valid marriage, for the certificates to be declared void and for all the cases to be closed. The Supreme Court examined Sections 5, 7 and 8 of the Act and held that a Hindu marriage requires solemnisation with the appropriate rites, that registration only helps prove an existing marriage, and that a certificate without ceremonies has no legal effect. It deprecated the practice of registering marriages before a ceremony. Under Article 142, it declared that the parties had never been married, declared both certificates null and void, and quashed the divorce petition, the maintenance case and the criminal case. The application was allowed and the transfer petition disposed of.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 13(l)(ia) Hindu Marriage Act, 1955",
+      "kind": "statute",
+      "paragraph": 1
+    },
+    {
+      "text": "Section 25 CPC",
+      "kind": "statute",
+      "paragraph": 1
+    },
+    {
+      "text": "Article 142",
+      "kind": "constitution",
+      "paragraph": 2
+    },
+    {
+      "text": "Section 3 Dowry Prohibition Act, 1961",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 34 IPC",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 4 Dowry Prohibition Act, 1961",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 420 IPC",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 498A IPC",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 506 IPC",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 509 IPC",
+      "kind": "statute",
+      "paragraph": 4
+    },
+    {
+      "text": "Section 13(1)(ia) Hindu Marriage Act, 1955",
+      "kind": "statute",
+      "paragraph": 5
+    },
+    {
+      "text": "Section 13(l)(ia) Hindu Marriage Act, 1955",
+      "kind": "statute",
+      "paragraph": 5
+    },
+    {
+      "text": "Section 13(1)(ia) Hindu Marriage Act, 1955",
+      "kind": "statute",
+      "paragraph": 6
+    },
+    {
+      "text": "Section 7 Hindu Marriage Act, 1955",
+      "kind": "statute",
+      "paragraph": 7
+    },
+    {
+      "text": "Article 142",
+      "kind": "constitution",
+      "paragraph": 8
+    },
+    {
+      "text": "Article 142",
+      "kind": "constitution",
+      "paragraph": 12
+    },
+    {
+      "text": "Article 142",
+      "kind": "constitution",
+      "paragraph": 13
+    },
+    {
+      "text": "Section 7 Hindu Marriage Act, 1955",
+      "kind": "statute",
+      "paragraph": 14
+    },
+    {
+      "text": "Section 7 Hindu Marriage Act, 1955",
+      "kind": "statute",
+      "paragraph": 15
+    },
+    {
+      "text": "Article 142",
+      "kind": "constitution",
+      "paragraph": 16
+    },
+    {
+      "text": "Section 7 Hindu Marriage Act, 1955",
+      "kind": "statute",
+      "paragraph": 16
+    },
+    {
+      "text": "Section 8 Hindu Marriage Act, 1955",
+      "kind": "statute",
+      "paragraph": 16
+    },
+    {
+      "text": "Section 5 Hindu Marriage Act, 1955",
+      "kind": "statute",
+      "paragraph": 17
+    },
+    {
+      "text": "Section 7 Hindu Marriage Act, 1955",
+      "kind": "statute",
+      "paragraph": 17
+    },
+    {
+      "text": "Section 8 Hindu Marriage Act, 1955",
+      "kind": "statute",
+      "paragraph": 17
+    },
+    {
+      "text": "Section 4 Hindu Marriage Act, 1955",
+      "kind": "statute",
+      "paragraph": 20
+    },
+    {
+      "text": "Section 5",
+      "kind": "statute",
+      "paragraph": 22
+    },
+    {
+      "text": "Section 7 Hindu Marriage Act, 1955",
+      "kind": "statute",
+      "paragraph": 22
+    },
+    {
+      "text": "Section 8 Hindu Marriage Act, 1955",
+      "kind": "statute",
+      "paragraph": 22
+    },
+    {
+      "text": "Section 8 Hindu Marriage Act, 1955",
+      "kind": "statute",
+      "paragraph": 23
+    },
+    {
+      "text": "Section 7 Hindu Marriage Act, 1955",
+      "kind": "statute",
+      "paragraph": 25
+    },
+    {
+      "text": "Section 7 Hindu Marriage Act, 1955",
+      "kind": "statute",
+      "paragraph": 27
+    },
+    {
+      "text": "Article 142",
+      "kind": "constitution",
+      "paragraph": 30
+    }
+  ]
+}

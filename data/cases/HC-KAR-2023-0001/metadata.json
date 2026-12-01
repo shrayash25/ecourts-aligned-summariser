@@ -1,0 +1,36 @@
+{
+  "case_id": "HC-KAR-2023-0001",
+  "title": "THE STATE OF KARNATAKA v. SRI. GOPALA KRISHNA C",
+  "court": "High Court of Karnataka",
+  "bench": [
+    "G.NARENDAR",
+    "C.M. POONACHA"
+  ],
+  "decision_date": "2023-06-22",
+  "case_number": "WP/33613/2019",
+  "neutral_citation": null,
+  "case_type": "service",
+  "category": "promotion and seniority",
+  "outcome": "disposed",
+  "statutes": [
+    "Article 162"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-high-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2023/court=29_3/bench=karnataka_bng_old/KAHC010238602019_1_2025-12-10.pdf",
+  "summary": "This was a dispute over the State-wise seniority list of Panchayat Development Officers (PDOs) in Karnataka, published in 2014 and relevant to promotion to Assistant Director (Rural Development). The Administrative Tribunal had quashed the list in 2019 and ordered it redone. In 2023 a coordinate bench of the High Court, on a joint memo, set the Tribunal's order aside and directed a three-member Committee to prepare the seniority list. Applications were later filed in the pending writ petitions challenging the Committee's 2024 report and a notification issued on its basis. Permission to challenge the Committee's proceedings had been given only for patent illegality. The Committee had recommended that seniority of direct recruits be fixed by the dates of appointment orders in the districts. The State Government filed an affidavit saying that the selections were made on different dates in different districts through no fault of the candidates, and that the first date of appointment orders should be used as a common date for all direct recruits of the 2010 batch. Promotees would be reckoned from the date of the promotion order. The Division Bench found the State's stand valid, just and proper. It disposed of all the applications with a direction to prepare the PDO seniority list as stated in that affidavit, and disposed of all pending interlocutory applications.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Article 162",
+      "kind": "constitution",
+      "paragraph": 3
+    },
+    {
+      "text": "(2017) 4 SCC 620",
+      "kind": "case_citation",
+      "paragraph": 10
+    }
+  ]
+}

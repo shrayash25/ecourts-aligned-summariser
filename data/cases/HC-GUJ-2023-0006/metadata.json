@@ -1,0 +1,85 @@
+{
+  "case_id": "HC-GUJ-2023-0006",
+  "title": "ORIENTAL INSURANCE COMPANY LTD. v. ARUNBHAI SHAMBHUBHAI PRAJAPATI",
+  "court": "High Court of Gujarat",
+  "bench": [
+    "HONOURABLE MR. JUSTICE ILESH J. VORA"
+  ],
+  "decision_date": "2023-09-12",
+  "case_number": "FA/4311/2007",
+  "neutral_citation": null,
+  "case_type": "civil",
+  "category": "motor accident",
+  "outcome": "dismissed",
+  "statutes": [
+    "Section 173 Motor Vehicles Act"
+  ],
+  "language_original": "en",
+  "translation_method": null,
+  "source_url": "https://indian-high-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2023/court=24_17/bench=gujarathc/GJHC240543382007_1_2023-09-12.pdf",
+  "summary": "The appellant, Oriental Insurance Company Ltd., appealed under Section 173 of the Motor Vehicles Act against an award of the Motor Accident Claims Tribunal at Mehsana. The claimant, the owner of a motorcycle insured with the appellant, was a pillion rider when his brother drove it and met with an accident in 2003, causing fractures and permanent disablement. The Tribunal awarded Rs.64,900 with interest at 7.5 percent and made the insurer liable. The insurer argued that its policy covered third parties, that an owner could not claim against his own insurer before the Tribunal, that his remedy lay before a civil or consumer forum, and that the personal accident clause did not cover these injuries. Relying on Supreme Court decisions, the High Court held that a claim by the owner based on the personal accident premium was not maintainable under the Motor Vehicles Act, so the Tribunal was not justified in fastening liability on the insurer. However, because about 20 years had passed, the amount had already been deposited and was small, it declined to send the claimant to another forum, saw no need to interfere, and directed the Tribunal to disburse the amount.",
+  "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1",
+  "sensitive_screen": false,
+  "citations": [
+    {
+      "text": "Section 173 Motor Vehicles Act",
+      "kind": "statute",
+      "paragraph": 3
+    },
+    {
+      "text": "(2007) 8 SCC 698",
+      "kind": "case_citation",
+      "paragraph": 14
+    },
+    {
+      "text": "2005 ACJ 1",
+      "kind": "case_citation",
+      "paragraph": 14
+    },
+    {
+      "text": "2007(9) SCC 263",
+      "kind": "case_citation",
+      "paragraph": 14
+    },
+    {
+      "text": "2008 ACJ 1441",
+      "kind": "case_citation",
+      "paragraph": 14
+    },
+    {
+      "text": "2009 ACJ 2020",
+      "kind": "case_citation",
+      "paragraph": 14
+    },
+    {
+      "text": "2009 ACJ 998",
+      "kind": "case_citation",
+      "paragraph": 14
+    },
+    {
+      "text": "Section 147",
+      "kind": "statute",
+      "paragraph": 14
+    },
+    {
+      "text": "Section 162",
+      "kind": "statute",
+      "paragraph": 14
+    },
+    {
+      "text": "Section 163",
+      "kind": "statute",
+      "paragraph": 14
+    },
+    {
+      "text": "Section 165",
+      "kind": "statute",
+      "paragraph": 14
+    },
+    {
+      "text": "Section 166",
+      "kind": "statute",
+      "paragraph": 14
+    }
+  ]
+}
