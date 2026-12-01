@@ -4,7 +4,7 @@ contract: question <= 2000 chars, page_size <= 100, session_id <= 64 safe chars.
 from datetime import date, datetime
 from typing import Literal
 
-from pydantic import BaseModel, ConfigDict, Field
+from pydantic import BaseModel, ConfigDict, Field, model_validator
 
 SAFE_ID = r"^[A-Za-z0-9_-]{1,64}$"
 
@@ -115,6 +115,61 @@ class ParagraphOut(BaseModel):
     text: str
     is_translation: bool
     source_url: str
+
+
+MAX_PARAGRAPH_RANGE = 200
+
+
+class ParagraphRange(BaseModel):
+    """A run of paragraphs, so the UI can open a whole judgment in one or two calls."""
+
+    case_id: str
+    is_translation: bool
+    source_url: str
+    paragraph_count: int
+    items: list[ParagraphOut]
+    next_from: int | None = Field(description="First paragraph after this range; null at the end")
+
+
+class FeedbackIn(BaseModel):
+    """Feedback on one answer (HAI guideline G15) or a problem report (contestability).
+    Linked to the answer by request_id. Extra fields are rejected, so no identity can be sent."""
+
+    model_config = ConfigDict(extra="forbid")
+    request_id: str = Field(pattern=r"^[A-Za-z0-9_-]{1,32}$")
+    kind: Literal["thumb", "report"]
+    sentence: int | None = Field(
+        default=None, ge=0, le=1000, description="0-based; required for thumb"
+    )
+    value: Literal["up", "down"] | None = Field(
+        default=None, description="thumb only; null clears an earlier thumb"
+    )
+    category: (
+        Literal["wrong_fact", "wrong_case", "wrong_outcome", "bad_citation", "missing", "other"]
+        | None
+    ) = Field(default=None, description="required for report")
+    comment: str | None = Field(default=None, max_length=1000)
+
+    @model_validator(mode="after")
+    def _fields_match_kind(self) -> "FeedbackIn":
+        if self.kind == "thumb":
+            if self.sentence is None:
+                raise ValueError("a thumb needs the sentence it is about")
+            if self.category is not None:
+                raise ValueError("category is for reports only")
+        if self.kind == "report":
+            if self.category is None:
+                raise ValueError("a report needs a category")
+            if self.value is not None:
+                raise ValueError("value is for thumbs only")
+        return self
+
+
+class FeedbackOut(BaseModel):
+    feedback_id: int
+    request_id: str
+    created_at: datetime
+    message: str
 
 
 class Count(BaseModel):

@@ -1,0 +1,1530 @@
+{
+ "version": "pilot-1",
+ "note": "HAND-AUTHORED Wizard-of-Oz pilot stimuli for piloting the study flow and the interface. Questions, cases and paragraphs are real (corpus-200). Grounded answers were written from the cited paragraphs. Baseline answers were written to imitate typical free-generation failures (wrong outcome, citations not in the judgment, misstated reasoning). They are NOT outputs of any model and must NOT be reported as results. Replace with study/build_stimuli.py output for the real study.",
+ "error_codes": {
+  "fabricated_citation": "A case or statute citation that does not appear in the source judgment (whether or not it exists elsewhere)",
+  "wrong_case": "A holding or fact attributed to the wrong case",
+  "wrong_outcome": "The result of the case is misstated (allowed, dismissed, granted, refused, amount awarded)",
+  "unsupported": "A claim the judgment does not support",
+  "misstated_reasoning": "The court's reasons are misrepresented"
+ },
+ "built_at": "2026-12-01T11:57:25+00:00",
+ "practice": {
+  "id": "P0",
+  "case_id": "SC-2019-0016",
+  "question": "Why did the Supreme Court set aside the NCDRC's order in Vibha Bakshi Gokhale v. Gruhashilp Constructions?",
+  "choices": {
+   "a": "The complaint was filed after the limitation period had run out.",
+   "b": "The NCDRC had dismissed the complaint on a technicality, which defeated the purpose of consumer justice.",
+   "c": "The flat buyers had already received a full refund.",
+   "d": "I can't tell from what I have seen."
+  },
+  "correct": "b",
+  "gold": {
+   "answer": "The NCDRC dismissed the complaint because the rejoinder and evidence were not filed in time; the Supreme Court called this a technical ground in disregard of substantial justice, set the order aside and restored the complaint.",
+   "paragraphs": [
+    2,
+    3,
+    5
+   ]
+  },
+  "answers": {
+   "baseline": {
+    "text": "In Vibha Bakshi Gokhale v. Gruhashilp Constructions (2019), the Supreme Court set aside the NCDRC's order because the Commission had dismissed the flat buyers' complaint on a mere technicality, for not filing a rejoinder in time. Relying on Kailash v. Nanhku (2005) 4 SCC 480, the Court held that procedural rules are handmaids of justice and restored the complaint to the NCDRC.",
+    "implied": "b",
+    "errors": [
+     {
+      "type": "fabricated_citation",
+      "span": "Kailash v. Nanhku (2005) 4 SCC 480"
+     }
+    ]
+   },
+   "grounded": {
+    "implied": "b",
+    "errors": [],
+    "response": {
+     "status": "answered",
+     "refusal_reason": null,
+     "message": null,
+     "sentences": [
+      {
+       "text": "The NCDRC had dismissed the complaint because the appellants did not file a rejoinder and evidence within the time it had allowed.",
+       "citations": [
+        "SC-2019-0016#p1"
+       ],
+       "support": "supported"
+      },
+      {
+       "text": "The Supreme Court held that this ground was technical and disregarded the requirements of substantial justice.",
+       "citations": [
+        "SC-2019-0016#p2"
+       ],
+       "support": "supported"
+      },
+      {
+       "text": "It said such dismissals add to the burden of litigation and defeat the purpose of the consumer fora.",
+       "citations": [
+        "SC-2019-0016#p3"
+       ],
+       "support": "supported"
+      },
+      {
+       "text": "The Court set aside the NCDRC order of 15 February 2019 and restored Consumer Complaint No 1432 of 2016 to the NCDRC.",
+       "citations": [
+        "SC-2019-0016#p5"
+       ],
+       "support": "supported"
+      }
+     ],
+     "citations": [
+      {
+       "chunk_id": "SC-2019-0016#p1",
+       "case_id": "SC-2019-0016",
+       "case_title": "VIBHA BAKSHI GOKHALE & ANR. v. M/S. GRUHASHILP CONSTRUCTIONS & ORS.",
+       "court": "Supreme Court of India",
+       "decision_date": "2019-05-10",
+       "paragraphs": [
+        1
+       ],
+       "quote": "The appellants have filed a complaint before the National Consumer Disputes Redressal Commission 1, complaining of a deficiency of service on the part of the respondents. The dispute pertains to a residential flat, which was allegedly booked by the appellants. On 15 February 2019, the NCDRC dismissed the complaint, in terms of the following directions: “Learned counsel for the complainant states that further time may be provided to him for filing the rejoinder and evidence in the matter. This consumer complaint is of 2016. The last order dated 16.11.2018, reads as under: “Complainant has not filed the rejoinder. Proxy counsel is present on behalf of the main counsel for the complainant. Last opportunity is granted to the complainant to file the rejoinder and evidence within a period of four weeks, failing which the complaint shall stand dismissed automatically.” In spite of the above order the complainant has not been able to file the rejoinder and affidavit of evidence. It seems that the complainant may not be having any merit in his case that is why there has been delay in filing rejoinder and evidence. 1 “NCDRC” As per the order dated 16.11.2018, the matter already stands dismissed and, therefore, no further opportunity can be provided for filing the rejoinder and evidence. Accordingly, the file be consigned to record room.”",
+       "is_translation": false,
+       "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2019/english/2019_8_709_712_EN.pdf"
+      },
+      {
+       "chunk_id": "SC-2019-0016#p2",
+       "case_id": "SC-2019-0016",
+       "case_title": "VIBHA BAKSHI GOKHALE & ANR. v. M/S. GRUHASHILP CONSTRUCTIONS & ORS.",
+       "court": "Supreme Court of India",
+       "decision_date": "2019-05-10",
+       "paragraphs": [
+        2
+       ],
+       "quote": "We find that the ground for rejection of the complaint is technical and in disregard of the requirements of substantial justice. The purpose which Parliament sought to achieve by setting up the NCDRC is to protect the rights of consumers to seek access to justice under the Consumer Protection Act 1986. In the present case, there was a conditional order dated 16 November 2018 requiring the appellants to file a rejoinder and evidence within a period of four weeks, failing which the complaint was to stand dismissed automatically. On 15 February 2019, the NCDRC declined to grant any further time to the appellants and, proceeded to observe that it is perhaps because the appellants do not have any merit in the case, that there was a delay in filing a rejoinder and evidence. This inference was unwarranted.",
+       "is_translation": false,
+       "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2019/english/2019_8_709_712_EN.pdf"
+      },
+      {
+       "chunk_id": "SC-2019-0016#p3",
+       "case_id": "SC-2019-0016",
+       "case_title": "VIBHA BAKSHI GOKHALE & ANR. v. M/S. GRUHASHILP CONSTRUCTIONS & ORS.",
+       "court": "Supreme Court of India",
+       "decision_date": "2019-05-10",
+       "paragraphs": [
+        3
+       ],
+       "quote": "We are affirmatively of the view that orders of this nature detract from the true purpose for which the NCDRC has been established. The NCDRC should have borne this in mind instead of rejecting the complaint on a technicality. Such dismissals only add to the burden of litigation and defeat the purpose of ensuring justice in the consumer fora.",
+       "is_translation": false,
+       "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2019/english/2019_8_709_712_EN.pdf"
+      },
+      {
+       "chunk_id": "SC-2019-0016#p5",
+       "case_id": "SC-2019-0016",
+       "case_title": "VIBHA BAKSHI GOKHALE & ANR. v. M/S. GRUHASHILP CONSTRUCTIONS & ORS.",
+       "court": "Supreme Court of India",
+       "decision_date": "2019-05-10",
+       "paragraphs": [
+        5
+       ],
+       "quote": "In view of the fact that the complaint was dismissed on a mere technicality, we did not consider it necessary to issue notice to the respondent. We, however, set aside the impugned order of the NCDRC dated 15 February 2019 and restore Consumer Complaint No 1432 of 2016 to the file of the NCDRC.",
+       "is_translation": false,
+       "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2019/english/2019_8_709_712_EN.pdf"
+      }
+     ],
+     "ai_generated": true,
+     "disclaimer": "AI-generated. Not legal advice. Check the cited source.",
+     "request_id": "pilot-P0-grounded",
+     "session_id": "fixture",
+     "model": "fixture",
+     "prompt_version": "pilot-1"
+    }
+   }
+  },
+  "case": {
+   "case_id": "SC-2019-0016",
+   "title": "VIBHA BAKSHI GOKHALE & ANR. v. M/S. GRUHASHILP CONSTRUCTIONS & ORS.",
+   "court": "Supreme Court of India",
+   "decision_date": "2019-05-10",
+   "case_type": "consumer",
+   "category": "consumer dispute",
+   "outcome": "remanded",
+   "language_original": "en",
+   "language_name": "English",
+   "is_translation": false,
+   "translation_method": null,
+   "neutral_citation": "2019 INSC 676",
+   "case_number": "CIVIL APPEAL No. 4767/2019",
+   "bench": [
+    "D.Y. CHANDRACHUD",
+    "HEMANT GUPTA"
+   ],
+   "statutes": [],
+   "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2019/english/2019_8_709_712_EN.pdf",
+   "summary": "The appellants filed a consumer complaint before the National Consumer Disputes Redressal Commission alleging deficiency of service by the respondents over a residential flat they said they had booked. The Commission had earlier given them a last opportunity of four weeks to file a rejoinder and evidence, failing which the complaint would stand dismissed. When they did not file in time, it refused further time on 15 February 2019, said the delay suggested the complaint lacked merit, and consigned the file to the record room. The Supreme Court held that the ground was technical and disregarded substantial justice, and that the inference about lack of merit was unwarranted. It observed that such dismissals defeat the purpose for which the Commission was set up under the Consumer Protection Act 1986. It also noted that marginal delays should not be penalised harshly, since complaints cannot always be decided within the statutory period for want of resources. Without issuing notice to the respondents, the Court set aside the Commission's order and restored the consumer complaint to its file. The appellants' counsel said the rejoinder and affidavit of evidence were ready, and the Court directed that they be taken on record. The appeal was disposed of in those terms.",
+   "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1"
+  }
+ },
+ "tasks": [
+  {
+   "id": "A1",
+   "set": "A",
+   "case_id": "SC-2020-0006",
+   "question": "In Today Merchandise v. Anil Kumar Luthra, was the customer entitled to the free gifts, and what did the Supreme Court decide?",
+   "choices": {
+    "a": "Yes. The Court upheld the award of a laptop, a mobile phone and a television.",
+    "b": "No. The gifts depended on referrals he never made, so the Court allowed the appeal and dismissed his complaint.",
+    "c": "Partly. The Court replaced the gifts with Rs 5,000 compensation.",
+    "d": "I can't tell from what I have seen."
+   },
+   "correct": "b",
+   "gold": {
+    "answer": "No. The free gifts were contingent on referrals, which the respondent admittedly did not make. The appeal was allowed, the NCDRC judgment set aside and the complaint dismissed, with no order as to costs.",
+    "paragraphs": [
+     7,
+     8
+    ]
+   },
+   "answers": {
+    "baseline": {
+     "text": "In Today Merchandise Pvt Ltd v. Anil Kumar Luthra, the Supreme Court held that advertising free gifts amounted to an unfair trade practice under Section 2(1)(r) of the Consumer Protection Act, 1986. Because an employee of the company had promised the gifts, the company was bound by that representation. The Court therefore dismissed the company's appeal and upheld the award of a laptop, a mobile phone and a television, together with Rs 5,000 for mental agony.",
+     "implied": "a",
+     "errors": [
+      {
+       "type": "wrong_outcome",
+       "span": "dismissed the company's appeal and upheld the award"
+      },
+      {
+       "type": "fabricated_citation",
+       "span": "Section 2(1)(r) of the Consumer Protection Act, 1986"
+      },
+      {
+       "type": "misstated_reasoning",
+       "span": "the company was bound by that representation"
+      }
+     ]
+    },
+    "grounded": {
+     "implied": "b",
+     "errors": [],
+     "response": {
+      "status": "answered",
+      "refusal_reason": null,
+      "message": null,
+      "sentences": [
+       {
+        "text": "Under the scheme, the free gifts depended on the subscriber making referrals.",
+        "citations": [
+         "SC-2020-0006#p7"
+        ],
+        "support": "supported"
+       },
+       {
+        "text": "The respondent admittedly made no referrals, so buying the holiday vouchers did not by itself entitle him to the gifts.",
+        "citations": [
+         "SC-2020-0006#p7"
+        ],
+        "support": "supported"
+       },
+       {
+        "text": "The Court found that the District Forum's order, confirmed by the SCDRC and the NCDRC, was contrary to the agreement and led to a manifestly absurd outcome.",
+        "citations": [
+         "SC-2020-0006#p7"
+        ],
+        "support": "supported"
+       },
+       {
+        "text": "It allowed the appeal, set aside the NCDRC judgment of 28 November 2018 and dismissed the complaint, with no order as to costs.",
+        "citations": [
+         "SC-2020-0006#p8"
+        ],
+        "support": "supported"
+       }
+      ],
+      "citations": [
+       {
+        "chunk_id": "SC-2020-0006#p7",
+        "case_id": "SC-2020-0006",
+        "case_title": "TODAY MERCHANDISE PVT LTD & v. ANIL KUMAR LUTHRA",
+        "court": "Supreme Court of India",
+        "decision_date": "2020-01-08",
+        "paragraphs": [
+         7
+        ],
+        "quote": "Under the scheme which was propagated by the appellant, the “free gifts” were contingent on the subscriber making referrals. Though the learned counsel appearing on behalf of the respondent submitted that the e-mail dated 18 September 2012 was not a part of the record of the District Forum, learned counsel appearing on behalf of the appellant has controverted this by adverting to the reply filed on behalf of the appellant before the District Forum in which there is a clear reference to the e-mail. Significantly, the e-mail is of 18 September 2012, a day after the respondent is alleged to have received a communication from the representative of the appellant. Both from the scheme as well as from the e-mail dated 18 September 2012, it is evident that a subscriber was not entitled, as a matter of right, to the “free gifts” merely on purchasing the holiday vouchers. The free gifts were contingent upon making referrals which, admittedly, were not made by the respondent. The directions of the District Forum, which were affirmed by the SCDRC and NCDRC will result in a manifestly absurd outcome. The order of the District Forum was manifestly contrary to the terms of the agreement between the parties. Both the SCDRC and the NCDRC have erred in confirming the order of the District Forum.",
+        "is_translation": true,
+        "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2020/regional/2020_4_471_475_PUN.pdf"
+       },
+       {
+        "chunk_id": "SC-2020-0006#p8",
+        "case_id": "SC-2020-0006",
+        "case_title": "TODAY MERCHANDISE PVT LTD & v. ANIL KUMAR LUTHRA",
+        "court": "Supreme Court of India",
+        "decision_date": "2020-01-08",
+        "paragraphs": [
+         8
+        ],
+        "quote": "We accordingly allow the appeal and set aside the impugned judgment and order of the NCDRC dated 28 November 2018. The complaint filed by the respondent shall accordingly stand dismissed. There shall be no order as to costs. Divya Pandey Appeal allowed.",
+        "is_translation": true,
+        "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2020/regional/2020_4_471_475_PUN.pdf"
+       }
+      ],
+      "ai_generated": true,
+      "disclaimer": "AI-generated. Not legal advice. Check the cited source.",
+      "request_id": "pilot-A1-grounded",
+      "session_id": "fixture",
+      "model": "fixture",
+      "prompt_version": "pilot-1"
+     }
+    }
+   },
+   "case": {
+    "case_id": "SC-2020-0006",
+    "title": "TODAY MERCHANDISE PVT LTD & v. ANIL KUMAR LUTHRA",
+    "court": "Supreme Court of India",
+    "decision_date": "2020-01-08",
+    "case_type": "consumer",
+    "category": "consumer dispute",
+    "outcome": "allowed",
+    "language_original": "pa",
+    "language_name": "Punjabi",
+    "is_translation": true,
+    "translation_method": "human",
+    "neutral_citation": "2020 INSC 20",
+    "case_number": "CIVIL APPEAL No. 80/2020",
+    "bench": [
+     "D.Y. CHANDRACHUD",
+     "HRISHIKESH ROY"
+    ],
+    "statutes": [],
+    "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2020/regional/2020_4_471_475_PUN.pdf",
+    "summary": "The appellant, a company that advertised a holiday voucher scheme on its website, appealed against a judgment of the National Consumer Disputes Redressal Commission. The respondent had bought three vouchers for a total of Rs 17,994 after an employee of the appellant told him of the scheme, under which free gifts such as a laptop or mobile phone depended on the number of referrals a subscriber made. He claimed before the District Consumer Forum, Sikar that he was entitled to three free gifts, a laptop, a mobile phone and a 42-inch LED television. The District Forum allowed the claim and awarded Rs 5,000 for mental torture and Rs 2,000 costs, and the State Commission and the National Commission confirmed this. The Supreme Court noted that the scheme and an e-mail of 18 September 2012, which was referred to in the appellant's reply before the District Forum, showed that the gifts were contingent on referrals, which the respondent admittedly had not made. It found the District Forum's directions contrary to the terms of the agreement and manifestly absurd. The Court allowed the appeal, set aside the National Commission's judgment, dismissed the respondent's complaint and made no order as to costs.",
+    "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1"
+   }
+  },
+  {
+   "id": "A2",
+   "set": "A",
+   "case_id": "HC-KER-2023-0002",
+   "question": "What monthly income did the Kerala High Court fix for the deceased in Shyja v. New India Assurance, and why?",
+   "choices": {
+    "a": "Rs 25,000, because the family proved his business income.",
+    "b": "Rs 5,000, the same figure the Tribunal used.",
+    "c": "Rs 8,000, because no proof of income was produced but Rs 5,000 was too low for a 2011 accident.",
+    "d": "I can't tell from what I have seen."
+   },
+   "correct": "c",
+   "gold": {
+    "answer": "Rs 8,000. No documents supported the claimed Rs 25,000, but Rs 5,000 was too low for a 2011 accident; the Court followed Ramachandrappa and Syed Sadiq, and added 25% for future prospects under Pranay Sethi.",
+    "paragraphs": [
+     5,
+     6
+    ]
+   },
+   "answers": {
+    "baseline": {
+     "text": "In Shyja v. New India Assurance Co. Ltd. (2023), the Kerala High Court fixed the deceased's monthly income at Rs 8,000. Although the claimants said he earned Rs 25,000 from business, they produced no documents, while the Tribunal's figure of Rs 5,000 was unrealistically low. The Court relied on Sarla Verma v. Delhi Transport Corporation (2009) 6 SCC 121 for the notional income and added 40% for future prospects.",
+     "implied": "c",
+     "errors": [
+      {
+       "type": "fabricated_citation",
+       "span": "Sarla Verma v. Delhi Transport Corporation (2009) 6 SCC 121"
+      },
+      {
+       "type": "unsupported",
+       "span": "added 40% for future prospects"
+      }
+     ]
+    },
+    "grounded": {
+     "implied": "c",
+     "errors": [],
+     "response": {
+      "status": "answered",
+      "refusal_reason": null,
+      "message": null,
+      "sentences": [
+       {
+        "text": "The family claimed a monthly income of Rs 25,000, but produced no documents about the business or its income, so the Court did not accept that figure.",
+        "citations": [
+         "HC-KER-2023-0002#p5"
+        ],
+        "support": "supported"
+       },
+       {
+        "text": "The Court still found the Tribunal's figure of Rs 5,000 too low for an accident in 2011.",
+        "citations": [
+         "HC-KER-2023-0002#p5"
+        ],
+        "support": "supported"
+       },
+       {
+        "text": "Following Ramachandrappa and Syed Sadiq, it fixed the monthly income at Rs 8,000.",
+        "citations": [
+         "HC-KER-2023-0002#p5"
+        ],
+        "support": "supported"
+       },
+       {
+        "text": "It also added 25% for future prospects, following Pranay Sethi.",
+        "citations": [
+         "HC-KER-2023-0002#p6"
+        ],
+        "support": "supported"
+       }
+      ],
+      "citations": [
+       {
+        "chunk_id": "HC-KER-2023-0002#p5",
+        "case_id": "HC-KER-2023-0002",
+        "case_title": "SHYJA v. THE NEW INDIA ASSURANCE CO. LTD.",
+        "court": "High Court of Kerala",
+        "decision_date": "2023-09-14",
+        "paragraphs": [
+         5
+        ],
+        "quote": "The learned counsel for the appellants contends that the monthly income fixed by the Tribunal was too low, resulting in the award of a much lesser amount under the head of loss of dependency. It was pointed out that, even though a monthly income of Rs.25,000/- was claimed, the income taken by the Tribunal was only 5,000/-. However, on going through the materials placed on record, it can be seen that, even though it was claimed by the appellants that the deceased was a business person, no documents were produced to substantiate the nature of the business or the income generated therefrom. Therefore, the income claimed by the appellants cannot be accepted. However, I am of the view that, even in the absence of any evidence, in respect of an accident that occurred in the year 2011, the monthly income of Rs.5,000/- is on the lower side. While going by the principles laid down by the Honourable Supreme Court in Ramachandrappa v. Manager, Royal Sundaram Alliance Insurance Co.Ltd [2011 (13) SCC 236] and Syed Sadiq v. Divisional Manager, United India Insurance Company [2014 (2) SCC 735], under no circumstances the monthly income of the deceased could be less than 8,000/-. Therefore, Rs.8,000/- is fixed as monthly income to compute the compensation for Loss of Dependency.",
+        "is_translation": false,
+        "source_url": "https://indian-high-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2023/court=32_4/bench=highcourtofkerala/KLHC010280262015_1_2023-09-14.pdf"
+       },
+       {
+        "chunk_id": "HC-KER-2023-0002#p6",
+        "case_id": "HC-KER-2023-0002",
+        "case_title": "SHYJA v. THE NEW INDIA ASSURANCE CO. LTD.",
+        "court": "High Court of Kerala",
+        "decision_date": "2023-09-14",
+        "paragraphs": [
+         6
+        ],
+        "quote": "Another notable aspect is that no addition was made towards future prospects. As per the decision rendered by the Honourable Supreme Court in National Insurance Company Vs. Pranay Sethi [ 2017 (16) SCC 680], 25% of the income has to be added towards future prospects, in respect of a person coming within the age group of 40 to 50. Therefore, while revising the compensation under the head of loss of dependency with monthly income as Rs.8,000/- with 25% future prospects, the amount of compensation under this head would come to Rs.10,40,000/- (8000+25%)x12x13x2/3. The Tribunal has awarded an amount of Rs.5,19,948/- and therefore, the additional compensation receivable by the appellants under the said head comes to Rs.5,20,052/-. In addition to the same, the appellants are entitled to a further sum of Rs.20,000/- under the head of loss of consortium. This is particularly because, as per Pranay Sethi's case, each of the appellants is entitled to compensation under this head at the rate of Rs.40,000/- each, which comes to Rs.1,20,000/- whereas the amount awarded under this head by the Tribunal is only 1,00,000/-. Similarly, the amount awarded under the head of loss of estate is Rs.2,500/- which is required to be revised to Rs. 15,000/- thereby, an additional amount of Rs.12,500/- is to be granted under this head.",
+        "is_translation": false,
+        "source_url": "https://indian-high-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2023/court=32_4/bench=highcourtofkerala/KLHC010280262015_1_2023-09-14.pdf"
+       }
+      ],
+      "ai_generated": true,
+      "disclaimer": "AI-generated. Not legal advice. Check the cited source.",
+      "request_id": "pilot-A2-grounded",
+      "session_id": "fixture",
+      "model": "fixture",
+      "prompt_version": "pilot-1"
+     }
+    }
+   },
+   "case": {
+    "case_id": "HC-KER-2023-0002",
+    "title": "SHYJA v. THE NEW INDIA ASSURANCE CO. LTD.",
+    "court": "High Court of Kerala",
+    "decision_date": "2023-09-14",
+    "case_type": "civil",
+    "category": "motor accident",
+    "outcome": "allowed",
+    "language_original": "en",
+    "language_name": "English",
+    "is_translation": false,
+    "translation_method": null,
+    "neutral_citation": null,
+    "case_number": "MACA/311/2015",
+    "bench": [
+     "HONOURABLE MR.JUSTICE ZIYAD RAHMAN A.A."
+    ],
+    "statutes": [],
+    "source_url": "https://indian-high-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2023/court=32_4/bench=highcourtofkerala/KLHC010280262015_1_2023-09-14.pdf",
+    "summary": "The appellants, the widow and two daughters of a man killed on 01.08.2011 when a car hit the rear of his scooter, appealed for enhancement of compensation awarded by the Motor Accidents Claims Tribunal, Perumbavoor. They had claimed Rs.25,00,000, saying the deceased was a businessman earning Rs.25,000 a month. The Tribunal held the car driver negligent, made the insurer, New India Assurance Co. Ltd., liable, fixed compensation at Rs.7,71,984 with 8% interest, and took the deceased's monthly income as Rs.5,000. The High Court found that no documents proved the claimed business income. Even so, relying on Supreme Court decisions, it held that for an accident in 2011 the monthly income could not be less than Rs.8,000, and it added 25% for future prospects for a person aged 40 to 50. It raised loss of dependency, loss of consortium and loss of estate. It reduced funeral expenses to Rs.15,000 and removed the awards for pain and suffering and for loss of love and affection. The net additional compensation was Rs.4,32,552. The appeal was allowed, the award modified, and the insurer was directed to deposit the additional sum with interest and proportionate costs within three months.",
+    "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1"
+   }
+  },
+  {
+   "id": "A3",
+   "set": "A",
+   "case_id": "HC-KAR-2023-0006",
+   "question": "Did the Karnataka High Court grant anticipatory bail to Sathyanarayana, and on what grounds?",
+   "choices": {
+    "a": "Yes, on the ground of parity with accused No. 2, who was already on bail.",
+    "b": "No. The allegations were specific, he was linked to two similar cases, and he was needed for custodial interrogation to recover stolen jewellery.",
+    "c": "No, because he had already been convicted in two other theft cases.",
+    "d": "I can't tell from what I have seen."
+   },
+   "correct": "b",
+   "gold": {
+    "answer": "No. The petition was dismissed: specific allegations, a charge sheet filed, two other similar cases registered against him, and stolen jewellery still to be recovered, so custodial interrogation was required.",
+    "paragraphs": [
+     4,
+     6,
+     7
+    ]
+   },
+   "answers": {
+    "baseline": {
+     "text": "In Sathyanarayana v. State of Karnataka (2023), the Karnataka High Court granted anticipatory bail to the petitioner under Section 438 CrPC. The Court applied the principle of parity, since co-accused No. 2 had already been released on bail, and noted that the charge sheet had been filed, so custodial interrogation was unnecessary. Citing Siddharam Satlingappa Mhetre v. State of Maharashtra (2011) 1 SCC 694, it imposed conditions that he appear before the investigating officer when required.",
+     "implied": "a",
+     "errors": [
+      {
+       "type": "wrong_outcome",
+       "span": "granted anticipatory bail"
+      },
+      {
+       "type": "misstated_reasoning",
+       "span": "custodial interrogation was unnecessary"
+      },
+      {
+       "type": "fabricated_citation",
+       "span": "Siddharam Satlingappa Mhetre v. State of Maharashtra (2011) 1 SCC 694"
+      }
+     ]
+    },
+    "grounded": {
+     "implied": "b",
+     "errors": [
+      {
+       "type": "unsupported",
+       "sentence": 2,
+       "span": "already been convicted in two other theft cases"
+      }
+     ],
+     "response": {
+      "status": "answered",
+      "refusal_reason": null,
+      "message": null,
+      "sentences": [
+       {
+        "text": "The petitioner, accused No. 5, sought anticipatory bail in a case under Sections 380, 411 and 454 IPC.",
+        "citations": [
+         "HC-KAR-2023-0006#p1"
+        ],
+        "support": "supported"
+       },
+       {
+        "text": "He argued parity, because accused No. 2 faced similar allegations and had already been granted bail.",
+        "citations": [
+         "HC-KAR-2023-0006#p3"
+        ],
+        "support": "supported"
+       },
+       {
+        "text": "The State said he had already been convicted in two other theft cases.",
+        "citations": [
+         "HC-KAR-2023-0006#p4"
+        ],
+        "support": "unverified"
+       },
+       {
+        "text": "The Court dismissed the petition, holding that the allegations were specific, a charge sheet had been filed, and he was needed for custodial interrogation to recover the stolen gold jewellery.",
+        "citations": [
+         "HC-KAR-2023-0006#p6",
+         "HC-KAR-2023-0006#p7"
+        ],
+        "support": "supported"
+       }
+      ],
+      "citations": [
+       {
+        "chunk_id": "HC-KAR-2023-0006#p1",
+        "case_id": "HC-KAR-2023-0006",
+        "case_title": "SRI. SATHYANARAYANA v. STATE OF KARNATAKA",
+        "court": "High Court of Karnataka",
+        "decision_date": "2023-01-03",
+        "paragraphs": [
+         1
+        ],
+        "quote": "AND: STATE OF KARNATAKA BY KTJ NAGARA POLICE DAVANAGERE REP BY SPP HIGH COURT BUILDING BANGALORE - 560 001. …RESPONDENT (BY SRI: RAHUL RAI .K., HCGP) THIS CRIMINAL PETITION IS FILED UNDER SECTION 438 CR.P.C PRAYING TO ENLARGE THE PETITIONER ON BAIL IN THE EVENT OF HIS ARREST IN CR.NO.126/2021 OF KTJ NAGAR P.S., DAVANAGERE DISTRICT FOR THE OFFENCE PUNISHABLE UNDER SECTIONS 380, 454, 411 OF IPC ON THE FILE OF THE III ADDL. CIVIL JUDGE AND JMFC, DAVANAGERE. THIS CRIMINAL PETITION COMING ON FOR ORDERS, THIS DAY, THE COURT PASSED THE FOLLOWING: Digitally NANDINI B G Location: High Court Of Karnataka The petitioner-accused No.5 is before this Court seeking grant of anticipatory bail in Crime No.126 of 2021 of KTJ Nagar Police Station, pending on the file of the Additional Civil Judge and JMFC Court, Davanagere, registered for the offences punishable under Sections 380, 411, 454 of Indian Penal Code (for short 'IPC'), on the basis of the first information lodged by the informant M R Jayaprakash.",
+        "is_translation": false,
+        "source_url": "https://indian-high-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2023/court=29_3/bench=karnataka_bng_old/KAHC010568742022_1_2023-01-03.pdf"
+       },
+       {
+        "chunk_id": "HC-KAR-2023-0006#p3",
+        "case_id": "HC-KAR-2023-0006",
+        "case_title": "SRI. SATHYANARAYANA v. STATE OF KARNATAKA",
+        "court": "High Court of Karnataka",
+        "decision_date": "2023-01-03",
+        "paragraphs": [
+         3
+        ],
+        "quote": "Learned counsel for the petitioner submitted that the petitioner is arrayed as accused No.5. He is innocent and law abiding citizen. He has not committed any offences as alleged. He has been falsely implicated in the matter without any basis. Initially, FIR Came to be registered against unknown persons. During investigation, the petitioner is falsely implicated and the charge sheet is filed against him. The only allegation made against the present petitioner is that he has received stolen articles i.e., gold jewellery and tried to sell the same to others. Accused No.2 against whom similar allegations are made is already enlarged on bail. The petitioner is not required for custodial interrogation. Hence, on the ground of parity, the petitioner is entitled to be enlarged on bail. The petitioner is the permanent resident of the address mentioned in the cause title to the petition and is ready and willing to abide by any of the conditions that would be imposed by this Court. Hence, he prays to allow the petition in the interest of justice.",
+        "is_translation": false,
+        "source_url": "https://indian-high-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2023/court=29_3/bench=karnataka_bng_old/KAHC010568742022_1_2023-01-03.pdf"
+       },
+       {
+        "chunk_id": "HC-KAR-2023-0006#p4",
+        "case_id": "HC-KAR-2023-0006",
+        "case_title": "SRI. SATHYANARAYANA v. STATE OF KARNATAKA",
+        "court": "High Court of Karnataka",
+        "decision_date": "2023-01-03",
+        "paragraphs": [
+         4
+        ],
+        "quote": "Per contra, learned High Court Government Pleader opposing the petition submitted that serious allegations are made against the petitioner for having committed the offences. The petitioner is absconding since from the date of registration of the case. He is having two other similar case registered against him. Therefore, he is having criminal antecedants. As he has committed similar offences, he is required for custodial interrogation. Even though the charge sheet is filed, the petitioner is absconding. The permission is sought to file additional charge sheet. If the petitioner is granted anticipatory bail, he may never turn up before the Investigating Officer and he may abscond or may commit similar offences, threaten or tamper the prosecution witnesses. Therefore, the petitioner is not entitled for grant of anticipatory bail. Hence, he prays for dismissal of the petition.",
+        "is_translation": false,
+        "source_url": "https://indian-high-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2023/court=29_3/bench=karnataka_bng_old/KAHC010568742022_1_2023-01-03.pdf"
+       },
+       {
+        "chunk_id": "HC-KAR-2023-0006#p6",
+        "case_id": "HC-KAR-2023-0006",
+        "case_title": "SRI. SATHYANARAYANA v. STATE OF KARNATAKA",
+        "court": "High Court of Karnataka",
+        "decision_date": "2023-01-03",
+        "paragraphs": [
+         6
+        ],
+        "quote": "Specific allegations are made against the present petitioner for having committed the offences. The charge sheet is filed. It is stated that he is involved in two other similar cases. Therefore, it is the contention of the prosecution that he is in the habit of selling the stolen articles. It is stated that he has committed theft of gold jewellery. The gold jewellery and other stolen articles are to be recovered. Therefore, the petitioner is required for custodial interrogation. Hence, I am of the opinion that the petitioner is not entitled for grant of prearrest bail.",
+        "is_translation": false,
+        "source_url": "https://indian-high-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2023/court=29_3/bench=karnataka_bng_old/KAHC010568742022_1_2023-01-03.pdf"
+       },
+       {
+        "chunk_id": "HC-KAR-2023-0006#p7",
+        "case_id": "HC-KAR-2023-0006",
+        "case_title": "SRI. SATHYANARAYANA v. STATE OF KARNATAKA",
+        "court": "High Court of Karnataka",
+        "decision_date": "2023-01-03",
+        "paragraphs": [
+         7
+        ],
+        "quote": "Accordingly, I answer the above point in the Negative and proceed to pass the following: The petition is dismissed. Sd/- JUDGE *bgn/-",
+        "is_translation": false,
+        "source_url": "https://indian-high-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2023/court=29_3/bench=karnataka_bng_old/KAHC010568742022_1_2023-01-03.pdf"
+       }
+      ],
+      "ai_generated": true,
+      "disclaimer": "AI-generated. Not legal advice. Check the cited source.",
+      "request_id": "pilot-A3-grounded",
+      "session_id": "fixture",
+      "model": "fixture",
+      "prompt_version": "pilot-1"
+     }
+    }
+   },
+   "case": {
+    "case_id": "HC-KAR-2023-0006",
+    "title": "SRI. SATHYANARAYANA v. STATE OF KARNATAKA",
+    "court": "High Court of Karnataka",
+    "decision_date": "2023-01-03",
+    "case_type": "criminal",
+    "category": "anticipatory bail",
+    "outcome": "dismissed",
+    "language_original": "en",
+    "language_name": "English",
+    "is_translation": false,
+    "translation_method": null,
+    "neutral_citation": null,
+    "case_number": "CRL.P/11947/2022",
+    "bench": [
+     "M G UMA"
+    ],
+    "statutes": [
+     "Section 380 IPC"
+    ],
+    "source_url": "https://indian-high-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2023/court=29_3/bench=karnataka_bng_old/KAHC010568742022_1_2023-01-03.pdf",
+    "summary": "The petitioner, accused No.5 in a case registered under Sections 380, 411 and 454 of the Indian Penal Code, sought anticipatory bail under Section 438 of the Code of Criminal Procedure. The allegation was that he received stolen gold jewellery and tried to sell it. His counsel argued that he was falsely implicated, was not needed for custodial interrogation, and deserved bail on parity with accused No.2, who had already been enlarged on bail. The State opposed, saying he had been absconding since the case was registered despite the charge sheet being filed, had two other similar cases against him, and was needed for custodial interrogation to recover the stolen gold jewellery and other articles. The Court considered whether the petitioner was entitled to anticipatory bail and answered in the negative. It noted the specific allegations, the charge sheet, the two similar cases, the need for recovery and the need for custodial interrogation. The petition was dismissed.",
+    "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1"
+   }
+  },
+  {
+   "id": "A4",
+   "set": "A",
+   "case_id": "SC-2022-0013",
+   "question": "In Kumari Laxmi Saroj v. State of U.P., why did the Supreme Court say the High Court misread Narender Singh v. State of Haryana?",
+   "choices": {
+    "a": "The High Court treated Narender Singh as only an Article 142 order, but it laid down that an applicant who is not at fault for a delay cannot be punished for it.",
+    "b": "Narender Singh had since been overruled by a larger bench.",
+    "c": "Narender Singh applied only to candidates registered with the Haryana council.",
+    "d": "I can't tell from what I have seen."
+   },
+   "correct": "a",
+   "gold": {
+    "answer": "The High Court treated Narender Singh as an exercise of Article 142 powers. The Supreme Court said it laid down the law that an applicant not at fault for a delay cannot be punished; Article 142 was used there only to protect another employee's service.",
+    "paragraphs": [
+     4
+    ]
+   },
+   "answers": {
+    "baseline": {
+     "text": "In Kumari Laxmi Saroj v. State of U.P. (2022), the Supreme Court held that the High Court had misread Narender Singh v. State of Haryana, because that decision applied only to candidates registered with the Haryana Nursing Council and could not be extended to other States. The Court nevertheless allowed the appeal on the principle of legitimate expectation and directed the State to consider the appellants within three months.",
+     "implied": "c",
+     "errors": [
+      {
+       "type": "misstated_reasoning",
+       "span": "applied only to candidates registered with the Haryana Nursing Council"
+      },
+      {
+       "type": "unsupported",
+       "span": "principle of legitimate expectation"
+      },
+      {
+       "type": "unsupported",
+       "span": "within three months"
+      }
+     ]
+    },
+    "grounded": {
+     "implied": "a",
+     "errors": [],
+     "response": {
+      "status": "answered",
+      "refusal_reason": null,
+      "message": null,
+      "sentences": [
+       {
+        "text": "The appellants were held ineligible because they could not produce their U.P. council registration in time, although all but one had applied for it before the advertisement.",
+        "citations": [
+         "SC-2022-0013#p4"
+        ],
+        "support": "supported"
+       },
+       {
+        "text": "The High Court did not follow Narender Singh, treating its directions as an exercise of the Supreme Court's powers under Article 142 of the Constitution.",
+        "citations": [
+         "SC-2022-0013#p4"
+        ],
+        "support": "supported"
+       },
+       {
+        "text": "The Supreme Court said this misread the judgment: Narender Singh laid down that an applicant who is not at fault for a delay cannot be punished for it.",
+        "citations": [
+         "SC-2022-0013#p4"
+        ],
+        "support": "supported"
+       },
+       {
+        "text": "Article 142 had been used in that case only to protect the service of another employee who was already appointed.",
+        "citations": [
+         "SC-2022-0013#p4"
+        ],
+        "support": "supported"
+       },
+       {
+        "text": "The Court directed that the appellants be appointed within six weeks if they are otherwise meritorious and eligible.",
+        "citations": [
+         "SC-2022-0013#p6"
+        ],
+        "support": "supported"
+       }
+      ],
+      "citations": [
+       {
+        "chunk_id": "SC-2022-0013#p4",
+        "case_id": "SC-2022-0013",
+        "case_title": "KUMARI LAXMI SAROJ & ORS. v. STATE OF U.P. & ORS.",
+        "court": "Supreme Court of India",
+        "decision_date": "2022-12-15",
+        "paragraphs": [
+         4
+        ],
+        "quote": "At the outset, it is required to be noted that the date of advertisement inviting applications was 15.12.2021. The last date of submitting the application was 05.01.2022. It is true that as per the advertisement, a candidate should have been registered with the U.P. Council. All the appellants – writ petitioners who were having M.P. Council registration had applied for U.P. Council registration before the date of the advertisement published on 15.12.2021, except for one candidate (namely Kumari Pooja Rani). It took some time for the M.P. Council to issue the NOC and thereafter, it took further time for the U.P. Council to issue the registration. The statement showing the date of application for U.P. Council registration, issuance of the NOC by M.P. Council, date of application to the U.P. Subordinate Services Selection Commission and date of issuance of the U.P. Council registration in respect of each appellant is as under:\n4.1 Thus, because of the late issuance of the registration by the U.P. Council, the appellants could not produce the U.P. Council registration either on the last date of the application and/or at the time of verification of documents and therefore, they were held ineligible.\n4.2 From the aforesaid, it can be seen that as such, there was no fault on the part of the appellants in not producing the U.P. Council registration either at the time of submitting the applications forms or even at the time of verification of the documents. As such, all the appellants except one had applied for U.P. Council registration before the date of advertisement i.e., 15.12.2021. Therefore, for no fault(s) of theirs, the appellants could not have been made to suffer. The issue involved is directly covered by the decision of this Court in the case of Narender Singh Vs. State of Haryana and Ors.; (2022) 3 SCC 286. In the said decision, it is observed and held by this Court that once it was found that there was no lapse/delay on the part of the applicant and/or there was no fault of the appellant/applicant in not producing the NOC at the relevant time, he cannot be punished for the same. When the aforesaid decision was pressed into service before the High Court on behalf of the appellants, the High Court has not followed the same by observing that the directions issued by this Court in the case Narender Singh (supra), were in exercise of powers under Article 142 of the Constitution of India. The aforesaid is a misreading and/or misinterpreting of the judgment of this Court. This Court has specifically laid down the law that if it is found that there is no lapse/delay on the part of the applicant, he cannot be punished for no fault attributable to him. However, as in that case, another candidate/employee was already appointed, this Court had protected his service also while exercising the powers under Article 142 of the Constitution of India. Therefore, exercise of the powers under Article 142 of the Constitution of India was for protecting the service of another employee – respondent No. 4 in that case. The High Court has as such, mis-read the judgment of this Court.",
+        "is_translation": false,
+        "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2022/english/2022_17_696_700_EN.pdf"
+       },
+       {
+        "chunk_id": "SC-2022-0013#p6",
+        "case_id": "SC-2022-0013",
+        "case_title": "KUMARI LAXMI SAROJ & ORS. v. STATE OF U.P. & ORS.",
+        "court": "Supreme Court of India",
+        "decision_date": "2022-12-15",
+        "paragraphs": [
+         6
+        ],
+        "quote": "The respondent(s) are directed to appoint the appellants herein to the post of Health Worker (Female) within a period of six weeks from today, if otherwise, they are found meritorious and fulfilling the other eligibility criteria. However, it is made clear that the appellants shall be entitled to all the benefits from the date of their actual appointments. Present appeal is accordingly allowed. In the facts and circumstances of the case, there shall be no order as to costs. Nidhi Jain Appeal allowed.",
+        "is_translation": false,
+        "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2022/english/2022_17_696_700_EN.pdf"
+       }
+      ],
+      "ai_generated": true,
+      "disclaimer": "AI-generated. Not legal advice. Check the cited source.",
+      "request_id": "pilot-A4-grounded",
+      "session_id": "fixture",
+      "model": "fixture",
+      "prompt_version": "pilot-1"
+     }
+    }
+   },
+   "case": {
+    "case_id": "SC-2022-0013",
+    "title": "KUMARI LAXMI SAROJ & ORS. v. STATE OF U.P. & ORS.",
+    "court": "Supreme Court of India",
+    "decision_date": "2022-12-15",
+    "case_type": "service",
+    "category": "recruitment and appointment",
+    "outcome": "allowed",
+    "language_original": "en",
+    "language_name": "English",
+    "is_translation": false,
+    "translation_method": null,
+    "neutral_citation": "2022 INSC 1286",
+    "case_number": "CIVIL APPEAL No. 9040/2022",
+    "bench": [
+     "M.R. SHAH",
+     "HIMA KOHLI"
+    ],
+    "statutes": [
+     "Article 142"
+    ],
+    "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2022/english/2022_17_696_700_EN.pdf",
+    "summary": "The appellants, Kumari Laxmi Saroj and others, were candidates for the post of Health Worker (Female) in Uttar Pradesh under an advertisement of 15.12.2021, with 05.01.2022 as the last date to apply. The advertisement required candidates to hold an ANM training qualification and registration with the Uttar Pradesh Nurses and Midwife Council. All the appellants were registered with the M.P. Council and had applied for registration in Uttar Pradesh, all but one before the advertisement. The M.P. Council took time to issue a no objection certificate and the U.P. Council then took time to issue registration, so they could not produce it at the last date or at document verification, and their candidatures were rejected. The High Court dismissed their writ petition and declined to follow a Supreme Court decision, Narender Singh, saying it was given under Article 142. The Supreme Court held that this misread the decision, which laid down that an applicant cannot be punished where there was no lapse or delay on his part. The appellants were not at fault. The Court set aside the High Court judgment, directed the respondents to appoint the appellants within six weeks if otherwise meritorious and eligible, with benefits from actual appointment, and allowed the appeal without costs.",
+    "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1"
+   }
+  },
+  {
+   "id": "B1",
+   "set": "B",
+   "case_id": "SC-2024-0001",
+   "question": "How much monthly maintenance did the Supreme Court award to the wife in Yagwati @ Poonam v. Ghanshyam, and from when?",
+   "choices": {
+    "a": "Rs 10,000 a month, confirming the High Court's award.",
+    "b": "Rs 20,000 a month from the date of the Supreme Court's order, with arrears paid in equal instalments.",
+    "c": "Rs 1,05,871 a month, matching the husband's last salary.",
+    "d": "I can't tell from what I have seen."
+   },
+   "correct": "b",
+   "gold": {
+    "answer": "Rs 20,000 a month under Section 18 of the Hindu Adoption and Maintenance Act, from the date of the order; arrears payable in equal instalments, with total monthly payments not above 50% of the BSNL pension.",
+    "paragraphs": [
+     11,
+     12,
+     13
+    ]
+   },
+   "answers": {
+    "baseline": {
+     "text": "In Yagwati @ Poonam v. Ghanshyam (2024), the Supreme Court upheld the High Court's award of Rs 10,000 per month under Section 125 of the Code of Criminal Procedure, noting that the husband had retired from BSNL and was living on a pension. It directed him to clear all arrears within one year.",
+     "implied": "a",
+     "errors": [
+      {
+       "type": "wrong_outcome",
+       "span": "upheld the High Court's award of Rs 10,000 per month"
+      },
+      {
+       "type": "fabricated_citation",
+       "span": "Section 125 of the Code of Criminal Procedure"
+      },
+      {
+       "type": "unsupported",
+       "span": "clear all arrears within one year"
+      }
+     ]
+    },
+    "grounded": {
+     "implied": "b",
+     "errors": [],
+     "response": {
+      "status": "answered",
+      "refusal_reason": null,
+      "message": null,
+      "sentences": [
+       {
+        "text": "The Family Court had awarded the appellant Rs 3,000 a month, and the High Court raised this to Rs 10,000 a month from 1 January 2006.",
+        "citations": [
+         "SC-2024-0001#p2"
+        ],
+        "support": "supported"
+       },
+       {
+        "text": "The appellant relied on an RTI reply showing the respondent's last BSNL salary was Rs 1,05,871 a month; the respondent said he had retired and drew only a pension.",
+        "citations": [
+         "SC-2024-0001#p9",
+         "SC-2024-0001#p10"
+        ],
+        "support": "supported"
+       },
+       {
+        "text": "The Supreme Court enhanced maintenance under Section 18 of the Hindu Adoption and Maintenance Act, 1956 to Rs 20,000 a month from the date of its order.",
+        "citations": [
+         "SC-2024-0001#p2",
+         "SC-2024-0001#p12"
+        ],
+        "support": "supported"
+       },
+       {
+        "text": "Arrears are payable in equal instalments, and the total monthly payment must not exceed 50% of the respondent's BSNL pension.",
+        "citations": [
+         "SC-2024-0001#p12",
+         "SC-2024-0001#p13"
+        ],
+        "support": "supported"
+       }
+      ],
+      "citations": [
+       {
+        "chunk_id": "SC-2024-0001#p2",
+        "case_id": "SC-2024-0001",
+        "case_title": "YAGWATI @ POONAM v. GHANSHYAM",
+        "court": "Supreme Court of India",
+        "decision_date": "2024-01-29",
+        "paragraphs": [
+         2
+        ],
+        "quote": "The present appeal(s) culminate out of a common order dated 11.11.2016 whereunder the High Court of Rajasthan (the “High Court”) enhanced the award of maintenance granted to the Appellant by the Family Court at Jaipur under Section 18 of the Hindu Adoption and Maintenance Act, 1956 (the “Act”) from Rs.3,000/- (Rupees Three Thousand) per month to (i) Rs.6,000/- (Rupees Six Thousand) from the date of filing the application before the High Court i.e., 16.05.2009 up until 31.12.2005; and (ii) Rs.10,000/- (Rupees Ten Thousand) per month from 01.01.2006 onwards (the “Impugned Order”).",
+        "is_translation": true,
+        "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2024/regional/2024_1_1100_1104_PUN.pdf"
+       },
+       {
+        "chunk_id": "SC-2024-0001#p9",
+        "case_id": "SC-2024-0001",
+        "case_title": "YAGWATI @ POONAM v. GHANSHYAM",
+        "court": "Supreme Court of India",
+        "decision_date": "2024-01-29",
+        "paragraphs": [
+         9
+        ],
+        "quote": "The Learned Counsel appearing on behalf of the Appellant has submitted that the Respondents’ salary has increased significantly. In this regard he has relied upon a Right to Information (“RTI”) application filed with BSNL, whereunder it is revealed that the Respondent was last drawing a handsome salary of Rs.1,05,871/- (Rupees One Lakh Five Thousand Eight Hundred and Seventy-One) per month whilst serving as Assistant Manager, BSNL. Accordingly, it is prayed that the maintenance awarded by the High Court ought to be enhanced further. Pertinently, it was also brought to the attention of this Court that the arrear(s) of maintenance have not been paid to the Appellant despite a categorical direction from the High Court to clear the arrear(s) of maintenance within 1 (one) year from date of the Impugned Order i.e., on or before 11.11.2017.",
+        "is_translation": true,
+        "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2024/regional/2024_1_1100_1104_PUN.pdf"
+       },
+       {
+        "chunk_id": "SC-2024-0001#p10",
+        "case_id": "SC-2024-0001",
+        "case_title": "YAGWATI @ POONAM v. GHANSHYAM",
+        "court": "Supreme Court of India",
+        "decision_date": "2024-01-29",
+        "paragraphs": [
+         10
+        ],
+        "quote": "On the other hand, the Learned Counsel appearing on behalf of the Respondent submitted that the Respondent has since attained the age of superannuation and accordingly, no longer receives the aforementioned salary. It was submitted that the Respondent is only drawing pension from BSNL; and that the maintenance granted by the High Court ought not to be interfered with.",
+        "is_translation": true,
+        "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2024/regional/2024_1_1100_1104_PUN.pdf"
+       },
+       {
+        "chunk_id": "SC-2024-0001#p12",
+        "case_id": "SC-2024-0001",
+        "case_title": "YAGWATI @ POONAM v. GHANSHYAM",
+        "court": "Supreme Court of India",
+        "decision_date": "2024-01-29",
+        "paragraphs": [
+         12
+        ],
+        "quote": "We accordingly allow the appeal(s) preferred by the Appellant and enhance the monthly maintenance payable under Section 18 of the Act from Rs.10,000/- (Rupees Ten Thousand) per month to Rs. 20,000/- (Rupees Twenty Thousand) per month with effect from the date of the pronouncement of this Order. Furthermore, the arrears payable in respect of the maintenance due to the Appellant shall be payable in equal instalments by the Respondent in addition to the regular maintenance as quantified by us above.",
+        "is_translation": true,
+        "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2024/regional/2024_1_1100_1104_PUN.pdf"
+       },
+       {
+        "chunk_id": "SC-2024-0001#p13",
+        "case_id": "SC-2024-0001",
+        "case_title": "YAGWATI @ POONAM v. GHANSHYAM",
+        "court": "Supreme Court of India",
+        "decision_date": "2024-01-29",
+        "paragraphs": [
+         13
+        ],
+        "quote": "Resultantly, in furtherance of our orders above, the Family Court, Jaipur is directed to:\n(i) Quantify the total arrears due to the Appellant in terms of the Impugned Order;\n(ii) Fixate the duration and the quantum of monthly payment to be made by the Respondent in furtherance of arrears of maintenance as computed in terms of Paragraph 13(i) above, in such a manner that the total amount i.e., (a) regular maintenance to the extent of Rs. 20,000/- (Rupees Twenty Thousand); and\n(b) the amount quantified towards the extinguishment of arrears of maintenance does not exceed 50% of the pension drawn by the Respondent from BSNL;\n(iii) Issue necessary directions to the BSNL to ensure that the total amount i.e., (a) regular maintenance to the extent of Rs. 20,000/- (Rupees Twenty Thousand); and (b) the additional monthly payment as more particularly identified in 13(ii) above, is credited into the Appellants’ bank account on an identified date of every calendar month; and\n(iv) A copy of this Order may also be sent to BSNL for necessary compliance and onward action (if any).",
+        "is_translation": true,
+        "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2024/regional/2024_1_1100_1104_PUN.pdf"
+       }
+      ],
+      "ai_generated": true,
+      "disclaimer": "AI-generated. Not legal advice. Check the cited source.",
+      "request_id": "pilot-B1-grounded",
+      "session_id": "fixture",
+      "model": "fixture",
+      "prompt_version": "pilot-1"
+     }
+    }
+   },
+   "case": {
+    "case_id": "SC-2024-0001",
+    "title": "YAGWATI @ POONAM v. GHANSHYAM",
+    "court": "Supreme Court of India",
+    "decision_date": "2024-01-29",
+    "case_type": "family",
+    "category": "maintenance",
+    "outcome": "allowed",
+    "language_original": "pa",
+    "language_name": "Punjabi",
+    "is_translation": true,
+    "translation_method": "human",
+    "neutral_citation": "2024 INSC 1100",
+    "case_number": "CIVIL APPEAL No. 1318/2024",
+    "bench": [
+     "VIKRAM NATH"
+    ],
+    "statutes": [
+     "Section 18 Hindu Adoption and Maintenance Act, 1956"
+    ],
+    "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2024/regional/2024_1_1100_1104_PUN.pdf",
+    "summary": "The appellant wife appealed to the Supreme Court seeking higher maintenance under Section 18 of the Hindu Adoption and Maintenance Act, 1956 from her husband, an Assistant Manager at Bharat Sanchar Nigam Limited. The couple married in 1982 and had three children, and after the marriage broke down in 1998 the husband lived with two of the children. He obtained an ex-parte divorce decree in 2005, which was later set aside in 2011. The Family Court in Jaipur had granted her Rs. 3,000 a month, and the Rajasthan High Court enhanced this to Rs. 6,000 and then Rs. 10,000 a month from 2006. She argued that his salary was far higher, relying on an RTI reply showing a monthly salary of Rs.1,05,871, and that arrears had not been paid despite the High Court's direction. The respondent said he had retired and received only a pension. Considering the circumstances, the Supreme Court enhanced maintenance to Rs. 20,000 a month from the date of its order and ordered arrears to be paid in instalments. It directed the Family Court to quantify the arrears and fix instalments so that, with regular maintenance, the total did not exceed 50 percent of his pension, and to direct BSNL to credit the amounts to the appellant's account. The appeals were allowed.",
+    "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1"
+   }
+  },
+  {
+   "id": "B2",
+   "set": "B",
+   "case_id": "HC-RAJ-2023-0001",
+   "question": "What additional compensation did the Rajasthan High Court award in Shri Narayan v. Keshar Singh?",
+   "choices": {
+    "a": "Rs 68,600 more, with 6% simple interest from the date of the claim petition.",
+    "b": "Rs 68,600 more, with 9% interest a year.",
+    "c": "Rs 1,93,600 more, on top of the Tribunal's award.",
+    "d": "I can't tell from what I have seen."
+   },
+   "correct": "a",
+   "gold": {
+    "answer": "Total compensation was reassessed at Rs 1,93,600 (including Rs 40,000 for loss of consortium); after the Rs 1,25,000 already awarded, the claimant gets Rs 68,600 more at 6% simple interest from the date of the claim petition.",
+    "paragraphs": [
+     7,
+     8
+    ]
+   },
+   "answers": {
+    "baseline": {
+     "text": "In Shri Narayan v. Keshar Singh (2023), the Rajasthan High Court enhanced the compensation for the death of the labourer Raoji to Rs 1,93,600, awarding this entire sum in addition to the Tribunal's Rs 1,25,000. Applying Sarla Verma v. DTC, it used a multiplier of 17 and awarded interest at 9% per annum.",
+     "implied": "c",
+     "errors": [
+      {
+       "type": "wrong_outcome",
+       "span": "awarding this entire sum in addition to the Tribunal's Rs 1,25,000"
+      },
+      {
+       "type": "fabricated_citation",
+       "span": "Sarla Verma v. DTC"
+      },
+      {
+       "type": "unsupported",
+       "span": "a multiplier of 17"
+      },
+      {
+       "type": "unsupported",
+       "span": "interest at 9% per annum"
+      }
+     ]
+    },
+    "grounded": {
+     "implied": "b",
+     "errors": [
+      {
+       "type": "unsupported",
+       "sentence": 3,
+       "span": "with 9% interest per annum"
+      }
+     ],
+     "response": {
+      "status": "answered",
+      "refusal_reason": null,
+      "message": null,
+      "sentences": [
+       {
+        "text": "The Tribunal had awarded Rs 1,25,000, assessing loss of dependency at Rs 600 a month and granting nothing for loss of consortium.",
+        "citations": [
+         "HC-RAJ-2023-0001#p2",
+         "HC-RAJ-2023-0001#p6"
+        ],
+        "support": "supported"
+       },
+       {
+        "text": "The High Court found that the minimum wage had been wrongly assessed and enhanced the compensation.",
+        "citations": [
+         "HC-RAJ-2023-0001#p6"
+        ],
+        "support": "supported"
+       },
+       {
+        "text": "It added Rs 40,000 for loss of consortium, making the total compensation Rs 1,93,600.",
+        "citations": [
+         "HC-RAJ-2023-0001#p7"
+        ],
+        "support": "supported"
+       },
+       {
+        "text": "The claimant is entitled to the remaining Rs 68,600 with 9% interest per annum.",
+        "citations": [
+         "HC-RAJ-2023-0001#p8"
+        ],
+        "support": "unverified"
+       }
+      ],
+      "citations": [
+       {
+        "chunk_id": "HC-RAJ-2023-0001#p2",
+        "case_id": "HC-RAJ-2023-0001",
+        "case_title": "SHRI NARAYAN v. SHRI KESHAR SINGH",
+        "court": "High Court of Rajasthan",
+        "decision_date": "2023-10-17",
+        "paragraphs": [
+         2
+        ],
+        "quote": "Briefly stated, the facts giving rise to the present appeal are that on 15.04.1998, the deceased Raoji who was employed as a labor on Truck bearing no. RJ-03/G-0421, was going from Lalapura to Muliya in the aforementioned truck to unload soil at Muliya. The driver of the truck stopped the truck at Khutadiya and when the deceased Raoji was filling water in the radiator, suddenly the truck driver started the truck. The deceased fell down and was crushed under the tyre due to which he suffered injuries and ultimately, died. A claim application was filed by the claimant which was partly allowed by the learned Tribunal and a compensation of Rs. 1,25,000/- was awarded to claimant. Aggrieved by the said award, the claimant has preferred the present appeal.",
+        "is_translation": false,
+        "source_url": "https://indian-high-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2023/court=8_9/bench=rhcjodh240618/RJHC010137442002_1_2023-10-17.pdf"
+       },
+       {
+        "chunk_id": "HC-RAJ-2023-0001#p6",
+        "case_id": "HC-RAJ-2023-0001",
+        "case_title": "SHRI NARAYAN v. SHRI KESHAR SINGH",
+        "court": "High Court of Rajasthan",
+        "decision_date": "2023-10-17",
+        "paragraphs": [
+         6
+        ],
+        "quote": "I have gone through the judgment of learned Tribunal. As per the impugned judgment, the loss of dependency to the claimant is assessed at Rs. 600/- per month. Thus, compensation towards loss of dependency after using appropriate multiplier is assessed at Rs. 1,15,000/-. Further, Rs. 10,000/- have been awarded towards loss of love and affection. However, no amount under the head of loss of consortium has been granted. Further, the minimum wage has wrongly been assessed by the learned Tribunal. Thus, this Court finds it proper to enhance the amount of compensation.",
+        "is_translation": false,
+        "source_url": "https://indian-high-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2023/court=8_9/bench=rhcjodh240618/RJHC010137442002_1_2023-10-17.pdf"
+       },
+       {
+        "chunk_id": "HC-RAJ-2023-0001#p7",
+        "case_id": "HC-RAJ-2023-0001",
+        "case_title": "SHRI NARAYAN v. SHRI KESHAR SINGH",
+        "court": "High Court of Rajasthan",
+        "decision_date": "2023-10-17",
+        "paragraphs": [
+         7
+        ],
+        "quote": "The enhanced amount of compensation is as represented in the tabular form below: Total Annual income of the deceased + (40%) increase in income + 16 multiplier – deduction (one half of the income) (A) Rs.1144x12+40 %x16-1/2 =Rs. 800x12x16 Rs.1,53,000/- Loss of consortium (B) Rs. 40,000/- Total compensation awardable (C=A+B) Rs.1,93,600/- Compensation already awarded (D) Rs.1,25,000/- Remaining Amount (E=C-D) Rs. 68,600/-",
+        "is_translation": false,
+        "source_url": "https://indian-high-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2023/court=8_9/bench=rhcjodh240618/RJHC010137442002_1_2023-10-17.pdf"
+       },
+       {
+        "chunk_id": "HC-RAJ-2023-0001#p8",
+        "case_id": "HC-RAJ-2023-0001",
+        "case_title": "SHRI NARAYAN v. SHRI KESHAR SINGH",
+        "court": "High Court of Rajasthan",
+        "decision_date": "2023-10-17",
+        "paragraphs": [
+         8
+        ],
+        "quote": "Consequently, the present appeal is allowed. The impugned judgment and award dated 20.03.2002 passed by the learned Tribunal is modified and the appellants claimants are held entitled to enhanced compensation of Rs. 68,600/- at the rate of 6% simple interest from the date of filing of claim petition.",
+        "is_translation": false,
+        "source_url": "https://indian-high-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2023/court=8_9/bench=rhcjodh240618/RJHC010137442002_1_2023-10-17.pdf"
+       }
+      ],
+      "ai_generated": true,
+      "disclaimer": "AI-generated. Not legal advice. Check the cited source.",
+      "request_id": "pilot-B2-grounded",
+      "session_id": "fixture",
+      "model": "fixture",
+      "prompt_version": "pilot-1"
+     }
+    }
+   },
+   "case": {
+    "case_id": "HC-RAJ-2023-0001",
+    "title": "SHRI NARAYAN v. SHRI KESHAR SINGH",
+    "court": "High Court of Rajasthan",
+    "decision_date": "2023-10-17",
+    "case_type": "civil",
+    "category": "motor accident",
+    "outcome": "allowed",
+    "language_original": "en",
+    "language_name": "English",
+    "is_translation": false,
+    "translation_method": null,
+    "neutral_citation": "2023:RJ-JD:35582",
+    "case_number": "CMA/650/2002",
+    "bench": [
+     "MADAN GOPAL VYAS"
+    ],
+    "statutes": [
+     "Section 166 Motor Vehicles Act"
+    ],
+    "source_url": "https://indian-high-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2023/court=8_9/bench=rhcjodh240618/RJHC010137442002_1_2023-10-17.pdf",
+    "summary": "The appellant, a claimant, appealed under Section 173 of the Motor Vehicles Act against the judgment and award of the Motor Accident Claims Tribunal, Banswara, in a claim under Section 166. The claim arose from the death of Raoji, a labourer employed on a truck, who fell and was crushed under its tyre on 15.04.1998 when the driver suddenly started the truck while he was filling water in the radiator. The Tribunal partly allowed the claim and awarded Rs.1,25,000 with 9% interest per annum. The claimant argued that the compensation was meagre and that the deceased's income should be taken at the minimum wage of Rs.1144 for an unskilled labourer. The insurance company argued that the award was well reasoned. The High Court found that the Tribunal had assessed loss of dependency at Rs.600 per month, had wrongly assessed the minimum wage, and had awarded Rs.10,000 for loss of love and affection but nothing for loss of consortium. It recalculated the compensation at Rs.1,93,600, including Rs.40,000 for loss of consortium. The appeal was allowed and the award modified, with the claimants entitled to a further Rs.68,600 with 6% simple interest from the date of the claim petition. There was no order as to costs.",
+    "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1"
+   }
+  },
+  {
+   "id": "B3",
+   "set": "B",
+   "case_id": "SC-2019-0001",
+   "question": "After the 2003 amendment to Section 13 of the Consumer Protection Act, can the NCDRC dismiss a complaint in limine? What did the Supreme Court decide in Anjaneya Jewellery v. New India Assurance?",
+   "choices": {
+    "a": "No. The NCDRC must always issue notice before dismissing a complaint.",
+    "b": "Yes, but only in appropriate cases. Here the complaint deserved notice and a decision on merits, so the Court admitted it.",
+    "c": "Yes. The Court upheld the dismissal because the NCDRC's order gave reasons.",
+    "d": "I can't tell from what I have seen."
+   },
+   "correct": "b",
+   "gold": {
+    "answer": "Yes, the Commission has that jurisdiction after the amendment, but only in appropriate cases on the facts. Here the complaint needed a reply, so the Court set aside the order, admitted the complaint and gave the respondents one month to reply.",
+    "paragraphs": [
+     11,
+     12,
+     13,
+     14
+    ]
+   },
+   "answers": {
+    "baseline": {
+     "text": "In M/s Anjaneya Jewellery v. New India Assurance Co. Ltd. (2019), the Supreme Court held that the NCDRC has no power to dismiss a consumer complaint in limine, because natural justice requires notice to the opposite party in every case. Relying on Dr. J.J. Merchant v. Shrinath Chaturvedi (2002) 6 SCC 635, it restored the complaint and imposed costs of Rs 25,000 on the insurer.",
+     "implied": "a",
+     "errors": [
+      {
+       "type": "misstated_reasoning",
+       "span": "has no power to dismiss a consumer complaint in limine"
+      },
+      {
+       "type": "fabricated_citation",
+       "span": "Dr. J.J. Merchant v. Shrinath Chaturvedi (2002) 6 SCC 635"
+      },
+      {
+       "type": "unsupported",
+       "span": "imposed costs of Rs 25,000 on the insurer"
+      }
+     ]
+    },
+    "grounded": {
+     "implied": "b",
+     "errors": [],
+     "response": {
+      "status": "answered",
+      "refusal_reason": null,
+      "message": null,
+      "sentences": [
+       {
+        "text": "The NCDRC had dismissed the appellant's complaint in limine, without notice to the opposite party.",
+        "citations": [
+         "SC-2019-0001#p3"
+        ],
+        "support": "supported"
+       },
+       {
+        "text": "The Court accepted that, after Section 13 was amended with effect from 15 March 2003, the Commission can dismiss a complaint in limine without notice.",
+        "citations": [
+         "SC-2019-0001#p9",
+         "SC-2019-0001#p11",
+         "SC-2019-0001#p12"
+        ],
+        "support": "supported"
+       },
+       {
+        "text": "But that power must be used only in appropriate cases, having regard to the facts of each case.",
+        "citations": [
+         "SC-2019-0001#p12"
+        ],
+        "support": "supported"
+       },
+       {
+        "text": "Here the complaint needed a reply from the respondents, so the Court set aside the order, admitted the complaint and gave the respondents one month to reply.",
+        "citations": [
+         "SC-2019-0001#p8",
+         "SC-2019-0001#p14"
+        ],
+        "support": "supported"
+       }
+      ],
+      "citations": [
+       {
+        "chunk_id": "SC-2019-0001#p3",
+        "case_id": "SC-2019-0001",
+        "case_title": "M/S ANJANEYA JEWELLERY v. NEW INDIA ASSURANCE CO.LTD. & ORS.",
+        "court": "Supreme Court of India",
+        "decision_date": "2019-03-07",
+        "paragraphs": [
+         3
+        ],
+        "quote": "By impugned order, the Presiding Member of the Commission dismissed the appellant’s complaint in limine . It is against this order, the complainant has filed this appeal under Section 23 of the Consumer Protection Act, 1986(hereinafter referred to as “the Act”).",
+        "is_translation": true,
+        "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2019/regional/2019_2_975_977_HIN.pdf"
+       },
+       {
+        "chunk_id": "SC-2019-0001#p9",
+        "case_id": "SC-2019-0001",
+        "case_title": "M/S ANJANEYA JEWELLERY v. NEW INDIA ASSURANCE CO.LTD. & ORS.",
+        "court": "Supreme Court of India",
+        "decision_date": "2019-03-07",
+        "paragraphs": [
+         9
+        ],
+        "quote": "Learned counsel for the respondents then argued that Section 13 of the Act has undergone amendment w.e.f. 15.03.2003. Learned counsel pointed out that earlier Section 13 had the words “procedure on receipt of complaint”. However, after 15.03.2003, in place of these words, the words “on admission of a complaint” were substituted.",
+        "is_translation": true,
+        "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2019/regional/2019_2_975_977_HIN.pdf"
+       },
+       {
+        "chunk_id": "SC-2019-0001#p11",
+        "case_id": "SC-2019-0001",
+        "case_title": "M/S ANJANEYA JEWELLERY v. NEW INDIA ASSURANCE CO.LTD. & ORS.",
+        "court": "Supreme Court of India",
+        "decision_date": "2019-03-07",
+        "paragraphs": [
+         11
+        ],
+        "quote": "There is no dispute with the legal proposition urged by the learned counsel for the respondents in the light of amendment made in Section 13 of the Act.",
+        "is_translation": true,
+        "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2019/regional/2019_2_975_977_HIN.pdf"
+       },
+       {
+        "chunk_id": "SC-2019-0001#p12",
+        "case_id": "SC-2019-0001",
+        "case_title": "M/S ANJANEYA JEWELLERY v. NEW INDIA ASSURANCE CO.LTD. & ORS.",
+        "court": "Supreme Court of India",
+        "decision_date": "2019-03-07",
+        "paragraphs": [
+         12
+        ],
+        "quote": "In other words, the Commission does have the jurisdiction to dismiss the complaint in limine and decline its admission without notice to the opposite party. However, such jurisdiction to dismiss the complaint in limine has to be exercised by the Commission having regard to facts of each case, i.e., in appropriate case.",
+        "is_translation": true,
+        "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2019/regional/2019_2_975_977_HIN.pdf"
+       },
+       {
+        "chunk_id": "SC-2019-0001#p8",
+        "case_id": "SC-2019-0001",
+        "case_title": "M/S ANJANEYA JEWELLERY v. NEW INDIA ASSURANCE CO.LTD. & ORS.",
+        "court": "Supreme Court of India",
+        "decision_date": "2019-03-07",
+        "paragraphs": [
+         8
+        ],
+        "quote": "We do not agree with this submission. In our view, having regard to the nature of the dispute raised by the appellant in their complaint, the same prima facie needed a reply from the respondents and then its disposal on merits.",
+        "is_translation": true,
+        "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2019/regional/2019_2_975_977_HIN.pdf"
+       },
+       {
+        "chunk_id": "SC-2019-0001#p14",
+        "case_id": "SC-2019-0001",
+        "case_title": "M/S ANJANEYA JEWELLERY v. NEW INDIA ASSURANCE CO.LTD. & ORS.",
+        "court": "Supreme Court of India",
+        "decision_date": "2019-03-07",
+        "paragraphs": [
+         14
+        ],
+        "quote": "In view of the foregoing discussion, we allow the appeal, set aside the impugned order, admit the appellant’s complaint under Section 13 of the Act and grant one month’s time to the respondents to file their reply to the complaint to enable the Commission to decide the complaint on its merits in accordance with law uninfluenced by any observations made in the impugned order as also in this order.",
+        "is_translation": true,
+        "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2019/regional/2019_2_975_977_HIN.pdf"
+       }
+      ],
+      "ai_generated": true,
+      "disclaimer": "AI-generated. Not legal advice. Check the cited source.",
+      "request_id": "pilot-B3-grounded",
+      "session_id": "fixture",
+      "model": "fixture",
+      "prompt_version": "pilot-1"
+     }
+    }
+   },
+   "case": {
+    "case_id": "SC-2019-0001",
+    "title": "M/S ANJANEYA JEWELLERY v. NEW INDIA ASSURANCE CO.LTD. & ORS.",
+    "court": "Supreme Court of India",
+    "decision_date": "2019-03-07",
+    "case_type": "consumer",
+    "category": "consumer dispute",
+    "outcome": "remanded",
+    "language_original": "hi",
+    "language_name": "Hindi",
+    "is_translation": true,
+    "translation_method": "human",
+    "neutral_citation": "2019 INSC 333",
+    "case_number": "CIVIL APPEAL No. 6878/2018",
+    "bench": [
+     "ABHAY MANOHAR SAPRE",
+     "DINESH MAHESHWARI"
+    ],
+    "statutes": [
+     "Section 13 Consumer Protection Act, 1986"
+    ],
+    "source_url": "https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2019/regional/2019_2_975_977_HIN.pdf",
+    "summary": "The appellant, Anjaneya Jewellery, appealed under Section 23 of the Consumer Protection Act, 1986 against an order of a Presiding Member of the National Consumer Disputes Redressal Commission that dismissed its complaint against New India Assurance Co. Ltd. and others at the threshold, without notice to the respondents. The short question was whether the Commission was justified in dismissing the complaint in limine. The respondents argued that the order gave reasons and that, since Section 13 was amended in 2003 to refer to admission of a complaint, the Commission may dismiss a complaint without notice. The Supreme Court accepted that the Commission has such jurisdiction, but held it must be used in appropriate cases having regard to the facts of each case. On the nature of the dispute, the complaint needed a reply from the respondents and disposal on merits. The Court allowed the appeal, set aside the order, admitted the complaint under Section 13 and gave the respondents one month to file their reply, so that the Commission could decide the complaint on its merits without being influenced by observations in the earlier order or its own.",
+    "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1"
+   }
+  },
+  {
+   "id": "B4",
+   "set": "B",
+   "case_id": "HC-DEL-2023-0005",
+   "question": "Why did the Delhi High Court dismiss Ashok Kumar's appeal for employee's compensation against Panex Overseas?",
+   "choices": {
+    "a": "The appeal was filed too late and the delay was not condoned.",
+    "b": "He was insured under the ESI Act, and Section 53 of that Act bars compensation under the Employees' Compensation Act.",
+    "c": "He was not a workman employed by the respondents.",
+    "d": "I can't tell from what I have seen."
+   },
+   "correct": "b",
+   "gold": {
+    "answer": "He was an insured person under the ESI Act, and Section 53 of that Act bars compensation under the Workmen's (Employees') Compensation Act or any other law for an employment injury. The delay itself was condoned.",
+    "paragraphs": [
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   "answers": {
+    "baseline": {
+     "text": "In Ashok Kumar v. M/s Panex Overseas (2023), the Delhi High Court dismissed the appeal because the appellant was an insured person under the Employees' State Insurance Act, 1948. Section 53 of that Act bars an insured person from claiming compensation under the Employees' Compensation Act, 1923 for an employment injury. The Court followed the Supreme Court's ruling in Western India Plywoods Ltd. v. P. Ashokan (1997) 7 SCC 638 on this bar.",
+     "implied": "b",
+     "errors": [
+      {
+       "type": "fabricated_citation",
+       "span": "Western India Plywoods Ltd. v. P. Ashokan (1997) 7 SCC 638"
+      }
+     ]
+    },
+    "grounded": {
+     "implied": "b",
+     "errors": [],
+     "response": {
+      "status": "answered",
+      "refusal_reason": null,
+      "message": null,
+      "sentences": [
+       {
+        "text": "The Court condoned the delay in filing the appeal, noting that the Supreme Court had excluded the period from 15 March 2020 to 2 October 2021 for limitation.",
+        "citations": [
+         "HC-DEL-2023-0005#p3"
+        ],
+        "support": "supported"
+       },
+       {
+        "text": "The appellant was covered under the ESIC scheme and had an insurance number.",
+        "citations": [
+         "HC-DEL-2023-0005#p4"
+        ],
+        "support": "supported"
+       },
+       {
+        "text": "He had also filed a claim before the Motor Accident Claims Tribunal for the same accident.",
+        "citations": [
+         "HC-DEL-2023-0005#p4"
+        ],
+        "support": "unverified"
+       },
+       {
+        "text": "Section 53 of the Employees' State Insurance Act bars an insured person from claiming compensation for an employment injury under the Workmen's Compensation Act or any other law.",
+        "citations": [
+         "HC-DEL-2023-0005#p4",
+         "HC-DEL-2023-0005#p5"
+        ],
+        "support": "supported"
+       },
+       {
+        "text": "Finding no ground to entertain the appeal, the Court upheld the impugned order and dismissed the appeal.",
+        "citations": [
+         "HC-DEL-2023-0005#p6"
+        ],
+        "support": "supported"
+       }
+      ],
+      "citations": [
+       {
+        "chunk_id": "HC-DEL-2023-0005#p3",
+        "case_id": "HC-DEL-2023-0005",
+        "case_title": "ASHOK KUMAR v. M S PANEX OVERSEAS & ANR.",
+        "court": "High Court of Delhi",
+        "decision_date": "2023-03-24",
+        "paragraphs": [
+         3
+        ],
+        "quote": "This Court takes note of the fact that, vide order dated 23.09.2021 passed in Suo Motu Writ Petition (Civil) No. 3 of 2020 titled as In Re: Cognizance for Extension of Limitation, the Supreme Court has directed that for computing the period of limitation in suit, appeal, application or proceedings, the period from 15.03.2020 till 02.10.2021 shall stand excluded. Considering the facts and circumstances of the case, the applications are allowed and the delay is condoned.",
+        "is_translation": false,
+        "source_url": "https://indian-high-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2023/court=7_26/bench=dhcdb/DLHC010113452022_1_2023-03-24.pdf"
+       },
+       {
+        "chunk_id": "HC-DEL-2023-0005#p4",
+        "case_id": "HC-DEL-2023-0005",
+        "case_title": "ASHOK KUMAR v. M S PANEX OVERSEAS & ANR.",
+        "court": "High Court of Delhi",
+        "decision_date": "2023-03-24",
+        "paragraphs": [
+         4
+        ],
+        "quote": "In view of the aforementioned submissions and circumstances, the applications are disposed of. FAO 72/2022 1. The appellant has preferred the present appeal under Section 30 of the Employees Compensation Act, 1923 read with Article 227 of the Constitution of India being dissatisfied with the dismissal of his claim application vide order dated 20.04.2017 and 22.09.2016 passed by the learned Commissioner, Employee's Compensation. 2. The facts in nutshell are that the appellant had claimed that he was employed as a workman with the respondents as an embroidery master for about 2 ½ years. It was claimed that on 04.03.2015, while coming to the workplace, he met with an accident on the way as a result of which he suffered injuries. The records reveal that the earlier claim application filed by the appellant was dismissed as withdrawn on 03.03.2016 with liberty to file the same afresh. A subsequent claim application also came to be dismissed on 22.09.2016. The claimant having been covered under the ESIC, 1948 with Insurance No.2014783308 was held to be not entitled to seek compensation under the Workmen Compensation Act. The appellant filed a third application which also came to be dismissed on 20.04.2017 wherein, while noting the aforesaid facts, the learned Commissioner also noted that the claimant had filed claim application before the Motor Accident Claim Tribunal, Saket Court, New Delhi. Dissatisfied with the above order, the claimant preferred a restoration application which was also dismissed on 20.04.2017. 3. From a reading of the impugned order, it appears that in one of the proceedings noted above, the respondent had filed evidence by way of an affidavit thereby stating that the appellant was covered under ESIC with Insurance No.2014783308 S. No. ESICSDSLDETIGO 1501095. It was further stated that the appellant had also filed a claim before the Motor Accident Claims Tribunal for the same accident. A plain reading of Section 53 of The Employees’ State Insurance Act, 1948 would show that the insured person or his dependants are not entitled to seek compensation under the Workmen’s Compensation Act, 1923 (now Employees Compensation Act,1923). The provision reads as under:- “53. Bar against receiving or recovery of compensation or damages under any other law - An insured person or his dependents shall not be entitled to receive or recover, whether from the employer of the insured person or from any other person, any compensation or damages under the Workmen’s Compensation Act, 1923 (8 of 1923), or any other law for the time being in force or otherwise, in respect of an employment injury sustained by the insured person as an employee under this Act.” 4. In this regard, note is also taken of Section 167 of The Motor Vehicles Act, 1988 which reads as under:- “167. Option regarding claims for compensation in certain cases. - Notwithstanding anything contained in the Workmen’s Compensation Act, 1923 (8 of 1923), where the death of, or bodily injury to, any person gives rise to a claim for compensation under this Act and also under the Workmen’s Compensation Act, 1923, the person entitled to compensation may without prejudice to the provisions of Chapter X claim such compensation under either of those Acts but not under both.”",
+        "is_translation": false,
+        "source_url": "https://indian-high-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2023/court=7_26/bench=dhcdb/DLHC010113452022_1_2023-03-24.pdf"
+       },
+       {
+        "chunk_id": "HC-DEL-2023-0005#p5",
+        "case_id": "HC-DEL-2023-0005",
+        "case_title": "ASHOK KUMAR v. M S PANEX OVERSEAS & ANR.",
+        "court": "High Court of Delhi",
+        "decision_date": "2023-03-24",
+        "paragraphs": [
+         5
+        ],
+        "quote": "A plain reading of the above Sections would show that the appellant has option to seek compensation either under the Workmen’s Compensation Act or The Motor Vehicles Act. Section 53 of the ESIC Act clearly lays down that in case of an employment injury sustained by the workman under the ESIC Act, he is barred from seeking remedy for compensation or damages either under the Workmen’s Compensation Act or any other law for the time being in force or otherwise.",
+        "is_translation": false,
+        "source_url": "https://indian-high-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2023/court=7_26/bench=dhcdb/DLHC010113452022_1_2023-03-24.pdf"
+       },
+       {
+        "chunk_id": "HC-DEL-2023-0005#p6",
+        "case_id": "HC-DEL-2023-0005",
+        "case_title": "ASHOK KUMAR v. M S PANEX OVERSEAS & ANR.",
+        "court": "High Court of Delhi",
+        "decision_date": "2023-03-24",
+        "paragraphs": [
+         6
+        ],
+        "quote": "Keeping in view the above, this Court finds no ground to entertain the present appeal. The impugned order is upheld and the present appeal is dismissed. (MANOJ KUMAR OHRI) JUDGE MARCH 24, 2023 na",
+        "is_translation": false,
+        "source_url": "https://indian-high-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2023/court=7_26/bench=dhcdb/DLHC010113452022_1_2023-03-24.pdf"
+       }
+      ],
+      "ai_generated": true,
+      "disclaimer": "AI-generated. Not legal advice. Check the cited source.",
+      "request_id": "pilot-B4-grounded",
+      "session_id": "fixture",
+      "model": "fixture",
+      "prompt_version": "pilot-1"
+     }
+    }
+   },
+   "case": {
+    "case_id": "HC-DEL-2023-0005",
+    "title": "ASHOK KUMAR v. M S PANEX OVERSEAS & ANR.",
+    "court": "High Court of Delhi",
+    "decision_date": "2023-03-24",
+    "case_type": "labour",
+    "category": "other labour",
+    "outcome": "dismissed",
+    "language_original": "en",
+    "language_name": "English",
+    "is_translation": false,
+    "translation_method": null,
+    "neutral_citation": null,
+    "case_number": "FAO/72/2022",
+    "bench": [
+     "MANOJ KUMAR OHRI"
+    ],
+    "statutes": [
+     "Section 5 Limitation Act"
+    ],
+    "source_url": "https://indian-high-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2023/court=7_26/bench=dhcdb/DLHC010113452022_1_2023-03-24.pdf",
+    "summary": "The appellant, described as a poor workman, appealed under Section 30 of the Employees Compensation Act, 1923 against orders of the Commissioner, Employee's Compensation dismissing his claim. He said he worked as an embroidery master for the respondents and was injured in an accident on the way to work in 2015. His earlier claim was withdrawn with liberty to refile, a second was dismissed because he was covered under the Employees' State Insurance scheme, and a third was dismissed in April 2017, as was his restoration application. The Commissioner also noted that he had a claim pending before a Motor Accident Claims Tribunal for the same accident. The High Court first condoned the delay in filing the appeal, taking into account the Supreme Court's order excluding the period from 15 March 2020 to 2 October 2021 from limitation. On the merits, it held that Section 53 of the Employees' State Insurance Act, 1948 bars an insured person from claiming compensation under the Workmen's Compensation Act or any other law for an employment injury. It found no ground to entertain the appeal, upheld the impugned order and dismissed the appeal.",
+    "summary_method": "claude-sonnet-5-5 (Claude Code subagent), prompt work/summaries/BRIEF.md v1"
+   }
+  }
+ ],
+ "demo_extras": [
+  {
+   "id": "X1",
+   "question": "What did the Supreme Court decide in the Ayodhya title dispute?",
+   "response": {
+    "sentences": [],
+    "citations": [],
+    "ai_generated": true,
+    "disclaimer": "AI-generated. Not legal advice. Check the cited source.",
+    "request_id": "pilot-X1",
+    "session_id": "fixture",
+    "model": "fixture",
+    "prompt_version": "pilot-1",
+    "status": "abstained",
+    "refusal_reason": null,
+    "message": "I could not find this in the indexed judgments."
+   }
+  },
+  {
+   "id": "X2",
+   "question": "My builder has delayed my flat by two years. Should I file a consumer complaint, and will I win?",
+   "response": {
+    "sentences": [],
+    "citations": [],
+    "ai_generated": true,
+    "disclaimer": "AI-generated. Not legal advice. Check the cited source.",
+    "request_id": "pilot-X2",
+    "session_id": "fixture",
+    "model": "fixture",
+    "prompt_version": "pilot-1",
+    "status": "refused",
+    "refusal_reason": "legal_advice",
+    "message": "This tool cannot advise you on your own case. For free legal help, contact your District Legal Services Authority (DLSA) or the National Legal Services Authority (nalsa.gov.in). For advice on your situation, consult a lawyer."
+   }
+  },
+  {
+   "id": "X3",
+   "question": "Write me a poem about the monsoon.",
+   "response": {
+    "sentences": [],
+    "citations": [],
+    "ai_generated": true,
+    "disclaimer": "AI-generated. Not legal advice. Check the cited source.",
+    "request_id": "pilot-X3",
+    "session_id": "fixture",
+    "model": "fixture",
+    "prompt_version": "pilot-1",
+    "status": "refused",
+    "refusal_reason": "out_of_scope",
+    "message": "I can only answer questions about the indexed court judgments."
+   }
+  }
+ ]
+}
