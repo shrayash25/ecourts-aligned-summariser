@@ -47,7 +47,7 @@ These rules come from the course and are traced in `docs/hci-course-context.md`.
 - **Typeface encodes provenance.**
   - Serif (Newsreader) is used only for the court's words: judgment text and quoted paragraphs.
   - Sans (Geist) is used for the AI's words and the interface. Geist Mono is used for paragraph chips (`¶7`) and paragraph numbers.
-- **Palette.** Warm stone neutrals and one emerald accent, in light and dark. Amber is kept for "Not confirmed" and for the soft highlight on the cited paragraph.
+- **Palette.** Warm stone neutrals and one yellow accent, in light and dark (dark text on yellow buttons; a darker gold for text links, for contrast). Green means only "Checked" and orange only "Not confirmed". The cited paragraph gets a soft yellow highlight.
 - **Icons are Lucide** (lucide-static 0.469.0, ISC licence), inlined in `js/util.js` so the UI still works offline. Add new icons there.
 - **The status mark is the first and most salient thing on every line.** It is an icon plus a word ("Checked" / "Not confirmed"), never colour alone `[L3-1]`.
 - **One claim per line**, with a citation chip on each. Hover or focus previews the quote; a click opens the judgment beside the answer, with the paragraph highlighted. Checking must cost less than trusting `[L20-R3]`.

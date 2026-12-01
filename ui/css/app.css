@@ -2,7 +2,8 @@
    Design rules (see docs/hci-course-context.md):
    - Geist Sans = the interface and the AI's words. Newsreader (serif) = the court's own words
      (judgment text, quoted paragraphs). Provenance stays visible in the type.
-   - Warm stone neutrals, one emerald accent. Amber only for "Not confirmed" and the cited-paragraph highlight.
+   - Warm stone neutrals, one yellow accent (dark text on yellow; darker gold for text links).
+     Green only for "Checked", orange only for "Not confirmed". Soft yellow highlight on the cited paragraph.
    - The verification mark is the first and most salient element of an answer line [L3-1].
    - Status is icon + word, never colour alone. Targets >= 44px [L13-1]. Works at 360px [L13-2]. */
 
@@ -16,21 +17,22 @@
   --ink: #1c1917;
   --ink-2: #57534e;
   --ink-3: #78716c;
-  --accent: #047857;
-  --accent-hover: #065f46;
-  --accent-wash: #ecfdf5;
-  --accent-ring: rgba(4, 120, 87, 0.18);
-  --on-accent: #ffffff;
+  --accent: #eab308;
+  --accent-hover: #ca8a04;
+  --accent-ink: #a16207;
+  --accent-wash: #fefce8;
+  --accent-ring: rgba(234, 179, 8, 0.28);
+  --on-accent: #1c1917;
   --checked: #047857;
   --checked-wash: #ecfdf5;
-  --unconf: #b45309;
-  --unconf-wash: #fffbeb;
+  --unconf: #c2410c;
+  --unconf-wash: #fff7ed;
   --danger: #b91c1c;
   --danger-wash: #fef2f2;
   --mark: #fdf1c7;
   --mark-soft: #fef7e0;
   --mark-ink: #1c1917;
-  --bar: #047857;
+  --bar: #eab308;
   --shadow-s: 0 1px 2px rgba(28, 25, 23, 0.05);
   --shadow: 0 1px 2px rgba(28, 25, 23, 0.04), 0 4px 16px -4px rgba(28, 25, 23, 0.08);
   --shadow-l: 0 2px 4px rgba(28, 25, 23, 0.04), 0 16px 40px -8px rgba(28, 25, 23, 0.16);
@@ -68,21 +70,22 @@
     --ink: #fafaf9;
     --ink-2: #d6d3d1;
     --ink-3: #a8a29e;
-    --accent: #34d399;
-    --accent-hover: #6ee7b7;
-    --accent-wash: rgba(52, 211, 153, 0.1);
-    --accent-ring: rgba(52, 211, 153, 0.25);
-    --on-accent: #052e16;
+    --accent: #facc15;
+    --accent-hover: #fde047;
+    --accent-ink: #facc15;
+    --accent-wash: rgba(250, 204, 21, 0.1);
+    --accent-ring: rgba(250, 204, 21, 0.25);
+    --on-accent: #1c1917;
     --checked: #34d399;
     --checked-wash: rgba(52, 211, 153, 0.1);
-    --unconf: #fbbf24;
-    --unconf-wash: rgba(251, 191, 36, 0.1);
+    --unconf: #fb923c;
+    --unconf-wash: rgba(251, 146, 60, 0.1);
     --danger: #f87171;
     --danger-wash: rgba(248, 113, 113, 0.1);
     --mark: rgba(251, 191, 36, 0.16);
     --mark-soft: rgba(251, 191, 36, 0.09);
     --mark-ink: #fef3c7;
-    --bar: #34d399;
+    --bar: #facc15;
     --shadow-s: 0 1px 2px rgba(0, 0, 0, 0.4);
     --shadow: 0 1px 2px rgba(0, 0, 0, 0.4), 0 4px 16px -4px rgba(0, 0, 0, 0.5);
     --shadow-l: 0 2px 4px rgba(0, 0, 0, 0.4), 0 16px 40px -8px rgba(0, 0, 0, 0.7);
@@ -100,21 +103,22 @@
   --ink: #fafaf9;
   --ink-2: #d6d3d1;
   --ink-3: #a8a29e;
-  --accent: #34d399;
-  --accent-hover: #6ee7b7;
-  --accent-wash: rgba(52, 211, 153, 0.1);
-  --accent-ring: rgba(52, 211, 153, 0.25);
-  --on-accent: #052e16;
+  --accent: #facc15;
+  --accent-hover: #fde047;
+  --accent-ink: #facc15;
+  --accent-wash: rgba(250, 204, 21, 0.1);
+  --accent-ring: rgba(250, 204, 21, 0.25);
+  --on-accent: #1c1917;
   --checked: #34d399;
   --checked-wash: rgba(52, 211, 153, 0.1);
-  --unconf: #fbbf24;
-  --unconf-wash: rgba(251, 191, 36, 0.1);
+  --unconf: #fb923c;
+  --unconf-wash: rgba(251, 146, 60, 0.1);
   --danger: #f87171;
   --danger-wash: rgba(248, 113, 113, 0.1);
   --mark: rgba(251, 191, 36, 0.16);
   --mark-soft: rgba(251, 191, 36, 0.09);
   --mark-ink: #fef3c7;
-  --bar: #34d399;
+  --bar: #facc15;
   --shadow-s: 0 1px 2px rgba(0, 0, 0, 0.4);
   --shadow: 0 1px 2px rgba(0, 0, 0, 0.4), 0 4px 16px -4px rgba(0, 0, 0, 0.5);
   --shadow-l: 0 2px 4px rgba(0, 0, 0, 0.4), 0 16px 40px -8px rgba(0, 0, 0, 0.7);
@@ -140,11 +144,11 @@ body {
 }
 h1, h2, h3, h4 { line-height: 1.2; margin: 0; font-weight: 600; letter-spacing: -0.015em; }
 p { margin: 0; }
-a { color: var(--accent); text-decoration: none; }
-a:hover { color: var(--accent-hover); text-decoration: underline; text-underline-offset: 0.2em; }
+a { color: var(--accent-ink); text-decoration: none; }
+a:hover { color: var(--ink); text-decoration: underline; text-underline-offset: 0.2em; }
 button, input, select, textarea { font: inherit; color: inherit; }
 ::selection { background: var(--accent-ring); }
-:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 6px; }
+:focus-visible { outline: 2px solid var(--accent-ink); outline-offset: 2px; border-radius: 6px; }
 .visually-hidden {
   position: absolute !important; width: 1px; height: 1px; overflow: hidden;
   clip: rect(0 0 0 0); white-space: nowrap;
@@ -178,7 +182,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
   transition: background-color 120ms ease, color 120ms ease;
 }
 .icon-btn:hover { background: var(--surface-2); color: var(--ink); }
-.icon-btn[aria-pressed="true"] { color: var(--accent); background: var(--accent-wash); }
+.icon-btn[aria-pressed="true"] { color: var(--accent-ink); background: var(--accent-wash); }
 .icon-btn svg { width: 18px; height: 18px; }
 
 /* ---------- App shell ---------- */
@@ -214,7 +218,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
   border: 1px solid var(--border); border-radius: 999px; color: var(--ink-2); font-size: var(--fs-0);
   font-weight: 500; background: var(--surface); cursor: pointer;
 }
-.mode-pill::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--unconf); }
+.mode-pill::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--accent); }
 .mode-pill[data-mode="live"]::before { background: var(--checked); }
 .mode-pill:hover { border-color: var(--border-strong); color: var(--ink); }
 @media (max-width: 760px) {
@@ -326,7 +330,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
   transition: background-color 120ms ease, border-color 120ms ease, color 120ms ease;
 }
 .cite::after { content: ""; position: absolute; inset: -11px -2px; } /* bigger hit area without bigger chip [L13-1] */
-.cite:hover, .cite[aria-expanded="true"] { background: var(--mark-soft); color: var(--ink); border-color: var(--unconf); }
+.cite:hover, .cite[aria-expanded="true"] { background: var(--mark-soft); color: var(--ink); border-color: var(--accent); }
 .cite--tr::before { content: "Tr"; font-family: var(--font-ui); font-size: 0.65rem; font-weight: 600; color: var(--ink-3); border-right: 1px solid var(--border-strong); padding-right: 4px; margin-right: 1px; }
 
 .answer__foot { border-top: 1px solid var(--border); background: var(--surface-2); padding: 10px 18px 12px; display: grid; gap: 6px; }
@@ -347,7 +351,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
 }
 @keyframes pop { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
 .popover__head { color: var(--ink-3); font-size: var(--fs-0); margin-bottom: 8px; }
-.popover__quote { font-family: var(--font-court); font-size: 1rem; line-height: 1.6; max-height: 12.5em; overflow: hidden; border-left: 2px solid color-mix(in srgb, var(--unconf) 55%, transparent); padding-left: 12px; }
+.popover__quote { font-family: var(--font-court); font-size: 1rem; line-height: 1.6; max-height: 12.5em; overflow: hidden; border-left: 2px solid var(--accent); padding-left: 12px; }
 .popover__hint { margin-top: 10px; color: var(--ink-3); font-size: var(--fs-0); }
 
 /* Answer states: every outcome is designed [L12-1, L19-2] */
@@ -394,7 +398,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
 }
 .scope-chip button {
   border: 0; background: transparent; cursor: pointer; min-width: 28px; min-height: 26px; padding: 0 8px; border-radius: 999px;
-  color: var(--accent); font-weight: 500; font-size: var(--fs-0); display: inline-grid; place-items: center;
+  color: var(--accent-ink); font-weight: 500; font-size: var(--fs-0); display: inline-grid; place-items: center;
 }
 .scope-chip button:hover { background: var(--surface-3); }
 .scope-chip button svg { width: 14px; height: 14px; }
@@ -435,11 +439,11 @@ button, input, select, textarea { font: inherit; color: inherit; }
 }
 .para__n { text-align: right; color: var(--ink-3); font-family: var(--font-mono); font-size: 0.75rem; line-height: 1.8rem; font-variant-numeric: tabular-nums; }
 .para--preamble { color: var(--ink-3); font-size: var(--fs-1); }
-.para--cited .para__n { color: var(--unconf); font-weight: 600; }
+.para--cited .para__n { color: var(--accent-ink); font-weight: 600; }
 .para--focus { scroll-margin-top: 24px; }
 /* The highlighter: line-by-line marker on the cited paragraph */
 .hl { background: var(--mark); color: var(--mark-ink); box-decoration-break: clone; -webkit-box-decoration-break: clone; padding: 0.06em 0.16em; border-radius: 0.2em; }
-.para--cited { box-shadow: inset 2px 0 0 color-mix(in srgb, var(--unconf) 55%, transparent); }
+.para--cited { box-shadow: inset 2px 0 0 var(--accent); }
 .para--gold .para__n::after { content: "gold"; display: block; font-family: var(--font-ui); font-size: 0.6rem; color: var(--checked); }
 .source__foot { border-top: 1px solid var(--border); padding: 8px 20px; display: flex; gap: 8px; flex-wrap: wrap; align-items: center; font-size: var(--fs-0); color: var(--ink-3); }
 .source__empty { padding: 32px 20px; color: var(--ink-2); }
@@ -447,7 +451,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .find input { flex: 1; min-height: 36px; border: 1px solid var(--border-strong); border-radius: var(--radius-s); padding: 0 12px; background: var(--surface); font-size: var(--fs-1); }
 .find input:focus { outline: none; border-color: var(--ink-3); box-shadow: 0 0 0 3px var(--accent-ring); }
 .find .btn { min-height: 36px; }
-mark.find-hit { background: var(--accent-wash); color: inherit; outline: 1px solid var(--accent); border-radius: 2px; }
+mark.find-hit { background: var(--accent-wash); color: inherit; outline: 1px solid var(--accent-ink); border-radius: 2px; }
 
 /* ---------- Browse cases & stats ---------- */
 .page { padding: 40px 20px 64px; max-width: 1120px; margin: 0 auto; }
@@ -494,7 +498,7 @@ mark.find-hit { background: var(--accent-wash); color: inherit; outline: 1px sol
 .about details { border-top: 1px solid var(--border); }
 .about details:last-of-type { border-bottom: 1px solid var(--border); }
 .about details > summary { cursor: pointer; padding: 16px 0; font-weight: 500; min-height: 44px; }
-.about details > summary:hover { color: var(--accent); }
+.about details > summary:hover { color: var(--accent-ink); }
 .about details > div { padding: 0 0 18px; display: grid; gap: 10px; color: var(--ink-2); }
 .about ol, .about ul { margin: 0; padding-left: 22px; }
 .pending { border: 1px dashed var(--border-strong); border-radius: var(--radius-s); padding: 10px 12px; color: var(--ink-2); }
@@ -513,10 +517,10 @@ fieldset { border: 0; margin: 0; padding: 0; display: grid; gap: 6px; }
 legend { font-weight: 500; font-size: var(--fs-1); margin-bottom: 6px; }
 .choice { display: flex; gap: 10px; align-items: flex-start; min-height: 44px; padding: 10px 12px; border: 1px solid var(--border); border-radius: var(--radius-s); cursor: pointer; font-size: var(--fs-1); transition: border-color 120ms ease, background-color 120ms ease; }
 .choice:hover { background: var(--surface-2); }
-.choice input { margin-top: 3px; width: 16px; height: 16px; flex: none; accent-color: var(--accent); }
-.choice:has(input:checked) { border-color: var(--accent); background: var(--accent-wash); }
+.choice input { margin-top: 3px; width: 16px; height: 16px; flex: none; accent-color: var(--accent-ink); }
+.choice:has(input:checked) { border-color: var(--accent-ink); background: var(--accent-wash); }
 .toggle { display: flex; gap: 10px; align-items: flex-start; font-size: var(--fs-1); }
-.toggle input { width: 18px; height: 18px; margin-top: 2px; accent-color: var(--accent); }
+.toggle input { width: 18px; height: 18px; margin-top: 2px; accent-color: var(--accent-ink); }
 .hint { color: var(--ink-3); font-size: var(--fs-0); }
 .toast {
   position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%); z-index: 60;
@@ -547,8 +551,8 @@ legend { font-weight: 500; font-size: var(--fs-1); margin-bottom: 6px; }
 .likert { display: grid; grid-template-columns: repeat(var(--n, 5), minmax(0, 1fr)); gap: 6px; }
 .likert label { display: grid; justify-items: center; gap: 4px; text-align: center; font-size: var(--fs-0); color: var(--ink-2); padding: 8px 2px; border: 1px solid var(--border); border-radius: var(--radius-s); cursor: pointer; min-height: 44px; background: var(--surface); }
 .likert label:hover { background: var(--surface-2); }
-.likert label:has(input:checked) { border-color: var(--accent); background: var(--accent-wash); color: var(--ink); }
-.likert input { accent-color: var(--accent); width: 16px; height: 16px; }
+.likert label:has(input:checked) { border-color: var(--accent-ink); background: var(--accent-wash); color: var(--ink); }
+.likert input { accent-color: var(--accent-ink); width: 16px; height: 16px; }
 .likert-ends { display: flex; justify-content: space-between; font-size: var(--fs-0); color: var(--ink-3); }
 .q-item { display: grid; gap: 8px; padding: 16px 0; border-bottom: 1px solid var(--border); }
 .q-item__text { font-weight: 500; }

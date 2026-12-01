@@ -189,7 +189,7 @@ The first build was judged visually weak: heavy type, dense colour, hand-drawn i
 | **Refresh tokens, type and icons; keep every interaction rule** | Cleaner, calmer, more premium; no change to what the study measures | Atkinson Hyperlegible's low-vision design is lost |
 
 - **Chosen:** Geist Sans for the interface and the AI's words; Newsreader (serif) only for the court's words, so provenance stays visible in the type (D15 kept in spirit); Geist Mono for paragraph chips.
-- **Palette:** warm stone neutrals with one emerald accent; amber only for "Not confirmed" and a softer highlight on the cited paragraph (replaces navy, royal blue and the bright yellow marker of D16).
+- **Palette:** warm stone neutrals with one yellow accent (dark text on yellow; darker gold for text links, for contrast); green only for "Checked", orange only for "Not confirmed"; a softer yellow highlight on the cited paragraph (replaces navy, royal blue and the bright marker of D16). Emerald was tried first and replaced by yellow on request.
 - **Icons:** Lucide, inlined so the UI still works offline (D4 kept).
 - **Unchanged:** status mark first, icon + word, one claim per line, no streaming, persistent disclaimer, 44 px targets on touch, both themes, reduced motion.
 - **Trade-off:** Geist is less purpose-built for low vision than Atkinson; the text-size setting stays.
