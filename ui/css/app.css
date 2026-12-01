@@ -262,7 +262,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
   margin-right: auto; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
   font-size: var(--fs-1); font-weight: 500; color: var(--ink-2);
 }
-.chat-bar .btn { min-height: 34px; padding: 0 10px; font-size: var(--fs-0); }
+.chat-bar .btn { min-height: 34px; padding: 0 10px; font-size: var(--fs-0); white-space: nowrap; flex: none; }
 @media (max-width: 760px) { .chat-bar .btn { min-height: 44px; } }
 
 /* ---------- Empty state / onboarding ---------- */
@@ -622,4 +622,20 @@ dialog.sheet[open] { display: flex; animation: slide-in 180ms ease-out; }
 .chat-list__item[aria-current="true"] { background: var(--surface-3); }
 .chat-list__title { font-size: var(--fs-1); font-weight: 500; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .chat-list__meta { font-size: var(--fs-0); color: var(--ink-3); }
+
+/* ---------- Chat-style answer: prose first, checks below ---------- */
+.reply { display: grid; gap: 12px; }
+.prose { font-size: var(--fs-2); line-height: 1.7; color: var(--ink); display: grid; gap: 10px; padding: 0 2px; }
+.prose p { margin: 0; }
+.prose .cite { vertical-align: 0.08em; }
+.prose__s--unverified { text-decoration: underline dotted var(--unconf); text-underline-offset: 4px; text-decoration-thickness: 1.5px; }
+.prose__gap { display: flex; gap: 8px; align-items: flex-start; color: var(--ink-3); font-size: var(--fs-1); }
+.prose__gap svg { width: 16px; height: 16px; margin-top: 3px; flex: none; }
+.checks > .checks__summary {
+  padding: 12px 18px; cursor: pointer; font-size: var(--fs-1); color: var(--ink-2);
+  border-bottom: 1px solid transparent; min-height: 44px;
+}
+.checks[open] > .checks__summary { border-bottom-color: var(--border); }
+.checks__summary:hover { color: var(--ink); }
+.checks__summary .mark { margin-right: 4px; }
 

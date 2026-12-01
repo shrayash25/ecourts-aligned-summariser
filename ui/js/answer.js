@@ -16,8 +16,40 @@ const LEGAL_AID = () =>
     ),
   );
 
-/** Grounded answer card: the "chat with receipts" design (direction B). */
+/** The answer as normal chat text: sentences flow as paragraphs, each with its paragraph chips.
+ *  "Not confirmed" sentences keep a dotted underline, so the check is still visible in the prose. */
+function renderProse(resp, cites, single, ctx) {
+  const prose = h("div", { class: "prose" });
+  const per = 3;
+  for (let start = 0; start < resp.sentences.length; start += per) {
+    const p = h("p", {});
+    resp.sentences.slice(start, start + per).forEach((s, k) => {
+      const i = start + k;
+      const chips = s.citations.map((id) => cites.get(id)).filter(Boolean).map((c) => citeChip(c, single, i, ctx));
+      const span = h("span", {
+        class: `prose__s${s.support === "supported" ? "" : " prose__s--unverified"}`,
+        title: s.support === "supported" ? null : "Not confirmed against its paragraph. Check the source before relying on it.",
+      }, s.text);
+      p.append(span, " ", ...chips, " ");
+    });
+    prose.append(p);
+  }
+  if (resp.not_covered) {
+    prose.append(h("p", { class: "prose__gap" }, svg("info"), h("span", {}, `Not in the judgments I found: ${resp.not_covered}`)));
+  }
+  return prose;
+}
+
+/** Grounded answer card: the "chat with receipts" design (direction B). With ctx.prose, a normal
+ *  chat answer comes first and the per-sentence checks follow in a collapsible card. */
 export function renderAnswer(resp, ctx = {}) {
+  if (ctx.prose && !ctx.verifyFirst) {
+    const cites = new Map((resp.citations || []).map((c) => [c.chunk_id, c]));
+    const single = new Set((resp.citations || []).map((c) => c.case_id)).size === 1;
+    const wrap = h("div", { class: "reply" }, renderProse(resp, cites, single, ctx));
+    wrap.append(renderAnswer(resp, { ...ctx, prose: false, collapsible: true }));
+    return wrap;
+  }
   const log = ctx.log || (() => {});
   const cites = new Map((resp.citations || []).map((c) => [c.chunk_id, c]));
   const caseIds = [...new Set((resp.citations || []).map((c) => c.case_id))];
@@ -72,10 +104,20 @@ export function renderAnswer(resp, ctx = {}) {
     }
     list.append(row);
   });
-  card.append(list);
-
   const checked = resp.sentences.filter((s) => s.support === "supported").length;
   const n = resp.sentences.length;
+  if (ctx.collapsible) {
+    const all = checked === n;
+    const checks = h("details", { class: "checks", open: true },
+      h("summary", { class: "checks__summary" },
+        h("span", { class: `mark ${all ? "mark--supported" : "mark--unverified"}` }, svg(all ? "check" : "open"), all ? "Checked" : `${checked} of ${n} checked`),
+        h("span", {}, `How each sentence was checked against the judgment`)),
+      list);
+    card.append(checks);
+  } else {
+    card.append(list);
+  }
+
   const foot = h("footer", { class: "answer__foot" },
     h("p", { class: "tally" },
       `${n} ${n === 1 ? "sentence" : "sentences"}. ${checked === n ? (n === 1 ? "It was" : "All were") : `${checked} of ${n} were`} checked against the judgment.`),
@@ -178,6 +220,9 @@ function deepDive(resp) {
 
 /** Non-answer states. Each says what happened, why, and what to do next [L11-4, L12-1]. */
 export function renderState(resp, ctx = {}) {
+  if (resp.status === "chat") {
+    return h("div", { class: "reply" }, h("div", { class: "prose" }, h("p", {}, resp.message || "")));
+  }
   const wrap = h("article", { class: "answer", dataset: { status: resp.status } });
   if (resp.status === "abstained") {
     // Show whatever the message adds after the title sentence (for example the demo-mode note).
