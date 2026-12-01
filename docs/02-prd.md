@@ -239,7 +239,7 @@ One folder per case: `cases/<case_id>/`. The full delivery rules for the documen
 5. The LLM is a free API tier. No paid service is required to run or evaluate the system (R39).
 6. Automated tests run offline. They use small fixtures and a stub LLM, and make no network calls.
 7. Error rates are measured claim by claim by independent AI judges against the source text. Fluency impressions alone are not enough (R34). This does not meet the brief's call for validation by someone with legal training; see section 9.
-8. The corpus is 200 cases: 140 English and 60 regional-language. For each regional case the RAG workstream receives only the English machine translation, and the citation list taken from the original (R38).
+8. The corpus is 200 cases: 140 English and 60 regional-language. The translated cases come from nine languages, and the metadata records each as a human translation. Most cases (130 of 200) are Supreme Court judgments. For each regional case the RAG workstream receives only the English translation, and the citation list taken from the original (R38).
 9. The RAG workstream works in English only: indexing, questions and answers (R6, R14). Case citations, party names and statute references are never rewritten in answers.
 10. The RAG workstream does not change case packages. Problems go back to the documents workstream through the validation report.
 
@@ -300,5 +300,6 @@ One folder per case: `cases/<case_id>/`. The full delivery rules for the documen
 
 1. **No validation by people with legal training.** The brief requires that summaries be validated against the source by someone with legal training. In this project, independent AI judges do all scoring (R34), and no person with legal training checks the results. The reported error rates are therefore AI-judged, not human-validated.
 2. **Possible under-reporting of errors.** AI judges can share blind spots with the model that wrote the answers, even across model families. Errors that all models miss in the same way will not appear in the reported rates. The judge agreement (kappa) shows consistency between judges, not correctness.
-3. **Machine translation.** The 60 regional cases are machine-translated, and the RAG workstream sees only the translation. R38 checks that the listed citations survive. It does not check that the meaning of the rest of the text survives, so answers drawn from translated paragraphs can carry translation errors. The `is_translation` flag on each citation tells the user when this applies.
+3. **Translation.** The 60 regional cases are English translations, recorded as human translations, and the RAG workstream sees only the translation. R38 checks that the listed citations survive. It does not check that the meaning of the rest of the text survives, so answers drawn from translated paragraphs can carry translation errors. The `is_translation` flag on each citation tells the user when this applies.
 4. **Free API tier.** Rate limits and provider terms can change. This can slow evaluation runs, and it can change model behaviour between runs.
+5. **Corpus skew.** 130 of the 200 cases are Supreme Court judgments. Results describe this sample, not Indian courts in general.

@@ -60,6 +60,6 @@ flowchart LR
 
 - **Cross-case mixing:** the chatbot searches all 200 cases, so it can attribute a holding from one case to another.
 - **Free API tiers** have rate limits and can change terms. Evaluation runs need caching and batching.
-- **Machine translation** can alter or drop citations in the 60 translated cases. The citation list in metadata, taken from the original, is the check.
+- **Translation** can alter or drop citations in the 60 translated cases. The citation list in metadata, taken from the original, is the check.
 - **AI-only scoring** may under-report errors that the judges share with the generator. It also does not meet the brief's call for legal-trained validation unless a human sample is added.
 - **Sensitive content:** some public judgments still name victims or juveniles. These must be excluded.
