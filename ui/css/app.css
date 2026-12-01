@@ -37,6 +37,7 @@
   --shadow: 0 1px 2px rgba(28, 25, 23, 0.04), 0 4px 16px -4px rgba(28, 25, 23, 0.08);
   --shadow-l: 0 2px 4px rgba(28, 25, 23, 0.04), 0 16px 40px -8px rgba(28, 25, 23, 0.16);
   --backdrop: rgba(28, 25, 23, 0.4);
+  --select-chevron: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2378716c' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
 
   --font-ui: "Geist", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   --font-court: "Newsreader", "Source Serif 4", Georgia, "Times New Roman", serif;
@@ -90,6 +91,7 @@
     --shadow: 0 1px 2px rgba(0, 0, 0, 0.4), 0 4px 16px -4px rgba(0, 0, 0, 0.5);
     --shadow-l: 0 2px 4px rgba(0, 0, 0, 0.4), 0 16px 40px -8px rgba(0, 0, 0, 0.7);
     --backdrop: rgba(0, 0, 0, 0.6);
+    --select-chevron: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23a8a29e' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
     color-scheme: dark;
   }
 }
@@ -123,6 +125,7 @@
   --shadow: 0 1px 2px rgba(0, 0, 0, 0.4), 0 4px 16px -4px rgba(0, 0, 0, 0.5);
   --shadow-l: 0 2px 4px rgba(0, 0, 0, 0.4), 0 16px 40px -8px rgba(0, 0, 0, 0.7);
   --backdrop: rgba(0, 0, 0, 0.6);
+  --select-chevron: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23a8a29e' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
   color-scheme: dark;
 }
 
@@ -480,7 +483,7 @@ mark.find-hit { background: var(--accent-wash); color: inherit; outline: 1px sol
 .field { display: grid; gap: 6px; font-size: var(--fs-0); color: var(--ink-2); font-weight: 500; }
 .field input, .field select, .field textarea {
   min-height: 40px; border: 1px solid var(--border-strong); border-radius: var(--radius-s); padding: 0 12px;
-  background: var(--surface); font-size: var(--fs-1); color: var(--ink); font-weight: 400; box-shadow: var(--shadow-s);
+  background-color: var(--surface); font-size: var(--fs-1); color: var(--ink); font-weight: 400; box-shadow: var(--shadow-s);
 }
 .field input:focus, .field select:focus, .field textarea:focus { outline: none; border-color: var(--ink-3); box-shadow: 0 0 0 3px var(--accent-ring); }
 .field textarea { padding: 10px 12px; min-height: 88px; }
@@ -578,7 +581,7 @@ legend { font-weight: 500; font-size: var(--fs-1); margin-bottom: 6px; }
 .table th { color: var(--ink-3); font-weight: 500; font-size: var(--fs-0); }
 .claim-label { display: grid; gap: 8px; padding: 14px 0; border-bottom: 1px solid var(--border); }
 .claim-label__text { font-size: var(--fs-2); }
-.claim-label select { min-height: 40px; border: 1px solid var(--border-strong); border-radius: var(--radius-s); padding: 0 10px; background: var(--surface); }
+.claim-label select { min-height: 40px; border: 1px solid var(--border-strong); border-radius: var(--radius-s); padding: 0 10px; background-color: var(--surface); }
 .notice { border: 1px solid var(--border); background: var(--surface-2); border-radius: var(--radius-s); padding: 12px 14px; color: var(--ink-2); font-size: var(--fs-1); }
 .notice--warn { border-color: color-mix(in srgb, var(--unconf) 35%, transparent); background: var(--unconf-wash); color: var(--ink); }
 
@@ -638,4 +641,15 @@ dialog.sheet[open] { display: flex; animation: slide-in 180ms ease-out; }
 .checks[open] > .checks__summary { border-bottom-color: var(--border); }
 .checks__summary:hover { color: var(--ink); }
 .checks__summary .mark { margin-right: 4px; }
+
+/* Selects: our own chevron, inset from the edge, in place of the browser's arrow */
+select {
+  -webkit-appearance: none; appearance: none;
+  background-image: var(--select-chevron);
+  background-repeat: no-repeat;
+  background-position: right 14px center;
+  background-size: 16px 16px;
+  padding-right: 42px !important;
+  cursor: pointer;
+}
 
