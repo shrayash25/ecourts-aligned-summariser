@@ -11,6 +11,7 @@ Vector search is an exact scan; for a corpus of a few hundred judgments this is 
 more accurate than an approximate index.
 """
 
+import math
 from dataclasses import dataclass
 from datetime import date
 from typing import Protocol
@@ -60,11 +61,42 @@ class Reranker(Protocol):
     def rerank(self, question: str, chunks: list[RetrievedChunk]) -> list[RetrievedChunk]: ...
 
 
+# Words that frame a question but say nothing about its subject. Kept out of the keyword
+# query only (not the embedder): in an OR-query they match many chunks and bury the words
+# that matter, such as party names. Postgres FTS has no IDF to discount them.
+QUESTION_FILLER = frozenset(
+    [
+        "tell",
+        "me",
+        "explain",
+        "describe",
+        "summarise",
+        "summarize",
+        "summary",
+        "know",
+        "please",
+        "give",
+        "show",
+        "vs",
+        "versus",
+        "case",
+        "cases",
+        "judgment",
+        "judgement",
+    ]
+)
+
+
 def keyword_query(question: str) -> str | None:
     """OR-query of the content words, or None if the question has none."""
     words: list[str] = []
     for tok in word_tokens(question.lower()):
-        if len(tok) > 1 and tok not in STOPWORDS and tok not in words:
+        if (
+            len(tok) > 1
+            and tok not in STOPWORDS
+            and tok not in QUESTION_FILLER
+            and tok not in words
+        ):
             words.append(tok)
     return " | ".join(words) if words else None
 
@@ -124,8 +156,15 @@ class Retriever:
     def _vector_hits(
         self, s: Session, question: str, where: list[ColumnElement[bool]]
     ) -> list[tuple[str, float]]:
-        """(chunk_id, cosine similarity), best first."""
-        vec = self.embedder.embed_query(question).tolist()
+        """(chunk_id, cosine similarity), best first.
+
+        A question with no content words embeds to the zero vector. Its cosine distance is
+        undefined (NaN), and NaN would slip past the weak-evidence check, so it has no hits.
+        """
+        query = self.embedder.embed_query(question)
+        if not query.any():
+            return []
+        vec = query.tolist()
         dist = Chunk.embedding.cosine_distance(vec)
         stmt = (
             select(Chunk.chunk_id, dist)
@@ -134,7 +173,8 @@ class Retriever:
             .order_by(dist, Chunk.chunk_id)
             .limit(self.candidates)
         )
-        return [(cid, 1.0 - float(d)) for cid, d in s.execute(stmt).all()]
+        hits = [(cid, 1.0 - float(d)) for cid, d in s.execute(stmt).all()]
+        return [(cid, sim) for cid, sim in hits if math.isfinite(sim)]
 
     def search(
         self, question: str, *, filters: Filters | None = None, top_k: int = 8
@@ -195,3 +235,50 @@ class Retriever:
         if self.reranker:
             results = self.reranker.rerank(question, results)
         return results[:top_k]
+
+    def case_overview(self, case_id: str, *, top_k: int = 8) -> list[RetrievedChunk]:
+        """The opening and closing chunks of one judgment, in paragraph order.
+
+        Used in single-case mode when the question has nothing to search on ("summarise
+        this"): the facts are usually at the start and the decision at the end.
+        """
+        with Session(self.engine) as s:
+            rows = list(
+                s.execute(
+                    select(
+                        Chunk,
+                        Case.title,
+                        Case.court,
+                        Case.decision_date,
+                        Case.source_url,
+                        Case.language_original,
+                        Case.outcome,
+                    )
+                    .join(Case, Case.case_id == Chunk.case_id)
+                    .where(Chunk.case_id == case_id)
+                    .order_by(Chunk.para_from, Chunk.chunk_id)
+                ).all()
+            )
+        if len(rows) > top_k:
+            head = (top_k + 1) // 2
+            rows = rows[:head] + rows[len(rows) - (top_k - head) :]
+        return [
+            RetrievedChunk(
+                chunk_id=chunk.chunk_id,
+                case_id=chunk.case_id,
+                case_title=title,
+                court=court,
+                decision_date=decided,
+                source_url=url,
+                para_from=chunk.para_from,
+                para_to=chunk.para_to,
+                text=chunk.text,
+                is_translation=lang != "en",
+                outcome=outcome,
+                score=0.0,
+                similarity=None,
+                keyword_rank=None,
+                vector_rank=None,
+            )
+            for chunk, title, court, decided, url, lang, outcome in rows
+        ]

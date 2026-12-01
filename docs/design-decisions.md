@@ -179,6 +179,21 @@ Options: one generic error message, vs a designed screen for each outcome.
 - **Why one bold element:** attention should go to the evidence; everything else stays quiet `[L3-1]`.
 - **Dark mode:** a designed palette, not an automatic inversion, with a darker highlighter that keeps text readable.
 
+### D16a. Visual refresh: cleaner and more minimal
+
+The first build was judged visually weak: heavy type, dense colour, hand-drawn icons.
+
+| Option | Pros | Cons |
+|---|---|---|
+| Keep the first look | No work | Looked unfinished; hurt first impressions |
+| **Refresh tokens, type and icons; keep every interaction rule** | Cleaner, calmer, more premium; no change to what the study measures | Atkinson Hyperlegible's low-vision design is lost |
+
+- **Chosen:** Geist Sans for the interface and the AI's words; Newsreader (serif) only for the court's words, so provenance stays visible in the type (D15 kept in spirit); Geist Mono for paragraph chips.
+- **Palette:** warm stone neutrals with one yellow accent (dark text on yellow; darker gold for text links, for contrast); green only for "Checked", orange only for "Not confirmed"; a softer yellow highlight on the cited paragraph (replaces navy, royal blue and the bright marker of D16). Emerald was tried first and replaced by yellow on request.
+- **Icons:** Lucide, inlined so the UI still works offline (D4 kept).
+- **Unchanged:** status mark first, icon + word, one claim per line, no streaming, persistent disclaimer, 44 px targets on touch, both themes, reduced motion.
+- **Trade-off:** Geist is less purpose-built for low vision than Atkinson; the text-size setting stays.
+
 ### D17. Accessibility and phones
 
 - 44 px minimum touch targets; finger ≈ 45–57 px, thumb ≈ 72 px `[L13-1]`.

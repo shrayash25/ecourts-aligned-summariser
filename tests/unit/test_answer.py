@@ -132,6 +132,10 @@ class FakeRetriever:
         self.calls.append((question, filters))
         return self.chunks[:top_k]
 
+    def case_overview(self, case_id, *, top_k=8):
+        self.calls.append((f"overview:{case_id}", None))
+        return [c for c in self.chunks if c.case_id == case_id][:top_k]
+
 
 class FakeLLM:
     model = "fake-model"

@@ -5,6 +5,8 @@ similarity is below a threshold. The threshold depends on the embedder and must 
 calibrated on the real corpus with the unanswerable test questions (R32).
 """
 
+import math
+
 from ecourts_rag.retrieval.search import RetrievedChunk
 
 
@@ -13,5 +15,9 @@ def evidence_is_weak(chunks: list[RetrievedChunk], min_similarity: float) -> boo
         return True
     if any(c.keyword_rank is not None for c in chunks):
         return False
-    best = max((c.similarity for c in chunks if c.similarity is not None), default=0.0)
+    # NaN never counts as evidence: `NaN < threshold` is False and would pass the check.
+    sims = [
+        c.similarity for c in chunks if c.similarity is not None and math.isfinite(c.similarity)
+    ]
+    best = max(sims, default=0.0)
     return best < min_similarity

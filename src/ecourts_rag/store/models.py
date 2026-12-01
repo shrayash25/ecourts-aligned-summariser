@@ -107,9 +107,17 @@ class Chunk(Base):
     para_from: Mapped[int] = mapped_column(Integer)
     para_to: Mapped[int] = mapped_column(Integer)
     text: Mapped[str] = mapped_column(Text)
+    # The case title. Judgments say "the appellant", not the party names, so a question that
+    # names the parties only finds the case if the title is part of the keyword index.
+    context: Mapped[str] = mapped_column(Text, server_default="")
     embedding: Mapped[list[float]] = mapped_column(Vector(EMBEDDING_DIM))
     tsv: Mapped[str] = mapped_column(
-        TSVECTOR, Computed("to_tsvector('english', text)", persisted=True)
+        TSVECTOR,
+        Computed(
+            "setweight(to_tsvector('english', context), 'B') || "
+            "setweight(to_tsvector('english', text), 'A')",
+            persisted=True,
+        ),
     )
     embedder: Mapped[str] = mapped_column(String(64))
 

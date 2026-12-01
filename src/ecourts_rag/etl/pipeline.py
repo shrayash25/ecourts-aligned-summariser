@@ -113,6 +113,7 @@ def _write_case(
                 para_from=c.para_from,
                 para_to=c.para_to,
                 text=c.text,
+                context=m.title,
                 embedding=vecs[i].tolist(),
                 embedder=embedder.name,
             )

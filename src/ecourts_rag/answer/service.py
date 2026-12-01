@@ -41,6 +41,8 @@ class Searcher(Protocol):
         self, question: str, *, filters: Filters | None = None, top_k: int = 8
     ) -> list[RetrievedChunk]: ...
 
+    def case_overview(self, case_id: str, *, top_k: int = 8) -> list[RetrievedChunk]: ...
+
 
 class AnswerService:
     def __init__(
@@ -94,9 +96,18 @@ class AnswerService:
             ]
         }
         if evidence_is_weak(chunks, self.min_similarity):
-            weak = abstained(request_id, "R18: weak or no evidence", prompt_version=PROMPT_VERSION)
-            weak.trace = trace
-            return weak
+            # Single-case mode: the user chose the judgment, so a question with nothing to
+            # search on ("summarise this") is answered from its opening and closing parts.
+            case_id = filters.case_id if filters else None
+            overview = self.retriever.case_overview(case_id, top_k=self.top_k) if case_id else []
+            if not overview:
+                weak = abstained(
+                    request_id, "R18: weak or no evidence", prompt_version=PROMPT_VERSION
+                )
+                weak.trace = trace
+                return weak
+            chunks = overview
+            trace["overview"] = [c.chunk_id for c in chunks]
 
         response = self.llm.chat(
             build_messages(question, chunks, history),
