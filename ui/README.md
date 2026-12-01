@@ -4,7 +4,8 @@ The chatbot interface for the e-Courts aligned summariser, plus the two research
 
 | Page | What it is | Who uses it |
 |---|---|---|
-| `index.html` | The app: chat with a source for every sentence, the judgment beside the answer, browse cases with statistics, and an "About this tool" card | Everyone |
+| `index.html` | Landing page for the project: the problem, how it works, the guardrails, the judgments (live counts from `GET /stats`, bundled copy when the API is off), the evaluation and the limitations | Course evaluators, visitors |
+| `app.html` (served at `/chat`) | The app: chat with a source for every sentence, the judgment beside the answer, browse cases with statistics, and an "About this tool" card | Everyone |
 | `study.html` | Study 2 session runner: consent, two tools in Latin-square order, questions, SUS and trust, debrief, session export | Facilitator and participant |
 | `annotate.html` | Study 1 claim validation: label every claim of blinded answers against the judgment | Law-student annotators |
 
@@ -16,10 +17,10 @@ From the repo root:
 
 ```bash
 python3 study/build_fixtures.py
-python3 -m http.server 5173 --bind 127.0.0.1 --directory ui
+python3 tools/serve_ui.py          # serves ui/ on :5173, with clean addresses
 ```
 
-Then open http://127.0.0.1:5173. ES modules do not load from `file://`, so always use a local server.
+Then open http://localhost:5173 for the landing page, or http://localhost:5173/chat for the chatbot (`/study` and `/annotate` for the study tools). `tools/serve_ui.py` maps these addresses to the HTML files; any other static server must do the same, or open `app.html` directly. ES modules do not load from `file://`, so always use a local server.
 
 - **Demo data (default).** Works offline. It answers only the example questions (prepared fixtures) and shows the designed refusal and "not found" states. Case browsing and statistics cover all 200 cases. Full judgment text is bundled for the cases the stimuli use.
 - **Live service.** Run the backend (`uv run rag serve`, see the root README), then choose **Settings → Live service** and set the address (default `http://127.0.0.1:8000`). The backend allows CORS from `localhost:5173` by default (`CORS_ORIGINS` in `.env`; add `http://127.0.0.1:5173` if you open the UI by IP).
@@ -28,12 +29,14 @@ Then open http://127.0.0.1:5173. ES modules do not load from `file://`, so alway
 
 ```
 ui/
-  index.html  study.html  annotate.html
+  index.html  app.html  study.html  annotate.html
   css/app.css         tokens (light and dark), every component
+  css/landing.css     landing page only (builds on app.css)
   js/util.js          DOM helper, formatting, storage guard, seeded shuffle, sentence splitter
   js/api.js           LiveApi (the HTTP API in PRD §4.2) and DemoApi (fixtures), same interface
   js/answer.js        answer card, states, citation chips and preview, source pane
   js/app.js           the app
+  js/landing.js       landing page: icons, corpus counts from /stats or demo.json
   js/study.js         Study 2 runner
   js/annotate.js      Study 1 annotation tool
   data/demo.json             built by study/build_fixtures.py

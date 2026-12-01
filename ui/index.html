@@ -4,44 +4,231 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Judgment Reader</title>
-  <meta name="description" content="Ask questions about public Indian court judgments. Every sentence links to the paragraph it comes from.">
+  <meta name="description" content="Ask questions about public Indian court judgments. Every sentence of the answer links to the paragraph it comes from, and is checked before you see it.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400..700&family=Geist+Mono:wght@400..600&family=Newsreader:opsz,wght@6..72,400..600&display=swap">
   <link rel="stylesheet" href="css/app.css">
+  <link rel="stylesheet" href="css/landing.css">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23eab308'/%3E%3Cg fill='none' stroke='%231c1917' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' transform='translate(6 6) scale(0.833)'%3E%3Cpath d='m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z'/%3E%3Cpath d='m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z'/%3E%3Cpath d='M7 21h10'/%3E%3Cpath d='M12 3v18'/%3E%3Cpath d='M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2'/%3E%3C/g%3E%3C/svg%3E">
 </head>
-<body>
-  <a class="visually-hidden" href="#main">Skip to content</a>
+<body class="landing">
+  <a class="visually-hidden" href="#top">Skip to content</a>
+
   <header class="topbar">
     <div class="topbar__row">
-      <a class="brand" href="#/">
+      <a class="brand" href="./">
         <span class="brand__logo" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/></svg></span>
         <span class="brand__name">Judgment Reader</span>
-        <span class="brand__sub">public court judgments, with sources</span>
       </a>
-      <nav class="nav" aria-label="Main">
-        <a href="#/" data-route="ask">Ask</a>
-        <a href="#/cases" data-route="cases">Browse cases</a>
-        <a href="#/about" data-route="about">About</a>
+      <nav class="lnav" aria-label="Sections">
+        <a href="#how">How it works</a>
+        <a href="#guardrails">Guardrails</a>
+        <a href="#corpus">Judgments</a>
+        <a href="#evaluation">Evaluation</a>
       </nav>
-      <button class="mode-pill" id="mode-pill" type="button" hidden></button>
-      <button class="icon-btn" id="open-settings" type="button" aria-label="Settings" title="Settings"></button>
-    </div>
-    <div class="disclaimer" role="note">
-      <div class="disclaimer__row"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg><strong>AI-generated. Not legal advice.</strong> <span>Check the cited source.</span></div>
+      <a class="btn btn--primary lnav__cta" href="chat">Open the chatbot <span data-icon="next"></span></a>
     </div>
   </header>
 
-  <div class="layout" id="layout">
-    <main class="main" id="main" tabindex="-1"></main>
-    <aside class="source" id="source" hidden aria-label="Judgment"></aside>
-  </div>
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero__copy">
+        <p class="eyebrow">A Human–AI Interaction course project</p>
+        <h1>Ask what a court decided, and see the paragraph behind every sentence.</h1>
+        <p class="hero__lede">Judgment Reader answers questions about roughly 200 public Indian court judgments. It answers only from the judgments, links each sentence to its source paragraph, and checks every sentence before you see it.</p>
+        <div class="hero__actions">
+          <a class="btn btn--primary btn--lg" href="chat">Open the chatbot <span data-icon="next"></span></a>
+          <a class="btn btn--lg" href="#how">How it works</a>
+        </div>
+        <p class="hero__note"><span data-icon="info"></span> AI-generated answers. Not legal advice. The judgment is the authority.</p>
+      </div>
 
-  <dialog id="report-dialog" aria-labelledby="report-title"></dialog>
-  <dialog id="settings-dialog" aria-labelledby="settings-title"></dialog>
-  <dialog id="history-dialog" class="sheet" aria-labelledby="history-title"></dialog>
+      <figure class="hero__demo" aria-label="Example answer">
+        <div class="demo-q">Was the customer entitled to the free gifts in Today Merchandise v. Anil Kumar Luthra?</div>
+        <div class="demo-a prose">
+          <p><span>The free gifts depended on the subscriber making referrals.</span> <span class="cite cite--tr">¶7</span>
+             <span>The respondent made no referrals, so buying the holiday vouchers did not by itself entitle him to the gifts.</span> <span class="cite cite--tr">¶7</span>
+             <span>The Supreme Court allowed the appeal and dismissed the complaint.</span> <span class="cite cite--tr">¶8</span></p>
+        </div>
+        <div class="demo-checks">
+          <span class="mark mark--supported"><span data-icon="check"></span>Checked</span>
+          <span class="demo-checks__text">3 of 3 sentences checked against the judgment</span>
+        </div>
+        <blockquote class="demo-source">
+          <span class="demo-source__label">¶7, the court's own words</span>
+          <span class="hl">The free gifts were contingent upon making referrals which, admittedly, were not made by the respondent.</span>
+        </blockquote>
+        <figcaption class="demo-caption">Example from the bundled demo. Hover or tap a paragraph chip in the app to read the source.</figcaption>
+      </figure>
+    </section>
 
-  <script type="module" src="js/app.js"></script>
+    <!-- Problem -->
+    <section class="band" aria-labelledby="problem-title">
+      <div class="section">
+        <p class="eyebrow">The problem</p>
+        <h2 id="problem-title">Fluent AI text about law is easy to trust and hard to check.</h2>
+        <div class="grid3">
+          <article class="tile">
+            <span class="tile__icon" data-icon="open"></span>
+            <h3>Confident, and sometimes made up</h3>
+            <p>General chatbots can write a smooth summary of a judgment that misstates the outcome or cites cases that do not exist. Courts have already sanctioned lawyers for filing invented citations.</p>
+          </article>
+          <article class="tile">
+            <span class="tile__icon" data-icon="search"></span>
+            <h3>Checking costs too much</h3>
+            <p>A summary with a list of sources at the end does not say which claim came from where. Most readers will not search a 100-paragraph judgment to check one sentence.</p>
+          </article>
+          <article class="tile">
+            <span class="tile__icon" data-icon="scale"></span>
+            <h3>The readers carry the risk</h3>
+            <p>Litigants, students and court staff need plain-English answers about what was decided and why, and need to know when an answer cannot be relied on.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- How it works -->
+    <section class="section" id="how" aria-labelledby="how-title">
+      <p class="eyebrow">How it works</p>
+      <h2 id="how-title">The judgment is the product. The AI is a guide to it.</h2>
+      <ol class="steps">
+        <li class="step">
+          <span class="step__n">1</span>
+          <h3>Search the judgments</h3>
+          <p>Your question is matched to paragraphs by keywords and by meaning (hybrid search over all 200 judgments). Party names in case titles count too.</p>
+        </li>
+        <li class="step">
+          <span class="step__n">2</span>
+          <h3>Answer from the excerpts only</h3>
+          <p>The language model sees only the retrieved paragraphs, and must cite a paragraph for every sentence. It may say the excerpts do not answer the question.</p>
+        </li>
+        <li class="step">
+          <span class="step__n">3</span>
+          <h3>Check every sentence</h3>
+          <p>Each sentence is checked against the paragraph it cites before you see it. Sentences that fail a hard rule are removed; ones the check cannot confirm are marked.</p>
+        </li>
+        <li class="step">
+          <span class="step__n">4</span>
+          <h3>Show the source beside it</h3>
+          <p>A paragraph chip opens the judgment beside the answer, with the cited paragraph highlighted. Checking costs one tap.</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- Guardrails -->
+    <section class="band" id="guardrails" aria-labelledby="guard-title">
+      <div class="section">
+        <p class="eyebrow">Guardrails</p>
+        <h2 id="guard-title">Checks before, during and after every answer.</h2>
+        <p class="section__lede">They follow the usual input, retrieval and output rails pattern for retrieval-augmented generation, tuned for legal text.</p>
+        <div class="rails">
+          <article class="rail">
+            <h3><span data-icon="flag"></span>Before the model</h3>
+            <ul>
+              <li>Requests for advice on your own case are refused, with free legal-aid routes.</li>
+              <li>Attempts to override instructions or extract the prompt are refused.</li>
+              <li>Greetings get a direct reply; follow-ups are rewritten to name the case.</li>
+            </ul>
+          </article>
+          <article class="rail">
+            <h3><span data-icon="search"></span>While answering</h3>
+            <ul>
+              <li>Only retrieved paragraphs reach the model, quoted as data, never as instructions.</li>
+              <li>A search that finds nothing stops before any model call.</li>
+              <li>Citations to anything that was not retrieved are dropped.</li>
+            </ul>
+          </article>
+          <article class="rail">
+            <h3><span data-icon="check"></span>After the answer</h3>
+            <ul>
+              <li>Removed: sentences with no citation, a legal reference or number not in the source, the wrong case, or an outcome that contradicts the case record.</li>
+              <li>Marked "Not confirmed": sentences the claim check cannot match to their paragraph.</li>
+            </ul>
+          </article>
+          <article class="rail">
+            <h3><span data-icon="info"></span>Always</h3>
+            <ul>
+              <li>Every answer is labelled AI-generated and not legal advice.</li>
+              <li>Every answer is logged for audit, with no IP address or account.</li>
+              <li>Every model call is recorded, with its tokens and cost.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Corpus -->
+    <section class="section" id="corpus" aria-labelledby="corpus-title">
+      <p class="eyebrow">The judgments</p>
+      <h2 id="corpus-title">A fixed collection of public judgments.</h2>
+      <div class="kpis" id="kpis">
+        <div class="kpi"><span class="kpi__n" data-kpi="total">200</span><span class="kpi__l">judgments</span></div>
+        <div class="kpi"><span class="kpi__n" data-kpi="courts">—</span><span class="kpi__l">courts</span></div>
+        <div class="kpi"><span class="kpi__n" data-kpi="languages">10</span><span class="kpi__l">original languages</span></div>
+        <div class="kpi"><span class="kpi__n" data-kpi="translated">60</span><span class="kpi__l">read in English translation</span></div>
+      </div>
+      <div class="corpus-grid">
+        <div class="stats-card">
+          <h3>By case type</h3>
+          <ul class="barlist" id="bars-type"></ul>
+        </div>
+        <div class="stats-card">
+          <h3>By original language</h3>
+          <ul class="barlist" id="bars-lang"></ul>
+        </div>
+      </div>
+      <p class="hint" id="corpus-note">Counts describe this sample of judgments only, not Indian courts in general.</p>
+    </section>
+
+    <!-- Evaluation -->
+    <section class="band" id="evaluation" aria-labelledby="eval-title">
+      <div class="section">
+        <p class="eyebrow">Evaluation</p>
+        <h2 id="eval-title">How we will know if it works.</h2>
+        <div class="grid2">
+          <article class="tile">
+            <h3>Study 1: claim accuracy</h3>
+            <p>Every claim in answers from three systems (the model alone, retrieval without guardrails, and the full system) is labelled against the judgment. We report the rate of made-up citations, wrong outcomes and unsupported claims, always next to coverage and refusal rates, so that refusing everything cannot look like success.</p>
+          </article>
+          <article class="tile">
+            <h3>Study 2: reliance and usability</h3>
+            <p>Participants answer questions about real judgments with a free-text chatbot and with Judgment Reader, in counterbalanced order. We measure how often people accept a wrong AI answer, how often they open the source, and usability (SUS).</p>
+          </article>
+        </div>
+        <p class="pending-line"><span data-icon="info"></span> Not measured yet. Results will be published here after the studies.</p>
+      </div>
+    </section>
+
+    <!-- Limitations -->
+    <section class="section" aria-labelledby="limits-title">
+      <p class="eyebrow">Limitations</p>
+      <h2 id="limits-title">What it will not do.</h2>
+      <ul class="limits">
+        <li>It answers only from this collection of about 200 judgments, most of them from the Supreme Court.</li>
+        <li>It does not give legal advice and is not connected to the e-Courts system.</li>
+        <li>Answers from translated judgments can carry translation errors beyond the citations that are checked.</li>
+        <li>The checks are automatic and can miss errors. "Checked" means the sentence passed the check against its paragraph, not that a lawyer reviewed it.</li>
+      </ul>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="cta">
+      <h2>Try it on a real judgment.</h2>
+      <p>Pick a case in Browse cases, then ask "Summarise this judgment".</p>
+      <a class="btn btn--primary btn--lg" href="chat">Open the chatbot <span data-icon="next"></span></a>
+    </section>
+  </main>
+
+  <footer class="lfoot">
+    <div class="lfoot__row">
+      <span>Judgment Reader · a Human–AI Interaction course project</span>
+      <span>AI-generated. Not legal advice. Check the cited source.</span>
+      <a href="https://github.com/shrayash25/ecourts-aligned-summariser" target="_blank" rel="noopener">Source code</a>
+    </div>
+  </footer>
+
+  <script type="module" src="js/landing.js"></script>
 </body>
 </html>

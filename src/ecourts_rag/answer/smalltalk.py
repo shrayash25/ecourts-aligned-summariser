@@ -22,7 +22,7 @@ def _whole(pattern: str) -> re.Pattern[str]:
 _RULES: list[tuple[re.Pattern[str], str]] = [
     (
         _whole(_GREETING),
-        "Hello! I answer questions about about 200 public Indian court judgments, and every "
+        "Hello! I answer questions about roughly 200 public Indian court judgments, and every "
         "sentence I write links to the paragraph it comes from. You can name a case, for "
         'example "In Sugirtha v. Gowtham, what visitation rights did the father get?", or '
         "open Browse cases and ask about one judgment.",

@@ -87,6 +87,15 @@ uv run rag search "Why was bail granted?" --top-k 3   # see the retrieved chunks
 
 `rag etl` writes a JSON report to `reports/etl-report.json`, and exits with code 1 if any case was rejected.
 
+### Run the app
+
+```bash
+uv run rag serve                  # API on http://127.0.0.1:8000
+python3 tools/serve_ui.py         # UI on http://localhost:5173 (landing page); chatbot at /chat
+```
+
+Use `localhost`, not `127.0.0.1`, for the UI: the API allows browser requests only from the origins in `CORS_ORIGINS`. In the chatbot, choose **Settings → Live service** to ask your own questions; each question can make a real LLM call.
+
 ### Real embeddings
 
 The default embedder (`hashing`) works offline and needs no download. It is meant for tests and quick runs. For real retrieval quality:
