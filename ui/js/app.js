@@ -17,7 +17,7 @@ const $source = document.getElementById("source");
 let api;
 let demoApi; // kept for the example questions and the teaching example, whatever the mode
 let liveWarning = null;
-const chat = { turns: [], sessionId: null, scope: null, draft: "" };
+const chat = { turns: [], sessionId: null, scope: null, draft: "", title: "" };
 
 const source = { pane: null };
 
@@ -102,7 +102,7 @@ function viewAsk() {
   const column = h("div", { class: "column" });
   if (liveWarning) column.append(h("p", { class: "notice notice--warn", role: "status" }, liveWarning));
   const thread = h("section", { class: "thread", "aria-label": "Conversation", "aria-live": "polite" });
-  column.append(chat.turns.length ? thread : welcome(), chat.turns.length ? "" : thread);
+  column.append(chatBar(), chat.turns.length ? thread : welcome(), chat.turns.length ? "" : thread);
   chat.turns.forEach((t, i) => thread.append(renderTurn(t, i)));
   column.append(composer());
   $main.replaceChildren(column);
@@ -193,9 +193,6 @@ function composer() {
     bar.append(h("span", { class: "scope-chip" }, h("span", {}, "Searching all judgments"),
       h("button", { type: "button", "aria-label": "Choose one judgment", title: "Choose one judgment", onclick: () => { location.hash = "#/cases"; } }, "Choose")));
   }
-  if (chat.turns.length) {
-    bar.append(h("button", { class: "btn btn--quiet", type: "button", onclick: newChat }, svg("newchat"), "New chat"));
-  }
   bar.append(count, send);
   const form = h("form", {
     class: "composer", onsubmit: (e) => {
@@ -212,10 +209,91 @@ function composer() {
 function newChat() {
   chat.turns = [];
   chat.sessionId = null;
+  chat.scope = null;
   chat.draft = "";
+  chat.title = "";
   source.pane.close();
-  viewAsk();
-  document.getElementById("question")?.focus();
+  hidePopover();
+  if (location.hash && location.hash !== "#/") location.hash = "#/";
+  else viewAsk();
+  window.scrollTo(0, 0);
+  requestAnimationFrame(() => document.getElementById("question")?.focus());
+}
+
+// ---------- Chats: a bar above the thread, and a panel of past chats (live service) ----------
+function chatBar() {
+  const title = chat.turns.length ? chat.title || chat.turns[0].question : "New chat";
+  return h("div", { class: "chat-bar" },
+    h("p", { class: "chat-bar__title", title }, title),
+    h("button", { class: "btn btn--quiet", type: "button", onclick: openHistory, "aria-haspopup": "dialog" }, svg("history"), "History"),
+    h("button", { class: "btn", type: "button", onclick: newChat, disabled: chat.turns.length || chat.scope ? null : "" }, svg("newchat"), "New chat"),
+  );
+}
+
+function ago(iso) {
+  const s = Math.max(0, (Date.now() - new Date(iso).getTime()) / 1000);
+  if (s < 60) return "just now";
+  if (s < 3600) return `${Math.floor(s / 60)} min ago`;
+  if (s < 86400) return `${Math.floor(s / 3600)} h ago`;
+  if (s < 86400 * 7) return `${Math.floor(s / 86400)} d ago`;
+  return formatDate(String(iso).slice(0, 10));
+}
+
+async function openHistory() {
+  const dlg = document.getElementById("history-dialog");
+  const list = h("div", { class: "sheet__body" }, h("p", { class: "hint" }, "Loading chats…"));
+  dlg.replaceChildren(
+    h("div", { class: "sheet__head" },
+      h("h2", { id: "history-title" }, "Chats"),
+      h("button", { class: "icon-btn", type: "button", "aria-label": "Close", title: "Close", onclick: () => dlg.close() }, svg("close"))),
+    h("div", { class: "sheet__new" },
+      h("button", { class: "btn btn--primary", type: "button", onclick: () => { dlg.close(); newChat(); } }, svg("newchat"), "New chat")),
+    list,
+  );
+  dlg.onclick = (e) => { if (e.target === dlg) dlg.close(); };
+  dlg.showModal();
+  if (api.mode !== "live" || !api.sessions) {
+    list.replaceChildren(h("p", { class: "sheet__empty" }, "Past chats are saved by the live service. Choose Settings, then Live service, to keep and reopen chats."));
+    return;
+  }
+  let page;
+  try { page = await api.sessions(); } catch {
+    list.replaceChildren(h("p", { class: "sheet__empty" }, "Chats could not be loaded. Check that the live service is running."));
+    return;
+  }
+  const items = (page.items || []).filter((x) => x.turn_count > 0);
+  if (!items.length) {
+    list.replaceChildren(h("p", { class: "sheet__empty" }, "No past chats yet. Ask a question to start one."));
+    return;
+  }
+  list.replaceChildren(h("ul", { class: "chat-list" }, ...items.map((x) =>
+    h("li", {},
+      h("button", {
+        type: "button", class: "chat-list__item", "aria-current": x.session_id === chat.sessionId ? "true" : null,
+        onclick: async () => { dlg.close(); await openSession(x.session_id); },
+      },
+        h("span", { class: "chat-list__title" }, x.title),
+        h("span", { class: "chat-list__meta" }, `${ago(x.updated_at)} · ${x.turn_count} ${x.turn_count === 1 ? "question" : "questions"}`))),
+  )));
+}
+
+async function openSession(id) {
+  let d;
+  try { d = await api.session(id); } catch {
+    toast("That chat could not be opened.");
+    return;
+  }
+  source.pane.close();
+  hidePopover();
+  chat.turns = d.turns.map((t) => (t.answer
+    ? { question: t.question, scope: null, resp: t.answer }
+    : { question: t.question, scope: null, err: { kind: "error", message: "This answer was not saved." } }));
+  chat.sessionId = d.session_id;
+  chat.scope = null;
+  chat.title = d.title;
+  chat.draft = "";
+  if (location.hash && location.hash !== "#/") location.hash = "#/";
+  else viewAsk();
 }
 
 async function ask(question) {
@@ -556,6 +634,7 @@ function openSettings() {
     if (modeChanged) {
       chat.turns = [];
       chat.sessionId = null;
+      chat.title = "";
       await connect();
     }
     route();

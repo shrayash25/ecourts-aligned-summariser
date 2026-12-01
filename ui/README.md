@@ -68,5 +68,5 @@ These rules come from the course and are traced in `docs/hci-course-context.md`.
 
 ## Known gaps
 
-- Live mode shows the current chat only. The "recent chats" list (`GET /sessions`) is not wired into the interface yet.
+- Past chats (**History**) need the live service; demo mode keeps no history.
 - Hand-authored pilot stimuli are for piloting the flow only. Generate real ones with `study/build_stimuli.py`.
