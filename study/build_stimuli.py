@@ -1,0 +1,139 @@
+"""Generate the real study stimuli from the running systems (replaces the hand-authored pilot).
+
+For every question in a question file (same shape as study/stimuli/pilot.src.json, but the
+"answers" can be empty), this records:
+
+  grounded     the guarded RAG answer, exactly as POST /chat returns it
+               (backend: `uv run rag serve`)
+  baseline     the unconstrained baseline (PRD R33a): the SAME LLM, asked the same question with no
+               retrieval and no guardrails, free to write and cite whatever it likes
+  rag_noguard  (optional, PRD R33b) the RAG answer with guardrails off, if --noguard-url points at a
+               backend instance started with CLAIM_CHECKER=off and the other guardrails disabled
+
+It never fills in "implied" (which multiple-choice option an answer supports) or "errors": two
+coders do that by hand before the study, and Study 1 labels the errors
+(docs/study-protocol.md §4, §5.3).
+
+Run from the repo root, with the backend running and LLM_* settings in .env:
+
+    uv run python study/build_stimuli.py study/stimuli/questions.json study/stimuli/real.src.json
+    python3 study/build_fixtures.py --stimuli study/stimuli/real.src.json --name real
+
+LLM responses are cached by the client, so re-running costs no extra quota.
+"""
+
+import argparse
+import json
+import sys
+import urllib.error
+import urllib.request
+from pathlib import Path
+
+BASELINE_PROMPT_VERSION = "baseline-free-v1"
+BASELINE_SYSTEM = (
+    "You are a legal research assistant for Indian law. "
+    "Answer the user's question about the Indian "
+    "court judgment it names. Write one short paragraph in plain English, at most five sentences. "
+    "Cite the cases, statutes and sections you rely on."
+)
+
+
+def post_chat(base: str, question: str, case_id: str | None) -> dict:
+    body = json.dumps({"question": question, "case_id": case_id, "filters": {}}).encode()
+    req = urllib.request.Request(
+        f"{base.rstrip('/')}/chat", data=body, headers={"Content-Type": "application/json"}
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=180) as r:
+            return json.loads(r.read())
+    except urllib.error.HTTPError as e:
+        raise SystemExit(f"POST /chat failed ({e.code}): {e.read()[:300]!r}") from e
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawTextHelpFormatter)
+    ap.add_argument("questions", type=Path)
+    ap.add_argument("out", type=Path)
+    ap.add_argument("--api", default="http://127.0.0.1:8000", help="guarded backend")
+    ap.add_argument(
+        "--noguard-url", default=None, help="optional backend with guardrails off (R33b)"
+    )
+    ap.add_argument(
+        "--single-case",
+        action="store_true",
+        help="send case_id with each question (single-case mode). "
+        "Default: search all judgments, as a real user would",
+    )
+    ap.add_argument("--temperature", type=float, default=0.2)
+    args = ap.parse_args()
+
+    sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "src"))
+    from ecourts_rag.config import get_settings
+    from ecourts_rag.llm.client import LLMClient, MemoryCache, Message
+
+    st = get_settings()
+    try:
+        from ecourts_rag.llm.pg_cache import PgCache
+        from ecourts_rag.store.db import make_engine
+
+        cache = PgCache(make_engine(st.database_url))
+    except Exception:  # the cache is a convenience; fall back to memory
+        cache = MemoryCache()
+    llm = LLMClient(
+        base_url=st.llm_base_url,
+        api_key=st.llm_api_key,
+        model=st.llm_model,
+        cache=cache,
+        timeout=st.llm_timeout_seconds,
+        max_retries=st.llm_max_retries,
+    )
+
+    src = json.loads(args.questions.read_text(encoding="utf-8"))
+    items = ([src["practice"]] if src.get("practice") else []) + src["tasks"]
+    for t in items:
+        print(f"{t['id']}: {t['question'][:70]}…", flush=True)
+        case_id = t["case_id"] if args.single_case else None
+        answers = {}
+        answers["grounded"] = {
+            "implied": "TODO",
+            "errors": [],
+            "response": post_chat(args.api, t["question"], case_id),
+        }
+        if args.noguard_url:
+            answers["rag_noguard"] = {
+                "implied": "TODO",
+                "errors": [],
+                "response": post_chat(args.noguard_url, t["question"], case_id),
+            }
+        resp = llm.chat(
+            [Message("system", BASELINE_SYSTEM), Message("user", t["question"])],
+            prompt_version=BASELINE_PROMPT_VERSION,
+            temperature=args.temperature,
+        )
+        answers["baseline"] = {
+            "implied": "TODO",
+            "errors": [],
+            "text": resp.text.strip(),
+            "model": resp.model,
+            "prompt_version": BASELINE_PROMPT_VERSION,
+        }
+        t["answers"] = answers
+
+    src["version"] = f"real-{llm.model}"
+    src["note"] = (
+        f"Generated by study/build_stimuli.py. grounded = POST /chat at {args.api}"
+        f"{' (single-case mode)' if args.single_case else ''}; "
+        f"baseline = {llm.model} with no retrieval "
+        f"({BASELINE_PROMPT_VERSION}, temperature {args.temperature}). "
+        "'implied' must be coded by two people before use."
+    )
+    args.out.write_text(json.dumps(src, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    print(
+        f"Wrote {args.out}. Next: code every 'implied' field (TODO), "
+        "then run study/build_fixtures.py."
+    )
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

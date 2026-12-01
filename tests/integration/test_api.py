@@ -20,7 +20,7 @@ from ecourts_rag.guardrails.claims import LexicalClaimChecker
 from ecourts_rag.llm.client import LLMClient, NoCache
 from ecourts_rag.retrieval.search import Retriever
 from ecourts_rag.sessions import SessionStore
-from ecourts_rag.store.models import AuditRecord, ChatTurn
+from ecourts_rag.store.models import AuditRecord, ChatTurn, Feedback
 
 pytestmark = pytest.mark.integration
 
@@ -346,6 +346,38 @@ def test_paragraph(loaded: Engine):
     assert "refund" in body["text"]
 
 
+def test_paragraph_range_matches_single_paragraphs(loaded: Engine):
+    client = make_client(loaded, None)
+    body = client.get("/cases/FX-001/paragraphs").json()
+    ns = [p["n"] for p in body["items"]]
+    assert ns == sorted(ns) and len(ns) == body["paragraph_count"] and body["next_from"] is None
+    for p in body["items"]:
+        assert p == client.get(f"/cases/FX-001/paragraphs/{p['n']}").json()
+
+
+def test_paragraph_range_window_and_next(loaded: Engine):
+    client = make_client(loaded, None)
+    body = client.get("/cases/FX-001/paragraphs", params={"from": 2, "to": 3}).json()
+    assert [p["n"] for p in body["items"]] == [2, 3] and body["next_from"] == 4
+    tr = client.get("/cases/FX-003/paragraphs", params={"from": 5, "to": 5}).json()
+    assert tr["is_translation"] is True and tr["items"][0]["is_translation"] is True
+
+
+@pytest.mark.parametrize(
+    ("params", "code"),
+    [({"from": 5, "to": 4}, "invalid_range"), ({"from": 0, "to": 200}, "range_too_large")],
+)
+def test_paragraph_range_limits(loaded: Engine, params: dict[str, int], code: str):
+    r = make_client(loaded, None).get("/cases/FX-001/paragraphs", params=params)
+    assert r.status_code == 422 and r.json()["error"] == code
+
+
+def test_paragraph_range_unknown_case(loaded: Engine):
+    client = make_client(loaded, None)
+    assert client.get("/cases/NOPE/paragraphs").json()["error"] == "not_found"
+    assert client.get("/cases/FX-001/paragraphs", params={"from": -1}).status_code == 422
+
+
 def test_stats_match_metadata(loaded: Engine, good_cases: Path):
     # PRD R10 acceptance: counts match a direct count over metadata.json files.
     body = make_client(loaded, None).get("/stats").json()
@@ -402,7 +434,9 @@ def test_openapi_lists_every_route(loaded: Engine):
         "/chat/stream",
         "/cases",
         "/cases/{case_id}",
+        "/cases/{case_id}/paragraphs",
         "/cases/{case_id}/paragraphs/{n}",
+        "/feedback",
         "/stats",
         "/health",
         "/sessions",
@@ -512,3 +546,81 @@ def test_long_question_titles_are_shortened(loaded: Engine):
     sid = client.post("/chat", json={"question": q}).json()["session_id"]
     title = client.get(f"/sessions/{sid}").json()["title"]
     assert len(title) <= 80 and title.endswith("…")
+
+
+# --- feedback and problem reports (G15, contestability) ------------------------------------
+
+
+def _answered(client: TestClient) -> str:
+    body = client.post("/chat", json={"question": "Why was bail granted to the appellant?"}).json()
+    assert body["status"] == "answered"
+    return body["request_id"]
+
+
+def test_thumb_and_report_are_stored_with_the_request(loaded: Engine):
+    client = make_client(loaded, Provider(first_excerpt_reply()))
+    rid = _answered(client)
+    t = client.post(
+        "/feedback", json={"request_id": rid, "kind": "thumb", "sentence": 0, "value": "down"}
+    )
+    assert t.status_code == 201
+    assert t.json()["request_id"] == rid and "does not change answers" in t.json()["message"]
+    r = client.post(
+        "/feedback",
+        json={"request_id": rid, "kind": "report", "category": "wrong_outcome", "comment": " x "},
+    )
+    assert r.status_code == 201
+    with Session(loaded) as s:
+        rows = s.scalars(select(Feedback).order_by(Feedback.id)).all()
+    assert [(f.kind, f.sentence, f.value, f.category, f.comment) for f in rows] == [
+        ("thumb", 0, "down", None, None),
+        ("report", None, None, "wrong_outcome", "x"),
+    ]
+
+
+def test_feedback_for_unknown_answer_is_404(loaded: Engine):
+    r = make_client(loaded, None).post(
+        "/feedback", json={"request_id": "nope", "kind": "report", "category": "other"}
+    )
+    assert r.status_code == 404 and r.json()["error"] == "unknown_request"
+
+
+def test_feedback_sentence_must_exist(loaded: Engine):
+    client = make_client(loaded, Provider(first_excerpt_reply()))
+    rid = _answered(client)
+    r = client.post(
+        "/feedback", json={"request_id": rid, "kind": "thumb", "sentence": 5, "value": "up"}
+    )
+    assert r.status_code == 422 and r.json()["error"] == "invalid_sentence"
+
+
+@pytest.mark.parametrize(
+    "payload",
+    [
+        {"kind": "thumb", "value": "up"},  # thumb without a sentence
+        {"kind": "report"},  # report without a category
+        {"kind": "report", "category": "other", "value": "up"},
+        {"kind": "thumb", "sentence": 0, "category": "other"},
+        {"kind": "report", "category": "other", "comment": "x" * 1001},
+        {"kind": "report", "category": "other", "email": "a@b.c"},  # no identity fields
+        {"kind": "rating", "category": "other"},
+    ],
+)
+def test_invalid_feedback_is_422(loaded: Engine, payload: dict[str, object]):
+    client = make_client(loaded, Provider(first_excerpt_reply()))
+    rid = _answered(client)
+    assert client.post("/feedback", json={"request_id": rid, **payload}).status_code == 422
+
+
+def test_feedback_has_no_identity_columns(loaded: Engine):
+    cols = set(Feedback.__table__.columns.keys())
+    assert cols == {
+        "id",
+        "created_at",
+        "request_id",
+        "kind",
+        "sentence",
+        "value",
+        "category",
+        "comment",
+    }
