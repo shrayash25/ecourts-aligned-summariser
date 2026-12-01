@@ -47,9 +47,10 @@ class CitationOut(BaseModel):
 
 
 class ChatResponse(BaseModel):
-    status: Literal["answered", "abstained", "refused"]
+    status: Literal["answered", "abstained", "refused", "chat"]
     refusal_reason: str | None
     message: str | None
+    not_covered: str | None = None
     sentences: list[SentenceOut]
     citations: list[CitationOut]
     ai_generated: bool

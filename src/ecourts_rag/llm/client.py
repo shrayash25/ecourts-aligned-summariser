@@ -6,6 +6,7 @@
 - Caches responses by (model, prompt version, messages, parameters), so re-running an
   evaluation on unchanged inputs makes no provider calls.
 - Sends no user identity: the request has only the model, messages and parameters.
+- Records every call in a usage log (tokens, cache hits, failures), so spend is tracked.
 """
 
 import hashlib
@@ -43,6 +44,24 @@ class ResponseCache(Protocol):
     def get(self, key: str) -> str | None: ...
 
     def put(self, key: str, model: str, text: str) -> None: ...
+
+
+@dataclass(frozen=True)
+class Usage:
+    model: str
+    purpose: str  # the prompt version, e.g. "answer-v4" or "rewrite-v1"
+    outcome: str  # "ok" | "cached" | "http_<status>" | "network_error"
+    prompt_tokens: int = 0
+    completion_tokens: int = 0
+
+
+class UsageRecorder(Protocol):
+    def record(self, usage: Usage) -> None: ...
+
+
+class NoUsage:
+    def record(self, usage: Usage) -> None:
+        return None
 
 
 class MemoryCache:
@@ -91,6 +110,7 @@ class LLMClient:
         api_key: str,
         model: str,
         cache: ResponseCache | None = None,
+        usage: UsageRecorder | None = None,
         timeout: float = 60.0,
         max_retries: int = 4,
         backoff_base: float = 2.0,
@@ -105,6 +125,7 @@ class LLMClient:
         self.model = model
         self._api_key = api_key
         self.cache = cache or NoCache()
+        self.usage = usage or NoUsage()
         self.max_retries = max_retries
         self.backoff_base = backoff_base
         self.max_backoff = max_backoff
@@ -140,6 +161,7 @@ class LLMClient:
         key = cache_key(self.model, prompt_version, messages, params)
         hit = self.cache.get(key)
         if hit is not None:
+            self.usage.record(Usage(self.model, prompt_version, "cached"))
             return LLMResponse(hit, self.model, cached=True)
 
         body = {
@@ -154,11 +176,17 @@ class LLMClient:
                 response = self._http.post("chat/completions", json=body)
             except httpx.TransportError as e:
                 last_error = f"network error: {type(e).__name__}"
+                self.usage.record(Usage(self.model, prompt_version, "network_error"))
             else:
                 if response.status_code == 200:
+                    prompt_tokens, completion_tokens = _token_counts(response)
+                    self.usage.record(
+                        Usage(self.model, prompt_version, "ok", prompt_tokens, completion_tokens)
+                    )
                     text = _extract_text(response)
                     self.cache.put(key, self.model, text)
                     return LLMResponse(text, self.model, cached=False)
+                self.usage.record(Usage(self.model, prompt_version, f"http_{response.status_code}"))
                 if response.status_code not in RETRYABLE:
                     detail = self._safe_detail(response)
                     raise LLMError(f"provider returned HTTP {response.status_code}: {detail}")
@@ -185,3 +213,12 @@ def _extract_text(response: httpx.Response) -> str:
     if not isinstance(content, str):
         raise LLMError("provider message content is not text")
     return content
+
+
+def _token_counts(response: httpx.Response) -> tuple[int, int]:
+    """(prompt, completion) tokens from the OpenAI-style `usage` block; (0, 0) if absent."""
+    try:
+        u = response.json().get("usage") or {}
+        return int(u.get("prompt_tokens") or 0), int(u.get("completion_tokens") or 0)
+    except (ValueError, AttributeError, TypeError):
+        return 0, 0

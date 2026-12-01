@@ -71,11 +71,13 @@ def test_question_to_cited_answer_with_stub_provider(
     [
         ("Why was bail granted to the appellant?", False),
         ("Does an unregistered agreement to sell transfer ownership?", False),
-        ("What is the boiling point of water at sea level?", True),
-        ("Who won the cricket world cup?", True),
+        # Unrelated, but it has content words: the model decides (it returns "insufficient").
+        ("What is the boiling point of water at sea level?", False),
+        # Nothing to search on at all: stopped here, no LLM call.
+        ("what is the", True),
     ],
 )
-def test_default_threshold_separates_answerable_from_unrelated(
+def test_default_threshold_stops_only_an_empty_search(
     engine: Engine, good_cases: Path, embedder: HashingEmbedder, question: str, weak: bool
 ):
     from ecourts_rag.config import Settings

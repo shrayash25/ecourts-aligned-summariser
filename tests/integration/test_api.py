@@ -45,12 +45,22 @@ def first_excerpt_reply(text: str | None = None) -> Callable[[str], str]:
 
 
 class Provider:
+    """Fake provider. Rewrite calls (R17 follow-ups) are answered like a model would, with a
+    standalone question naming the earlier topic, and are logged apart from answer prompts."""
+
     def __init__(self, reply: Reply) -> None:
         self.reply = reply
         self.prompts: list[str] = []
+        self.rewrites: list[str] = []
 
     def __call__(self, request: httpx.Request) -> httpx.Response:
         user = json.loads(request.content)["messages"][1]["content"]
+        if "Follow-up question:" in user:
+            self.rewrites.append(user)
+            earlier = user.split("Question: ", 1)[1].split("\n", 1)[0]
+            follow_up = user.rsplit("Follow-up question: ", 1)[1]
+            standalone = f"{follow_up} (about: {earlier})"
+            return httpx.Response(200, json={"choices": [{"message": {"content": standalone}}]})
         self.prompts.append(user)
         out = self.reply(user)
         if isinstance(out, httpx.Response):
@@ -221,7 +231,7 @@ def test_audit_row_has_every_field_and_no_identity(loaded: Engine):
         assert row.retrieved and {"chunk_id", "score", "similarity"} <= set(row.retrieved[0])
         assert row.raw_output and '"status": "answered"' in row.raw_output
         assert row.status == "answered" and row.model == "stub"
-        assert row.prompt_version == "answer-v3" and row.latency_ms >= 0
+        assert row.prompt_version == "answer-v4" and row.latency_ms >= 0
         assert row.final_answer["sentences"] == body["sentences"]
         dump = json.dumps(
             {c.name: str(getattr(row, c.name)) for c in AuditRecord.__table__.columns}
@@ -250,6 +260,9 @@ def test_follow_up_sends_earlier_turn_and_keeps_grounding(loaded: Engine):
         "/chat", json={"question": "What conditions came with it?", "session_id": sid}
     )
     assert second.status_code == 200 and second.json()["session_id"] == sid
+    # R17: the follow-up was rewritten into a standalone query once; the first question was not.
+    assert len(provider.rewrites) == 1
+    assert "What conditions came with it?" in provider.rewrites[0]
     follow_up_prompt = provider.prompts[-1]
     assert "<earlier_turn>" in follow_up_prompt
     assert "Why was bail granted to the appellant?" in follow_up_prompt
@@ -321,7 +334,7 @@ def test_list_cases_filters_and_pages(loaded: Engine):
 
 
 @pytest.mark.parametrize("params", [{"page_size": 101}, {"page": 0}, {"language": "Hindi"}])
-def test_list_cases_limits(loaded: Engine, params: dict[str, object]):
+def test_list_cases_limits(loaded: Engine, params: dict[str, int | str]):
     assert make_client(loaded, None).get("/cases", params=params).status_code == 422
 
 

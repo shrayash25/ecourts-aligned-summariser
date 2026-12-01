@@ -154,7 +154,9 @@ class LexicalClaimChecker:
             return "unverified"
         have = {_stem(w) for w in word_tokens(evidence)}
         overlap = len(words & have) / len(words)
-        return "supported" if overlap >= self.min_overlap else "unsupported"
+        # Low word overlap is often a fair paraphrase: flag it ("Not confirmed"), do not
+        # delete it. A number that is not in the evidence is a hard failure (above).
+        return "supported" if overlap >= self.min_overlap else "unverified"
 
     def check(self, claims: list[ClaimInput]) -> list[Label]:
         return [self._label(c) for c in claims]

@@ -14,6 +14,7 @@ from ecourts_rag.etl.pipeline import run_etl
 from ecourts_rag.guardrails.claims import ClaimChecker, LexicalClaimChecker, LLMJudgeClaimChecker
 from ecourts_rag.llm.client import LLMClient, LLMError
 from ecourts_rag.llm.pg_cache import PgCache
+from ecourts_rag.llm.pg_usage import PgUsage, estimated_cost, usage_summary
 from ecourts_rag.retrieval.search import Filters, Retriever
 from ecourts_rag.store.db import make_engine
 from ecourts_rag.store.migrate import upgrade
@@ -93,6 +94,7 @@ def make_claim_checker(st: Settings, engine: Engine) -> ClaimChecker | None:
         api_key=st.judge_api_key or st.llm_api_key,
         model=st.judge_model or st.llm_model,
         cache=PgCache(engine),
+        usage=PgUsage(engine),
         timeout=st.llm_timeout_seconds,
         max_retries=st.llm_max_retries,
     )
@@ -106,6 +108,7 @@ def build_service(st: Settings, engine: Engine, embedder: Embedder | None = None
         api_key=st.llm_api_key,
         model=st.llm_model,
         cache=PgCache(engine),
+        usage=PgUsage(engine),
         timeout=st.llm_timeout_seconds,
         max_retries=st.llm_max_retries,
     )
@@ -119,6 +122,46 @@ def build_service(st: Settings, engine: Engine, embedder: Embedder | None = None
         min_similarity=st.guard_min_similarity,
         claim_checker=make_claim_checker(st, engine),
     )
+
+
+@app.command()
+def usage() -> None:
+    """Show LLM calls, tokens and spend (actual, and estimated at paid-tier prices)."""
+    from sqlalchemy import func, select
+
+    from ecourts_rag.store.db import session_scope
+    from ecourts_rag.store.models import AuditRecord, LLMUsageRow
+
+    st = get_settings()
+    engine = make_engine(st.database_url)
+    lines = usage_summary(engine)
+    if not lines:
+        typer.echo("No LLM calls recorded yet.")
+    for x in lines:
+        typer.echo(
+            f"{x.model:28} {x.purpose:14} {x.outcome:14} calls={x.calls:<5} "
+            f"in={x.prompt_tokens:<8} out={x.completion_tokens}"
+        )
+    ok_calls = sum(x.calls for x in lines if x.outcome == "ok")
+    cached = sum(x.calls for x in lines if x.outcome == "cached")
+    est = estimated_cost(lines, st.llm_price_input_per_m, st.llm_price_output_per_m)
+    typer.echo(f"\nBilled provider calls: {ok_calls}. Served from cache (free): {cached}.")
+    typer.echo(
+        f"Estimated at paid-tier prices (${st.llm_price_input_per_m}/1M in, "
+        f"${st.llm_price_output_per_m}/1M out): ${est:.4f}"
+    )
+    typer.echo(f"Actual spend: {'$0.00 (free tier)' if st.llm_free_tier else f'${est:.4f}'}")
+    with session_scope(engine) as s:
+        first = s.scalar(select(func.min(LLMUsageRow.created_at)))
+        q = select(func.count()).select_from(AuditRecord).where(AuditRecord.model.is_not(None))
+        if first is not None:
+            q = q.where(AuditRecord.created_at < first)
+        before = s.scalar(q) or 0
+    if before:
+        typer.echo(
+            f"Before tracking started: {before} answer call(s) in the audit log, "
+            "tokens not recorded."
+        )
 
 
 @app.command()

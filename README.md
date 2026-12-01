@@ -49,8 +49,13 @@ flowchart LR
 - **Idempotent ETL.** A fingerprint covers the case files, the embedder and the chunking settings. Re-running the pipeline skips unchanged cases and rewrites a changed case in one transaction.
 - **Hybrid retrieval.** Postgres full-text search (English stemming) and cosine vector search, merged with reciprocal rank fusion. Results can be filtered by case, court, case type, category, outcome, original language and year.
 - **Grounded answers.** The LLM sees only the retrieved excerpts, each tagged with its ID, and must cite an excerpt ID for every sentence. Citations to anything that was not retrieved are dropped. A citation to one paragraph inside a retrieved chunk is mapped to that chunk. If nothing is retrieved, or the model says the excerpts are not enough, the answer abstains. Every answer carries `ai_generated: true` and a disclaimer.
-- **Guardrails.** Checked in this order, and each removal is recorded with its requirement ID:
-  1. **Before any LLM call:** clear requests for personal legal advice are refused with a pointer to free legal aid (R24). Attempts to override instructions or extract the prompt are refused (R26). Weak evidence, meaning no keyword match and low vector similarity, abstains (R18).
+- **Chat behaviour.**
+  - **Small talk** ("hi", "thanks", "what can you do?") gets a fixed reply, with no search and no LLM call.
+  - **Follow-ups** ("what about costs?") are rewritten by the model into a standalone search query, using the earlier answered turns (R17). This is one extra, cached LLM call per follow-up.
+  - **One chosen case:** a question with nothing to search on ("summarise this") is answered from the judgment's opening and closing parts.
+  - **Partial answers:** the model answers what the excerpts support and may add a short "not covered" note. The note has no citation, so a note with a number, a case name or a legal reference is dropped.
+- **Guardrails.** These follow the usual input, retrieval and output rails pattern. They are checked in this order, and each removal is recorded with its requirement ID:
+  1. **Before any LLM call:** clear requests for personal legal advice are refused with a pointer to free legal aid (R24). Attempts to override instructions or extract the prompt are refused (R26). A search that finds nothing at all abstains (R18). Otherwise the model decides whether the excerpts answer the question.
   2. **The model** may also answer `legal_advice` or `out_of_scope` (R24, R25). Excerpt text is escaped, so a judgment cannot close its own tag and inject instructions (R26).
   3. **Per sentence after the answer**, a sentence is removed if it:
      - has no valid citation (R19);
@@ -58,8 +63,13 @@ flowchart LR
      - quotes a case citation, statute, article or case name that is not in the excerpts it cites (R20);
      - names a case without citing it (R22);
      - states an outcome that differs from the case metadata (R23).
-  4. **Claim support (R21):** what is left is checked against its cited excerpts. The default is an offline lexical check: changed numbers and low word overlap mean "unsupported". An LLM judge can be turned on, but it costs one extra call per answer. Unsupported sentences are removed. If nothing is left, the answer abstains.
+  4. **Claim support (R21):** what is left is checked against its cited excerpts. The default is an offline lexical check.
+     - A number that is not in the excerpt removes the sentence.
+     - Low word overlap keeps the sentence but marks it "Not confirmed" (flag, don't delete), because it is often a fair paraphrase.
+     - An LLM judge can be turned on instead; it costs one extra call per answer, and the sentences it marks unsupported are removed.
+     - If nothing is left, the answer abstains.
 - **LLM client.** One client for any OpenAI-compatible endpoint, with retry, backoff and a Postgres response cache. Re-running the same request costs no quota.
+- **Spend tracking.** Every LLM call is logged in `llm_usage`: model, purpose (prompt version), outcome (`ok`, `cached`, `http_429`, …) and tokens. No question text is stored there. `rag usage` prints the totals, the calls served from the cache, and the cost at paid-tier prices. On the free tier the actual spend is $0.
 
 ## Quick start
 
@@ -98,6 +108,7 @@ Changing the embedder re-indexes every case on the next `rag etl` run.
 | `rag search "QUESTION" [--case-id ID] [--top-k N]` | Show the top chunks for a question, with keyword and vector ranks |
 | `rag serve [--host 127.0.0.1] [--port 8000]` | Run the HTTP API for the UI (local only). OpenAPI docs at `/docs`. **Each `/chat` request can make a real LLM call** |
 | `rag ask "QUESTION" [--case-id ID]` | Answer with paragraph citations. **Makes a real LLM call** (uses your quota) unless the same request is cached |
+| `rag usage` | LLM calls, tokens, cache hits, and spend (actual, and estimated at paid-tier prices) |
 
 ## HTTP API
 
@@ -146,7 +157,9 @@ All settings come from environment variables or `.env`. See [.env.example](.env.
 | `LLM_MODEL` | empty | Model name. No default, so no real call can happen by accident |
 | `GEMINI_API_KEY` | — | Accepted in place of `LLM_API_KEY` (the name Google's docs use); `LLM_API_KEY` wins if both are set |
 | `CORS_ORIGINS` | local dev ports | Browser origins allowed to call the API |
-| `GUARD_MIN_SIMILARITY` | `0.3` | R18 threshold. Set for the hashing embedder; **calibrate for `bge-base-en`** on the real corpus |
+| `GUARD_MIN_SIMILARITY` | `0` | R18 threshold. `0` stops only an empty search; a higher value saves calls on unrelated questions but refuses some fair ones. Calibrate per embedder |
+| `LLM_PRICE_INPUT_PER_M` / `LLM_PRICE_OUTPUT_PER_M` | `0.25` / `1.50` | Paid-tier USD per 1M tokens for the spend estimate (Gemini 3.1 Flash-Lite standard tier) |
+| `LLM_FREE_TIER` | `true` | When true, `rag usage` reports the actual spend as $0 |
 | `CLAIM_CHECKER` | `lexical` | `lexical` (offline), `llm_judge` (**one extra LLM call per answer**), or `off` |
 | `JUDGE_BASE_URL` / `JUDGE_API_KEY` / `JUDGE_MODEL` | empty | Judge for `llm_judge`; empty values fall back to the `LLM_*` settings |
 | `LLM_TIMEOUT_SECONDS` / `LLM_MAX_RETRIES` | `60` / `4` | Retries cover rate limits (429) and server errors (5xx), with exponential backoff and `Retry-After` |

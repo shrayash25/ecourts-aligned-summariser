@@ -328,6 +328,7 @@ function renderTurn(t, i) {
   const ctx = {
     question: t.question,
     verifyFirst: settings.verifyFirst,
+    prose: true,
     onCite: (c) => openCitation(c, t.resp),
     onOpenJudgment: (c, resp) => openCitation(c, resp, true),
     onCopy: (resp) => copyAnswer(resp, t.question),

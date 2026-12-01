@@ -30,16 +30,20 @@ class Settings(BaseSettings):
     llm_model: str = ""  # required for real calls; no default, so nothing runs by accident
     llm_timeout_seconds: float = 60.0
     llm_max_retries: int = 4
+    # Paid-tier list prices (USD per 1M tokens) for the spend estimate in `rag usage`.
+    # Defaults: Gemini 3.1 Flash-Lite standard tier. On the free tier the actual spend is $0.
+    llm_price_input_per_m: float = 0.25
+    llm_price_output_per_m: float = 1.50
+    llm_free_tier: bool = True
 
     # API (local only). Comma-separated origins allowed to call the API from a browser.
     cors_origins: str = "http://localhost:3000,http://localhost:5173,http://127.0.0.1:3000"
 
     # Guardrails
-    # R18: abstain when no chunk matched keywords and the best vector similarity is below this.
-    # 0.3 is set for the hashing embedder (unrelated questions score ~0.04 on the fixtures).
-    # bge-base-en has a different scale: calibrate it on the real corpus with the
-    # unanswerable test questions (R32) before relying on it.
-    guard_min_similarity: float = 0.3
+    # R18: abstain when no chunk matched keywords and the best vector similarity is at or
+    # below this. 0 stops only an empty search; the model decides the rest. A higher value
+    # saves calls on unrelated questions; calibrate it per embedder (R32).
+    guard_min_similarity: float = 0.0
     # R21: "lexical" (offline, free), "llm_judge" (one extra LLM call per answer), or "off".
     claim_checker: Literal["lexical", "llm_judge", "off"] = "lexical"
     claim_min_overlap: float = 0.6
