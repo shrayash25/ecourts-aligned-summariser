@@ -256,6 +256,7 @@ function renderTurn(t, i) {
     onReport: (resp) => openReport(resp, t.question),
     onFeedback: (sentence, value) => saveFeedback(t.resp, sentence, value),
     onBrowse: () => { location.hash = "#/cases"; },
+    onSettings: openSettings,
     onRephrase: () => { chat.draft = t.question; viewAsk(); const ta = document.getElementById("question"); ta?.focus(); ta?.select(); },
     onRetry: () => { chat.turns.splice(i, 1); ask(t.question); },
   };

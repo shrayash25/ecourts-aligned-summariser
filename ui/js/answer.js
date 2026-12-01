@@ -180,13 +180,16 @@ function deepDive(resp) {
 export function renderState(resp, ctx = {}) {
   const wrap = h("article", { class: "answer", dataset: { status: resp.status } });
   if (resp.status === "abstained") {
+    // Show whatever the message adds after the title sentence (for example the demo-mode note).
+    const title = "I could not find this in the indexed judgments.";
+    const extra = (resp.message || "").startsWith(title) ? resp.message.slice(title.length).trim() : (resp.message || "");
+    const isDemo = resp.model === "fixture";
     wrap.append(h("div", { class: "state state--abstained" },
-      h("p", { class: "state__title" }, "I could not find this in the indexed judgments."),
-      h("p", { class: "state__body" }, resp.message && !resp.message.startsWith("I could not find this in the indexed judgments.")
-        ? resp.message
-        : "I only answer from about 200 public judgments, and I do not guess when I cannot find the answer."),
-      h("p", { class: "state__body" }, "You could name the case, ask about one issue at a time, or browse the cases to pick one."),
+      h("p", { class: "state__title" }, title),
+      h("p", { class: "state__body" }, extra || "I only answer from about 200 public judgments, and I do not guess when I cannot find the answer."),
+      !isDemo && h("p", { class: "state__body" }, "You could name the case, ask about one issue at a time, or browse the cases to pick one."),
       h("div", { class: "state__actions" },
+        isDemo && ctx.onSettings && h("button", { class: "btn btn--primary", onclick: ctx.onSettings }, "Use the live service"),
         ctx.onBrowse && h("button", { class: "btn", onclick: ctx.onBrowse }, "Browse cases"),
         ctx.onRephrase && h("button", { class: "btn btn--quiet", onclick: ctx.onRephrase }, "Edit my question"),
       ),
