@@ -70,6 +70,7 @@ async function connect() {
   const pill = document.getElementById("mode-pill");
   pill.hidden = false;
   pill.textContent = api.mode === "demo" ? "Demo data" : "Live service";
+  pill.dataset.mode = api.mode;
   pill.title = api.mode === "demo"
     ? "Showing bundled example answers. Only the example questions are answered."
     : `Connected to ${settings.apiBase}`;
@@ -168,7 +169,7 @@ function composer() {
   });
   ta.value = chat.draft;
   const count = h("span", { class: "composer__count", "aria-live": "polite" });
-  const send = h("button", { class: "btn btn--primary composer__send", type: "submit" }, svg("send"), "Ask");
+  const send = h("button", { class: "btn btn--primary composer__send", type: "submit", "aria-label": "Ask", title: "Ask (Enter)" }, svg("send"));
   const updateCount = () => {
     chat.draft = ta.value;
     const left = MAX_Q - ta.value.length;
@@ -187,13 +188,13 @@ function composer() {
   if (chat.scope) {
     bar.append(h("span", { class: "scope-chip" },
       h("span", {}, `Only this judgment: ${niceTitle(chat.scope.title)}`),
-      h("button", { type: "button", "aria-label": "Search all judgments instead", title: "Search all judgments", onclick: () => { chat.scope = null; viewAsk(); } }, "×")));
+      h("button", { type: "button", "aria-label": "Search all judgments instead", title: "Search all judgments", onclick: () => { chat.scope = null; viewAsk(); } }, svg("close"))));
   } else {
     bar.append(h("span", { class: "scope-chip" }, h("span", {}, "Searching all judgments"),
       h("button", { type: "button", "aria-label": "Choose one judgment", title: "Choose one judgment", onclick: () => { location.hash = "#/cases"; } }, "Choose")));
   }
   if (chat.turns.length) {
-    bar.append(h("button", { class: "btn btn--quiet", type: "button", onclick: newChat }, svg("plus"), "New chat"));
+    bar.append(h("button", { class: "btn btn--quiet", type: "button", onclick: newChat }, svg("newchat"), "New chat"));
   }
   bar.append(count, send);
   const form = h("form", {
