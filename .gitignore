@@ -9,3 +9,6 @@ reports/
 .DS_Store
 # Course materials: never publish
 hci-slides/
+
+# Study participant data: never publish
+results/
