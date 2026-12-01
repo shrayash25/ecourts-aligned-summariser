@@ -110,11 +110,13 @@ Changing the embedder re-indexes every case on the next `rag etl` run.
 | `GET /cases` | Case list. Filters: `court`, `case_type`, `category`, `outcome`, `language`, `year_from`, `year_to`, `q` (title). Pages: `page`, `page_size` (at most 100) |
 | `GET /cases/{case_id}` | Metadata, summary (with `summary_ai_generated`), citation list with `found_in_text` |
 | `GET /cases/{case_id}/paragraphs/{n}` | One paragraph, so the UI can show the source of a citation |
+| `GET /cases/{case_id}/paragraphs?from=&to=` | Paragraphs `from`..`to` (inclusive), at most 200 per call, so the UI can open a whole judgment in one request. `to` defaults to `from` + 199. Follow `next_from` (null at the end). Gaps in numbering are skipped |
 | `GET /stats` | Counts by case type, category, court, year, language and outcome, with a "this sample only" note |
 | `GET /health` | Database, case and chunk counts, embedder, whether the LLM is configured |
 | `POST /sessions` | Start a new chat. Returns a `session_id` |
 | `GET /sessions` | Previous chats, most recently used first: title (the first question), turn count, times. Pages: `page`, `page_size` |
 | `GET /sessions/{session_id}` | Read a chat back: every question with its answer exactly as it was shown, including refusals and abstentions |
+| `POST /feedback` | A thumb on one sentence (`kind: thumb`, `sentence` 0-based, `value` `up`/`down`/null) or a problem report (`kind: report`, `category`, optional `comment` up to 1000 characters) for an answer, by its `request_id`. Returns `201`. Unknown `request_id` is `404 unknown_request`; a sentence the answer does not have is `422 invalid_sentence`; extra fields are rejected |
 
 - **Chats:**
   - **Start:** `POST /sessions`, or send `/chat` without a `session_id`. A new chat is created, and its id is in the answer.
@@ -124,6 +126,7 @@ Changing the embedder re-indexes every case on the next `rag etl` run.
   - **Local, single-user:** there are no accounts, so every chat is visible to whoever runs the API.
 - **Errors:** `422` for invalid input, `503` for `service_busy` or `llm_not_configured`, `502` for `llm_error`, and `404` for `not_found`. Every error body carries `ai_generated` and the disclaimer.
 - **Audit log:** one `audit_log` row per `/chat` request, with the question, retrieved chunks and scores, raw model output, guardrail notes, final answer, model, prompt version and latency. No IP address or user agent is stored.
+- **Feedback:** one `feedback` row per thumb or report, linked to its `audit_log` row by `request_id` (deleted with it). No identity is stored. Feedback is for the team to review: it never changes answers automatically.
 - **CORS:** only the origins in `CORS_ORIGINS` (default: local dev ports 3000 and 5173).
 
 ## Configuration

@@ -176,8 +176,10 @@ One folder per case: `cases/<case_id>/`. The full delivery rules for the documen
 | `GET /cases` | List cases; filter by court, case type, category, year, language, outcome |
 | `GET /cases/{case_id}` | Case metadata and its AI-generated summary |
 | `GET /cases/{case_id}/paragraphs/{n}` | One paragraph of English text |
+| `GET /cases/{case_id}/paragraphs?from=&to=` | A run of paragraphs (at most 200; `next_from` continues), to open a whole judgment |
 | `GET /stats` | Aggregate counts by case type, category, court, year, language and outcome |
 | `GET /health` | Service and index status |
+| `POST /feedback` | Per-sentence thumbs and problem reports for an answer, by `request_id` (UI guideline G15; no identity stored; never changes answers) |
 
 `POST /chat` request:
 

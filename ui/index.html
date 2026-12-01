@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Judgment Reader</title>
+  <meta name="description" content="Ask questions about public Indian court judgments. Every sentence links to the paragraph it comes from.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
+  <link rel="stylesheet" href="css/app.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231d3f94'/%3E%3Crect x='7' y='12' width='18' height='8' rx='2' fill='%23ffe27a'/%3E%3C/svg%3E">
+</head>
+<body>
+  <a class="visually-hidden" href="#main">Skip to content</a>
+  <header class="topbar">
+    <div class="topbar__row">
+      <a class="brand" href="#/">
+        <span class="brand__name">Judgment Reader</span>
+        <span class="brand__sub">public court judgments, with sources</span>
+      </a>
+      <nav class="nav" aria-label="Main">
+        <a href="#/" data-route="ask">Ask</a>
+        <a href="#/cases" data-route="cases">Browse cases</a>
+        <a href="#/about" data-route="about">About</a>
+      </nav>
+      <button class="mode-pill" id="mode-pill" type="button" hidden></button>
+      <button class="icon-btn" id="open-settings" type="button" aria-label="Settings" title="Settings"></button>
+    </div>
+    <div class="disclaimer" role="note">
+      <div class="disclaimer__row"><strong>AI-generated. Not legal advice.</strong> <span>Check the cited source.</span></div>
+    </div>
+  </header>
+
+  <div class="layout" id="layout">
+    <main class="main" id="main" tabindex="-1"></main>
+    <aside class="source" id="source" hidden aria-label="Judgment"></aside>
+  </div>
+
+  <dialog id="report-dialog" aria-labelledby="report-title"></dialog>
+  <dialog id="settings-dialog" aria-labelledby="settings-title"></dialog>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

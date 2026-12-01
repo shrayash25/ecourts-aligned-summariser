@@ -8,6 +8,11 @@ This document has three parts:
 
 Read sections 1–2 for the philosophy, section 4 for the directions, and sections 5–8 when building. The RAG backend contract is in [02-prd.md](02-prd.md) section 4.2.
 
+Related:
+- [hci-course-context.md](hci-course-context.md): the full course distilled into traceable rules (`[L10-G2]`, `[L20-R3]`, …), with four more principles (P10–P13).
+- [study-protocol.md](study-protocol.md): the studies that produce the brief's deliverables. It replaces section 8 below as the plan to follow.
+- [../ui/README.md](../ui/README.md): the built interface (directions B + A + D, with C as a setting and a study condition).
+
 ---
 
 ## 1. What the course teaches that shapes this interface
@@ -99,7 +104,7 @@ Every answer carries its `request_id`, model, and prompt version (in the deep-di
 *Why:* governance, auditing and contestability. It also makes the evaluation in section 8 possible.
 
 ### P9. Equal care across the corpus
-- Translated judgments are marked "translated from Hindi (machine translation)". The mark is visible and neutral, and is not shown as a warning colour on every line.
+- Translated judgments are marked with the actual language and method from metadata, for example "Translated from Punjabi (human translation)". The mark is visible and neutral, and is not shown as a warning colour on every line. (The delivered corpus records `translation_method: human` for all 60 translated cases, from nine languages; never hard-code "machine".)
 - Categories and statistics use neutral wording.
 - Do not imply that a translated case is less authoritative. Only say that its English text may differ from the original.
 
@@ -258,7 +263,7 @@ Build **B as the entry point**, with **"Open judgment" leading into A** for deep
 - The chip shows a short case name and paragraph: `[Mehta ¶5]`. Avoid opaque IDs like `FX-001#p4-5` at layer 1; they belong in the deep-dive layer.
 - Hover or long-press shows the quote. Click or tap opens the drawer, or scrolls the reading room, and highlights the exact paragraphs.
 - The drawer shows the quote, case title, court, date, "View in judgment" and "Original PDF" (`source_url`).
-- If `is_translation` is true, the drawer says: "English machine translation of a judgment in [language]. Check the original for exact wording."
+- If `is_translation` is true, the drawer says: "English translation of a judgment in [language] ([translation_method]). Check the original for exact wording."
 
 ### 5.3 States: every outcome is designed
 

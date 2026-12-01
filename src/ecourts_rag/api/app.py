@@ -19,6 +19,7 @@ from sqlalchemy.orm import Session
 from ecourts_rag.answer.models import DISCLAIMER, Answer
 from ecourts_rag.answer.service import AnswerService
 from ecourts_rag.api.schemas import (
+    MAX_PARAGRAPH_RANGE,
     SAFE_ID,
     CaseDetail,
     CasePage,
@@ -27,9 +28,12 @@ from ecourts_rag.api.schemas import (
     ChatResponse,
     Count,
     ErrorResponse,
+    FeedbackIn,
+    FeedbackOut,
     HealthOut,
     ListedCitationOut,
     ParagraphOut,
+    ParagraphRange,
     SessionDetail,
     SessionOut,
     SessionPage,
@@ -41,8 +45,12 @@ from ecourts_rag.ingest.loader import paragraph_id
 from ecourts_rag.llm.client import LLMError, ServiceBusy
 from ecourts_rag.retrieval.search import Filters
 from ecourts_rag.sessions import SessionInfo, SessionStore
-from ecourts_rag.store.models import Case, Chunk, ListedCitation, Paragraph
+from ecourts_rag.store.models import AuditRecord, Case, Chunk, Feedback, ListedCitation, Paragraph
 
+FEEDBACK_THANKS = (
+    "Thanks. Feedback goes to the project team for review. "
+    "It does not change answers automatically."
+)
 STATS_NOTE = "Counts describe this sample of indexed judgments only, not Indian courts in general."
 
 
@@ -302,6 +310,66 @@ def create_app(deps: AppDeps) -> FastAPI:
             )
 
     @app.get(
+        "/cases/{case_id}/paragraphs", response_model=ParagraphRange, responses=ERROR_RESPONSES
+    )
+    def get_paragraph_range(
+        case_id: Annotated[str, Path(pattern=SAFE_ID)],
+        start: Annotated[int, Query(alias="from", ge=0, le=100_000)] = 0,
+        end: Annotated[int | None, Query(alias="to", ge=0, le=100_000)] = None,
+    ) -> ParagraphRange | JSONResponse:
+        """Paragraphs `from`..`to` (inclusive) of one judgment, at most 200 per call, so the UI
+        can open a whole judgment without one request per paragraph. `to` defaults to
+        `from` + 199. Follow `next_from` for the rest."""
+        last = start + MAX_PARAGRAPH_RANGE - 1 if end is None else end
+        if last < start:
+            return _error(422, "invalid_range", "`to` must not be less than `from`.")
+        if last - start + 1 > MAX_PARAGRAPH_RANGE:
+            return _error(
+                422,
+                "range_too_large",
+                f"Ask for at most {MAX_PARAGRAPH_RANGE} paragraphs at a time.",
+            )
+        with Session(deps.engine) as s:
+            c = s.get(Case, case_id)
+            if c is None:
+                return _error(404, "not_found", f"No case {case_id}.")
+            rows = s.scalars(
+                select(Paragraph)
+                .where(Paragraph.case_id == case_id, Paragraph.n >= start, Paragraph.n <= last)
+                .order_by(Paragraph.n)
+            ).all()
+            next_from = s.scalar(
+                select(func.min(Paragraph.n)).where(
+                    Paragraph.case_id == case_id, Paragraph.n > last
+                )
+            )
+            count = (
+                s.scalar(
+                    select(func.count()).select_from(Paragraph).where(Paragraph.case_id == case_id)
+                )
+                or 0
+            )
+            is_tr = c.language_original != "en"
+            return ParagraphRange(
+                case_id=case_id,
+                is_translation=is_tr,
+                source_url=c.source_url,
+                paragraph_count=count,
+                items=[
+                    ParagraphOut(
+                        paragraph_id=p.paragraph_id,
+                        case_id=case_id,
+                        n=p.n,
+                        text=p.text,
+                        is_translation=is_tr,
+                        source_url=c.source_url,
+                    )
+                    for p in rows
+                ],
+                next_from=next_from,
+            )
+
+    @app.get(
         "/cases/{case_id}/paragraphs/{n}", response_model=ParagraphOut, responses=ERROR_RESPONSES
     )
     def get_paragraph(
@@ -325,6 +393,44 @@ def create_app(deps: AppDeps) -> FastAPI:
                 text=p.text,
                 is_translation=lang != "en",
                 source_url=url,
+            )
+
+    # --- feedback (G15) and problem reports (contestability) -------------------------------
+
+    @app.post("/feedback", response_model=FeedbackOut, status_code=201, responses=ERROR_RESPONSES)
+    def post_feedback(body: FeedbackIn) -> FeedbackOut | JSONResponse:
+        """A thumb on one sentence, or a problem report, for an answer this API gave. Stored
+        with the answer's request_id for review against the audit log. No identity is stored,
+        and feedback never changes answers automatically (G13 is deliberately not done)."""
+        with Session(deps.engine) as s:
+            rec = s.get(AuditRecord, body.request_id)
+            if rec is None:
+                return _error(
+                    404, "unknown_request", f"No answer with request_id {body.request_id}."
+                )
+            sentences = rec.final_answer.get("sentences")
+            n_sentences = len(sentences) if isinstance(sentences, list) else 0
+            if body.sentence is not None and body.sentence >= n_sentences:
+                return _error(
+                    422,
+                    "invalid_sentence",
+                    f"That answer has {n_sentences} sentences; sentence is 0-based.",
+                )
+            fb = Feedback(
+                request_id=body.request_id,
+                kind=body.kind,
+                sentence=body.sentence,
+                value=body.value,
+                category=body.category,
+                comment=(body.comment or "").strip() or None,
+            )
+            s.add(fb)
+            s.commit()
+            return FeedbackOut(
+                feedback_id=fb.id,
+                request_id=fb.request_id,
+                created_at=fb.created_at,
+                message=FEEDBACK_THANKS,
             )
 
     # --- stats and health ----------------------------------------------------------------
