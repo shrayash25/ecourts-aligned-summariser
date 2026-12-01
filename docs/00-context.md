@@ -36,7 +36,7 @@ Early ideas from the first discussion are in [project-ideas.md](project-ideas.md
 8. **Docs.** All project docs live in `docs/` in this repo and are committed.
 9. **LLM.** The system uses a free API tier, not a local model and not a paid API.
 10. **Regional languages.** The set of languages follows from the documents. They are delivered together.
-11. **Translation.** The 60 regional cases are machine-translated. The translation must preserve legal citations specifically.
+11. **Translation.** The 60 regional cases are English translations from nine languages (Hindi, Punjabi, Malayalam, Marathi, Telugu, Tamil, Gujarati, Bengali, Odia). The metadata records each one as a human translation (`translation_method: human`). The translation must preserve legal citations specifically.
 12. **Case package format.** The documents workstream accepts the format in PRD section 4.1, including the `[n]` paragraph markers.
 13. **Scoring.** Independent AI agents check answers and summaries, not human reviewers. The brief asks for validation by someone with legal training, so this is a gap against the brief. It is recorded as a limitation in PRD section 9.
 14. **English only in the RAG workstream.** The RAG workstream indexes, searches and answers in English only. For regional-language cases it uses only the English translation; the original-language text is not delivered to it. Questions are asked in English only.

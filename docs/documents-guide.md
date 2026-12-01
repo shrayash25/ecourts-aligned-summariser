@@ -91,7 +91,7 @@ A v. State of B
    - sections with their act: `Section 420 IPC`, `Section 439 CrPC`, `Section 35 of the Consumer Protection Act, 2019`;
    - articles: `Article 21`.
 
-   Machine translation often breaks these. Check every one against the original.
+   Translation, and machine translation most of all, often breaks these. Check every one against the original.
 4. Write each party's name the same way every time it appears.
 5. Set `translation_method` in `metadata.json` (section 4).
 
