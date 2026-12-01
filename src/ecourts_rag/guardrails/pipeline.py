@@ -1,9 +1,11 @@
 """Run the post-answer guardrails in order and rebuild the answer (R19-R23, R26, R27).
 
 Order: citation (R19), prompt leak (R26), legal references (R20), case attribution (R22),
-outcome (R23), then claim support (R21) on what is left. A sentence that fails any check is
-removed, and the reason is kept in `answer.notes` for the audit log. If no sentence is left,
-the answer abstains.
+outcome (R23), then claim support (R21) on what is left. A sentence that fails a hard check
+(no valid citation, prompt leak, legal reference or number not in the source, wrong case,
+wrong outcome) is removed, and the reason is kept in `answer.notes` for the audit log. A
+sentence the claim check cannot confirm is kept and marked "unverified" (shown as "Not
+confirmed"). If no sentence is left, the answer abstains.
 """
 
 from dataclasses import replace

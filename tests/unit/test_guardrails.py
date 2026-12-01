@@ -223,7 +223,8 @@ def test_document_cannot_close_its_excerpt_tag():
         ("The appellant was released on bail with two sureties.", "supported"),
         ("The personal bond was Rs. 50,000.", "supported"),
         ("The personal bond was Rs. 75,000.", "unsupported"),  # changed number
-        ("The appellant was ordered to pay a fine to the victim's family.", "unsupported"),
+        # Low word overlap: flagged "Not confirmed", not deleted (it may be a paraphrase).
+        ("The appellant was ordered to pay a fine to the victim's family.", "unverified"),
         ("[5] It was so.", "unverified"),  # nothing checkable
     ],
 )

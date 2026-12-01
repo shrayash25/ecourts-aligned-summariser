@@ -7,7 +7,7 @@ from typing import Literal
 DISCLAIMER = "AI-generated. Not legal advice. Check the cited source."
 ABSTAIN_MESSAGE = "I could not find this in the indexed judgments."
 
-Status = Literal["answered", "abstained", "refused"]
+Status = Literal["answered", "abstained", "refused", "chat"]
 Support = Literal["supported", "unsupported", "unverified"]
 
 
@@ -49,6 +49,8 @@ class Answer:
     model: str | None = None
     prompt_version: str | None = None
     message: str | None = None  # shown when there are no sentences
+    # What the question asked that the excerpts do not cover (no facts, so no citation).
+    not_covered: str | None = None
     refusal_reason: str | None = None
     notes: list[str] = field(default_factory=list)  # internal: why sentences were changed
     # Internal, for the audit log (R28); never sent to the UI as is.

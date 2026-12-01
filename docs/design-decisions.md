@@ -77,6 +77,19 @@ Four directions were sketched in `ui-ux-directions.md`:
 - **Chosen:** one claim per line, in the order *status mark → sentence → source chip*.
 - **Why:** the mark is placed first because visual saliency decides what is seen first `[L3-1]`.
 
+### D6a. A normal chat answer first, the checks below
+
+Testing showed the claim list alone did not feel like a chatbot.
+
+| Option | Pros | Cons |
+|---|---|---|
+| Keep one claim per line only | Every claim checkable on its own | Reads like a form, not an answer |
+| **Prose answer first, with inline paragraph chips; the per-sentence check card below, open by default** | Reads like a normal chat reply; checking stays one tap away; "Not confirmed" sentences keep a dotted underline in the prose | Same text appears twice; fluent prose is trusted more `[L20-R6]` |
+
+- **Chosen:** prose first, in the app only. The study runner keeps the one-claim-per-line layout, so the study conditions do not change.
+- **Mitigation:** the status marks stay visible (dotted underline in the prose, the "Checked" badge at the top of the card), and chips stay on every sentence.
+- **Small talk** ("hi", "thanks", "what can you do?") gets a short fixed reply with no sources, because there is nothing to check.
+
 ### D7. How to show how reliable each sentence is
 
 | Option | Pros | Cons |

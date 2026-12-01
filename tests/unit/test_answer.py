@@ -171,15 +171,120 @@ def test_service_rejects_bad_question_length(q: str):
         AnswerService(FakeRetriever(CHUNKS), FakeLLM("")).answer(q)
 
 
-def test_only_an_answered_turn_steers_retrieval():
+class RewritingLLM(FakeLLM):
+    """Answers rewrite calls with a fixed standalone question (or fails them)."""
+
+    def __init__(self, text: str, rewrite: str | Exception) -> None:
+        super().__init__(text)
+        self.rewrite = rewrite
+        self.rewrite_calls: list[list[Message]] = []
+
+    def chat(self, messages, *, prompt_version, temperature=0.0, json_output=False):
+        from ecourts_rag.answer.prompts import REWRITE_VERSION
+
+        if prompt_version == REWRITE_VERSION:
+            self.rewrite_calls.append(messages)
+            if isinstance(self.rewrite, Exception):
+                raise self.rewrite
+            return LLMResponse(self.rewrite, self.model, cached=False)
+        return super().chat(
+            messages,
+            prompt_version=prompt_version,
+            temperature=temperature,
+            json_output=json_output,
+        )
+
+
+def test_follow_up_is_rewritten_only_after_an_answered_turn():
+    """R17: an answered turn gives the follow-up context, so the model rewrites it into a
+    standalone search query. A refused or abstained turn must not steer retrieval."""
     from ecourts_rag.answer.models import Turn
 
-    for status, expected in [
-        ("answered", "Why bail?\nAnd then?"),
-        ("refused", "And then?"),
-        ("abstained", "And then?"),
+    for status, expected, rewrites in [
+        ("answered", "What conditions came with bail in case A?", 1),
+        ("refused", "And then?", 0),
+        ("abstained", "And then?", 0),
     ]:
         retr = FakeRetriever(CHUNKS)
-        llm = FakeLLM(raw(("Bail was granted.", ["A#p4-5"])))
+        llm = RewritingLLM(
+            raw(("Bail was granted.", ["A#p4-5"])), "What conditions came with bail in case A?"
+        )
         AnswerService(retr, llm).answer("And then?", history=[Turn("Why bail?", ["x"], status)])
         assert retr.calls[0][0] == expected, status
+        assert len(llm.rewrite_calls) == rewrites, status
+
+
+def test_failed_rewrite_falls_back_to_previous_question():
+    from ecourts_rag.answer.models import Turn
+    from ecourts_rag.llm.client import ServiceBusy
+
+    retr = FakeRetriever(CHUNKS)
+    llm = RewritingLLM(raw(("Bail was granted.", ["A#p4-5"])), ServiceBusy("busy"))
+    a = AnswerService(retr, llm).answer("And then?", history=[Turn("Why bail?", ["x"])])
+    assert retr.calls[0][0] == "Why bail?\nAnd then?" and a.status == "answered"
+
+
+@pytest.mark.parametrize(
+    "q", ["hi", "Hello!", "good morning", "thanks", "Thank you so much!", "what can you do?", "bye"]
+)
+def test_small_talk_gets_a_reply_without_search_or_llm(q: str):
+    retr, llm = FakeRetriever(CHUNKS), FakeLLM("unused")
+    a = AnswerService(retr, llm).answer(q)
+    assert a.status == "chat" and a.message and a.ai_generated
+    assert retr.calls == [] and llm.calls == []
+
+
+@pytest.mark.parametrize(
+    "q",
+    [
+        "hi, why was bail granted?",
+        "thanks, and what about costs?",
+        "hello, what did the court say about dowry?",
+    ],
+)
+def test_a_real_question_is_not_small_talk(q: str):
+    retr = FakeRetriever(CHUNKS)
+    AnswerService(retr, FakeLLM(raw(("Bail was granted.", ["A#p4-5"])))).answer(q)
+    assert retr.calls, q
+
+
+def test_not_covered_note_is_kept_only_without_facts():
+    def answer_with(note: str):
+        text = json.dumps(
+            {
+                "status": "answered",
+                "sentences": [{"text": "Bail was granted.", "citations": ["A#p4-5"]}],
+                "not_covered": note,
+            }
+        )
+        return AnswerService(FakeRetriever(CHUNKS), FakeLLM(text)).answer("Why bail?")
+
+    assert answer_with("The excerpts do not say how long the trial took.").not_covered
+    assert answer_with("It does not cover Section 437 CrPC.").not_covered is None
+    assert answer_with("The fine was 5000 rupees.").not_covered is None
+
+
+def test_chosen_case_without_keyword_match_uses_the_case_overview():
+    """With a real embedder, "tell me about this" still gets vector hits, but they are close to
+    random paragraphs. With a case chosen and no keyword match, the opening and closing parts
+    of the judgment are used instead."""
+    from dataclasses import replace
+
+    vector_only = [replace(c, keyword_rank=None, similarity=0.4) for c in CHUNKS]
+
+    class Retr(FakeRetriever):
+        def search(self, question, *, filters=None, top_k=8):
+            self.calls.append((question, filters))
+            return vector_only[:top_k]
+
+    retr = Retr(CHUNKS)
+    llm = FakeLLM(raw(("Bail was granted.", ["A#p4-5"])))
+    a = AnswerService(retr, llm).answer("tell me about this", filters=Filters(case_id="A"))
+    assert ("overview:A", None) in retr.calls
+    assert a.trace["overview"]
+
+    retr = Retr(CHUNKS)  # no case chosen: the vector hits are used as they are
+    AnswerService(retr, FakeLLM(raw(("Bail was granted.", ["A#p4-5"])))).answer(
+        "tell me about this"
+    )
+    assert not any(q.startswith("overview:") for q, _ in retr.calls)

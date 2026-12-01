@@ -34,6 +34,7 @@ class _ModelAnswer(BaseModel):
     model_config = ConfigDict(extra="ignore")
     status: str
     sentences: list[_Sentence] = Field(default_factory=list)
+    not_covered: str | None = None
 
 
 def parse_model_output(raw: str) -> _ModelAnswer | None:
@@ -150,7 +151,23 @@ def assemble(
         sentences=sentences,
         citations=[citation_out(by_id[c]) for c in used],
         request_id=request_id,
+        not_covered=_safe_note(parsed.not_covered, notes),
         notes=notes,
         model=model,
         prompt_version=prompt_version,
     )
+
+
+_NOTE_UNSAFE = re.compile(r"\d|\bv\.?\s|\bvs\b|section|article|act\b|\bipc\b|crpc", re.I)
+
+
+def _safe_note(note: str | None, notes: list[str]) -> str | None:
+    """The "not covered" note has no citation, so it may carry no facts: anything with a
+    number, a case name pattern or a legal reference is dropped (R20 spirit)."""
+    if not note or not note.strip():
+        return None
+    text = " ".join(note.split())[:240]
+    if _NOTE_UNSAFE.search(text):
+        notes.append(f"dropped not_covered note: {text[:80]!r}")
+        return None
+    return text
