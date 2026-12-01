@@ -122,6 +122,22 @@ class Chunk(Base):
     embedder: Mapped[str] = mapped_column(String(64))
 
 
+class LLMUsageRow(Base):
+    """One row per LLM call (or cache hit), for spend tracking. No question text is stored."""
+
+    __tablename__ = "llm_usage"
+
+    id: Mapped[int] = mapped_column(Integer, primary_key=True, autoincrement=True)
+    created_at: Mapped[datetime] = mapped_column(
+        DateTime(timezone=True), server_default=func.now(), index=True
+    )
+    model: Mapped[str] = mapped_column(String(128))
+    purpose: Mapped[str] = mapped_column(String(64))
+    outcome: Mapped[str] = mapped_column(String(32))
+    prompt_tokens: Mapped[int] = mapped_column(Integer, server_default="0")
+    completion_tokens: Mapped[int] = mapped_column(Integer, server_default="0")
+
+
 class LLMCacheEntry(Base):
     """Cached LLM responses, keyed by model, prompt version, messages and parameters (R39)."""
 

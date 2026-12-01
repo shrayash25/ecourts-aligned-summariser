@@ -152,3 +152,44 @@ def test_missing_model_or_key_refuses_to_start():
         LLMClient(base_url="https://x", api_key="k", model="")
     with pytest.raises(LLMError, match="LLM_API_KEY"):
         LLMClient(base_url="https://x", api_key="", model="m")
+
+
+class Usages:
+    def __init__(self) -> None:
+        self.rows: list = []
+
+    def record(self, usage) -> None:
+        self.rows.append(usage)
+
+
+def test_usage_recorded_for_calls_cache_hits_and_retries():
+    from ecourts_rag.llm.client import Usage
+
+    usages = Usages()
+    with_tokens = httpx.Response(
+        200,
+        json={
+            "choices": [{"message": {"content": "hi"}}],
+            "usage": {"prompt_tokens": 120, "completion_tokens": 30},
+        },
+    )
+    server = Server(httpx.Response(429), with_tokens)
+    c = client(server, [], cache=MemoryCache(), usage=usages)
+    c.chat(MSGS, prompt_version="answer-v4")
+    c.chat(MSGS, prompt_version="answer-v4")  # same request: cache hit, no provider call
+    assert usages.rows == [
+        Usage("test-model", "answer-v4", "http_429"),
+        Usage("test-model", "answer-v4", "ok", 120, 30),
+        Usage("test-model", "answer-v4", "cached"),
+    ]
+
+
+def test_estimated_cost_counts_only_billed_calls():
+    from ecourts_rag.llm.pg_usage import UsageLine, estimated_cost
+
+    lines = [
+        UsageLine("m", "answer-v4", "ok", 2, 1_000_000, 100_000),
+        UsageLine("m", "answer-v4", "cached", 5, 0, 0),
+        UsageLine("m", "answer-v4", "http_429", 1, 0, 0),
+    ]
+    assert estimated_cost(lines, 0.25, 1.50) == pytest.approx(0.25 + 0.15)
