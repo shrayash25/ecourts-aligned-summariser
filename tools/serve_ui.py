@@ -3,7 +3,7 @@
     python3 tools/serve_ui.py [--port 5173]
 
 /         landing page (ui/index.html)
-/chat     the chatbot (ui/app.html); /chat/ and /app.html redirect here
+/chat     the chatbot (ui/chat.html); /chat/, /chat.html and /app.html redirect here
 /study    Study 2 session runner (ui/study.html)
 /annotate Study 1 annotation tool (ui/annotate.html)
 
@@ -17,9 +17,10 @@ from pathlib import Path
 
 UI = Path(__file__).resolve().parent.parent / "ui"
 
-ROUTES = {"/chat": "/app.html", "/study": "/study.html", "/annotate": "/annotate.html"}
+ROUTES = {"/chat": "/chat.html", "/study": "/study.html", "/annotate": "/annotate.html"}
 REDIRECTS = {
     "/chat/": "/chat",
+    "/chat.html": "/chat",
     "/app.html": "/chat",
     "/study/": "/study",
     "/annotate/": "/annotate",

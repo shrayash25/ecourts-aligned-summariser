@@ -6,8 +6,10 @@
   "outputDirectory": "ui",
   "cleanUrls": true,
   "trailingSlash": false,
-  "rewrites": [{ "source": "/chat", "destination": "/app.html" }],
-  "redirects": [{ "source": "/app", "destination": "/chat", "permanent": true }],
+  "redirects": [
+    { "source": "/app", "destination": "/chat", "permanent": true },
+    { "source": "/app.html", "destination": "/chat", "permanent": true }
+  ],
   "headers": [
     {
       "source": "/(.*)",
