@@ -5,7 +5,7 @@
 //  - first-person uncertainty only where it is true [L20-R6]; no confidence percentages [L20-R2]
 //  - every state (answered, abstained, refused, busy, error) is designed [L12-1]
 
-import { h, svg, formatDate, niceTitle, shortTitle, OUTCOME, LANGUAGE, TRANSLATION_METHOD, escapeRegExp } from "./util.js";
+import { h, svg, DEMO_ONLY, formatDate, niceTitle, shortTitle, OUTCOME, LANGUAGE, TRANSLATION_METHOD, escapeRegExp } from "./util.js";
 
 const LEGAL_AID = () =>
   h("div", { class: "legal-aid" },
@@ -423,7 +423,7 @@ export class SourcePane {
     const body = h("div", { class: "judgment", tabindex: "0", "aria-label": "Judgment text" });
     if (!this.paras) {
       body.append(h("p", { class: "source__empty" }, d
-        ? "The full text of this judgment is not bundled in demo mode. Use the link to the original below, or connect the live service."
+        ? (DEMO_ONLY ? "The full text of this judgment is not bundled in this demo. Use the link to the original below." : "The full text of this judgment is not bundled in demo mode. Use the link to the original below, or connect the live service.")
         : "I could not open this judgment."));
     } else {
       for (const p of this.paras) {

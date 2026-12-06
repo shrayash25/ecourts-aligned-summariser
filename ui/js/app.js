@@ -1,13 +1,14 @@
 // Judgment Reader: the chat app (direction B "chat with receipts", opening into direction A
 // "reading room", with direction D "browse cases" and an "About" card). See docs/ui-ux-directions.md.
 
-import { h, svg, storage, toast, download, formatDate, niceTitle, OUTCOME, LANGUAGE, TRANSLATION_METHOD } from "./util.js";
+import { h, svg, DEMO_ONLY, storage, toast, download, formatDate, niceTitle, OUTCOME, LANGUAGE, TRANSLATION_METHOD } from "./util.js";
 import { LiveApi, DemoApi } from "./api.js";
 import { renderAnswer, renderState, renderError, renderChecking, answerAsText, SourcePane, hidePopover } from "./answer.js";
 
 const store = storage();
 const DEFAULTS = { mode: "demo", apiBase: "http://127.0.0.1:8000", size: "normal", verifyFirst: false, theme: "auto" };
 const settings = { ...DEFAULTS, ...store.get("jr.settings", {}) };
+if (DEMO_ONLY) settings.mode = "demo";
 const MAX_Q = 2000;
 
 const $main = document.getElementById("main");
@@ -335,7 +336,7 @@ function renderTurn(t, i) {
     onReport: (resp) => openReport(resp, t.question),
     onFeedback: (sentence, value) => saveFeedback(t.resp, sentence, value),
     onBrowse: () => { location.hash = "#/cases"; },
-    onSettings: openSettings,
+    onSettings: DEMO_ONLY ? null : openSettings,
     onRephrase: () => { chat.draft = t.question; viewAsk(); const ta = document.getElementById("question"); ta?.focus(); ta?.select(); },
     onRetry: () => { chat.turns.splice(i, 1); ask(t.question); },
   };
@@ -607,7 +608,7 @@ function openSettings() {
       h("div", { class: "field" }, h("label", { for: "set-theme" }, "Colours"), theme),
       h("label", { class: "toggle" }, verify, h("span", {}, h("strong", {}, "Read the source first"), h("br"),
         h("span", { class: "hint" }, "Each sentence stays hidden until you open its paragraph. Slower, but it helps you judge the answer yourself."))),
-      h("fieldset", {}, h("legend", {}, "Answers come from"),
+      !DEMO_ONLY && h("fieldset", {}, h("legend", {}, "Answers come from"),
         h("label", { class: "choice" }, modeDemo, h("span", {}, "Demo data", h("br"), h("span", { class: "hint" }, "Prepared example answers. Works offline."))),
         h("label", { class: "choice" }, modeLive, h("span", {}, "Live service", h("br"), h("span", { class: "hint" }, "The project's answer service (run: uv run rag serve)."))),
         h("div", { class: "field" }, h("label", { for: "set-base" }, "Live service address"), base)),
@@ -622,9 +623,9 @@ function openSettings() {
   dlg.replaceChildren(form);
   dlg.onclose = async () => {
     if (dlg.returnValue !== "save") return;
-    const modeChanged = (modeLive.checked ? "live" : "demo") !== settings.mode || base.value !== settings.apiBase;
+    const modeChanged = (modeLive.checked && !DEMO_ONLY ? "live" : "demo") !== settings.mode || base.value !== settings.apiBase;
     Object.assign(settings, {
-      mode: modeLive.checked ? "live" : "demo",
+      mode: modeLive.checked && !DEMO_ONLY ? "live" : "demo",
       apiBase: base.value || DEFAULTS.apiBase,
       verifyFirst: verify.checked,
       size: size.value,

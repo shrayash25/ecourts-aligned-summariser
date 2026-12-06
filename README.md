@@ -96,6 +96,15 @@ python3 tools/serve_ui.py         # UI on http://localhost:5173 (landing page); 
 
 Use `localhost`, not `127.0.0.1`, for the UI: the API allows browser requests only from the origins in `CORS_ORIGINS`. In the chatbot, choose **Settings → Live service** to ask your own questions; each question can make a real LLM call.
 
+### Host the demo (Vercel)
+
+The UI is a static site, so it can be hosted without the backend. On any host other than `localhost` or `127.0.0.1`, the app runs on the bundled demo data only: the live-service option is hidden, and the page makes no request to an API and no LLM call. Example questions show full answers with sources; other questions get a "demo only" note.
+
+1. In Vercel, import this GitHub repository. Leave the framework as "Other" and the root directory as the repo root.
+2. Deploy. `vercel.json` serves `ui/` with no build step: `/` is the landing page, `/chat` the chatbot, `/study` and `/annotate` the study tools.
+
+`.vercelignore` uploads only `ui/` and `vercel.json`: no backend code, corpus or secrets.
+
 ### Real embeddings
 
 The default embedder (`hashing`) works offline and needs no download. It is meant for tests and quick runs. For real retrieval quality:

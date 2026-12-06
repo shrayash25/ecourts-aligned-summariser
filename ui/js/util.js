@@ -50,6 +50,10 @@ export function svg(name) {
   return span.firstChild;
 }
 
+// On a public host (for example Vercel) the app runs on demo data only: no live service,
+// no requests to a local API, no language-model calls. Live mode needs localhost.
+export const DEMO_ONLY = !["localhost", "127.0.0.1", "[::1]", ""].includes(location.hostname);
+
 export const OUTCOME = {
   allowed: "Allowed", dismissed: "Dismissed", partly_allowed: "Partly allowed", remanded: "Remanded",
   convicted: "Convicted", acquitted: "Acquitted", disposed: "Disposed of", other: "Other",
