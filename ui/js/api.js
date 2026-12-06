@@ -4,6 +4,8 @@
 // Every chat() call resolves to { ok: true, data: ChatResponse } or
 // { ok: false, kind: "busy" | "not_configured" | "network" | "error", message, requestId }.
 
+import { DEMO_ONLY } from "./util.js";
+
 const DEMO_DELAY_MS = 900;
 
 export async function loadJson(url) {
@@ -175,7 +177,9 @@ export class DemoApi {
       ok: true,
       data: notFound(
         session_id,
-        "I could not find this in the indexed judgments. This is demo mode: it only answers the example questions. Connect the live service in Settings to ask anything.",
+        DEMO_ONLY
+          ? "I could not find this in the indexed judgments. This online demo only answers the example questions, so try one of those."
+          : "I could not find this in the indexed judgments. This is demo mode: it only answers the example questions. Connect the live service in Settings to ask anything.",
       ),
     };
   }

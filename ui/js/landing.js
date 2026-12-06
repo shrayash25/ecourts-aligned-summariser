@@ -1,7 +1,7 @@
 // Landing page: icons, and corpus numbers from the live API (GET /stats), falling back to the
 // bundled demo data so the page also works with nothing running.
 
-import { h, svg, LANGUAGE } from "./util.js";
+import { h, svg, LANGUAGE, DEMO_ONLY } from "./util.js";
 import { loadJson } from "./api.js";
 
 const SETTINGS_KEY = "jr.settings";
@@ -19,6 +19,7 @@ function apiBase() {
 }
 
 async function loadStats() {
+  if (DEMO_ONLY) return (await loadJson("data/demo.json")).stats;
   try {
     const ctl = new AbortController();
     const timer = setTimeout(() => ctl.abort(), 2500);

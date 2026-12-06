@@ -1,0 +1,5 @@
+# Vercel serves only the static UI (ui/) on demo data. Upload nothing else:
+# no backend, no corpus, no study results, no secrets.
+/*
+!/ui
+!/vercel.json
